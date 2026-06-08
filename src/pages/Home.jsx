@@ -30,7 +30,6 @@ export default function Home() {
         </p>
       </div>
 
-      <h2 className="mb-6 text-xl font-bold text-slate-800">{t('home.modulesTitle')}</h2>
       <ModuleGrid />
     </AppLayout>
   )
