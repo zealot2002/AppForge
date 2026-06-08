@@ -35,6 +35,13 @@ export const MODULES = [
     color: 'from-emerald-500 to-teal-600',
   },
   {
+    id: 'apis',
+    path: '/apis',
+    icon: 'api',
+    status: 'ready',
+    color: 'from-rose-500 to-pink-600',
+  },
+  {
     id: 'articles',
     path: '/articles',
     icon: 'article',

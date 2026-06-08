@@ -11,6 +11,7 @@ Android / iOS 垂直领域静态工具站：**8 大模块、无后端、浏览�
 | APK 解析 | `/apk` | 本地解压，Manifest、权限、组件、DEX/so、图标（反编译外链 [JADX](https://github.com/skylot/jadx)） |
 | 图文识别 | `/ocr` | 截图/扫描件 OCR，中英文本地识别 |
 | 小工具 | `/format` | JSON、正则、Base64、时间戳、URL 编码等 |
+| 开放 API | `/apis` | Mock 与开放接口精选，日常联调快查 |
 | 技术文章 | `/articles` | 架构、性能、设计模式精选 |
 | 更多工具 | `/more` | UI 组件库、Gradle、APK 等（规划中） |
 

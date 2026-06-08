@@ -4,6 +4,7 @@ import Home from './pages/Home'
 import AssetsPage from './pages/AssetsPage'
 import ConvertPage from './pages/ConvertPage'
 import FormatPage from './pages/FormatPage'
+import OpenApisPage from './pages/OpenApisPage'
 
 const OcrPage = lazy(() => import('./pages/OcrPage'))
 const ApkPage = lazy(() => import('./pages/ApkPage'))
@@ -37,6 +38,7 @@ export default function App() {
           }
         />
         <Route path="/format" element={<FormatPage />} />
+        <Route path="/apis" element={<OpenApisPage />} />
         <Route path="/articles" element={<ArticlesPage />} />
         <Route path="/more" element={<MorePage />} />
         <Route path="/privacy" element={<Privacy />} />

@@ -6,7 +6,7 @@ export default {
     home: {
       title: 'AppForge — App 开发者超级工具箱',
       description:
-        'Android/iOS 垂直领域开发者工具箱：资源预览、文件转换、APK 解析、图文识别、小工具、技术文章。纯浏览器本地运行，无后端。',
+        'Android/iOS 垂直领域开发者工具箱：资源预览、文件转换、APK 解析、开放 API、图文识别、小工具、技术文章。纯浏览器本地运行，无后端。',
       keywords:
         'App开发工具,Android工具,APK解析,iOS工具,SVG转PNG,WebP,OCR,图文识别,Lottie,JSON,正则,Base64',
     },
@@ -29,6 +29,10 @@ export default {
     format: {
       title: '小工具 — AppForge',
       description: 'JSON、正则、Base64、时间戳、URL 编码等日常开发常备工具。',
+    },
+    apis: {
+      title: '开放 API — AppForge',
+      description: '精选开放接口与 Mock 数据源，日常开发联调、造数据快查。',
     },
     articles: {
       title: '技术文章 — AppForge',
@@ -81,6 +85,10 @@ export default {
     format: {
       name: '小工具',
       desc: 'JSON / 正则 / 编码 / 时间戳等日常开发常备',
+    },
+    apis: {
+      name: '开放 API',
+      desc: 'Mock 与开放接口精选，联调造数快查',
     },
     articles: {
       name: '技术文章',
@@ -299,6 +307,56 @@ export default {
     now: '获取当前时间',
     timestampHint: '输入时间戳或日期时间，自动转换',
     urlHint: '输入文本进行 URL 编码/解码',
+  },
+  apis: {
+    title: '开放 API',
+    intro: '精选可免费试用的开放接口与 Mock 服务，方便 App 日常联调、列表造数。点击文档或试一试即可。',
+    hint: '带「Mock」标签的接口可直接返回 JSON，适合本地调试；「需 Key」请自行申请密钥。',
+    search: '搜索 API 名称或描述…',
+    categoryAll: '全部',
+    count: '共 {{count}} 个',
+    empty: '没有匹配的 API',
+    doc: '文档',
+    try: '试一试',
+    credit: '分类参考',
+    categories: {
+      mock: 'Mock 数据',
+      news: '资讯',
+      weather: '天气',
+      calendar: '日历',
+      media: '图片音视频',
+      translate: '翻译',
+      utility: '实用数据',
+      collections: '合集索引',
+    },
+    tags: {
+      free: '免费',
+      mock: 'Mock',
+      key: '需 Key',
+    },
+    items: {
+      jsonplaceholder: { name: 'JSONPlaceholder', desc: '经典 REST Mock，用户/帖子/评论等 CRUD 假数据。' },
+      reqres: { name: 'ReqRes', desc: '模拟用户登录、列表分页，适合练 Retrofit/OkHttp。' },
+      httpbin: { name: 'HTTPBin', desc: '测试 HTTP 方法、Header、状态码的瑞士军刀。' },
+      mocky: { name: 'Mocky', desc: '自定义 JSON 响应，快速造接口。' },
+      randomuser: { name: 'RandomUser', desc: '随机用户头像与资料，适合列表 UI Mock。' },
+      dogceo: { name: 'Dog CEO', desc: '随机狗狗图片 API，练图片加载很合适。' },
+      wanandroid: { name: '玩 Android API', desc: '鸿蒙/Android 社区文章、项目、体系数据。' },
+      'github-api': { name: 'GitHub REST API', desc: '开源项目元数据、Issue、Release 等。' },
+      openmeteo: { name: 'Open-Meteo', desc: '免 Key 全球天气预报，返回 JSON。' },
+      seniverse: { name: '心知天气', desc: '国内常用天气 API，需注册密钥。' },
+      'timor-holiday': { name: 'Timor 节假日', desc: '中国法定节假日与调休查询。' },
+      pixabay: { name: 'Pixabay', desc: '免费可商用图库 API。' },
+      unsplash: { name: 'Unsplash', desc: '高质量摄影图 API，需申请 Access Key。' },
+      youdao: { name: '有道翻译', desc: '文本翻译 API，需申请应用 ID。' },
+      'baidu-translate': { name: '百度翻译', desc: '通用翻译接口，需申请密钥。' },
+      mymemory: { name: 'MyMemory', desc: '免费额度翻译，适合简单 Demo。' },
+      restcountries: { name: 'REST Countries', desc: '国家名称、旗帜、时区等 JSON 数据。' },
+      exchangerate: { name: 'ExchangeRate-API', desc: '汇率换算，有免费档。' },
+      'wanandroid-openapis': { name: '玩 Android · Open APIs', desc: '社区维护的开放 API 导航页。' },
+      'public-apis': { name: 'public-apis', desc: 'GitHub 超大开放 API 合集。' },
+      'awesome-apis': { name: 'Awesome APIs', desc: '常用精品 API 中文汇总。' },
+    },
   },
   articles: {
     title: '技术文章',
