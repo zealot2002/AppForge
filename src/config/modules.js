@@ -14,6 +14,13 @@ export const MODULES = [
     color: 'from-blue-500 to-cyan-600',
   },
   {
+    id: 'apk',
+    path: '/apk',
+    icon: 'apk',
+    status: 'ready',
+    color: 'from-indigo-500 to-violet-600',
+  },
+  {
     id: 'ocr',
     path: '/ocr',
     icon: 'ocr',
@@ -46,7 +53,6 @@ export const MODULES = [
 export const FUTURE_TOOLS = [
   { id: 'ui-components', icon: '🧩' },
   { id: 'gradle-deps', icon: '📦' },
-  { id: 'apk-info', icon: '📱' },
   { id: 'signing', icon: '🔐' },
   { id: 'proguard', icon: '🛡️' },
 ]

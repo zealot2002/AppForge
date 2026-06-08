@@ -6,9 +6,9 @@ export default {
     home: {
       title: 'AppForge — App 开发者超级工具箱',
       description:
-        'Android/iOS 垂直领域开发者工具箱：资源预览、文件转换、图文识别、小工具、技术文章。纯浏览器本地运行，无后端。',
+        'Android/iOS 垂直领域开发者工具箱：资源预览、文件转换、APK 解析、图文识别、小工具、技术文章。纯浏览器本地运行，无后端。',
       keywords:
-        'App开发工具,Android工具,iOS工具,SVG转PNG,WebP,OCR,图文识别,Lottie,JSON,正则,Base64',
+        'App开发工具,Android工具,APK解析,iOS工具,SVG转PNG,WebP,OCR,图文识别,Lottie,JSON,正则,Base64',
     },
     assets: {
       title: '资源预览 — AppForge',
@@ -17,6 +17,10 @@ export default {
     convert: {
       title: '文件转换 — AppForge',
       description: '图片格式互转、HEIC 转图、压缩，浏览器本地处理，文件不上传。',
+    },
+    apk: {
+      title: 'APK 解析 — AppForge',
+      description: '本地解压 APK，查看包名、版本、权限、组件，提取图标与文件，不上传。',
     },
     ocr: {
       title: '图文识别 — AppForge',
@@ -32,7 +36,7 @@ export default {
     },
     more: {
       title: '更多工具（规划中）— AppForge',
-      description: 'UI 组件库、Gradle 依赖查询、APK 信息解析、签名工具、混淆模板等。',
+      description: 'UI 组件库、Gradle 依赖查询、签名工具、混淆模板等。',
     },
     privacy: {
       title: '隐私政策 — AppForge',
@@ -66,6 +70,10 @@ export default {
       name: '文件转换',
       desc: '图片格式互转、HEIC、压缩，本地处理不上传',
     },
+    apk: {
+      name: 'APK 解析',
+      desc: '包名、权限、组件、DEX/so、图标，本地解压',
+    },
     ocr: {
       name: '图文识别',
       desc: '截图/扫描件 OCR，中英文本地识别',
@@ -80,7 +88,7 @@ export default {
     },
     more: {
       name: '更多工具',
-      desc: 'UI 组件库、Gradle、APK 解析等（规划中）',
+      desc: 'UI 组件库、Gradle、签名等（规划中）',
     },
   },
   common: {
@@ -179,6 +187,54 @@ export default {
     statusInitializingApi: '准备识别…',
     statusRecognizing: '识别中…',
   },
+  apk: {
+    title: 'APK 解析',
+    intro: '上传 APK，本地解压并解析 Manifest — 查看包名、版本、权限、四大组件，浏览并导出包内文件。DEX 反编译等进阶能力请用 JADX。',
+    localBadge: 'APK 在浏览器本地解压，不会上传到服务器',
+    categoryLocal: '本地解析',
+    categoryJadx: 'JADX（反编译）',
+    dropHint: '拖拽 APK 到此处，或点击选择（单文件）',
+    tabOverview: '概览',
+    tabManifest: 'Manifest',
+    tabResources: '资源',
+    noIcon: '无图标',
+    downloadIcon: '下载图标',
+    downloadAllResources: '打包下载全部 ({{count}})',
+    resourcesHint: '仅显示 res/、assets/ 下的图片（PNG/JPG/WebP/GIF 等）、SVG 与 Lottie 动画资源。',
+    resourceCount: '显示 {{count}} / {{total}} 个资源',
+    emptyResources: '未找到可导出的图片或动画资源',
+    permissions: '权限',
+    activities: 'Activity',
+    services: 'Service',
+    receivers: 'Receiver',
+    providers: 'Provider',
+    emptyPermissions: '未声明 uses-permission',
+    emptyComponents: '无',
+    fileSearch: '搜索文件路径…',
+    fileCount: '显示 {{count}} / {{total}} 个文件',
+    fieldSize: 'APK 大小',
+    fieldResourceCount: '资源文件',
+    fieldDex: 'DEX 数量',
+    fieldNativeLibs: 'Native 库',
+    fieldAbis: 'ABI',
+    fieldMinSdk: 'minSdk',
+    fieldTargetSdk: 'targetSdk',
+    fieldMd5: 'MD5',
+    yes: '是',
+    no: '否',
+    errorTooLarge: 'APK 过大，请使用小于 {{max}} 的文件',
+    errorNotApk: '请选择 .apk 文件',
+    errorNotZip: '不是有效的 APK/ZIP 文件',
+    errorNoManifest: '未找到 AndroidManifest.xml',
+    errorParse: 'APK 解析失败',
+    phase: {
+      loading: '解压 APK…',
+      meta: '读取元信息…',
+      manifest: '解析 Manifest…',
+      analyze: '分析文件结构…',
+      icon: '提取图标…',
+    },
+  },
   format: {
     title: '小工具',
     intro: '日常开发常备：JSON、正则、编码、时间戳、查表参考等，本地即用。',
@@ -257,7 +313,6 @@ export default {
     tools: {
       'ui-components': { name: 'UI 组件库', desc: 'Android 常用控件代码片段' },
       'gradle-deps': { name: 'Gradle 依赖查询', desc: '快速查 Maven 坐标与版本' },
-      'apk-info': { name: 'APK 信息解析', desc: '解析包名、版本、权限、签名' },
       signing: { name: '签名工具', desc: 'Keystore 生成与签名验证' },
       proguard: { name: '混淆模板', desc: 'ProGuard / R8 规则模板' },
     },

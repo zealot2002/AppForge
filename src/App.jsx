@@ -6,6 +6,7 @@ import ConvertPage from './pages/ConvertPage'
 import FormatPage from './pages/FormatPage'
 
 const OcrPage = lazy(() => import('./pages/OcrPage'))
+const ApkPage = lazy(() => import('./pages/ApkPage'))
 import ArticlesPage from './pages/ArticlesPage'
 import MorePage from './pages/MorePage'
 import Privacy from './pages/Privacy'
@@ -19,6 +20,14 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/assets" element={<AssetsPage />} />
         <Route path="/convert" element={<ConvertPage />} />
+        <Route
+          path="/apk"
+          element={
+            <Suspense fallback={<div className="flex min-h-[40vh] items-center justify-center text-slate-500">…</div>}>
+              <ApkPage />
+            </Suspense>
+          }
+        />
         <Route
           path="/ocr"
           element={
