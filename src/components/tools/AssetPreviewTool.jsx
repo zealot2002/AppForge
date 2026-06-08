@@ -11,6 +11,18 @@ const SUPPORTED_TYPES = {
   drawable: { extensions: ['.xml'], label: 'Drawable XML' },
 }
 
+const TYPE_PLACEHOLDERS = {
+  svg: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23f97316" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><circle cx="15.5" cy="8.5" r="1.5"/><path d="M3 16v-3a6 6 0 0 1 12 0v3"/></svg>',
+  webp: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%233b82f6" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><circle cx="15.5" cy="8.5" r="1.5"/><path d="M16 16v-1a4 4 0 0 0-4-4H6"/></svg>',
+  png: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%2322c55e" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><circle cx="15.5" cy="8.5" r="1.5"/><path d="M12 16v-1a2 2 0 0 0-2-2H6"/></svg>',
+  lottie: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%239333ea" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M12 8v4l3 1"/></svg>',
+  drawable: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%2314b8a6" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>',
+}
+
+function getTypePlaceholder(type) {
+  return TYPE_PLACEHOLDERS[type] || TYPE_PLACEHOLDERS.png
+}
+
 function getAssetType(filename) {
   const ext = filename.toLowerCase().match(/\.[^.]+$/)?.[0]
   for (const [type, config] of Object.entries(SUPPORTED_TYPES)) {
@@ -21,6 +33,15 @@ function getAssetType(filename) {
 
 function isAssetFile(filename) {
   return getAssetType(filename) !== null
+}
+
+/** FileSystemFileHandle（目录扫描）或 File（webkitdirectory 兼容模式） */
+async function resolveFileEntry(entry) {
+  const source = entry.webkitFile || entry.handle
+  if (!source) return null
+  if (source instanceof File) return source
+  if (typeof source.getFile === 'function') return source.getFile()
+  return null
 }
 
 const IGNORED_DIRS = ['build', 'dist', 'node_modules', '.git', 'target', 'out']
@@ -57,7 +78,14 @@ function ImagePreview({ url }) {
   return <img src={url} alt="" className="max-h-full max-w-full object-contain" />
 }
 
-function DrawablePreview({ url }) {
+function DrawablePreview({ url, xmlText }) {
+  if (xmlText) {
+    return (
+      <pre className="max-h-[60vh] max-w-full overflow-auto rounded-lg bg-slate-900 p-4 text-left text-xs text-slate-100">
+        {xmlText}
+      </pre>
+    )
+  }
   return (
     <iframe
       src={url}
@@ -68,7 +96,8 @@ function DrawablePreview({ url }) {
   )
 }
 
-function LottiePreview({ containerRef, animationData }) {
+function LottiePreview({ animationData }) {
+  const containerRef = useRef(null)
   const animRef = useRef(null)
 
   useEffect(() => {
@@ -82,7 +111,7 @@ function LottiePreview({ containerRef, animationData }) {
       animationData,
     })
     return () => animRef.current?.destroy()
-  }, [containerRef, animationData])
+  }, [animationData])
 
   return <div ref={containerRef} className="h-48 w-48" />
 }
@@ -91,63 +120,92 @@ function PreviewModal({ file, onClose }) {
   const { t } = useI18n()
   const [loading, setLoading] = useState(true)
   const [content, setContent] = useState(null)
+  const [xmlText, setXmlText] = useState(null)
   const [error, setError] = useState(null)
-  const lottieContainerRef = useRef(null)
-  const contentRef = useRef(null)
+  const blobUrlRef = useRef(null)
 
   useEffect(() => {
     if (!file) return
     setLoading(true)
     setError(null)
     setContent(null)
+    setXmlText(null)
+
+    let cancelled = false
 
     const loadContent = async () => {
       try {
-        const fileData = await file.handle.getFile()
+        const fileData = await resolveFileEntry(file)
+        if (!fileData) {
+          if (!cancelled) {
+            setError(t('assets.rescanRequired'))
+            setLoading(false)
+          }
+          return
+        }
 
         if (file.type === 'lottie') {
           const text = await fileData.text()
-          contentRef.current = JSON.parse(text)
-          setContent(contentRef.current)
+          const data = JSON.parse(text)
+          if (!cancelled) {
+            setContent(data)
+            setLoading(false)
+          }
         } else if (file.type === 'drawable') {
           const text = await fileData.text()
-          const blob = new Blob([text], { type: 'application/xml' })
-          contentRef.current = URL.createObjectURL(blob)
-          setContent(contentRef.current)
+          if (!cancelled) {
+            setXmlText(text)
+            setLoading(false)
+          }
         } else {
           const url = URL.createObjectURL(fileData)
-          contentRef.current = url
-          setContent(url)
+          blobUrlRef.current = url
+          if (!cancelled) {
+            setContent(url)
+            setLoading(false)
+          }
         }
-        setLoading(false)
       } catch (e) {
-        setError(e.message)
-        setLoading(false)
+        if (!cancelled) {
+          setError(e.message)
+          setLoading(false)
+        }
       }
     }
 
     loadContent()
 
     return () => {
-      if (contentRef.current && contentRef.current.startsWith('blob:')) {
-        URL.revokeObjectURL(contentRef.current)
+      cancelled = true
+      if (blobUrlRef.current) {
+        URL.revokeObjectURL(blobUrlRef.current)
+        blobUrlRef.current = null
       }
-      contentRef.current = null
     }
   }, [file, t])
 
   if (!file) return null
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4">
-      <div className="max-w-4xl max-h-[90vh] w-full overflow-auto rounded-2xl bg-white shadow-2xl">
+    <div 
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4"
+      onClick={(e) => {
+        if (e.target === e.currentTarget) {
+          onClose()
+        }
+      }}
+    >
+      <div className="max-w-4xl max-h-[90vh] w-full overflow-auto rounded-2xl bg-white shadow-2xl" onClick={(e) => e.stopPropagation()}>
         <div className="sticky top-0 flex items-center justify-between border-b border-slate-200 bg-white px-6 py-4">
           <div className="min-w-0 flex-1">
             <h3 className="truncate font-semibold text-slate-800">{file.name}</h3>
             <p className="truncate text-sm text-slate-500">{file.path}</p>
           </div>
           <button
-            onClick={onClose}
+            onClick={(e) => {
+              e.stopPropagation()
+              onClose()
+            }}
             className="ml-4 shrink-0 rounded-lg px-4 py-2 text-sm font-medium text-slate-600 hover:bg-slate-100"
           >
             {t('assets.close')}
@@ -162,7 +220,7 @@ function PreviewModal({ file, onClose }) {
           {error && <div className="text-red-500">{t('assets.loadError')}: {error}
           </div>}
           {!loading && !error && file.type === 'lottie' && content && (
-            <LottiePreview containerRef={lottieContainerRef} animationData={content} />
+            <LottiePreview animationData={content} />
           )}
           {!loading && !error && file.type === 'svg' && content && (
             <SvgPreview url={content} />
@@ -170,8 +228,8 @@ function PreviewModal({ file, onClose }) {
           {!loading && !error && (file.type === 'webp' || file.type === 'png') && content && (
             <ImagePreview url={content} />
           )}
-          {!loading && !error && file.type === 'drawable' && content && (
-            <DrawablePreview url={content} />
+          {!loading && !error && file.type === 'drawable' && xmlText && (
+            <DrawablePreview xmlText={xmlText} />
           )}
         </div>
       </div>
@@ -199,6 +257,21 @@ function TypeFilter({ activeType, onChange, filters }) {
   )
 }
 
+const COOKIE_NAME = 'appforge_assets'
+
+function getCookie(name) {
+  const value = `; ${document.cookie}`
+  const parts = value.split(`; ${name}=`)
+  if (parts.length === 2) return parts.pop().split(';').shift()
+  return null
+}
+
+function setCookie(name, value, days = 7) {
+  const date = new Date()
+  date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000))
+  document.cookie = `${name}=${encodeURIComponent(value)};expires=${date.toUTCString()};path=/;SameSite=Lax`
+}
+
 export default function AssetPreviewTool() {
   const { t } = useI18n()
   const [files, setFiles] = useState([])
@@ -211,28 +284,68 @@ export default function AssetPreviewTool() {
   const fileInputRef = useRef(null)
   const thumbnailCache = useRef({})
 
+  const saveToCookie = useCallback((fileList, project) => {
+    try {
+      const data = {
+        files: fileList.map((f) => ({
+          name: f.name,
+          path: f.path,
+          type: f.type,
+        })),
+        projectName: project,
+        savedAt: Date.now(),
+      }
+      setCookie(COOKIE_NAME, JSON.stringify(data))
+    } catch (e) {
+      console.error('[joyjoy] Failed to save assets:', e)
+    }
+  }, [])
+
   const generateThumbnails = useCallback(async (fileList) => {
-    const updatedFiles = [...fileList]
+    const updatedFiles = fileList.map((f) => ({ ...f }))
     for (const file of updatedFiles) {
-      if (!thumbnailCache.current[file.name + file.path]) {
-        try {
-          const fileData = await file.handle.getFile()
-          if (file.type === 'svg' || file.type === 'webp' || file.type === 'png') {
-            const url = URL.createObjectURL(fileData)
-            thumbnailCache.current[file.name + file.path] = url
-            file.thumbnail = url
-          } else if (file.type === 'lottie') {
-            file.thumbnail = 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%239333ea" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="2" stroke-linejoin="round"/><circle cx="12" cy="12" r="3"/><path d="M12 8v4l3 1"/></svg>'
-          } else if (file.type === 'drawable') {
-            file.thumbnail = 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%2314b8a6" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>'
-          }
-        } catch (e) {
-          file.thumbnail = null
+      const cacheKey = file.name + file.path
+      if (thumbnailCache.current[cacheKey]) {
+        file.thumbnail = thumbnailCache.current[cacheKey]
+        continue
+      }
+
+      const placeholder = getTypePlaceholder(file.type)
+      const fileData = await resolveFileEntry(file)
+
+      if (!fileData) {
+        file.thumbnail = placeholder
+        continue
+      }
+
+      try {
+        if (file.type === 'svg' || file.type === 'webp' || file.type === 'png') {
+          const url = URL.createObjectURL(fileData)
+          thumbnailCache.current[cacheKey] = url
+          file.thumbnail = url
+        } else {
+          file.thumbnail = placeholder
         }
+      } catch {
+        file.thumbnail = placeholder
       }
     }
     return updatedFiles
   }, [])
+
+  useEffect(() => {
+    const savedData = getCookie(COOKIE_NAME)
+    if (!savedData) return
+    try {
+      const parsed = JSON.parse(decodeURIComponent(savedData))
+      if (parsed.files && parsed.projectName) {
+        setProjectName(parsed.projectName)
+        generateThumbnails(parsed.files).then(setFiles)
+      }
+    } catch (e) {
+      console.error('[joyjoy] Failed to parse saved assets:', e)
+    }
+  }, [generateThumbnails])
 
   const typeFilters = [
     { id: 'all', label: t('assets.typeAll') },
@@ -275,10 +388,12 @@ export default function AssetPreviewTool() {
     try {
       setScanning(true)
       const dirHandle = await window.showDirectoryPicker()
-      setProjectName(dirHandle.name)
+      const projectName = dirHandle.name
+      setProjectName(projectName)
       const scannedFiles = await scanDirectory(dirHandle)
       const filesWithThumbnails = await generateThumbnails(scannedFiles)
       setFiles(filesWithThumbnails)
+      saveToCookie(filesWithThumbnails, projectName)
     } catch (e) {
       if (e.name !== 'AbortError') {
         console.error('Directory scan failed:', e)
@@ -293,7 +408,8 @@ export default function AssetPreviewTool() {
     if (!items?.length) return
 
     setScanning(true)
-    setProjectName('selected folder')
+    const projectName = 'selected folder'
+    setProjectName(projectName)
 
     const scannedFiles = []
     for (const file of items) {
@@ -304,7 +420,7 @@ export default function AssetPreviewTool() {
       if (type) {
         scannedFiles.push({
           name: file.name,
-          path: dirName || file.name,
+          path: file.webkitRelativePath || file.name,
           type,
           handle: file,
           webkitFile: file,
@@ -314,6 +430,7 @@ export default function AssetPreviewTool() {
 
     const filesWithThumbnails = await generateThumbnails(scannedFiles)
     setFiles(filesWithThumbnails)
+    saveToCookie(filesWithThumbnails, projectName)
     setScanning(false)
     e.target.value = ''
   }
@@ -348,8 +465,16 @@ export default function AssetPreviewTool() {
     drawable: 'bg-teal-100 text-teal-700',
   }
 
+  const needsRescan =
+    files.length > 0 && files.every((f) => !f.handle && !f.webkitFile)
+
   return (
     <ToolPanel>
+      {needsRescan && (
+        <div className="mb-4 rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-800">
+          {t('assets.rescanRequired')}
+        </div>
+      )}
       <div className="mb-6 space-y-4">
         <div className="flex flex-wrap items-center gap-3">
           <button

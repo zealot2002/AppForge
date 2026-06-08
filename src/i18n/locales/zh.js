@@ -120,6 +120,7 @@ export default {
     emptyHint: '支持 Chrome/Edge 完整目录扫描，或使用兼容模式选择文件夹',
     currentProject: '当前项目',
     selectProjectHint: '请选择 Android/iOS 项目根目录',
+    rescanRequired: '文件数据未缓存，请重新选择项目目录后再预览',
   },
   convert: {
     title: '格式转换',

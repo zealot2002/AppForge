@@ -81,6 +81,7 @@ export default {
     emptyHint: 'Full directory scanning supported in Chrome/Edge, or use compatibility mode to select folder.',
     currentProject: 'Current project',
     selectProjectHint: 'Please select Android/iOS project root directory',
+    rescanRequired: 'File data not cached — re-select the project directory to preview',
   },
   convert: {
     title: 'Format Conversion',
