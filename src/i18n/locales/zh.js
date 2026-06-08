@@ -36,7 +36,7 @@ export default {
     },
     articles: {
       title: '技术文章 — AppForge',
-      description: '架构、性能、设计模式等 App 开发深度内容聚合与原创解读。',
+      description: 'AI / 人工精选社区高星博文，按 Android/iOS、AI Agent、LLM、MCP 等标签筛选，外链阅读。',
     },
     more: {
       title: '更多工具（规划中）— AppForge',
@@ -92,7 +92,7 @@ export default {
     },
     articles: {
       name: '技术文章',
-      desc: '架构 / 性能 / 设计模式垂直聚合',
+      desc: '社区高星博文精选，按标签筛选外链阅读',
     },
     more: {
       name: '更多工具',
@@ -149,7 +149,6 @@ export default {
     emptyHint: '支持 Chrome/Edge 完整目录扫描，或使用兼容模式选择文件夹',
     currentProject: '当前项目',
     selectProjectHint: '请选择 Android/iOS 项目根目录',
-    rescanRequired: '文件数据未缓存，请重新选择项目目录后再预览',
     iconfontNoCss: '未找到同目录 iconfont.css，显示默认 Unicode 区间 (U+E600 起)',
   },
   convert: {
@@ -359,10 +358,41 @@ export default {
   },
   articles: {
     title: '技术文章',
-    intro: 'App 开发深度内容垂直聚合，含架构、性能、设计模式解读。',
-    readMore: '阅读',
-    minRead: '{{min}} 分钟',
-    tags: { architecture: '架构', performance: '性能', pattern: '设计模式', android: 'Android' },
+    intro: 'AI / 人工精选知名社区高星、高互动博文，每日更新，外链阅读原文。',
+    hint: '精选标准：高赞、高回复、高收藏；支持按标签筛选。数据目前人工 / AI 策展维护，后续接入自动爬取。',
+    search: '搜索标题、摘要或来源…',
+    categoryAll: '全部',
+    count: '共 {{count}} 篇',
+    empty: '暂无匹配文章',
+    readOriginal: '阅读原文',
+    curated: { manual: '人工精选', ai: 'AI 精选' },
+    metrics: {
+      stars: '★ {{count}}',
+      comments: '💬 {{count}}',
+      favorites: '⭐ {{count}}',
+    },
+    tags: {
+      'android-ios': 'Android / iOS 开发',
+      'tech-stack': '最新技术栈',
+      ai: 'AI',
+      'ai-agent': 'AI Agent',
+      llm: 'LLM',
+      skill: 'Skill',
+      mcp: 'MCP',
+    },
+    sources: {
+      android: 'Android Developers',
+      apple: 'Apple Developer',
+      mcp: 'MCP 官方',
+      cursor: 'Cursor',
+      openai: 'OpenAI',
+      anthropic: 'Anthropic',
+      github: 'GitHub',
+      juejin: '掘金',
+      devto: 'DEV Community',
+      promptingguide: 'Prompting Guide',
+      swift: 'Swift.org',
+    },
   },
   more: {
     title: '更多工具（规划中）',

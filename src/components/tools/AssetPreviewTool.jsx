@@ -292,7 +292,6 @@ function PreviewModal({ file, allFiles, onClose, contentCache }) {
         
         if (!fileData) {
           if (!cancelled) {
-            setError(t('assets.rescanRequired'))
             setLoading(false)
           }
           return
@@ -679,16 +678,8 @@ export default function AssetPreviewTool() {
     iconfont: 'bg-amber-100 text-amber-700',
   }
 
-  const needsRescan =
-    visibleFiles.length > 0 && visibleFiles.every((f) => !f.handle && !f.webkitFile)
-
   return (
     <ToolPanel>
-      {needsRescan && (
-        <div className="mb-4 rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-800">
-          {t('assets.rescanRequired')}
-        </div>
-      )}
       <div className="mb-6 space-y-4">
         <div className="flex flex-wrap items-center gap-3">
           <button
