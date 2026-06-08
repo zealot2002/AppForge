@@ -20,7 +20,7 @@ export default {
     },
     format: {
       title: '格式化工具 — AppForge',
-      description: 'JSON、Base64、正则测试，含 Android 日志格式化与 Unicode 转中文预设。',
+      description: 'JSON、Base64、正则测试与 Unicode 转中文预设。',
     },
     articles: {
       title: '技术文章 — AppForge',
@@ -65,7 +65,7 @@ export default {
     },
     format: {
       name: '格式化',
-      desc: 'JSON / Base64 / 正则，含 Android 日志与 Unicode 预设',
+      desc: 'JSON / Base64 / 正则与 Unicode 预设',
     },
     articles: {
       name: '技术文章',
@@ -145,7 +145,7 @@ export default {
     tabJson: 'JSON',
     tabBase64: 'Base64',
     tabRegex: '正则',
-    tabAndroidLog: 'Android 日志',
+    
     tabUnicode: 'Unicode',
     input: '输入',
     output: '输出',
@@ -157,7 +157,7 @@ export default {
     matches: '匹配 {{count}} 处',
     presetEmail: '邮箱',
     presetUrl: 'URL',
-    presetAndroidTag: 'Logcat Tag',
+    
   },
   articles: {
     title: '技术文章',

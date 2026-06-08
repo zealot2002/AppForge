@@ -12,7 +12,7 @@ export default {
     },
     assets: { title: 'Asset Preview — AppForge', description: 'Preview WebP, SVG, and Lottie locally in your browser.' },
     convert: { title: 'Format Conversion — AppForge', description: 'Batch SVG to PNG and PNG to WebP conversion.' },
-    format: { title: 'Formatter — AppForge', description: 'JSON, Base64, regex with Android log and Unicode presets.' },
+    format: { title: 'Formatter — AppForge', description: 'JSON, Base64, regex with Unicode presets.' },
     articles: { title: 'Tech Articles — AppForge', description: 'Curated architecture, performance, and design pattern content for app developers.' },
     more: { title: 'More Tools (Planned) — AppForge', description: 'UI components, Gradle deps, APK info, signing, ProGuard templates.' },
     privacy: { title: 'Privacy Policy — AppForge', description: 'AppForge privacy policy.' },
@@ -33,7 +33,7 @@ export default {
   modules: {
     assets: { name: 'Asset Preview', desc: 'Preview WebP, SVG, Lottie — skip folder hunting and extra apps' },
     convert: { name: 'Format Conversion', desc: 'SVG→PNG, PNG→WebP batch conversion for icons and compression' },
-    format: { name: 'Formatter', desc: 'JSON / Base64 / regex with Android log & Unicode presets' },
+    format: { name: 'Formatter', desc: 'JSON / Base64 / regex with Unicode presets' },
     articles: { name: 'Tech Articles', desc: 'Architecture, performance, design patterns — curated' },
     more: { name: 'More Tools', desc: 'UI kit, Gradle, APK parser, signing, obfuscation (planned)' },
   },
@@ -106,7 +106,7 @@ export default {
     tabJson: 'JSON',
     tabBase64: 'Base64',
     tabRegex: 'Regex',
-    tabAndroidLog: 'Android Log',
+    
     tabUnicode: 'Unicode',
     input: 'Input',
     output: 'Output',
@@ -118,7 +118,7 @@ export default {
     matches: '{{count}} match(es)',
     presetEmail: 'Email',
     presetUrl: 'URL',
-    presetAndroidTag: 'Logcat Tag',
+    
   },
   articles: {
     title: 'Tech Articles',

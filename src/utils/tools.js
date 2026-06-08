@@ -110,21 +110,6 @@ export function detectAssetType(file) {
   return 'unknown'
 }
 
-export function formatAndroidLog(raw) {
-  return raw
-    .split('\n')
-    .map((line) => {
-      const match = line.match(
-        /^(\d{2}-\d{2}\s+\d{2}:\d{2}:\d{2}\.\d{3})\s+(\d+)\s+(\d+)\s+([VDIWEF])\s+([^:]+):\s*(.*)$/,
-      )
-      if (!match) return line
-      const [, time, pid, tid, level, tag, msg] = match
-      const levelMap = { V: 'VERBOSE', D: 'DEBUG', I: 'INFO', W: 'WARN', E: 'ERROR', F: 'FATAL' }
-      return `[${time}] ${levelMap[level] || level}/${tag} (PID:${pid} TID:${tid})\n  └─ ${msg}`
-    })
-    .join('\n')
-}
-
 export function decodeUnicode(str) {
   return str.replace(/\\u([0-9a-fA-F]{4})/g, (_, hex) =>
     String.fromCharCode(parseInt(hex, 16)),

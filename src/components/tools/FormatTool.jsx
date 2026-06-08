@@ -1,18 +1,16 @@
 import { useMemo, useState } from 'react'
 import { useI18n } from '../../i18n'
-import { decodeUnicode, formatAndroidLog } from '../../utils/tools'
+import { decodeUnicode } from '../../utils/tools'
 import { TabBar, ToolPanel } from '../ui'
 
 const PRESET_LABELS = {
   email: 'format.presetEmail',
   url: 'format.presetUrl',
-  androidTag: 'format.presetAndroidTag',
 }
 
 const REGEX_PRESETS = {
   email: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
   url: /^https?:\/\/[^\s/$.?#].[^\s]*$/i,
-  androidTag: /^[A-Za-z][A-Za-z0-9_]{0,22}$/,
 }
 
 export default function FormatTool() {
@@ -27,7 +25,6 @@ export default function FormatTool() {
     { id: 'json', label: t('format.tabJson') },
     { id: 'base64', label: t('format.tabBase64') },
     { id: 'regex', label: t('format.tabRegex') },
-    { id: 'android-log', label: t('format.tabAndroidLog') },
     { id: 'unicode', label: t('format.tabUnicode') },
   ]
 
@@ -40,7 +37,7 @@ export default function FormatTool() {
       if (tab === 'base64') {
         return btoa(unescape(encodeURIComponent(input)))
       }
-      if (tab === 'android-log') return formatAndroidLog(input)
+      
       if (tab === 'unicode') return decodeUnicode(input)
       return ''
     } catch (err) {
