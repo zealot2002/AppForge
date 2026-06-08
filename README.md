@@ -1,1 +1,72 @@
-# AppForge
+# AppForge — App 开发者超级工具箱
+
+Android / iOS 垂直领域静态工具站：**8 大模块、无后端、浏览器本地运行**。架构与部署参考 [side](../side) 项目。
+
+## 模块
+
+| 模块 | 路径 | 能力 |
+|------|------|------|
+| 资产预览 | `/assets` | WebP / SVG / Lottie 本地预览 |
+| 格式转换 | `/convert` | SVG→PNG、PNG→WebP 批量转换 |
+| 格式化 | `/format` | JSON、Base64、正则、Android 日志、Unicode |
+| 常用算法 | `/algorithms` | 二分 / 快排 / HashMap 可视化 + 代码片段 |
+| 代码模板 | `/templates` | try-catch、单例、RecyclerView 等一键复制 |
+| 编码规范 | `/standards` | Google + 阿里规范，含错误/推荐示例 |
+| 技术文章 | `/articles` | 架构、性能、设计模式精选 |
+| 更多工具 | `/more` | UI 组件库、Gradle、APK 等（规划中） |
+
+## 本地开发
+
+```bash
+npm install
+npm run dev
+```
+
+## 构建与部署
+
+```bash
+npm run build          # 输出 dist/
+npm run deploy         # Cloudflare Pages（需 wrangler 登录）
+```
+
+### Cloudflare Pages 配置
+
+| 设置 | 值 |
+|------|-----|
+| Root directory | `.`（仓库根目录） |
+| Build command | `npm run build` |
+| Output | `dist` |
+| Project name | `appforge` |
+
+### 环境变量
+
+| 变量 | 用途 |
+|------|------|
+| `VITE_SITE_URL` | SEO canonical URL |
+| `VITE_CF_WEB_ANALYTICS_TOKEN` | Cloudflare Web Analytics（构建时注入） |
+
+## 技术栈
+
+- React 19 + Vite 8 + Tailwind CSS 4
+- React Router 7（SPA）
+- 托管：Cloudflare Pages
+- 统计：Umami + Cloudflare Web Analytics（可选）
+
+## 目录结构
+
+```
+AppForge/
+├── shared/           # 共享 UI、i18n、SEO 脚本（参考 side/shared）
+├── src/
+│   ├── components/   # 布局 + 各模块工具组件
+│   ├── config/       # 站点配置、模块定义
+│   ├── data/         # 模板、规范、文章静态数据
+│   ├── i18n/         # 中英文案
+│   └── pages/        # 路由页面
+├── public/           # _headers、_redirects、favicon
+└── index.html
+```
+
+## 联系
+
+zzy_2002@126.com
