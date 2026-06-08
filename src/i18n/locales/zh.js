@@ -6,9 +6,9 @@ export default {
     home: {
       title: 'AppForge — App 开发者超级工具箱',
       description:
-        'Android/iOS 垂直领域开发者工具箱：资产预览、格式转换、JSON/Base64 格式化、算法可视化、代码模板、编码规范、技术文章。纯浏览器本地运行，无后端。',
+        'Android/iOS 垂直领域开发者工具箱：资产预览、格式转换、JSON/Base64 格式化、技术文章。纯浏览器本地运行，无后端。',
       keywords:
-        'App开发工具,Android工具,iOS工具,SVG转PNG,WebP,Lottie,JSON格式化,代码模板,编码规范',
+        'App开发工具,Android工具,iOS工具,SVG转PNG,WebP,Lottie,JSON格式化',
     },
     assets: {
       title: '资产预览 — AppForge',
@@ -21,18 +21,6 @@ export default {
     format: {
       title: '格式化工具 — AppForge',
       description: 'JSON、Base64、正则测试，含 Android 日志格式化与 Unicode 转中文预设。',
-    },
-    algorithms: {
-      title: '常用算法 — AppForge',
-      description: '二分查找、排序、HashMap 可视化演示 + 代码片段 + 场景示例。',
-    },
-    templates: {
-      title: '代码模板 — AppForge',
-      description: 'try-catch、单例、RecyclerView 等 Android/iOS 常用模板，一键复制。',
-    },
-    standards: {
-      title: '编码规范 — AppForge',
-      description: 'Google、阿里编码规范中文解读，含错误示例与最佳实践。',
     },
     articles: {
       title: '技术文章 — AppForge',
@@ -59,10 +47,10 @@ export default {
   lang: { zh: '简体中文', en: 'English' },
   home: {
     h1: 'App 开发者超级工具箱',
-    intro: '把零散的工具、混乱的模板、分散的规范、不成体系的文章',
+    intro: '把零散的工具、不成体系的文章',
     introBold: '一站式整合',
     introSuffix: '，覆盖 Android / iOS 日常高频刚需。纯浏览器本地运行，数据不上传。',
-    modulesTitle: '8 大模块',
+    modulesTitle: '5 大模块',
     localBadge: '本地处理',
     noBackendBadge: '无后端',
   },
@@ -78,18 +66,6 @@ export default {
     format: {
       name: '格式化',
       desc: 'JSON / Base64 / 正则，含 Android 日志与 Unicode 预设',
-    },
-    algorithms: {
-      name: '常用算法',
-      desc: '二分 / 排序 / HashMap 可视化 + 代码片段',
-    },
-    templates: {
-      name: '代码模板',
-      desc: 'try-catch、单例、RecyclerView 等一键复制',
-    },
-    standards: {
-      name: '编码规范',
-      desc: 'Google + 阿里规范中文解读与错误示例',
     },
     articles: {
       name: '技术文章',
@@ -154,38 +130,6 @@ export default {
     presetEmail: '邮箱',
     presetUrl: 'URL',
     presetAndroidTag: 'Logcat Tag',
-  },
-  algorithms: {
-    title: '常用算法',
-    intro: '面试 + 开发双刚需，可视化步骤 + 可复制的代码片段。',
-    binarySearch: '二分查找',
-    quickSort: '快速排序',
-    hashMap: 'HashMap',
-    run: '运行',
-    reset: '重置',
-    step: '下一步',
-    target: '目标值',
-    result: '结果',
-    foundAt: '找到下标 {{index}}',
-    notFound: '未找到',
-  },
-  templates: {
-    title: '代码模板',
-    intro: 'IDE 模板分散、团队不统一？Web 端一键复制常用片段。',
-    categories: {
-      error: '异常处理',
-      pattern: '设计模式',
-      android: 'Android UI',
-      network: '网络请求',
-      storage: '本地存储',
-    },
-  },
-  standards: {
-    title: '编码规范',
-    intro: '新人必看、老员工常忘。统一入口 + 中文注释 + 错误示例。',
-    sources: { google: 'Google 规范', alibaba: '阿里规范' },
-    bad: '❌ 错误示例',
-    good: '✅ 推荐写法',
   },
   articles: {
     title: '技术文章',

@@ -3,9 +3,6 @@ import Home from './pages/Home'
 import AssetsPage from './pages/AssetsPage'
 import ConvertPage from './pages/ConvertPage'
 import FormatPage from './pages/FormatPage'
-import AlgorithmsPage from './pages/AlgorithmsPage'
-import TemplatesPage from './pages/TemplatesPage'
-import StandardsPage from './pages/StandardsPage'
 import ArticlesPage from './pages/ArticlesPage'
 import MorePage from './pages/MorePage'
 import Privacy from './pages/Privacy'
@@ -20,9 +17,6 @@ export default function App() {
         <Route path="/assets" element={<AssetsPage />} />
         <Route path="/convert" element={<ConvertPage />} />
         <Route path="/format" element={<FormatPage />} />
-        <Route path="/algorithms" element={<AlgorithmsPage />} />
-        <Route path="/templates" element={<TemplatesPage />} />
-        <Route path="/standards" element={<StandardsPage />} />
         <Route path="/articles" element={<ArticlesPage />} />
         <Route path="/more" element={<MorePage />} />
         <Route path="/privacy" element={<Privacy />} />

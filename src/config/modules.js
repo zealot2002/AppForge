@@ -21,27 +21,6 @@ export const MODULES = [
     color: 'from-emerald-500 to-teal-600',
   },
   {
-    id: 'algorithms',
-    path: '/algorithms',
-    icon: 'algo',
-    status: 'ready',
-    color: 'from-amber-500 to-orange-600',
-  },
-  {
-    id: 'templates',
-    path: '/templates',
-    icon: 'template',
-    status: 'ready',
-    color: 'from-rose-500 to-pink-600',
-  },
-  {
-    id: 'standards',
-    path: '/standards',
-    icon: 'standard',
-    status: 'ready',
-    color: 'from-indigo-500 to-blue-600',
-  },
-  {
     id: 'articles',
     path: '/articles',
     icon: 'article',
