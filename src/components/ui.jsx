@@ -94,7 +94,7 @@ export function DropZone({ onFiles, hint, accept }) {
       }}
       onDragLeave={() => setDragging(false)}
       onClick={() => document.getElementById(inputId)?.click()}
-      className={`cursor-pointer rounded-xl border-2 border-dashed px-6 py-10 text-center transition ${
+      className={`mb-6 cursor-pointer rounded-xl border-2 border-dashed px-6 py-10 text-center transition ${
         dragging
           ? 'border-brand-500 bg-brand-50'
           : 'border-slate-300 bg-slate-50 hover:border-brand-400'
