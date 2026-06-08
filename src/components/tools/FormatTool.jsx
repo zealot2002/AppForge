@@ -1,26 +1,8 @@
 import { useMemo, useState, useCallback } from 'react'
 import { useI18n } from '../../i18n'
-import { decodeUnicode } from '../../utils/tools'
+import { REGEX_PRESET_LIST } from '../../data/regexPresets'
 import { TabBar, ToolPanel } from '../ui'
 import AsciiTable from './AsciiTable'
-
-const PRESET_LABELS = {
-  email: 'format.presetEmail',
-  url: 'format.presetUrl',
-  phone: 'format.presetPhone',
-  idcard: 'format.presetIdCard',
-  ip: 'format.presetIp',
-  plate: 'format.presetPlate',
-}
-
-const REGEX_PRESETS = {
-  email: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
-  url: /^https?:\/\/[^\s/$.?#].[^\s]*$/i,
-  phone: /^1[3-9]\d{9}$/,
-  idcard: /^[1-9]\d{5}(19|20)\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\d|3[01])\d{3}[\dXx]$/,
-  ip: /^(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$/,
-  plate: /^[京津沪渝冀豫云辽黑湘皖鲁新苏浙赣鄂桂甘晋蒙陕吉闽贵粤青藏川宁琼使领][A-HJ-NP-Z][A-HJ-NP-Z0-9]{4,5}[A-HJ-NP-Z0-9挂学警港澳]$/,
-}
 
 function generateQRCode(text, size = 200) {
   const encoded = encodeURIComponent(text)
@@ -75,7 +57,6 @@ export default function FormatTool() {
   const [regexPattern, setRegexPattern] = useState('')
   const [regexFlags, setRegexFlags] = useState('g')
   const [testText, setTestText] = useState('')
-  const [hashType, setHashType] = useState('md5')
   const [qrSize, setQrSize] = useState(200)
   const [colorHex, setColorHex] = useState('#3b82f6')
   const [colorRgb, setColorRgb] = useState({ r: 59, g: 130, b: 246 })
@@ -85,10 +66,8 @@ export default function FormatTool() {
 
   const tabs = [
     { id: 'json', label: t('format.tabJson') },
-    { id: 'base64', label: t('format.tabBase64') },
     { id: 'regex', label: t('format.tabRegex') },
-    { id: 'unicode', label: t('format.tabUnicode') },
-    { id: 'hash', label: t('format.tabHash') },
+    { id: 'base64', label: t('format.tabBase64') },
     { id: 'qrcode', label: t('format.tabQrcode') },
     { id: 'color', label: t('format.tabColor') },
     { id: 'timestamp', label: t('format.tabTimestamp') },
@@ -105,20 +84,11 @@ export default function FormatTool() {
       if (tab === 'base64') {
         return btoa(unescape(encodeURIComponent(input)))
       }
-      if (tab === 'hash') {
-        const encoder = new TextEncoder()
-        const data = encoder.encode(input)
-        const algorithm = hashType === 'md5' ? 'MD5' : 'SHA-1'
-        return crypto.subtle.digest(algorithm, data).then(hash => {
-          return Array.from(new Uint8Array(hash)).map(b => b.toString(16).padStart(2, '0')).join('')
-        }).catch(() => '')
-      }
-      if (tab === 'unicode') return decodeUnicode(input)
       return ''
     } catch (err) {
       return `Error: ${err.message}`
     }
-  }, [tab, input, hashType])
+  }, [tab, input])
 
   const minifyJson = () => {
     try {
@@ -147,29 +117,23 @@ export default function FormatTool() {
     }
   }, [tab, regexPattern, regexFlags, testText])
 
-  const hashResult = useMemo(() => {
-    if (tab !== 'hash' || !input) return ''
-    const encoder = new TextEncoder()
-    const data = encoder.encode(input)
-    const algorithm = hashType === 'md5' ? 'MD5' : 'SHA-1'
-    return crypto.subtle.digest(algorithm, data).then(hash => {
-      return Array.from(new Uint8Array(hash)).map(b => b.toString(16).padStart(2, '0')).join('')
-    }).catch(() => '')
-  }, [tab, input, hashType])
-
   const timestampResult = useMemo(() => {
-    if (!timestamp) return { date: '', ts: '' }
+    if (!timestamp) return { date: '', ts: '', inputType: null }
     if (/^\d+$/.test(timestamp)) {
-      const ts = timestampMs ? parseInt(timestamp) : parseInt(timestamp) * 1000
+      const tsNum = parseInt(timestamp)
+      const isMsInput = tsNum > 10000000000
+      const ts = isMsInput || timestampMs ? tsNum : tsNum * 1000
       return {
         date: new Date(ts).toLocaleString(),
-        ts: ''
+        ts: timestampMs ? ts : Math.floor(ts / 1000),
+        inputType: isMsInput ? 'ms' : 's'
       }
     } else {
       const ts = new Date(timestamp).getTime()
       return {
-        date: '',
-        ts: timestampMs ? ts : Math.floor(ts / 1000)
+        date: new Date(ts).toLocaleString(),
+        ts: timestampMs ? ts : Math.floor(ts / 1000),
+        inputType: 'date'
       }
     }
   }, [timestamp, timestampMs])
@@ -208,14 +172,14 @@ export default function FormatTool() {
       {tab === 'regex' ? (
         <div className="space-y-4">
           <div className="flex flex-wrap gap-2">
-            {Object.entries(REGEX_PRESETS).map(([key, re]) => (
+            {REGEX_PRESET_LIST.map(({ id, pattern }) => (
               <button
-                key={key}
+                key={id}
                 type="button"
-                onClick={() => setRegexPattern(re.source)}
+                onClick={() => setRegexPattern(pattern.source)}
                 className="rounded-lg border border-slate-300 px-3 py-1 text-xs font-medium text-slate-600 hover:bg-slate-50"
               >
-                {t(PRESET_LABELS[key])}
+                {t(`format.presets.${id}`)}
               </button>
             ))}
           </div>
@@ -251,53 +215,6 @@ export default function FormatTool() {
             <pre className="overflow-auto rounded-lg bg-slate-900 p-4 text-xs text-green-400">
               {regexResult.matches.map((m, i) => `[${i}] ${JSON.stringify(m[0])} @ ${m.index}\n`).join('')}
             </pre>
-          )}
-        </div>
-      ) : tab === 'hash' ? (
-        <div className="space-y-4">
-          <div className="flex gap-2">
-            <button
-              type="button"
-              onClick={() => setHashType('md5')}
-              className={`rounded-lg px-3 py-1.5 text-sm font-medium transition ${hashType === 'md5' ? 'bg-brand-600 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}`}
-            >
-              MD5
-            </button>
-            <button
-              type="button"
-              onClick={() => setHashType('sha1')}
-              className={`rounded-lg px-3 py-1.5 text-sm font-medium transition ${hashType === 'sha1' ? 'bg-brand-600 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}`}
-            >
-              SHA-1
-            </button>
-          </div>
-          <label className="mb-1 block text-sm font-medium text-slate-700">{t('format.input')}</label>
-          <textarea
-            value={input}
-            onChange={(e) => setInput(e.target.value)}
-            rows={4}
-            className="w-full rounded-lg border border-slate-300 px-3 py-2 font-mono text-sm"
-            placeholder={t('format.hashHint')}
-          />
-          {input && (
-            <>
-              <label className="mb-1 block text-sm font-medium text-slate-700">{hashType.toUpperCase()}</label>
-              <div className="flex gap-2">
-                <input
-                  type="text"
-                  readOnly
-                  value={typeof hashResult === 'string' ? hashResult : ''}
-                  className="flex-1 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 font-mono text-sm"
-                />
-                <button
-                  type="button"
-                  onClick={() => copyToClipboard(typeof hashResult === 'string' ? hashResult : '', hashType.toUpperCase())}
-                  className="rounded-lg border border-slate-300 px-3 py-2 text-sm font-medium text-slate-600 hover:bg-slate-50"
-                >
-                  {t('format.copy')}
-                </button>
-              </div>
-            </>
           )}
         </div>
       ) : tab === 'qrcode' ? (

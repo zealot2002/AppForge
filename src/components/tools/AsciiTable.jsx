@@ -4,7 +4,7 @@ export default function AsciiTable() {
       <img
         src="/images/ascii-table.png"
         alt="ASCII Table"
-        className="max-w-full rounded-lg border border-slate-200 shadow-sm"
+        className="max-w-[600px] w-full rounded-lg border border-slate-200 shadow-sm"
         loading="lazy"
       />
     </div>
