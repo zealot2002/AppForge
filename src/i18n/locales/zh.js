@@ -97,7 +97,7 @@ export default {
   },
   assets: {
     title: '资产预览',
-    intro: '选择项目目录，自动扫描 SVG、WebP、PNG、Drawable XML；Lottie 仅识别 assets/lottie/ 目录下的 .json 文件。',
+    intro: '选择项目目录，自动扫描 SVG、WebP、PNG、Drawable XML；Lottie 仅识别 assets/lottie/ 下的 .json；Iconfont 仅识别 assets/iconfont/ 下的 .ttf/.woff。',
     noPreview: '暂不支持预览此格式',
     fileInfo: '{{name}} · {{size}}',
     selectDir: '选择项目目录',
@@ -110,6 +110,7 @@ export default {
     typeWebp: 'WebP',
     typePng: 'PNG',
     typeLottie: 'Lottie',
+    typeIconfont: 'Iconfont',
     typeDrawable: 'Drawable',
     preview: '预览',
     close: '关闭',
@@ -121,6 +122,7 @@ export default {
     currentProject: '当前项目',
     selectProjectHint: '请选择 Android/iOS 项目根目录',
     rescanRequired: '文件数据未缓存，请重新选择项目目录后再预览',
+    iconfontNoCss: '未找到同目录 iconfont.css，显示默认 Unicode 区间 (U+E600 起)',
   },
   convert: {
     title: '格式转换',

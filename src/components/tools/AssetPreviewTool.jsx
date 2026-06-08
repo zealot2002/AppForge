@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, useCallback } from 'react'
+import { useEffect, useRef, useState, useCallback, useMemo } from 'react'
 import lottie from 'lottie-web'
 import { useI18n } from '../../i18n'
 import { ToolPanel } from '../ui'
@@ -17,6 +17,7 @@ const TYPE_PLACEHOLDERS = {
   png: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%2322c55e" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><circle cx="15.5" cy="8.5" r="1.5"/><path d="M12 16v-1a2 2 0 0 0-2-2H6"/></svg>',
   lottie: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%239333ea" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M12 8v4l3 1"/></svg>',
   drawable: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%2314b8a6" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>',
+  iconfont: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23d97706" stroke-width="2"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>',
 }
 
 function getTypePlaceholder(type) {
@@ -35,12 +36,39 @@ function isLottiePath(relativePath) {
   )
 }
 
+/** 仅 assets/iconfont/ 目录下的字体/CSS 视为 Iconfont */
+function isIconfontPath(relativePath) {
+  const normalized = normalizePath(relativePath)
+  return (
+    normalized.includes('/assets/iconfont/') || normalized.startsWith('assets/iconfont/')
+  )
+}
+
+const ICONFONT_FONT_EXTS = ['.ttf', '.woff', '.woff2']
+
+/** 解析 iconfont.css 中的图标 class 与 unicode */
+function parseIconfontCss(cssText) {
+  const icons = []
+  const re =
+    /\.([a-zA-Z0-9_-]+)\s*:before\s*\{[^}]*content:\s*["']\\([0-9a-fA-F]+)["']/g
+  let match
+  while ((match = re.exec(cssText)) !== null) {
+    icons.push({ name: match[1], code: parseInt(match[2], 16) })
+  }
+  return icons
+}
+
 function getAssetType(filename, relativePath = '') {
   const ext = filename.toLowerCase().match(/\.[^.]+$/)?.[0]
   if (!ext) return null
 
   if (ext === '.json') {
     return isLottiePath(relativePath) ? 'lottie' : null
+  }
+
+  if (isIconfontPath(relativePath)) {
+    if (ext === '.css') return 'iconfont_css'
+    if (ICONFONT_FONT_EXTS.includes(ext)) return 'iconfont'
   }
 
   for (const [type, config] of Object.entries(SUPPORTED_TYPES)) {
@@ -136,11 +164,85 @@ function LottiePreview({ animationData }) {
   return <div ref={containerRef} className="h-48 w-48" />
 }
 
-function PreviewModal({ file, onClose }) {
+function IconfontPreview({ fontUrl, fontName, icons }) {
+  const { t } = useI18n()
+  const [ready, setReady] = useState(false)
+  const [error, setError] = useState(null)
+  const fontFamilyRef = useRef(`Iconfont-${fontName}-${Date.now()}`)
+
+  useEffect(() => {
+    let cancelled = false
+    const family = fontFamilyRef.current
+
+    const load = async () => {
+      try {
+        const face = new FontFace(family, `url(${fontUrl})`)
+        await face.load()
+        if (cancelled) return
+        document.fonts.add(face)
+        setReady(true)
+      } catch (e) {
+        if (!cancelled) setError(e.message)
+      }
+    }
+
+    load()
+    return () => {
+      cancelled = true
+    }
+  }, [fontUrl, fontName])
+
+  if (error) {
+    return <p className="text-sm text-red-500">{t('assets.loadError')}: {error}</p>
+  }
+
+  if (!ready) {
+    return <span className="animate-pulse text-slate-400">{t('assets.loading')}</span>
+  }
+
+  const family = fontFamilyRef.current
+  const glyphList =
+    icons.length > 0
+      ? icons
+      : Array.from({ length: 64 }, (_, i) => ({ name: `\\e${(0x600 + i).toString(16)}`, code: 0xe600 + i }))
+
+  return (
+    <div className="w-full max-h-[60vh] overflow-auto">
+      {!icons.length && (
+        <p className="mb-4 text-center text-xs text-slate-500">{t('assets.iconfontNoCss')}</p>
+      )}
+      <div className="grid grid-cols-4 gap-3 sm:grid-cols-6 md:grid-cols-8">
+        {glyphList.map((icon) => (
+          <div
+            key={`${icon.name}-${icon.code}`}
+            className="flex flex-col items-center rounded-lg border border-slate-200 bg-white p-3"
+            title={icon.name}
+          >
+            <span
+              style={{ fontFamily: family, fontSize: 28, lineHeight: 1 }}
+              className="mb-2 text-slate-800"
+            >
+              {String.fromCodePoint(icon.code)}
+            </span>
+            <span className="max-w-full truncate text-center text-[10px] text-slate-500">
+              {icon.name}
+            </span>
+            <span className="text-[10px] text-slate-400">
+              U+{icon.code.toString(16).toUpperCase().padStart(4, '0')}
+            </span>
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+function PreviewModal({ file, allFiles, onClose }) {
   const { t } = useI18n()
   const [loading, setLoading] = useState(true)
   const [content, setContent] = useState(null)
   const [xmlText, setXmlText] = useState(null)
+  const [iconfontIcons, setIconfontIcons] = useState([])
   const [error, setError] = useState(null)
   const blobUrlRef = useRef(null)
 
@@ -150,8 +252,23 @@ function PreviewModal({ file, onClose }) {
     setError(null)
     setContent(null)
     setXmlText(null)
+    setIconfontIcons([])
 
     let cancelled = false
+
+    const loadIconfontCss = async () => {
+      const dir = file.path.replace(/\/[^/]+$/, '')
+      const cssEntry = allFiles.find(
+        (f) =>
+          f.type === 'iconfont_css' &&
+          f.path.replace(/\/[^/]+$/, '') === dir.replace(/\\/g, '/'),
+      )
+      if (!cssEntry) return []
+      const cssFile = await resolveFileEntry(cssEntry)
+      if (!cssFile) return []
+      const text = await cssFile.text()
+      return parseIconfontCss(text)
+    }
 
     const loadContent = async () => {
       try {
@@ -175,6 +292,15 @@ function PreviewModal({ file, onClose }) {
           const text = await fileData.text()
           if (!cancelled) {
             setXmlText(text)
+            setLoading(false)
+          }
+        } else if (file.type === 'iconfont') {
+          const url = URL.createObjectURL(fileData)
+          blobUrlRef.current = url
+          const icons = await loadIconfontCss()
+          if (!cancelled) {
+            setContent(url)
+            setIconfontIcons(icons)
             setLoading(false)
           }
         } else {
@@ -202,7 +328,7 @@ function PreviewModal({ file, onClose }) {
         blobUrlRef.current = null
       }
     }
-  }, [file, t])
+  }, [file, allFiles, t])
 
   if (!file) return null
 
@@ -232,7 +358,7 @@ function PreviewModal({ file, onClose }) {
           </button>
         </div>
         <div className="flex min-h-[300px] items-center justify-center bg-slate-50 p-6">
-          {loading && (
+          {loading && file.type !== 'iconfont' && (
             <div className="text-slate-400">
               <span className="animate-pulse">{t('assets.loading')}</span>
             </div>
@@ -250,6 +376,13 @@ function PreviewModal({ file, onClose }) {
           )}
           {!loading && !error && file.type === 'drawable' && xmlText && (
             <DrawablePreview xmlText={xmlText} />
+          )}
+          {!error && file.type === 'iconfont' && content && (
+            <IconfontPreview
+              fontUrl={content}
+              fontName={file.name.replace(/\.[^.]+$/, '')}
+              icons={iconfontIcons}
+            />
           )}
         </div>
       </div>
@@ -373,8 +506,14 @@ export default function AssetPreviewTool() {
     { id: 'webp', label: t('assets.typeWebp') },
     { id: 'png', label: t('assets.typePng') },
     { id: 'lottie', label: t('assets.typeLottie') },
+    { id: 'iconfont', label: t('assets.typeIconfont') },
     { id: 'drawable', label: t('assets.typeDrawable') },
   ]
+
+  const visibleFiles = useMemo(
+    () => files.filter((f) => f.type !== 'iconfont_css'),
+    [files],
+  )
 
   const applyFilters = useCallback((fileList, query, type) => {
     let result = fileList
@@ -396,8 +535,8 @@ export default function AssetPreviewTool() {
   }, [])
 
   useEffect(() => {
-    applyFilters(files, searchQuery, activeType)
-  }, [files, searchQuery, activeType, applyFilters])
+    applyFilters(visibleFiles, searchQuery, activeType)
+  }, [visibleFiles, searchQuery, activeType, applyFilters])
 
   const handleDirectoryPicker = async () => {
     if (!('showDirectoryPicker' in window)) {
@@ -473,6 +612,7 @@ export default function AssetPreviewTool() {
     webp: 'WebP',
     png: 'PNG',
     lottie: 'Lottie',
+    iconfont: 'Iconfont',
     drawable: 'XML',
   }
 
@@ -481,11 +621,12 @@ export default function AssetPreviewTool() {
     webp: 'bg-blue-100 text-blue-700',
     png: 'bg-green-100 text-green-700',
     lottie: 'bg-purple-100 text-purple-700',
+    iconfont: 'bg-amber-100 text-amber-700',
     drawable: 'bg-teal-100 text-teal-700',
   }
 
   const needsRescan =
-    files.length > 0 && files.every((f) => !f.handle && !f.webkitFile)
+    visibleFiles.length > 0 && visibleFiles.every((f) => !f.handle && !f.webkitFile)
 
   return (
     <ToolPanel>
@@ -506,7 +647,7 @@ export default function AssetPreviewTool() {
           <span className="text-sm text-slate-500">
             {projectName ? `${t('assets.currentProject')}: ${projectName}` : t('assets.selectProjectHint')}
           </span>
-          {files.length > 0 && (
+          {visibleFiles.length > 0 && (
             <button
               onClick={clearAll}
               className="rounded-lg border border-slate-300 px-4 py-2 text-sm font-medium text-slate-600 hover:bg-slate-50"
@@ -525,7 +666,7 @@ export default function AssetPreviewTool() {
           onChange={handleFileInputChange}
         />
 
-        {files.length > 0 && (
+        {visibleFiles.length > 0 && (
           <>
             <div className="flex flex-wrap items-center gap-3">
               <input
@@ -536,7 +677,7 @@ export default function AssetPreviewTool() {
                 className="min-w-[200px] flex-1 rounded-lg border border-slate-300 px-4 py-2 text-sm focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20"
               />
               <span className="text-sm text-slate-500">
-                {t('assets.fileCount', { count: filteredFiles.length, total: files.length })}
+                {t('assets.fileCount', { count: filteredFiles.length, total: visibleFiles.length })}
               </span>
             </div>
 
@@ -613,7 +754,7 @@ export default function AssetPreviewTool() {
         </div>
       )}
 
-      {files.length === 0 && !scanning && (
+      {visibleFiles.length === 0 && !scanning && (
         <div className="rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 p-12 text-center">
           <div className="text-4xl mb-4">📁</div>
           <h3 className="mb-2 text-lg font-semibold text-slate-700">选择项目目录</h3>
@@ -626,7 +767,13 @@ export default function AssetPreviewTool() {
         </div>
       )}
 
-      {selectedFile && <PreviewModal file={selectedFile} onClose={() => setSelectedFile(null)} />}
+      {selectedFile && (
+        <PreviewModal
+          file={selectedFile}
+          allFiles={files}
+          onClose={() => setSelectedFile(null)}
+        />
+      )}
     </ToolPanel>
   )
 }

@@ -58,7 +58,7 @@ export default {
   },
   assets: {
     title: 'Asset Preview',
-    intro: 'Select a project directory to auto-scan SVG, WebP, PNG, Drawable XML; Lottie only from .json under assets/lottie/.',
+    intro: 'Select project directory; Lottie from assets/lottie/*.json; Iconfont from assets/iconfont/*.ttf/.woff.',
     noPreview: 'Preview not supported for this format',
     fileInfo: '{{name}} · {{size}}',
     selectDir: 'Select Project Directory',
@@ -71,6 +71,7 @@ export default {
     typeWebp: 'WebP',
     typePng: 'PNG',
     typeLottie: 'Lottie',
+    typeIconfont: 'Iconfont',
     typeDrawable: 'Drawable',
     preview: 'Preview',
     close: 'Close',
@@ -82,6 +83,7 @@ export default {
     currentProject: 'Current project',
     selectProjectHint: 'Please select Android/iOS project root directory',
     rescanRequired: 'File data not cached — re-select the project directory to preview',
+    iconfontNoCss: 'No iconfont.css in same folder — showing default Unicode range from U+E600',
   },
   convert: {
     title: 'Format Conversion',
