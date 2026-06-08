@@ -1,5 +1,4 @@
 import SeoHead from '@shared/components/SeoHead'
-import AppLayout from '../components/AppLayout'
 import { FUTURE_TOOLS } from '../config/modules'
 import { useI18n } from '../i18n'
 
@@ -8,7 +7,7 @@ export default function MorePage() {
   const meta = messages.meta.more
 
   return (
-    <AppLayout wide>
+    <>
       <SeoHead title={meta.title} description={meta.description} path="/more" />
       <h1 className="mb-2 text-3xl font-bold text-slate-900">{t('more.title')}</h1>
       <p className="mb-8 text-lg text-slate-600">{t('more.intro')}</p>
@@ -28,6 +27,6 @@ export default function MorePage() {
           </div>
         ))}
       </div>
-    </AppLayout>
+    </>
   )
 }

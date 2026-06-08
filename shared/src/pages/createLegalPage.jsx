@@ -1,4 +1,3 @@
-import AppLayout from '@tool/components/AppLayout'
 import SeoHead from '@shared/components/SeoHead'
 import { useI18n } from '@tool/i18n'
 
@@ -19,7 +18,7 @@ export function createLegalPage(pageKey) {
     const path = `/${pageKey === 'privacy' ? 'privacy' : pageKey}`
 
     return (
-      <AppLayout>
+      <>
         <SeoHead title={meta.title} description={meta.description} path={path} />
 
         <h1 className="mb-8 text-3xl font-bold text-slate-900">{page.title}</h1>
@@ -33,7 +32,7 @@ export function createLegalPage(pageKey) {
             <p>{section.body}</p>
           </LegalSection>
         ))}
-      </AppLayout>
+      </>
     )
   }
 }

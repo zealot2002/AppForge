@@ -1,5 +1,4 @@
 import SeoHead from '@shared/components/SeoHead'
-import AppLayout from '../components/AppLayout'
 import { ModuleGrid } from '../components/ModuleCard'
 import { useI18n } from '../i18n'
 
@@ -8,7 +7,7 @@ export default function Home() {
   const meta = messages.meta.home
 
   return (
-    <AppLayout wide>
+    <>
       <SeoHead title={meta.title} description={meta.description} keywords={meta.keywords} path="/" />
 
       <div className="mb-10 text-center">
@@ -31,6 +30,6 @@ export default function Home() {
       </div>
 
       <ModuleGrid />
-    </AppLayout>
+    </>
   )
 }

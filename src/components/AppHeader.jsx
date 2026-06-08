@@ -47,9 +47,9 @@ export default function AppHeader() {
               <Link
                 key={mod.id}
                 to={mod.path}
-                className={`rounded-lg px-3 py-1.5 text-sm transition ${
+                className={`whitespace-nowrap rounded-lg px-3 py-1.5 text-sm font-medium transition ${
                   active
-                    ? 'bg-brand-50 font-semibold text-brand-700'
+                    ? 'bg-brand-50 text-brand-700'
                     : 'text-slate-600 hover:bg-slate-100 hover:text-brand-600'
                 }`}
               >
