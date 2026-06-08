@@ -7,16 +7,24 @@ const SUPPORTED_TYPES = {
   svg: { extensions: ['.svg'], label: 'SVG' },
   webp: { extensions: ['.webp'], label: 'WebP' },
   png: { extensions: ['.png'], label: 'PNG' },
+  jpeg: { extensions: ['.jpeg', '.jpg'], label: 'JPEG' },
+  gif: { extensions: ['.gif'], label: 'GIF' },
+  audio: { extensions: ['.mp3', '.wav', '.aac', '.ogg', '.m4a'], label: 'Audio' },
+  video: { extensions: ['.mp4', '.webm', '.mov'], label: 'Video' },
+  pdf: { extensions: ['.pdf'], label: 'PDF' },
   lottie: { extensions: ['.json'], label: 'Lottie' },
-  drawable: { extensions: ['.xml'], label: 'Drawable XML' },
 }
 
 const TYPE_PLACEHOLDERS = {
   svg: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23f97316" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><circle cx="15.5" cy="8.5" r="1.5"/><path d="M3 16v-3a6 6 0 0 1 12 0v3"/></svg>',
   webp: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%233b82f6" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><circle cx="15.5" cy="8.5" r="1.5"/><path d="M16 16v-1a4 4 0 0 0-4-4H6"/></svg>',
   png: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%2322c55e" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><circle cx="15.5" cy="8.5" r="1.5"/><path d="M12 16v-1a2 2 0 0 0-2-2H6"/></svg>',
+  jpeg: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23ec4899" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><circle cx="15.5" cy="8.5" r="1.5"/><path d="M3 16v-3a6 6 0 0 1 12 0v3"/></svg>',
+  gif: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23a855f7" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><circle cx="15.5" cy="8.5" r="1.5"/><path d="M7 16l5-5 5 5"/></svg>',
+  audio: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23ef4444" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>',
+  video: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%2306b6d4" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polygon points="10 9 15 12 10 15"/></svg>',
+  pdf: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23dc2626" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>',
   lottie: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%239333ea" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M12 8v4l3 1"/></svg>',
-  drawable: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%2314b8a6" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>',
   iconfont: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23d97706" stroke-width="2"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>',
 }
 
@@ -78,9 +86,7 @@ function getAssetType(filename, relativePath = '') {
   return null
 }
 
-function isAssetFile(filename, relativePath = '') {
-  return getAssetType(filename, relativePath) !== null
-}
+
 
 /** FileSystemFileHandle（目录扫描）或 File（webkitdirectory 兼容模式） */
 async function resolveFileEntry(entry) {
@@ -126,23 +132,33 @@ function ImagePreview({ url }) {
   return <img src={url} alt="" className="max-h-full max-w-full object-contain" />
 }
 
-function DrawablePreview({ url, xmlText }) {
-  if (xmlText) {
-    return (
-      <pre className="max-h-[60vh] max-w-full overflow-auto rounded-lg bg-slate-900 p-4 text-left text-xs text-slate-100">
-        {xmlText}
-      </pre>
-    )
-  }
+function AudioPreview({ url }) {
+  return (
+    <audio controls className="w-full max-w-md" src={url}>
+      您的浏览器不支持音频播放
+    </audio>
+  )
+}
+
+function VideoPreview({ url }) {
+  return (
+    <video controls className="max-h-[60vh] max-w-full" src={url}>
+      您的浏览器不支持视频播放
+    </video>
+  )
+}
+
+function PdfPreview({ url }) {
   return (
     <iframe
       src={url}
-      className="max-h-full min-h-[200px] min-w-full border-0 bg-white"
-      title="XML Preview"
-      sandbox="allow-same-origin"
+      className="max-h-[70vh] min-h-[400px] w-full border-0"
+      title="PDF Preview"
     />
   )
 }
+
+
 
 function LottiePreview({ animationData }) {
   const containerRef = useRef(null)
@@ -241,7 +257,7 @@ function PreviewModal({ file, allFiles, onClose }) {
   const { t } = useI18n()
   const [loading, setLoading] = useState(true)
   const [content, setContent] = useState(null)
-  const [xmlText, setXmlText] = useState(null)
+  
   const [iconfontIcons, setIconfontIcons] = useState([])
   const [error, setError] = useState(null)
   const blobUrlRef = useRef(null)
@@ -251,7 +267,7 @@ function PreviewModal({ file, allFiles, onClose }) {
     setLoading(true)
     setError(null)
     setContent(null)
-    setXmlText(null)
+    
     setIconfontIcons([])
 
     let cancelled = false
@@ -286,12 +302,6 @@ function PreviewModal({ file, allFiles, onClose }) {
           const data = JSON.parse(text)
           if (!cancelled) {
             setContent(data)
-            setLoading(false)
-          }
-        } else if (file.type === 'drawable') {
-          const text = await fileData.text()
-          if (!cancelled) {
-            setXmlText(text)
             setLoading(false)
           }
         } else if (file.type === 'iconfont') {
@@ -371,11 +381,17 @@ function PreviewModal({ file, allFiles, onClose }) {
           {!loading && !error && file.type === 'svg' && content && (
             <SvgPreview url={content} />
           )}
-          {!loading && !error && (file.type === 'webp' || file.type === 'png') && content && (
+          {!loading && !error && (file.type === 'webp' || file.type === 'png' || file.type === 'jpeg' || file.type === 'gif') && content && (
             <ImagePreview url={content} />
           )}
-          {!loading && !error && file.type === 'drawable' && xmlText && (
-            <DrawablePreview xmlText={xmlText} />
+          {!loading && !error && file.type === 'audio' && content && (
+            <AudioPreview url={content} />
+          )}
+          {!loading && !error && file.type === 'video' && content && (
+            <VideoPreview url={content} />
+          )}
+          {!loading && !error && file.type === 'pdf' && content && (
+            <PdfPreview url={content} />
           )}
           {!error && file.type === 'iconfont' && content && (
             <IconfontPreview
@@ -472,7 +488,7 @@ export default function AssetPreviewTool() {
       }
 
       try {
-        if (file.type === 'svg' || file.type === 'webp' || file.type === 'png') {
+        if (file.type === 'svg' || file.type === 'webp' || file.type === 'png' || file.type === 'jpeg' || file.type === 'gif') {
           const url = URL.createObjectURL(fileData)
           thumbnailCache.current[cacheKey] = url
           file.thumbnail = url
@@ -505,9 +521,13 @@ export default function AssetPreviewTool() {
     { id: 'svg', label: t('assets.typeSvg') },
     { id: 'webp', label: t('assets.typeWebp') },
     { id: 'png', label: t('assets.typePng') },
+    { id: 'jpeg', label: t('assets.typeJpeg') },
+    { id: 'gif', label: t('assets.typeGif') },
+    { id: 'audio', label: t('assets.typeAudio') },
+    { id: 'video', label: t('assets.typeVideo') },
+    { id: 'pdf', label: t('assets.typePdf') },
     { id: 'lottie', label: t('assets.typeLottie') },
     { id: 'iconfont', label: t('assets.typeIconfont') },
-    { id: 'drawable', label: t('assets.typeDrawable') },
   ]
 
   const visibleFiles = useMemo(
@@ -611,18 +631,26 @@ export default function AssetPreviewTool() {
     svg: 'SVG',
     webp: 'WebP',
     png: 'PNG',
+    jpeg: 'JPEG',
+    gif: 'GIF',
+    audio: 'Audio',
+    video: 'Video',
+    pdf: 'PDF',
     lottie: 'Lottie',
     iconfont: 'Iconfont',
-    drawable: 'XML',
   }
 
   const typeColors = {
     svg: 'bg-orange-100 text-orange-700',
     webp: 'bg-blue-100 text-blue-700',
     png: 'bg-green-100 text-green-700',
+    jpeg: 'bg-pink-100 text-pink-700',
+    gif: 'bg-violet-100 text-violet-700',
+    audio: 'bg-red-100 text-red-700',
+    video: 'bg-cyan-100 text-cyan-700',
+    pdf: 'bg-rose-100 text-rose-700',
     lottie: 'bg-purple-100 text-purple-700',
     iconfont: 'bg-amber-100 text-amber-700',
-    drawable: 'bg-teal-100 text-teal-700',
   }
 
   const needsRescan =
@@ -759,7 +787,7 @@ export default function AssetPreviewTool() {
           <div className="text-4xl mb-4">📁</div>
           <h3 className="mb-2 text-lg font-semibold text-slate-700">选择项目目录</h3>
           <p className="text-sm text-slate-500">
-            点击上方按钮选择 Android/iOS 项目根目录，自动扫描 SVG、WebP、PNG、Lottie、Drawable XML 等资源文件
+            点击上方按钮选择 Android/iOS 项目根目录，自动扫描 SVG、WebP、PNG、Lottie、Iconfont 等资源文件
           </p>
           <p className="mt-4 text-xs text-slate-400">
             支持 Chrome/Edge 完整目录扫描，或使用兼容模式选择文件夹
