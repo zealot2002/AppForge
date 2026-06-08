@@ -23,16 +23,35 @@ function getTypePlaceholder(type) {
   return TYPE_PLACEHOLDERS[type] || TYPE_PLACEHOLDERS.png
 }
 
-function getAssetType(filename) {
+function normalizePath(path) {
+  return path.replace(/\\/g, '/').toLowerCase()
+}
+
+/** 仅 assets/lottie/ 目录下的 .json 视为 Lottie 动画 */
+function isLottiePath(relativePath) {
+  const normalized = normalizePath(relativePath)
+  return (
+    normalized.includes('/assets/lottie/') || normalized.startsWith('assets/lottie/')
+  )
+}
+
+function getAssetType(filename, relativePath = '') {
   const ext = filename.toLowerCase().match(/\.[^.]+$/)?.[0]
+  if (!ext) return null
+
+  if (ext === '.json') {
+    return isLottiePath(relativePath) ? 'lottie' : null
+  }
+
   for (const [type, config] of Object.entries(SUPPORTED_TYPES)) {
+    if (type === 'lottie') continue
     if (config.extensions.includes(ext)) return type
   }
   return null
 }
 
-function isAssetFile(filename) {
-  return getAssetType(filename) !== null
+function isAssetFile(filename, relativePath = '') {
+  return getAssetType(filename, relativePath) !== null
 }
 
 /** FileSystemFileHandle（目录扫描）或 File（webkitdirectory 兼容模式） */
@@ -56,8 +75,9 @@ async function scanDirectory(dirHandle, basePath = '') {
       if (IGNORED_DIRS.includes(entry.name.toLowerCase())) continue
       const subFiles = await scanDirectory(entry, relativePath)
       files.push(...subFiles)
-    } else if (entry.kind === 'file' && isAssetFile(entry.name)) {
-      const type = getAssetType(entry.name)
+    } else if (entry.kind === 'file') {
+      const type = getAssetType(entry.name, relativePath)
+      if (!type) continue
       files.push({
         name: entry.name,
         path: relativePath,
@@ -414,13 +434,12 @@ export default function AssetPreviewTool() {
     const scannedFiles = []
     for (const file of items) {
       const path = file.webkitRelativePath || file.name
-      const dirName = path.replace(/\/[^/]+$/, '').replace(/^\//, '')
-      if (IGNORED_DIRS.some(dir => dirName.toLowerCase().includes(dir))) continue
-      const type = getAssetType(file.name)
+      if (IGNORED_DIRS.some((dir) => normalizePath(path).includes(`/${dir}/`))) continue
+      const type = getAssetType(file.name, path)
       if (type) {
         scannedFiles.push({
           name: file.name,
-          path: file.webkitRelativePath || file.name,
+          path,
           type,
           handle: file,
           webkitFile: file,

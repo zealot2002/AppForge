@@ -58,7 +58,7 @@ export default {
   },
   assets: {
     title: 'Asset Preview',
-    intro: 'Select a project directory to auto-scan SVG, WebP, PNG, Lottie, Drawable XML and more.',
+    intro: 'Select a project directory to auto-scan SVG, WebP, PNG, Drawable XML; Lottie only from .json under assets/lottie/.',
     noPreview: 'Preview not supported for this format',
     fileInfo: '{{name}} · {{size}}',
     selectDir: 'Select Project Directory',
@@ -77,7 +77,7 @@ export default {
     loading: 'Loading...',
     loadError: 'Load failed',
     emptyTitle: 'Select Project Directory',
-    emptyDesc: 'Click the button above to select an Android/iOS project root directory and auto-scan for SVG, WebP, PNG, Lottie, Drawable XML assets.',
+    emptyDesc: 'Select project root; Lottie scans .json only under assets/lottie/',
     emptyHint: 'Full directory scanning supported in Chrome/Edge, or use compatibility mode to select folder.',
     currentProject: 'Current project',
     selectProjectHint: 'Please select Android/iOS project root directory',

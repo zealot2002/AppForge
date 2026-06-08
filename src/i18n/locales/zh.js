@@ -97,7 +97,7 @@ export default {
   },
   assets: {
     title: '资产预览',
-    intro: '选择项目目录，自动扫描 SVG、WebP、PNG、Lottie、Drawable XML 等资源文件。',
+    intro: '选择项目目录，自动扫描 SVG、WebP、PNG、Drawable XML；Lottie 仅识别 assets/lottie/ 目录下的 .json 文件。',
     noPreview: '暂不支持预览此格式',
     fileInfo: '{{name}} · {{size}}',
     selectDir: '选择项目目录',
@@ -116,7 +116,7 @@ export default {
     loading: '加载中...',
     loadError: '加载失败',
     emptyTitle: '选择项目目录',
-    emptyDesc: '点击上方按钮选择 Android/iOS 项目根目录，自动扫描 SVG、WebP、PNG、Lottie、Drawable XML 等资源文件',
+    emptyDesc: '点击上方按钮选择 Android/iOS 项目根目录；Lottie 仅扫描 assets/lottie/ 下的 .json',
     emptyHint: '支持 Chrome/Edge 完整目录扫描，或使用兼容模式选择文件夹',
     currentProject: '当前项目',
     selectProjectHint: '请选择 Android/iOS 项目根目录',
