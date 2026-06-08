@@ -110,6 +110,8 @@ export default {
     tabQrcode: 'QR Code',
     tabColor: 'Color Picker',
     tabTimestamp: 'Timestamp',
+    tabAscii: 'ASCII',
+    tabUrl: 'URL',
     input: 'Input',
     output: 'Output',
     minify: 'Minify',
@@ -135,6 +137,7 @@ export default {
     milliseconds: 'Milliseconds',
     now: 'Get Now',
     timestampHint: 'Enter timestamp or date for conversion',
+    urlHint: 'Enter text for URL encoding/decoding',
   },
   articles: {
     title: 'Tech Articles',

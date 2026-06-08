@@ -2,6 +2,7 @@ import { useMemo, useState, useCallback } from 'react'
 import { useI18n } from '../../i18n'
 import { decodeUnicode } from '../../utils/tools'
 import { TabBar, ToolPanel } from '../ui'
+import AsciiTable from './AsciiTable'
 
 const PRESET_LABELS = {
   email: 'format.presetEmail',
@@ -80,6 +81,7 @@ export default function FormatTool() {
   const [colorRgb, setColorRgb] = useState({ r: 59, g: 130, b: 246 })
   const [timestamp, setTimestamp] = useState('')
   const [timestampMs, setTimestampMs] = useState(false)
+  const [urlInput, setUrlInput] = useState('')
 
   const tabs = [
     { id: 'json', label: t('format.tabJson') },
@@ -90,6 +92,8 @@ export default function FormatTool() {
     { id: 'qrcode', label: t('format.tabQrcode') },
     { id: 'color', label: t('format.tabColor') },
     { id: 'timestamp', label: t('format.tabTimestamp') },
+    { id: 'ascii', label: t('format.tabAscii') },
+    { id: 'url', label: t('format.tabUrl') },
   ]
 
   const output = useMemo(() => {
@@ -464,8 +468,8 @@ export default function FormatTool() {
             </button>
           </div>
           {timestampResult.date && (
-            <div className="flex gap-2">
-              <label className="mb-1 block text-sm font-medium text-slate-700">{t('format.date')}</label>
+            <div className="flex items-center gap-2">
+              <span className="w-16 text-sm font-medium text-slate-700">{t('format.date')}</span>
               <input
                 type="text"
                 readOnly
@@ -482,8 +486,8 @@ export default function FormatTool() {
             </div>
           )}
           {timestampResult.ts && (
-            <div className="flex gap-2">
-              <label className="mb-1 block text-sm font-medium text-slate-700">{t('format.timestamp')}</label>
+            <div className="flex items-center gap-2">
+              <span className="w-16 text-sm font-medium text-slate-700">{t('format.timestamp')}</span>
               <input
                 type="text"
                 readOnly
@@ -499,6 +503,48 @@ export default function FormatTool() {
               </button>
             </div>
           )}
+        </div>
+      ) : tab === 'ascii' ? (
+        <AsciiTable />
+      ) : tab === 'url' ? (
+        <div className="space-y-4">
+          <div className="mb-2 flex gap-2">
+            <button
+              type="button"
+              onClick={() => setUrlInput(encodeURIComponent(urlInput))}
+              className="rounded border px-3 py-1 text-xs"
+            >
+              {t('format.encode')}
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                try {
+                  setUrlInput(decodeURIComponent(urlInput))
+                } catch (e) {
+                  setUrlInput(`Error: ${e.message}`)
+                }
+              }}
+              className="rounded border px-3 py-1 text-xs"
+            >
+              {t('format.decode')}
+            </button>
+          </div>
+          <label className="mb-1 block text-sm font-medium text-slate-700">{t('format.input')}</label>
+          <textarea
+            value={urlInput}
+            onChange={(e) => setUrlInput(e.target.value)}
+            rows={4}
+            className="w-full rounded-lg border border-slate-300 px-3 py-2 font-mono text-sm"
+            placeholder={t('format.urlHint')}
+          />
+          <label className="mb-1 block text-sm font-medium text-slate-700">{t('format.output')}</label>
+          <textarea
+            readOnly
+            value={encodeURIComponent(urlInput)}
+            rows={4}
+            className="w-full rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 font-mono text-sm"
+          />
         </div>
       ) : (
         <>

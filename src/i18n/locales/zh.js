@@ -149,6 +149,8 @@ export default {
     tabQrcode: '二维码',
     tabColor: '取色器',
     tabTimestamp: '时间戳',
+    tabAscii: 'ASCII表',
+    tabUrl: 'URL编码',
     input: '输入',
     output: '输出',
     minify: '压缩',
@@ -174,6 +176,7 @@ export default {
     milliseconds: '毫秒级',
     now: '获取当前时间',
     timestampHint: '输入时间戳或日期时间，自动转换',
+    urlHint: '输入文本进行 URL 编码/解码',
   },
   articles: {
     title: '技术文章',
