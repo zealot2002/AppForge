@@ -14,6 +14,13 @@ export const MODULES = [
     color: 'from-blue-500 to-cyan-600',
   },
   {
+    id: 'ocr',
+    path: '/ocr',
+    icon: 'ocr',
+    status: 'ready',
+    color: 'from-amber-500 to-orange-600',
+  },
+  {
     id: 'format',
     path: '/format',
     icon: 'format',

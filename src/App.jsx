@@ -1,8 +1,11 @@
+import { lazy, Suspense } from 'react'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Home from './pages/Home'
 import AssetsPage from './pages/AssetsPage'
 import ConvertPage from './pages/ConvertPage'
 import FormatPage from './pages/FormatPage'
+
+const OcrPage = lazy(() => import('./pages/OcrPage'))
 import ArticlesPage from './pages/ArticlesPage'
 import MorePage from './pages/MorePage'
 import Privacy from './pages/Privacy'
@@ -16,6 +19,14 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/assets" element={<AssetsPage />} />
         <Route path="/convert" element={<ConvertPage />} />
+        <Route
+          path="/ocr"
+          element={
+            <Suspense fallback={<div className="flex min-h-[40vh] items-center justify-center text-slate-500">…</div>}>
+              <OcrPage />
+            </Suspense>
+          }
+        />
         <Route path="/format" element={<FormatPage />} />
         <Route path="/articles" element={<ArticlesPage />} />
         <Route path="/more" element={<MorePage />} />

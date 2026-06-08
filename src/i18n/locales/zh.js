@@ -6,9 +6,9 @@ export default {
     home: {
       title: 'AppForge — App 开发者超级工具箱',
       description:
-        'Android/iOS 垂直领域开发者工具箱：资源预览、格式转换、小工具、技术文章。纯浏览器本地运行，无后端。',
+        'Android/iOS 垂直领域开发者工具箱：资源预览、文件转换、图文识别、小工具、技术文章。纯浏览器本地运行，无后端。',
       keywords:
-        'App开发工具,Android工具,iOS工具,SVG转PNG,WebP,Lottie,JSON,正则,Base64',
+        'App开发工具,Android工具,iOS工具,SVG转PNG,WebP,OCR,图文识别,Lottie,JSON,正则,Base64',
     },
     assets: {
       title: '资源预览 — AppForge',
@@ -17,6 +17,10 @@ export default {
     convert: {
       title: '文件转换 — AppForge',
       description: '图片格式互转、HEIC 转图、压缩，浏览器本地处理，文件不上传。',
+    },
+    ocr: {
+      title: '图文识别 — AppForge',
+      description: '截图、扫描件本地 OCR 识别，支持中英文，Tesseract 浏览器离线运行，不上传。',
     },
     format: {
       title: '小工具 — AppForge',
@@ -61,6 +65,10 @@ export default {
     convert: {
       name: '文件转换',
       desc: '图片格式互转、HEIC、压缩，本地处理不上传',
+    },
+    ocr: {
+      name: '图文识别',
+      desc: '截图/扫描件 OCR，中英文本地识别',
     },
     format: {
       name: '小工具',
@@ -151,6 +159,25 @@ export default {
       jpeg: 'JPG',
       webp: 'WebP',
     },
+  },
+  ocr: {
+    title: '图文识别',
+    intro: '上传截图或扫描图片，本地 OCR 提取文字 — 支持中英文，可批量识别、一键复制。',
+    localBadge: 'Tesseract 在浏览器本地运行，图片与识别结果不会上传',
+    language: '识别语言',
+    langMixed: '中英文',
+    langZh: '简体中文',
+    langEn: 'English',
+    hint: '支持 PNG、JPG、WebP 等常见图片；语言包已内置，无需联网下载。',
+    dropHint: '拖拽图片到此处，或点击选择（不支持 PDF）',
+    recognize: '识别 ({{count}})',
+    copyAll: '复制全部结果',
+    allResults: '全部识别结果',
+    statusLoadingCore: '加载 OCR 引擎…',
+    statusInitializing: '初始化引擎…',
+    statusLoadingLang: '加载语言包…',
+    statusInitializingApi: '准备识别…',
+    statusRecognizing: '识别中…',
   },
   format: {
     title: '小工具',

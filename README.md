@@ -8,6 +8,7 @@ Android / iOS 垂直领域静态工具站：**8 大模块、无后端、浏览�
 |------|------|------|
 | 资源预览 | `/assets` | WebP / SVG / Lottie 本地预览 |
 | 文件转换 | `/convert` | 图片格式互转、HEIC 转图、压缩（PDF 外链 iLovePDF） |
+| 图文识别 | `/ocr` | 截图/扫描件 OCR，中英文本地识别 |
 | 小工具 | `/format` | JSON、正则、Base64、时间戳、URL 编码等 |
 | 技术文章 | `/articles` | 架构、性能、设计模式精选 |
 | 更多工具 | `/more` | UI 组件库、Gradle、APK 等（规划中） |
