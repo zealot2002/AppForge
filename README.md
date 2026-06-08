@@ -6,12 +6,9 @@ Android / iOS 垂直领域静态工具站：**8 大模块、无后端、浏览�
 
 | 模块 | 路径 | 能力 |
 |------|------|------|
-| 资产预览 | `/assets` | WebP / SVG / Lottie 本地预览 |
+| 资源预览 | `/assets` | WebP / SVG / Lottie 本地预览 |
 | 格式转换 | `/convert` | SVG→PNG、PNG→WebP 批量转换 |
-| 格式化 | `/format` | JSON、Base64、正则、Android 日志、Unicode |
-| 常用算法 | `/algorithms` | 二分 / 快排 / HashMap 可视化 + 代码片段 |
-| 代码模板 | `/templates` | try-catch、单例、RecyclerView 等一键复制 |
-| 编码规范 | `/standards` | Google + 阿里规范，含错误/推荐示例 |
+| 格式化 | `/format` | JSON、Base64、正则、Unicode |
 | 技术文章 | `/articles` | 架构、性能、设计模式精选 |
 | 更多工具 | `/more` | UI 组件库、Gradle、APK 等（规划中） |
 

@@ -6,11 +6,11 @@ export default {
     home: {
       title: 'AppForge — App Developer Super Toolbox',
       description:
-        'All-in-one toolbox for Android/iOS developers: asset preview, format conversion, JSON/Base64 formatting, and tech articles. Runs locally in your browser.',
+        'All-in-one toolbox for Android/iOS developers: resource preview, format conversion, JSON/Base64 formatting, and tech articles. Runs locally in your browser.',
       keywords:
         'app dev tools, android tools, ios tools, svg to png, webp, lottie, json formatter',
     },
-    assets: { title: 'Asset Preview — AppForge', description: 'Preview WebP, SVG, and Lottie locally in your browser.' },
+    assets: { title: 'Resource Preview — AppForge', description: 'Preview WebP, SVG, and Lottie locally in your browser.' },
     convert: { title: 'Format Conversion — AppForge', description: 'Batch SVG to PNG and PNG to WebP conversion.' },
     format: { title: 'Formatter — AppForge', description: 'JSON, Base64, regex with Unicode presets.' },
     articles: { title: 'Tech Articles — AppForge', description: 'Curated architecture, performance, and design pattern content for app developers.' },
@@ -31,7 +31,7 @@ export default {
     noBackendBadge: 'No backend',
   },
   modules: {
-    assets: { name: 'Asset Preview', desc: 'Preview WebP, SVG, Lottie — skip folder hunting and extra apps' },
+    assets: { name: 'Resource Preview', desc: 'Preview WebP, SVG, Lottie — skip folder hunting and extra apps' },
     convert: { name: 'Format Conversion', desc: 'SVG→PNG, PNG→WebP batch conversion for icons and compression' },
     format: { name: 'Formatter', desc: 'JSON / Base64 / regex with Unicode presets' },
     articles: { name: 'Tech Articles', desc: 'Architecture, performance, design patterns — curated' },
@@ -57,8 +57,8 @@ export default {
     swift: 'Swift',
   },
   assets: {
-    title: 'Asset Preview',
-    intro: 'Select project directory; Lottie from assets/lottie/*.json; Iconfont from assets/iconfont/*.ttf/.woff.',
+    title: 'Resource Preview',
+    intro: 'Select a project directory to scan and preview assets; customize Lottie / Iconfont paths in Path Settings.',
     noPreview: 'Preview not supported for this format',
     fileInfo: '{{name}} · {{size}}',
     selectDir: 'Select Project Directory',
@@ -83,7 +83,7 @@ export default {
     loading: 'Loading...',
     loadError: 'Load failed',
     emptyTitle: 'Select Project Directory',
-    emptyDesc: 'Select project root; Lottie scans .json only under assets/lottie/',
+    emptyDesc: 'Click the button above to select your Android/iOS project root and scan assets',
     emptyHint: 'Full directory scanning supported in Chrome/Edge, or use compatibility mode to select folder.',
     currentProject: 'Current project',
     selectProjectHint: 'Please select Android/iOS project root directory',

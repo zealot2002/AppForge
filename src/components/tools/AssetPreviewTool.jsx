@@ -36,20 +36,12 @@ function normalizePath(path) {
   return path.replace(/\\/g, '/').toLowerCase()
 }
 
-/** 仅 assets/lottie/ 目录下的 .json 视为 Lottie 动画 */
-function isLottiePath(relativePath) {
+function isPathMatch(relativePath, patterns) {
   const normalized = normalizePath(relativePath)
-  return (
-    normalized.includes('/assets/lottie/') || normalized.startsWith('assets/lottie/')
-  )
-}
-
-/** 仅 assets/iconfont/ 目录下的字体/CSS 视为 Iconfont */
-function isIconfontPath(relativePath) {
-  const normalized = normalizePath(relativePath)
-  return (
-    normalized.includes('/assets/iconfont/') || normalized.startsWith('assets/iconfont/')
-  )
+  return patterns.some(pattern => {
+    const normalizedPattern = normalizePath(pattern)
+    return normalized.includes(`/${normalizedPattern}/`) || normalized.startsWith(`${normalizedPattern}/`)
+  })
 }
 
 const ICONFONT_FONT_EXTS = ['.ttf', '.woff', '.woff2']
@@ -66,15 +58,18 @@ function parseIconfontCss(cssText) {
   return icons
 }
 
-function getAssetType(filename, relativePath = '') {
+function getAssetType(filename, relativePath = '', pathsConfig = {}) {
   const ext = filename.toLowerCase().match(/\.[^.]+$/)?.[0]
   if (!ext) return null
 
+  const lottiePaths = pathsConfig.lottie || ['assets/lottie']
+  const iconfontPaths = pathsConfig.iconfont || ['assets/iconfont']
+
   if (ext === '.json') {
-    return isLottiePath(relativePath) ? 'lottie' : null
+    return isPathMatch(relativePath, lottiePaths) ? 'lottie' : null
   }
 
-  if (isIconfontPath(relativePath)) {
+  if (isPathMatch(relativePath, iconfontPaths)) {
     if (ext === '.css') return 'iconfont_css'
     if (ICONFONT_FONT_EXTS.includes(ext)) return 'iconfont'
   }
@@ -99,7 +94,7 @@ async function resolveFileEntry(entry) {
 
 const IGNORED_DIRS = ['build', 'dist', 'node_modules', '.git', 'target', 'out']
 
-async function scanDirectory(dirHandle, basePath = '') {
+async function scanDirectory(dirHandle, basePath = '', pathsConfig = {}) {
   const files = []
 
   for await (const entry of dirHandle.values()) {
@@ -107,10 +102,10 @@ async function scanDirectory(dirHandle, basePath = '') {
 
     if (entry.kind === 'directory') {
       if (IGNORED_DIRS.includes(entry.name.toLowerCase())) continue
-      const subFiles = await scanDirectory(entry, relativePath)
+      const subFiles = await scanDirectory(entry, relativePath, pathsConfig)
       files.push(...subFiles)
     } else if (entry.kind === 'file') {
-      const type = getAssetType(entry.name, relativePath)
+      const type = getAssetType(entry.name, relativePath, pathsConfig)
       if (!type) continue
       files.push({
         name: entry.name,
@@ -441,6 +436,11 @@ function setCookie(name, value, days = 7) {
   document.cookie = `${name}=${encodeURIComponent(value)};expires=${date.toUTCString()};path=/;SameSite=Lax`
 }
 
+const DEFAULT_PATHS_CONFIG = {
+  lottie: ['assets/lottie'],
+  iconfont: ['assets/iconfont'],
+}
+
 export default function AssetPreviewTool() {
   const { t } = useI18n()
   const [files, setFiles] = useState([])
@@ -450,6 +450,8 @@ export default function AssetPreviewTool() {
   const [selectedFile, setSelectedFile] = useState(null)
   const [scanning, setScanning] = useState(false)
   const [projectName, setProjectName] = useState('')
+  const [showPathsConfig, setShowPathsConfig] = useState(false)
+  const [pathsConfig, setPathsConfig] = useState(DEFAULT_PATHS_CONFIG)
   const fileInputRef = useRef(null)
   const thumbnailCache = useRef({})
 
@@ -569,7 +571,7 @@ export default function AssetPreviewTool() {
       const dirHandle = await window.showDirectoryPicker()
       const projectName = dirHandle.name
       setProjectName(projectName)
-      const scannedFiles = await scanDirectory(dirHandle)
+      const scannedFiles = await scanDirectory(dirHandle, '', pathsConfig)
       const filesWithThumbnails = await generateThumbnails(scannedFiles)
       setFiles(filesWithThumbnails)
       saveToCookie(filesWithThumbnails, projectName)
@@ -594,7 +596,7 @@ export default function AssetPreviewTool() {
     for (const file of items) {
       const path = file.webkitRelativePath || file.name
       if (IGNORED_DIRS.some((dir) => normalizePath(path).includes(`/${dir}/`))) continue
-      const type = getAssetType(file.name, path)
+      const type = getAssetType(file.name, path, pathsConfig)
       if (type) {
         scannedFiles.push({
           name: file.name,
@@ -683,7 +685,67 @@ export default function AssetPreviewTool() {
               {t('assets.clear')}
             </button>
           )}
+          <button
+            onClick={() => setShowPathsConfig(!showPathsConfig)}
+            className={`rounded-lg border px-4 py-2 text-sm font-medium transition ${
+              showPathsConfig
+                ? 'border-brand-500 bg-brand-50 text-brand-600'
+                : 'border-slate-300 text-slate-600 hover:bg-slate-50'
+            }`}
+          >
+            ⚙️ 路径配置
+          </button>
         </div>
+
+        {showPathsConfig && (
+          <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <div className="mb-3">
+              <label className="mb-1 block text-sm font-medium text-slate-700">
+                Lottie 扫描路径（逗号分隔）
+              </label>
+              <input
+                type="text"
+                value={pathsConfig.lottie.join(', ')}
+                onChange={(e) =>
+                  setPathsConfig((prev) => ({
+                    ...prev,
+                    lottie: e.target.value.split(',').map((s) => s.trim()).filter(Boolean),
+                  }))
+                }
+                placeholder="assets/lottie, res/anim"
+                className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-brand-500 focus:outline-none"
+              />
+            </div>
+            <div className="mb-3">
+              <label className="mb-1 block text-sm font-medium text-slate-700">
+                Iconfont 扫描路径（逗号分隔）
+              </label>
+              <input
+                type="text"
+                value={pathsConfig.iconfont.join(', ')}
+                onChange={(e) =>
+                  setPathsConfig((prev) => ({
+                    ...prev,
+                    iconfont: e.target.value.split(',').map((s) => s.trim()).filter(Boolean),
+                  }))
+                }
+                placeholder="assets/iconfont, res/font"
+                className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-brand-500 focus:outline-none"
+              />
+            </div>
+            <div className="flex items-center gap-2">
+              <button
+                onClick={() => setPathsConfig(DEFAULT_PATHS_CONFIG)}
+                className="rounded-lg border border-slate-300 px-3 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-100"
+              >
+                恢复默认
+              </button>
+              <span className="text-xs text-slate-500">
+                修改后重新扫描生效
+              </span>
+            </div>
+          </div>
+        )}
 
         <input
           ref={fileInputRef}
@@ -785,13 +847,9 @@ export default function AssetPreviewTool() {
       {visibleFiles.length === 0 && !scanning && (
         <div className="rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 p-12 text-center">
           <div className="text-4xl mb-4">📁</div>
-          <h3 className="mb-2 text-lg font-semibold text-slate-700">选择项目目录</h3>
-          <p className="text-sm text-slate-500">
-            点击上方按钮选择 Android/iOS 项目根目录，自动扫描 SVG、WebP、PNG、Lottie、Iconfont 等资源文件
-          </p>
-          <p className="mt-4 text-xs text-slate-400">
-            支持 Chrome/Edge 完整目录扫描，或使用兼容模式选择文件夹
-          </p>
+          <h3 className="mb-2 text-lg font-semibold text-slate-700">{t('assets.emptyTitle')}</h3>
+          <p className="text-sm text-slate-500">{t('assets.emptyDesc')}</p>
+          <p className="mt-4 text-xs text-slate-400">{t('assets.emptyHint')}</p>
         </div>
       )}
 

@@ -6,12 +6,12 @@ export default {
     home: {
       title: 'AppForge — App 开发者超级工具箱',
       description:
-        'Android/iOS 垂直领域开发者工具箱：资产预览、格式转换、JSON/Base64 格式化、技术文章。纯浏览器本地运行，无后端。',
+        'Android/iOS 垂直领域开发者工具箱：资源预览、格式转换、JSON/Base64 格式化、技术文章。纯浏览器本地运行，无后端。',
       keywords:
         'App开发工具,Android工具,iOS工具,SVG转PNG,WebP,Lottie,JSON格式化',
     },
     assets: {
-      title: '资产预览 — AppForge',
+      title: '资源预览 — AppForge',
       description: 'Web 端一键扫描预览 WebP、SVG、Lottie 动画，本地处理不上传。',
     },
     convert: {
@@ -56,7 +56,7 @@ export default {
   },
   modules: {
     assets: {
-      name: '资产预览',
+      name: '资源预览',
       desc: 'WebP / SVG / Lottie 一键预览，省掉找图开软件的 3 步',
     },
     convert: {
@@ -96,8 +96,8 @@ export default {
     swift: 'Swift',
   },
   assets: {
-    title: '资产预览',
-    intro: '选择项目目录，自动扫描 SVG、WebP、PNG、Drawable XML；Lottie 仅识别 assets/lottie/ 下的 .json；Iconfont 仅识别 assets/iconfont/ 下的 .ttf/.woff。',
+    title: '资源预览',
+    intro: '选择项目目录，一键扫描预览项目资源；Lottie / Iconfont 扫描路径可在「路径配置」中自定义。',
     noPreview: '暂不支持预览此格式',
     fileInfo: '{{name}} · {{size}}',
     selectDir: '选择项目目录',
@@ -122,7 +122,7 @@ export default {
     loading: '加载中...',
     loadError: '加载失败',
     emptyTitle: '选择项目目录',
-    emptyDesc: '点击上方按钮选择 Android/iOS 项目根目录；Lottie 仅扫描 assets/lottie/ 下的 .json',
+    emptyDesc: '点击上方按钮选择 Android/iOS 项目根目录，自动扫描资源文件',
     emptyHint: '支持 Chrome/Edge 完整目录扫描，或使用兼容模式选择文件夹',
     currentProject: '当前项目',
     selectProjectHint: '请选择 Android/iOS 项目根目录',
