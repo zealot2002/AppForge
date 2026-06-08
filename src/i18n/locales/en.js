@@ -6,13 +6,13 @@ export default {
     home: {
       title: 'AppForge — App Developer Super Toolbox',
       description:
-        'All-in-one toolbox for Android/iOS developers: resource preview, format conversion, JSON/Base64 formatting, and tech articles. Runs locally in your browser.',
+        'All-in-one toolbox for Android/iOS developers: resource preview, format conversion, mini tools, and tech articles. Runs locally in your browser.',
       keywords:
-        'app dev tools, android tools, ios tools, svg to png, webp, lottie, json formatter',
+        'app dev tools, android tools, ios tools, svg to png, webp, lottie, json, regex, base64',
     },
     assets: { title: 'Resource Preview — AppForge', description: 'Preview WebP, SVG, and Lottie locally in your browser.' },
     convert: { title: 'Format Conversion — AppForge', description: 'Batch SVG to PNG and PNG to WebP conversion.' },
-    format: { title: 'Formatter — AppForge', description: 'JSON, Base64, regex with Unicode presets.' },
+    format: { title: 'Mini Tools — AppForge', description: 'JSON, regex, Base64, timestamps, URL encoding and other daily dev utilities.' },
     articles: { title: 'Tech Articles — AppForge', description: 'Curated architecture, performance, and design pattern content for app developers.' },
     more: { title: 'More Tools (Planned) — AppForge', description: 'UI components, Gradle deps, APK info, signing, ProGuard templates.' },
     privacy: { title: 'Privacy Policy — AppForge', description: 'AppForge privacy policy.' },
@@ -32,7 +32,7 @@ export default {
   modules: {
     assets: { name: 'Resource Preview', desc: 'Preview WebP, SVG, Lottie — skip folder hunting and extra apps' },
     convert: { name: 'Format Conversion', desc: 'SVG→PNG, PNG→WebP batch conversion for icons and compression' },
-    format: { name: 'Formatter', desc: 'JSON / Base64 / regex with Unicode presets' },
+    format: { name: 'Mini Tools', desc: 'JSON, regex, encoding, timestamps — daily dev essentials' },
     articles: { name: 'Tech Articles', desc: 'Architecture, performance, design patterns — curated' },
     more: { name: 'More Tools', desc: 'UI kit, Gradle, APK parser, signing, obfuscation (planned)' },
   },
@@ -100,8 +100,8 @@ export default {
     saveAll: 'Download all ({{count}})',
   },
   format: {
-    title: 'Formatter',
-    intro: 'Daily API debugging and log parsing with app-specific presets.',
+    title: 'Mini Tools',
+    intro: 'Daily dev essentials: JSON, regex, encoding, timestamps, references — all local.',
     tabJson: 'JSON',
     tabBase64: 'Base64',
     tabRegex: 'Regex',

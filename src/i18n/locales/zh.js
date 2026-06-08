@@ -6,9 +6,9 @@ export default {
     home: {
       title: 'AppForge — App 开发者超级工具箱',
       description:
-        'Android/iOS 垂直领域开发者工具箱：资源预览、格式转换、JSON/Base64 格式化、技术文章。纯浏览器本地运行，无后端。',
+        'Android/iOS 垂直领域开发者工具箱：资源预览、格式转换、小工具、技术文章。纯浏览器本地运行，无后端。',
       keywords:
-        'App开发工具,Android工具,iOS工具,SVG转PNG,WebP,Lottie,JSON格式化',
+        'App开发工具,Android工具,iOS工具,SVG转PNG,WebP,Lottie,JSON,正则,Base64',
     },
     assets: {
       title: '资源预览 — AppForge',
@@ -19,8 +19,8 @@ export default {
       description: 'SVG 转 PNG、PNG 转 WebP 批量转换，App 图标适配与体积压缩必备。',
     },
     format: {
-      title: '格式化工具 — AppForge',
-      description: 'JSON、Base64、正则测试与 Unicode 转中文预设。',
+      title: '小工具 — AppForge',
+      description: 'JSON、正则、Base64、时间戳、URL 编码等日常开发常备工具。',
     },
     articles: {
       title: '技术文章 — AppForge',
@@ -63,8 +63,8 @@ export default {
       desc: 'SVG→PNG、PNG→WebP 批量转换，图标适配与体积压缩',
     },
     format: {
-      name: '格式化',
-      desc: 'JSON / Base64 / 正则与 Unicode 预设',
+      name: '小工具',
+      desc: 'JSON / 正则 / 编码 / 时间戳等日常开发常备',
     },
     articles: {
       name: '技术文章',
@@ -139,8 +139,8 @@ export default {
     saveAll: '下载全部 ({{count}})',
   },
   format: {
-    title: '格式化工具',
-    intro: '接口联调、日志解析天天用，内置 App 场景预设。',
+    title: '小工具',
+    intro: '日常开发常备：JSON、正则、编码、时间戳、查表参考等，本地即用。',
     tabJson: 'JSON',
     tabBase64: 'Base64',
     tabRegex: '正则',
