@@ -261,7 +261,6 @@ export default {
     empty: 'No matching APIs',
     doc: 'Docs',
     try: 'Try it',
-    credit: 'Categories inspired by',
     categories: {
       mock: 'Mock data',
       news: 'News',

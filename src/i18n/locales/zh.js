@@ -318,7 +318,6 @@ export default {
     empty: '没有匹配的 API',
     doc: '文档',
     try: '试一试',
-    credit: '分类参考',
     categories: {
       mock: 'Mock 数据',
       news: '资讯',

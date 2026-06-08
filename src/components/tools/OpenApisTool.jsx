@@ -111,18 +111,6 @@ export default function OpenApisTool() {
           ))}
         </div>
       )}
-
-      <p className="mt-6 text-xs text-slate-400">
-        {t('apis.credit')}{' '}
-        <a
-          href="https://www.wanandroid.com/openapis"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-brand-600 hover:underline"
-        >
-          wanandroid.com/openapis
-        </a>
-      </p>
     </ToolPanel>
   )
 }
