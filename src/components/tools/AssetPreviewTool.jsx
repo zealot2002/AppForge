@@ -248,7 +248,7 @@ function IconfontPreview({ fontUrl, fontName, icons }) {
   )
 }
 
-function PreviewModal({ file, allFiles, onClose }) {
+function PreviewModal({ file, allFiles, onClose, contentCache }) {
   const { t } = useI18n()
   const [loading, setLoading] = useState(true)
   const [content, setContent] = useState(null)
@@ -283,7 +283,13 @@ function PreviewModal({ file, allFiles, onClose }) {
 
     const loadContent = async () => {
       try {
-        const fileData = await resolveFileEntry(file)
+        const cacheKey = file.name + file.path
+        let fileData = contentCache?.[cacheKey]
+        
+        if (!fileData) {
+          fileData = await resolveFileEntry(file)
+        }
+        
         if (!fileData) {
           if (!cancelled) {
             setError(t('assets.rescanRequired'))
@@ -454,6 +460,7 @@ export default function AssetPreviewTool() {
   const [pathsConfig, setPathsConfig] = useState(DEFAULT_PATHS_CONFIG)
   const fileInputRef = useRef(null)
   const thumbnailCache = useRef({})
+  const fileContentCache = useRef({})
 
   const saveToCookie = useCallback((fileList, project) => {
     try {
@@ -494,6 +501,10 @@ export default function AssetPreviewTool() {
           const url = URL.createObjectURL(fileData)
           thumbnailCache.current[cacheKey] = url
           file.thumbnail = url
+          fileContentCache.current[cacheKey] = fileData
+        } else if (file.type === 'lottie' || file.type === 'audio' || file.type === 'video' || file.type === 'pdf') {
+          fileContentCache.current[cacheKey] = fileData
+          file.thumbnail = placeholder
         } else {
           file.thumbnail = placeholder
         }
@@ -517,6 +528,18 @@ export default function AssetPreviewTool() {
       console.error('[joyjoy] Failed to parse saved assets:', e)
     }
   }, [generateThumbnails])
+
+  useEffect(() => {
+    return () => {
+      Object.values(thumbnailCache.current).forEach(url => {
+        if (url.startsWith('blob:')) {
+          URL.revokeObjectURL(url)
+        }
+      })
+      thumbnailCache.current = {}
+      fileContentCache.current = {}
+    }
+  }, [])
 
   const typeFilters = [
     { id: 'all', label: t('assets.typeAll') },
@@ -622,6 +645,7 @@ export default function AssetPreviewTool() {
       }
     })
     thumbnailCache.current = {}
+    fileContentCache.current = {}
     setFiles([])
     setFilteredFiles([])
     setSearchQuery('')
@@ -857,6 +881,7 @@ export default function AssetPreviewTool() {
         <PreviewModal
           file={selectedFile}
           allFiles={files}
+          contentCache={fileContentCache.current}
           onClose={() => setSelectedFile(null)}
         />
       )}
