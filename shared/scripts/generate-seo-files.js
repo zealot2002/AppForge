@@ -13,7 +13,11 @@ let moduleRoutes = []
 try {
   const modulesPath = resolve(toolRoot, 'src/config/modules.js')
   const content = readFileSync(modulesPath, 'utf8')
-  const matches = content.matchAll(/path:\s*['"]([^'"]+)['"]/g)
+  const activeLines = content
+    .split('\n')
+    .filter((line) => !line.trimStart().startsWith('//'))
+    .join('\n')
+  const matches = activeLines.matchAll(/path:\s*['"]([^'"]+)['"]/g)
   moduleRoutes = [...matches].map((m) => m[1]).filter((p) => p !== '/')
 } catch {
   moduleRoutes = [

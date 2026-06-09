@@ -6,7 +6,7 @@ export default {
     home: {
       title: 'AppForge — App Developer Super Toolbox',
       description:
-        'All-in-one toolbox for Android/iOS developers: resource preview, file conversion, APK inspector, open APIs, OCR, mini tools, and tech articles. Runs locally in your browser.',
+        'All-in-one toolbox for Android/iOS developers: resource preview, file conversion, APK inspector, open APIs, OCR, and mini tools. Runs locally in your browser.',
       keywords:
         'app dev tools, android tools, apk inspector, ios tools, svg to png, webp, ocr, tesseract, lottie, json, regex, base64',
     },

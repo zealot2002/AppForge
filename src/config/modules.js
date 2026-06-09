@@ -41,25 +41,10 @@ export const MODULES = [
     status: 'ready',
     color: 'from-rose-500 to-pink-600',
   },
-  {
-    id: 'articles',
-    path: '/articles',
-    icon: 'article',
-    status: 'ready',
-    color: 'from-slate-600 to-slate-800',
-  },
-  {
-    id: 'more',
-    path: '/more',
-    icon: 'more',
-    status: 'coming',
-    color: 'from-gray-400 to-gray-500',
-  },
 ]
 
-export const FUTURE_TOOLS = [
-  { id: 'ui-components', icon: '🧩' },
-  { id: 'gradle-deps', icon: '📦' },
-  { id: 'signing', icon: '🔐' },
-  { id: 'proguard', icon: '🛡️' },
-]
+/** 导航与首页展示的模块（过滤 hidden） */
+export const VISIBLE_MODULES = MODULES.filter((m) => !m.hidden)
+
+// 暂时隐藏 articles 模块 — 数据源就绪后恢复 modules 条目与 App.jsx 路由
+// { id: 'articles', icon: 'article', status: 'ready', color: 'from-slate-600 to-slate-800' },

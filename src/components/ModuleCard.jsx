@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { MODULES } from '../config/modules'
+import { VISIBLE_MODULES } from '../config/modules'
 import { useI18n } from '../i18n'
 
 export default function ModuleCard({ module: mod }) {
@@ -34,7 +34,7 @@ export default function ModuleCard({ module: mod }) {
 export function ModuleGrid() {
   return (
     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-      {MODULES.map((mod) => (
+      {VISIBLE_MODULES.map((mod) => (
         <ModuleCard key={mod.id} module={mod} />
       ))}
     </div>

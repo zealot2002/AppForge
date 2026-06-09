@@ -6,7 +6,7 @@ export default {
     home: {
       title: 'AppForge — App 开发者超级工具箱',
       description:
-        'Android/iOS 垂直领域开发者工具箱：资源预览、文件转换、APK 解析、开放 API、图文识别、小工具、技术文章。纯浏览器本地运行，无后端。',
+        'Android/iOS 垂直领域开发者工具箱：资源预览、文件转换、APK 解析、开放 API、图文识别、小工具。纯浏览器本地运行，无后端。',
       keywords:
         'App开发工具,Android工具,APK解析,iOS工具,SVG转PNG,WebP,OCR,图文识别,Lottie,JSON,正则,Base64',
     },

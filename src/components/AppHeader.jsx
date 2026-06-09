@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import LanguageSwitcher from '@shared/components/LanguageSwitcher'
-import { MODULES } from '../config/modules'
+import { VISIBLE_MODULES } from '../config/modules'
 import { useI18n } from '../i18n'
 
 function ModuleIcon({ icon, className = 'h-5 w-5' }) {
@@ -41,7 +41,7 @@ export default function AppHeader() {
         </Link>
 
         <nav className="hidden items-center gap-1 lg:flex">
-          {MODULES.map((mod) => {
+          {VISIBLE_MODULES.map((mod) => {
             const active = location.pathname === mod.path
             return (
               <Link
@@ -81,7 +81,7 @@ export default function AppHeader() {
       {menuOpen && (
         <nav className="border-t border-slate-100 bg-white px-4 py-3 lg:hidden">
           <div className="grid grid-cols-2 gap-2">
-            {MODULES.map((mod) => (
+            {VISIBLE_MODULES.map((mod) => (
               <Link
                 key={mod.id}
                 to={mod.path}

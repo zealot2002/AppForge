@@ -7,8 +7,6 @@ import AssetsPage from './pages/AssetsPage'
 import ConvertPage from './pages/ConvertPage'
 import FormatPage from './pages/FormatPage'
 import OpenApisPage from './pages/OpenApisPage'
-import ArticlesPage from './pages/ArticlesPage'
-import MorePage from './pages/MorePage'
 import Privacy from './pages/Privacy'
 import Terms from './pages/Terms'
 import Disclaimer from './pages/Disclaimer'
@@ -47,8 +45,6 @@ export default function App() {
           />
           <Route path="/format" element={<FormatPage />} />
           <Route path="/apis" element={<OpenApisPage />} />
-          <Route path="/articles" element={<ArticlesPage />} />
-          <Route path="/more" element={<MorePage />} />
         </Route>
         <Route element={<AppLayout />}>
           <Route path="/privacy" element={<Privacy />} />
