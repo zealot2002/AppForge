@@ -2,9 +2,10 @@
   "_policy": "仅使用公开 API 源；需登录或无 API 的站点（如掘金）不接入",
   "schedule": "0 */12 * * *",
   "llm": {
-    "model": "gpt-4o-mini",
+    "model": "qwen-plus",
     "temperature": 0.2,
-    "_secrets": "ARTICLES_LLM_API_KEY、ARTICLES_LLM_BASE_URL（本地 .env 或 GitHub Actions Secrets）"
+    "_secrets": "ARTICLES_LLM_API_KEY、ARTICLES_LLM_BASE_URL、ARTICLES_LLM_MODEL（GitHub Actions Secrets 或本地 .env）",
+    "_dashscope_beijing": "https://dashscope.aliyuncs.com/compatible-mode/v1"
   },
   "sources": {
     "devto": {

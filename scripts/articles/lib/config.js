@@ -7,5 +7,9 @@ const EXAMPLE_PATH = path.join(ROOT_DIR, 'scripts/articles/config.example.json')
 
 export function loadConfig(configPath = DEFAULT_CONFIG_PATH) {
   const file = fs.existsSync(configPath) ? configPath : EXAMPLE_PATH
-  return JSON.parse(fs.readFileSync(file, 'utf8'))
+  const config = JSON.parse(fs.readFileSync(file, 'utf8'))
+  if (process.env.ARTICLES_LLM_MODEL) {
+    config.llm = { ...config.llm, model: process.env.ARTICLES_LLM_MODEL }
+  }
+  return config
 }

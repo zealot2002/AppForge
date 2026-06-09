@@ -32,6 +32,7 @@ jobs:
         env:
           ARTICLES_LLM_API_KEY: ${{ secrets.ARTICLES_LLM_API_KEY }}
           ARTICLES_LLM_BASE_URL: ${{ secrets.ARTICLES_LLM_BASE_URL }}
+          ARTICLES_LLM_MODEL: ${{ secrets.ARTICLES_LLM_MODEL }}
         run: npm run articles:pipeline
 
       - name: Commit curated articles
