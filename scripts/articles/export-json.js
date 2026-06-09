@@ -36,6 +36,17 @@ function main() {
   const articles = rows.map((row) => rowToArticle(row, tagMap.get(row.id) ?? []))
   const exportedAt = new Date().toISOString()
 
+  if (articles.length === 0 && fs.existsSync(OUT_PATH)) {
+    const existing = JSON.parse(fs.readFileSync(OUT_PATH, 'utf8'))
+    if (existing.articles?.length > 0) {
+      console.log(
+        `[joyjoy] db has 0 published but export has ${existing.articles.length}, keeping existing export`,
+      )
+      db.close()
+      return
+    }
+  }
+
   writeExport({ version: 1, exportedAt, articles })
 
   fs.mkdirSync(path.dirname(META_PATH), { recursive: true })
