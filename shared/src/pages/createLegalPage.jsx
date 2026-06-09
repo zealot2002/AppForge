@@ -1,4 +1,6 @@
 import SeoHead from '@shared/components/SeoHead'
+import { buildBreadcrumbJsonLd } from '@shared/seo/jsonLd'
+import { SITE_URL } from '@tool/config/site'
 import { useI18n } from '@tool/i18n'
 
 function LegalSection({ title, children }) {
@@ -15,11 +17,26 @@ export function createLegalPage(pageKey) {
     const { t, messages } = useI18n()
     const meta = messages.meta[pageKey]
     const page = messages.legal[pageKey]
-    const path = `/${pageKey === 'privacy' ? 'privacy' : pageKey}`
+    const siteName = messages.siteName
+    const path = `/${pageKey}`
+    const pageName = meta.title.endsWith(` — ${siteName}`)
+      ? meta.title.slice(0, -(` — ${siteName}`).length)
+      : meta.title
+
+    const breadcrumb = [
+      { name: siteName, path: '/' },
+      { name: pageName, path },
+    ]
 
     return (
       <>
-        <SeoHead title={meta.title} description={meta.description} path={path} />
+        <SeoHead
+          title={meta.title}
+          description={meta.description}
+          path={path}
+          locale={messages.htmlLang}
+          jsonLd={buildBreadcrumbJsonLd({ siteUrl: SITE_URL, items: breadcrumb })}
+        />
 
         <h1 className="mb-8 text-3xl font-bold text-slate-900">{page.title}</h1>
 

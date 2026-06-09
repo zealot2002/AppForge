@@ -1,6 +1,8 @@
 import { useMemo, useState } from 'react'
 import { ARTICLE_CATEGORIES, ARTICLES } from '../../data/articles-db'
 import { useI18n } from '../../i18n'
+import { useDebouncedSearchTrack } from '../../utils/useDebouncedSearchTrack'
+import { trackArticles } from '../../utils/trackEvent'
 import { TabBar, ToolPanel } from '../ui'
 import ArticlesPipelineModal from './articles/ArticlesPipelineModal'
 import ArticlesValueBanner from './articles/ArticlesValueBanner'
@@ -13,9 +15,7 @@ function ArticleTag({ tag }) {
   )
 }
 
-function ArticleCard({ article }) {
-  const { t, locale } = useI18n()
-  const lang = locale === 'en' ? 'en' : 'zh'
+function ArticleCard({ article, lang, t }) {
   const [showAi, setShowAi] = useState(false)
 
   return (
@@ -59,6 +59,9 @@ function ArticleCard({ article }) {
         href={article.url}
         target="_blank"
         rel="noopener noreferrer"
+        onClick={() =>
+          trackArticles('read', { id: article.id, source: article.source, place: 'list' })
+        }
         className="inline-flex w-fit rounded-lg bg-brand-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-brand-700"
       >
         {t('articles.readOriginal')} ↗
@@ -102,10 +105,21 @@ export default function ArticlesTool() {
     })
   }, [category, query, lang, t])
 
+  useDebouncedSearchTrack('articles_search', query, filtered.length)
+
   return (
     <>
-      <ArticlesValueBanner onOpenReport={() => setReportOpen(true)} />
-      <ArticlesPipelineModal open={reportOpen} onClose={() => setReportOpen(false)} />
+      <ArticlesValueBanner
+        onOpenReport={() => {
+          trackArticles('pipeline_open', { place: 'articles' })
+          setReportOpen(true)
+        }}
+      />
+      <ArticlesPipelineModal
+        open={reportOpen}
+        onClose={() => setReportOpen(false)}
+        place="articles"
+      />
 
       <ToolPanel>
         <input
@@ -116,7 +130,14 @@ export default function ArticlesTool() {
           className="mb-4 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"
         />
 
-        <TabBar tabs={tabs} active={category} onChange={setCategory} />
+        <TabBar
+          tabs={tabs}
+          active={category}
+          onChange={(id) => {
+            trackArticles('category', { category: id })
+            setCategory(id)
+          }}
+        />
 
         <p className="mb-4 text-xs text-slate-500">{t('articles.count', { count: filtered.length })}</p>
 
@@ -125,7 +146,7 @@ export default function ArticlesTool() {
         ) : (
           <div className="grid gap-3 sm:grid-cols-2">
             {filtered.map((article) => (
-              <ArticleCard key={article.id} article={article} />
+              <ArticleCard key={article.id} article={article} lang={lang} t={t} />
             ))}
           </div>
         )}

@@ -1,5 +1,6 @@
 import { CONTACT_EMAIL } from '../../config/site'
 import { useI18n } from '../../i18n'
+import { trackFeedback } from '../../utils/trackEvent'
 import { ToolPanel } from '../ui'
 
 export default function FeedbackTool() {
@@ -36,6 +37,7 @@ export default function FeedbackTool() {
         <div className="border-t border-slate-100 bg-slate-50/80 px-6 py-6 sm:px-8">
           <a
             href={`mailto:${CONTACT_EMAIL}`}
+            onClick={() => trackFeedback('email_click', { place: 'address' })}
             className="mb-5 flex items-center gap-3 rounded-xl border border-slate-200 bg-white px-4 py-4 transition hover:border-brand-200 hover:bg-brand-50/40"
           >
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-500">
@@ -56,6 +58,7 @@ export default function FeedbackTool() {
 
           <a
             href={mailto}
+            onClick={() => trackFeedback('email_click', { place: 'send' })}
             className="inline-flex w-full items-center justify-center rounded-lg bg-brand-600 px-5 py-3 text-sm font-semibold text-white hover:bg-brand-700 sm:w-auto"
           >
             {t('feedback.sendEmail')}

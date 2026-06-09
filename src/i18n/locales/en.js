@@ -6,35 +6,95 @@ export default {
     home: {
       title: 'AppForge — App Dev Workstation',
       description:
-        'App dev workstation: resource preview, file conversion, APK inspector, open APIs, OCR, and mini tools — all in one place.',
+        'AI-curated tech reads and dev tools: resource preview, file conversion, APK inspector, OCR, mini tools, and open APIs — all-in-one.',
       keywords:
-        'app dev tools, android tools, apk inspector, ios tools, svg to png, webp, ocr, tesseract, lottie, json, regex, base64',
+        'app dev tools, android tools, apk inspector, ios tools, ai curated articles, svg to png, webp, ocr, lottie, json, regex, base64',
     },
-    assets: { title: 'Resource Preview — AppForge', description: 'Searchable project asset browser — preview Vector, Iconfont, Lottie where IDE and Finder fall short.' },
-    convert: { title: 'File Conversion — AppForge', description: 'Image format conversion, HEIC to JPG/PNG, and batch compression for dev assets.' },
-    apk: { title: 'APK Inspector — AppForge', description: 'Unpack APKs — package name, version, permissions, components, icon and resource export.' },
-    ocr: { title: 'Image OCR — AppForge', description: 'Extract text from screenshots and scans. Chinese & English. Batch support.' },
-    format: { title: 'Mini Tools — AppForge', description: 'JSON, regex, Base64, timestamps, URL encoding and other daily dev utilities.' },
-    apis: { title: 'Open APIs — AppForge', description: 'Curated open APIs and mock data sources for daily app development.' },
-    articles: { title: 'Tech Articles — AppForge', description: 'AI-curated posts from DEV & Hacker News — Android, iOS, AI Agent, career & side hustle.' },
-    more: { title: 'More Tools (Planned) — AppForge', description: 'UI components, Gradle deps, signing, ProGuard templates.' },
-    privacy: { title: 'Privacy Policy — AppForge', description: 'AppForge privacy policy.' },
-    terms: { title: 'Terms of Service — AppForge', description: 'AppForge terms of service.' },
-    disclaimer: { title: 'Disclaimer — AppForge', description: 'AppForge disclaimer.' },
+    assets: {
+      title: 'Resource Preview — AppForge',
+      description:
+        'Preview WebP, SVG, Lottie, and Iconfont assets in the browser. Search 2000+ project resources where IDE and Finder fall short.',
+      keywords: 'resource preview, svg preview, lottie preview, webp preview, iconfont, android assets',
+    },
+    convert: {
+      title: 'File Conversion — AppForge',
+      description:
+        'Convert image formats, HEIC to JPG/PNG, and batch compress dev assets — processed locally in your browser.',
+      keywords: 'image converter, heic to jpg, webp convert, image compression, png to svg',
+    },
+    apk: {
+      title: 'APK Inspector — AppForge',
+      description:
+        'Unpack APKs in the browser — package name, version, permissions, components, DEX/so, and icons at a glance.',
+      keywords: 'apk parser, android apk, manifest parser, apk permissions, apk components',
+    },
+    ocr: {
+      title: 'Image OCR — AppForge',
+      description:
+        'Extract text from screenshots and scans. Chinese and English OCR with batch support, runs locally in your browser.',
+      keywords: 'ocr, image to text, screenshot ocr, tesseract, chinese english ocr',
+    },
+    format: {
+      title: 'Mini Tools — AppForge',
+      description:
+        'JSON formatter, regex tester, Base64, timestamps, URL encoding, and other daily dev utilities — ready when you need them.',
+      keywords: 'json formatter, regex tester, base64 encode, timestamp converter, url encode, dev utilities',
+    },
+    apis: {
+      title: 'Open APIs — AppForge',
+      description:
+        'Curated open APIs and mock data sources — quick reference for app development, debugging, and test data.',
+      keywords: 'open api, mock data, api reference, developer tools, api docs',
+    },
+    articles: {
+      title: 'AI-Curated Tech Articles — AppForge',
+      description:
+        'AI scores every DEV and Hacker News post — clickbait filtered, depth and relevance only. Android, iOS, AI, and career picks.',
+      keywords: 'ai curated articles, dev.to, hacker news, android dev, ios dev, tech blog',
+    },
+    privacy: {
+      title: 'Privacy Policy — AppForge',
+      description: 'How AppForge collects, uses, and protects your data. Full privacy policy.',
+    },
+    terms: {
+      title: 'Terms of Service — AppForge',
+      description: 'Terms of use for AppForge website and tools.',
+    },
+    disclaimer: {
+      title: 'Disclaimer — AppForge',
+      description: 'Disclaimer and usage limitations for AppForge tools and content.',
+    },
     feedback: {
       title: 'Feedback — AppForge',
-      description: 'Thank you for using AppForge. I\'m a 20+ year Android architect — share what\'s slowing you down or what tool you\'d like built.',
+      description: 'Share what slows you down or what tool you\'d like built. Maintained by a 20+ year Android architect.',
+    },
+    notFound: {
+      title: 'Page Not Found — AppForge',
+      description: 'This page does not exist. Return to AppForge for AI-curated reads and dev tools.',
     },
   },
   nav: { home: 'Home', modules: 'Modules' },
   lang: { zh: '简体中文', en: 'English' },
   home: {
     h1: 'App Dev Workstation',
-    intro: 'Scattered tools,',
-    introBold: 'one workbench',
-    introSuffix: 'for everyday dev — assets, conversion, APK, OCR, APIs, at your fingertips.',
-    localBadge: '7 modules',
-    noBackendBadge: 'Ready to go',
+    tagline: 'AI-curated reads and dev tools at your fingertips — news and efficiency, all-in-one.',
+    toolsTitle: 'Tools',
+    articlesSpotlight: {
+      badge: 'Today\'s picks',
+      title: 'Your time is too valuable for information triage',
+      sub: 'AI scores every DEV / HN post — clickbait and noise filtered, depth and relevance only.',
+      funnel: '{{candidates}} in → {{published}} published',
+      funnelPublishedOnly: '{{published}} curated',
+      viewAll: 'All AI picks →',
+      viewPipeline: 'Curation log',
+      updated: 'Updated {{time}}',
+      empty: 'Curated articles updating — check back soon',
+    },
+  },
+  notFound: {
+    title: 'Page not found',
+    desc: 'The link may be broken or the page may have been removed.',
+    backHome: 'Back to home',
   },
   modules: {
     assets: { name: 'Resource Preview', desc: 'Search 2000+ assets; preview Vector & Iconfont in browser' },
@@ -356,6 +416,13 @@ export default {
       updated: 'Updated {{time}}',
       funnel: '{{candidates}} in → {{published}} published',
       funnelPublishedOnly: '{{published}} published',
+    },
+    funnelSummary: {
+      title: 'This run',
+      evaluated: 'Evaluated',
+      passed: 'Published',
+      passRate: 'Pass rate',
+      rejectedHint: '{{count}} rejected · see samples below',
     },
     modal: {
       title: 'AI curation · pipeline log',

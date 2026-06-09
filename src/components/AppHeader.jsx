@@ -4,6 +4,7 @@ import LanguageSwitcher from '@shared/components/LanguageSwitcher'
 import FeedbackBoard from '@shared/components/FeedbackBoard'
 import { VISIBLE_MODULES } from '../config/modules'
 import { useI18n } from '../i18n'
+import { trackNav } from '../utils/trackEvent'
 
 function ModuleIcon({ icon, className = 'h-5 w-5' }) {
   const paths = {
@@ -45,14 +46,18 @@ export default function AppHeader() {
         <nav className="hidden items-center gap-1 lg:flex">
           {VISIBLE_MODULES.map((mod) => {
             const active = location.pathname === mod.path
+            const featured = mod.homeFeatured
             return (
               <Link
                 key={mod.id}
                 to={mod.path}
+                onClick={() => trackNav(mod.id)}
                 className={`whitespace-nowrap rounded-lg px-3 py-1.5 text-sm font-medium transition ${
                   active
                     ? 'bg-brand-50 text-brand-700'
-                    : 'text-slate-600 hover:bg-slate-100 hover:text-brand-600'
+                    : featured
+                      ? 'bg-violet-50 text-violet-700 hover:bg-violet-100'
+                      : 'text-slate-600 hover:bg-slate-100 hover:text-brand-600'
                 }`}
               >
                 {t(`modules.${mod.id}.name`)}
@@ -88,7 +93,10 @@ export default function AppHeader() {
               <Link
                 key={mod.id}
                 to={mod.path}
-                onClick={() => setMenuOpen(false)}
+                onClick={() => {
+                  trackNav(mod.id)
+                  setMenuOpen(false)
+                }}
                 className="flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-brand-50"
               >
                 <ModuleIcon icon={mod.icon} className="h-4 w-4 text-brand-600" />
@@ -97,7 +105,10 @@ export default function AppHeader() {
             ))}
             <Link
               to="/feedback"
-              onClick={() => setMenuOpen(false)}
+              onClick={() => {
+                trackNav('feedback')
+                setMenuOpen(false)
+              }}
               className="col-span-2 flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-brand-50"
             >
               <ModuleIcon icon="feedback" className="h-4 w-4 text-brand-600" />

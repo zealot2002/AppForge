@@ -10,7 +10,7 @@
     "dev": "vite",
     "postinstall": "node scripts/copy-tessdata.js",
     "prebuild": "VITE_DEFAULT_SITE_URL=https://appforge.pages.dev node shared/scripts/generate-seo-files.js . && node scripts/copy-tessdata.js",
-    "build": "vite build",
+    "build": "vite build && node shared/scripts/prerender-route-html.js .",
     "preview": "vite preview",
     "lint": "eslint .",
     "articles:init": "node scripts/articles/init-db.js",

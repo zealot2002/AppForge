@@ -13,11 +13,44 @@ export function upsertCandidate(db, candidate, { dryRun = false } = {}) {
   const now = new Date().toISOString()
   const urlNormalized = normalizeUrl(candidate.url)
   const existing = db
-    .prepare('SELECT id, status FROM articles WHERE url_normalized = ? OR url = ?')
+    .prepare('SELECT id, status, ai_score FROM articles WHERE url_normalized = ? OR url = ?')
     .get(urlNormalized, candidate.url)
 
   if (existing?.status === 'archived') {
     return { action: 'skipped_archived', id: existing.id }
+  }
+
+  if (existing?.status === 'published') {
+    if (dryRun) return { action: 'would_update', id: existing.id }
+    db.prepare(
+      `UPDATE articles SET
+        metrics_likes = ?, metrics_comments = ?, metrics_favorites = ?,
+        hot_score = ?, fetched_at = ?, updated_at = ?,
+        title_en = COALESCE(?, title_en),
+        summary_en = COALESCE(?, summary_en)
+      WHERE id = ?`,
+    ).run(
+      candidate.metrics_likes ?? 0,
+      candidate.metrics_comments ?? 0,
+      candidate.metrics_favorites ?? 0,
+      computeHotScore({
+        metrics_likes: candidate.metrics_likes ?? 0,
+        metrics_comments: candidate.metrics_comments ?? 0,
+        metrics_favorites: candidate.metrics_favorites ?? 0,
+        published_at: candidate.published_at,
+      }),
+      new Date().toISOString(),
+      new Date().toISOString(),
+      candidate.title_en ?? null,
+      candidate.summary_en ?? null,
+      existing.id,
+    )
+    replaceTags(db, existing.id, candidate.tags ?? [], dryRun)
+    return { action: 'skipped_published', id: existing.id }
+  }
+
+  if (existing?.status === 'pending' && existing.ai_score != null) {
+    return { action: 'skipped_judged', id: existing.id }
   }
 
   const hotScore = computeHotScore({
@@ -104,7 +137,10 @@ export function replaceArticleTags(db, articleId, tags) {
 export function listPendingArticles(db, { limit = 50 } = {}) {
   const rows = db
     .prepare(
-      `SELECT * FROM articles WHERE status = 'pending' ORDER BY hot_score DESC, published_at DESC LIMIT ?`,
+      `SELECT * FROM articles
+       WHERE status = 'pending' AND ai_score IS NULL
+       ORDER BY hot_score DESC, published_at DESC
+       LIMIT ?`,
     )
     .all(limit)
 

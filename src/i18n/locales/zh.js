@@ -6,68 +6,95 @@ export default {
     home: {
       title: 'AppForge — App 开发工作站',
       description:
-        'App 开发工作站：资源预览、文件转换、APK 解析、开放 API、图文识别、小工具，一站式随手可用。',
+        'AI 精选技术资讯 + 实用开发工具：资源预览、格式转换、APK 解析、OCR、小工具、开放 API，一站式搞定。',
       keywords:
-        'App开发工具,Android工具,APK解析,iOS工具,SVG转PNG,WebP,OCR,图文识别,Lottie,JSON,正则,Base64',
+        'App开发工具,Android工具,APK解析,iOS工具,AI精选技术文,SVG转PNG,WebP,OCR,图文识别,Lottie,JSON,正则,Base64',
     },
     assets: {
       title: '资源预览 — AppForge',
-      description: '可搜索的项目资源浏览器 — Vector、Iconfont、Lottie 直接预览，补 IDE 与 Finder 的短板。',
+      description:
+        '浏览器内预览 WebP、SVG、Lottie、Iconfont 等项目资源，可搜索浏览 2000+ 素材，补 IDE 与 Finder 的短板。',
+      keywords: '资源预览,SVG预览,Lottie预览,WebP预览,Iconfont,Android资源,iOS资源',
     },
     convert: {
       title: '文件转换 — AppForge',
-      description: '图片格式互转、HEIC 转图、批量压缩 — 开发素材一站式处理。',
+      description:
+        '图片格式互转、HEIC 转 JPG/PNG、批量压缩 — 开发素材处理，浏览器本地完成，无需上传。',
+      keywords: '图片格式转换,HEIC转JPG,WebP转换,图片压缩,PNG转SVG',
     },
     apk: {
       title: 'APK 解析 — AppForge',
-      description: '解压 APK，查看包名、版本、权限、组件，导出图标与资源文件。',
+      description:
+        '浏览器内解压 APK，查看包名、版本、权限、四大组件、DEX/so 与图标，快速了解应用结构。',
+      keywords: 'APK解析,Android APK,Manifest解析,APK权限,APK组件',
     },
     ocr: {
       title: '图文识别 — AppForge',
-      description: '截图、扫描件 OCR 文字提取，支持中英文，可批量识别。',
+      description:
+        '截图与扫描件 OCR 文字提取，支持中英文与批量识别，浏览器本地运行，隐私安全。',
+      keywords: 'OCR,图文识别,截图转文字,Tesseract,中英文识别',
     },
     format: {
       title: '小工具 — AppForge',
-      description: 'JSON、正则、Base64、时间戳、URL 编码等日常开发常备工具。',
+      description:
+        'JSON 格式化、正则测试、Base64、时间戳、URL 编码等日常开发常备工具，即开即用。',
+      keywords: 'JSON格式化,正则测试,Base64编码,时间戳转换,URL编码,开发者工具',
     },
     apis: {
       title: '开放 API — AppForge',
-      description: '精选开放接口与 Mock 数据源，日常开发联调、造数据快查。',
+      description:
+        '精选开放接口与 Mock 数据源，日常 App 开发联调、造数据、查文档快查手册。',
+      keywords: '开放API,Mock数据,接口文档,API参考,开发联调',
     },
     articles: {
-      title: '技术文章 — AppForge',
-      description: 'AI 精选 DEV、Hacker News 高质量博文，Android / iOS / AI Agent / 职场 / 副业分类浏览。',
-    },
-    more: {
-      title: '更多工具（规划中）— AppForge',
-      description: 'UI 组件库、Gradle 依赖查询、签名工具、混淆模板等。',
+      title: 'AI 精选技术文 — AppForge',
+      description:
+        'AI 从 DEV、Hacker News 逐篇评分，过滤水文与标题党，精选 Android、iOS、AI、职场高质量技术文。',
+      keywords: 'AI精选技术文,DEV,Hacker News,Android开发,iOS开发,技术博客',
     },
     privacy: {
       title: '隐私政策 — AppForge',
-      description: 'AppForge 隐私政策。',
+      description: '了解 AppForge 如何收集、使用与保护您的数据。AppForge 隐私政策全文。',
     },
     terms: {
       title: '服务条款 — AppForge',
-      description: 'AppForge 服务条款。',
+      description: 'AppForge 网站与工具的使用条款与服务约定。',
     },
     disclaimer: {
       title: '免责声明 — AppForge',
-      description: 'AppForge 免责声明。',
+      description: 'AppForge 工具与内容的免责声明与使用限制说明。',
     },
     feedback: {
       title: '留言板 — AppForge',
-      description: '感谢使用 AppForge。我是一名 20+ 年 Android 架构师，欢迎反馈开发痛点与工具想法。',
+      description: '感谢使用 AppForge。欢迎反馈开发痛点与工具想法，由 20+ 年 Android 架构师维护。',
+    },
+    notFound: {
+      title: '页面未找到 — AppForge',
+      description: '您访问的页面不存在，请返回 AppForge 首页浏览 AI 精选资讯与开发工具。',
     },
   },
   nav: { home: '首页', modules: '模块' },
   lang: { zh: '简体中文', en: 'English' },
   home: {
     h1: 'App 开发工作站',
-    intro: '把零散工具',
-    introBold: '收进一个工作台',
-    introSuffix: '，覆盖资源、转换、解析、识别、联调等日常开发场景，随手可用。',
-    localBadge: '7 大模块',
-    noBackendBadge: '开箱即用',
+    tagline: 'AI 筛资讯，实用工具随开随用 — 资讯与效率，一站式搞定。',
+    toolsTitle: '实用工具',
+    articlesSpotlight: {
+      badge: '今日推荐',
+      title: '技术人的时间，不该浪费在筛选信息上',
+      sub: 'AI 从 DEV / Hacker News 逐篇评分，过滤水文与标题党，只留有深度、有实效的技术文。',
+      funnel: '{{candidates}} 候选 → {{published}} 篇通过',
+      funnelPublishedOnly: '当前 {{published}} 篇已精选',
+      viewAll: '查看全部 AI 精选 →',
+      viewPipeline: '本期筛选过程',
+      updated: '更新于 {{time}}',
+      empty: '精选文章更新中，请稍后再来',
+    },
+  },
+  notFound: {
+    title: '页面未找到',
+    desc: '您访问的链接可能已失效，或页面已被移除。',
+    backHome: '返回首页',
   },
   modules: {
     assets: {
@@ -414,6 +441,13 @@ export default {
       updated: '上次更新 {{time}}',
       funnel: '{{candidates}} 候选 → {{published}} 篇通过',
       funnelPublishedOnly: '当前 {{published}} 篇已发布',
+    },
+    funnelSummary: {
+      title: '本期筛选结果',
+      evaluated: '共评估',
+      passed: '最终通过',
+      passRate: '通过率',
+      rejectedHint: '未通过 {{count}} 篇 · 见下方样例',
     },
     modal: {
       title: 'AI 精选 · 筛选过程',

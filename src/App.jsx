@@ -12,6 +12,7 @@ import Privacy from './pages/Privacy'
 import Terms from './pages/Terms'
 import Disclaimer from './pages/Disclaimer'
 import FeedbackPage from './pages/FeedbackPage'
+import NotFound from './pages/NotFound'
 
 const OcrPage = lazy(() => import('./pages/OcrPage'))
 const ApkPage = lazy(() => import('./pages/ApkPage'))
@@ -49,6 +50,7 @@ export default function App() {
           <Route path="/apis" element={<OpenApisPage />} />
           <Route path="/articles" element={<ArticlesPage />} />
           <Route path="/feedback" element={<FeedbackPage />} />
+          <Route path="*" element={<NotFound />} />
         </Route>
         <Route element={<AppLayout />}>
           <Route path="/privacy" element={<Privacy />} />

@@ -1,5 +1,6 @@
 import { lazy, Suspense, useState } from 'react'
 import { useI18n } from '../../i18n'
+import { trackEvent } from '../../utils/trackEvent'
 import { TabBar } from '../ui'
 
 const PDF_TOOLS_URL = 'https://www.ilovepdf.com/'
@@ -38,7 +39,10 @@ export default function ConvertTool() {
     <>
       <TabBar tabs={categories} active="image" onChange={() => {}} />
 
-      <TabBar tabs={imageTabs} active={imageTool} onChange={setImageTool} />
+      <TabBar tabs={imageTabs} active={imageTool} onChange={(id) => {
+        trackEvent('convert_tab', { tab: id })
+        setImageTool(id)
+      }} />
 
       {imageTool === 'format' && (
         <Suspense fallback={<ConvertLoading />}>

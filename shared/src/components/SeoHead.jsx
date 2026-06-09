@@ -1,41 +1,87 @@
 import { useEffect } from 'react'
-import { SITE_URL } from '@tool/config/site'
+import { SITE_URL, SITE_NAME, DEFAULT_OG_IMAGE } from '@tool/config/site'
 
-export default function SeoHead({ title, description, keywords, path = '/' }) {
+function toOgLocale(locale) {
+  if (!locale) return 'zh_CN'
+  return locale.replace('-', '_')
+}
+
+function upsertMeta(name, content, isProperty = false) {
+  const attr = isProperty ? 'property' : 'name'
+  let el = document.querySelector(`meta[${attr}="${name}"]`)
+  if (!el) {
+    el = document.createElement('meta')
+    el.setAttribute(attr, name)
+    document.head.appendChild(el)
+  }
+  el.setAttribute('content', content)
+}
+
+function upsertLink(rel, href, extra = {}) {
+  const selectorParts = [`link[rel="${rel}"]`]
+  if (extra.hreflang) selectorParts.push(`[hreflang="${extra.hreflang}"]`)
+  let el = document.querySelector(selectorParts.join(''))
+  if (!el) {
+    el = document.createElement('link')
+    el.setAttribute('rel', rel)
+    document.head.appendChild(el)
+  }
+  el.setAttribute('href', href)
+  Object.entries(extra).forEach(([key, value]) => el.setAttribute(key, value))
+}
+
+function upsertJsonLd(id, data) {
+  let el = document.getElementById(id)
+  if (!el) {
+    el = document.createElement('script')
+    el.id = id
+    el.type = 'application/ld+json'
+    document.head.appendChild(el)
+  }
+  el.textContent = JSON.stringify(data)
+}
+
+export default function SeoHead({
+  title,
+  description,
+  keywords,
+  path = '/',
+  image = DEFAULT_OG_IMAGE,
+  locale,
+  robots = 'index, follow',
+  jsonLd,
+}) {
   const canonical = `${SITE_URL}${path === '/' ? '' : path}`
+  const ogLocale = toOgLocale(locale)
 
   useEffect(() => {
     document.title = title
 
-    const setMeta = (name, content, isProperty = false) => {
-      const attr = isProperty ? 'property' : 'name'
-      let el = document.querySelector(`meta[${attr}="${name}"]`)
-      if (!el) {
-        el = document.createElement('meta')
-        el.setAttribute(attr, name)
-        document.head.appendChild(el)
-      }
-      el.setAttribute('content', content)
-    }
+    upsertMeta('description', description)
+    upsertMeta('robots', robots)
+    if (keywords) upsertMeta('keywords', keywords)
 
-    setMeta('description', description)
-    if (keywords) setMeta('keywords', keywords)
-    setMeta('og:title', title, true)
-    setMeta('og:description', description, true)
-    setMeta('og:url', canonical, true)
-    setMeta('og:type', 'website', true)
-    setMeta('twitter:card', 'summary')
-    setMeta('twitter:title', title)
-    setMeta('twitter:description', description)
+    upsertMeta('og:title', title, true)
+    upsertMeta('og:description', description, true)
+    upsertMeta('og:url', canonical, true)
+    upsertMeta('og:type', 'website', true)
+    upsertMeta('og:site_name', SITE_NAME, true)
+    upsertMeta('og:locale', ogLocale, true)
+    upsertMeta('og:image', image, true)
+    upsertMeta('og:image:alt', title, true)
 
-    let link = document.querySelector('link[rel="canonical"]')
-    if (!link) {
-      link = document.createElement('link')
-      link.setAttribute('rel', 'canonical')
-      document.head.appendChild(link)
+    upsertMeta('twitter:card', 'summary_large_image')
+    upsertMeta('twitter:title', title)
+    upsertMeta('twitter:description', description)
+    upsertMeta('twitter:image', image)
+
+    upsertLink('canonical', canonical)
+
+    if (jsonLd) {
+      const graphs = Array.isArray(jsonLd) ? jsonLd : [jsonLd]
+      upsertJsonLd('seo-jsonld', graphs.length === 1 ? graphs[0] : graphs)
     }
-    link.setAttribute('href', canonical)
-  }, [title, description, keywords, canonical])
+  }, [title, description, keywords, canonical, image, ogLocale, robots, jsonLd])
 
   return null
 }

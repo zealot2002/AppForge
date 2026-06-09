@@ -2,6 +2,23 @@
   "version": 1,
   "runs": [
     {
+      "runAt": "2026-06-09T03:51:21.323Z",
+      "exportedAt": "2026-06-09T09:08:29.714Z",
+      "funnel": {
+        "candidates": 31,
+        "evaluated": 31,
+        "hardFiltered": null,
+        "llmJudged": null,
+        "published": 9,
+        "rejected": 0,
+        "rejectedTotal": 0,
+        "passRate": 29,
+        "skipped": null,
+        "errors": null
+      },
+      "publishedCount": 9
+    },
+    {
       "runAt": "2026-06-09T05:08:52.754Z",
       "exportedAt": "2026-06-09T08:28:30.777Z",
       "funnel": {

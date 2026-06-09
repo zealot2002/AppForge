@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
-import { VISIBLE_MODULES } from '../config/modules'
+import { GRID_MODULES } from '../config/modules'
 import { useI18n } from '../i18n'
+import { trackModuleClick } from '../utils/trackEvent'
 
 export default function ModuleCard({ module: mod }) {
   const { t } = useI18n()
@@ -9,6 +10,7 @@ export default function ModuleCard({ module: mod }) {
   return (
     <Link
       to={mod.path}
+      onClick={() => trackModuleClick(mod.id, 'home_grid')}
       className={`group relative overflow-hidden rounded-2xl border bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md ${
         isComing ? 'border-dashed border-slate-300' : 'border-slate-200'
       }`}
@@ -20,11 +22,6 @@ export default function ModuleCard({ module: mod }) {
       </div>
       <h3 className="mb-2 text-lg font-bold text-slate-900 group-hover:text-brand-700">
         {t(`modules.${mod.id}.name`)}
-        {mod.id === 'articles' && (
-          <span className="ml-2 rounded-full bg-violet-100 px-2 py-0.5 text-[10px] font-semibold text-violet-700">
-            {t('modules.articles.badge')}
-          </span>
-        )}
         {isComing && (
           <span className="ml-2 rounded-full bg-slate-100 px-2 py-0.5 text-xs font-normal text-slate-500">
             {t('common.comingSoon')}
@@ -38,8 +35,8 @@ export default function ModuleCard({ module: mod }) {
 
 export function ModuleGrid() {
   return (
-    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-      {VISIBLE_MODULES.map((mod) => (
+    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {GRID_MODULES.map((mod) => (
         <ModuleCard key={mod.id} module={mod} />
       ))}
     </div>

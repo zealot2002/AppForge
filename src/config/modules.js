@@ -1,5 +1,13 @@
 export const MODULES = [
   {
+    id: 'articles',
+    path: '/articles',
+    icon: 'article',
+    status: 'ready',
+    color: 'from-violet-600 to-purple-700',
+    homeFeatured: true,
+  },
+  {
     id: 'assets',
     path: '/assets',
     icon: 'image',
@@ -41,14 +49,10 @@ export const MODULES = [
     status: 'ready',
     color: 'from-rose-500 to-pink-600',
   },
-  {
-    id: 'articles',
-    path: '/articles',
-    icon: 'article',
-    status: 'ready',
-    color: 'from-slate-600 to-slate-800',
-  },
 ]
 
 /** 导航与首页展示的模块（过滤 hidden） */
 export const VISIBLE_MODULES = MODULES.filter((m) => !m.hidden)
+
+/** 首页工具网格（不含已在首屏主推的模块） */
+export const GRID_MODULES = VISIBLE_MODULES.filter((m) => !m.homeFeatured)

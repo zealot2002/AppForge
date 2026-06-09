@@ -1,6 +1,8 @@
 import { useMemo, useState } from 'react'
 import { OPEN_API_CATEGORIES, OPEN_APIS } from '../../data/openApis'
 import { useI18n } from '../../i18n'
+import { useDebouncedSearchTrack } from '../../utils/useDebouncedSearchTrack'
+import { trackApis } from '../../utils/trackEvent'
 import { CopyButton, TabBar, ToolPanel } from '../ui'
 
 function ApiTag({ tag }) {
@@ -42,6 +44,7 @@ function ApiCard({ api }) {
           href={api.doc}
           target="_blank"
           rel="noopener noreferrer"
+          onClick={() => trackApis('doc', { id: api.id })}
           className="rounded-lg bg-brand-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-brand-700"
         >
           {t('apis.doc')} ↗
@@ -51,6 +54,7 @@ function ApiCard({ api }) {
             href={api.sample}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => trackApis('try', { id: api.id })}
             className="rounded-lg border border-brand-600 px-3 py-1.5 text-xs font-semibold text-brand-700 hover:bg-brand-50"
           >
             {t('apis.try')} ↗
@@ -86,6 +90,8 @@ export default function OpenApisTool() {
     })
   }, [category, query, t])
 
+  useDebouncedSearchTrack('apis_search', query, filtered.length)
+
   return (
     <ToolPanel>
       <p className="mb-4 text-sm text-slate-600">{t('apis.hint')}</p>
@@ -98,7 +104,14 @@ export default function OpenApisTool() {
         className="mb-4 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"
       />
 
-      <TabBar tabs={tabs} active={category} onChange={setCategory} />
+      <TabBar
+        tabs={tabs}
+        active={category}
+        onChange={(id) => {
+          trackApis('category', { category: id })
+          setCategory(id)
+        }}
+      />
 
       <p className="mb-4 text-xs text-slate-500">{t('apis.count', { count: filtered.length })}</p>
 

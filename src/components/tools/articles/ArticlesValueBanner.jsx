@@ -1,6 +1,6 @@
-import { useMemo } from 'react'
 import { ARTICLES_REPORT } from '../../../data/articles-report'
 import { useI18n } from '../../../i18n'
+import ArticlesFunnelSummary from './ArticlesFunnelSummary'
 
 function formatRelative(iso, locale) {
   if (!iso) return '—'
@@ -17,16 +17,6 @@ export default function ArticlesValueBanner({ onOpenReport }) {
   const lang = locale === 'en' ? 'en' : 'zh'
   const report = ARTICLES_REPORT
   const funnel = report.funnel ?? {}
-
-  const funnelText = useMemo(() => {
-    if (funnel.candidates != null && funnel.published != null) {
-      return t('articles.banner.funnel', { candidates: funnel.candidates, published: funnel.published })
-    }
-    if (funnel.published != null) {
-      return t('articles.banner.funnelPublishedOnly', { published: funnel.published })
-    }
-    return null
-  }, [funnel, t])
 
   const highlights = [
     t('articles.banner.highlights.gate'),
@@ -51,6 +41,10 @@ export default function ArticlesValueBanner({ onOpenReport }) {
         ))}
       </div>
 
+      <div className="mb-4">
+        <ArticlesFunnelSummary funnel={funnel} report={report} variant="compact" />
+      </div>
+
       <div className="flex flex-wrap items-center justify-between gap-3">
         <button
           type="button"
@@ -63,7 +57,6 @@ export default function ArticlesValueBanner({ onOpenReport }) {
           {t('articles.banner.updated', {
             time: formatRelative(report.runAt || report.exportedAt, lang),
           })}
-          {funnelText ? ` · ${funnelText}` : ''}
         </p>
       </div>
     </div>

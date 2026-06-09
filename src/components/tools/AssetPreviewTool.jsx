@@ -2,6 +2,8 @@ import { useEffect, useRef, useState, useCallback, useMemo } from 'react'
 import lottie from 'lottie-web'
 import { useI18n } from '../../i18n'
 import { buildDemoEntries, DEMO_PROJECT_NAME } from '../../data/demoAssets'
+import { useDebouncedSearchTrack } from '../../utils/useDebouncedSearchTrack'
+import { trackAssets } from '../../utils/trackEvent'
 import {
   androidVectorToSvgBlobUrl,
   tryParseVectorDrawable,
@@ -636,6 +638,7 @@ export default function AssetPreviewTool() {
   }, [])
 
   const loadDemoAssets = useCallback(async () => {
+    trackAssets('scan', { source: 'demo' })
     setScanning(true)
     setProjectName(DEMO_PROJECT_NAME)
     setIsDemo(true)
@@ -727,6 +730,8 @@ export default function AssetPreviewTool() {
     applyFilters(visibleFiles, searchQuery, activeType)
   }, [visibleFiles, searchQuery, activeType, applyFilters])
 
+  useDebouncedSearchTrack('assets_search', searchQuery, filteredFiles.length)
+
   const handleDirectoryPicker = async () => {
     if (!('showDirectoryPicker' in window)) {
       fileInputRef.current?.click()
@@ -743,6 +748,7 @@ export default function AssetPreviewTool() {
       const filesWithThumbnails = await generateThumbnails(scannedFiles)
       setFiles(filesWithThumbnails)
       saveToCookie(filesWithThumbnails, projectName)
+      trackAssets('scan', { source: 'directory', count: filesWithThumbnails.length })
     } catch (e) {
       if (e.name !== 'AbortError') {
         console.error('Directory scan failed:', e)

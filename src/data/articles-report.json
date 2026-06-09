@@ -1,15 +1,18 @@
 {
   "version": 1,
-  "runAt": "2026-06-09T05:08:52.754Z",
-  "exportedAt": "2026-06-09T08:28:30.777Z",
+  "runAt": "2026-06-09T03:51:21.323Z",
+  "exportedAt": "2026-06-09T09:08:29.714Z",
   "sources": {},
   "sync": null,
   "funnel": {
-    "candidates": null,
+    "candidates": 31,
+    "evaluated": 31,
     "hardFiltered": null,
     "llmJudged": null,
     "published": 9,
-    "archived": 0,
+    "rejected": 0,
+    "rejectedTotal": 0,
+    "passRate": 29,
     "skipped": null,
     "errors": null
   },

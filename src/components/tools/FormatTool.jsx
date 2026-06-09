@@ -1,6 +1,7 @@
 import { useMemo, useState, useCallback } from 'react'
 import { useI18n } from '../../i18n'
 import { REGEX_PRESET_LIST } from '../../data/regexPresets'
+import { trackFormat } from '../../utils/trackEvent'
 import { TabBar, ToolPanel } from '../ui'
 import AsciiTable from './AsciiTable'
 
@@ -167,7 +168,14 @@ export default function FormatTool() {
 
   return (
     <ToolPanel>
-      <TabBar tabs={tabs} active={tab} onChange={setTab} />
+      <TabBar
+        tabs={tabs}
+        active={tab}
+        onChange={(id) => {
+          trackFormat('tab', { tab: id })
+          setTab(id)
+        }}
+      />
 
       {tab === 'regex' ? (
         <div className="space-y-4">
