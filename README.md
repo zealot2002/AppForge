@@ -1,15 +1,15 @@
-# AppForge — App 开发者超级工具箱
+# AppForge — App 开发工作站
 
-Android / iOS 垂直领域静态工具站：**6 大模块、无后端、浏览器本地运行**。架构与部署参考 [side](../side) 项目。
+Android / iOS 开发工作站：**6 大模块**，资源预览、格式转换、APK 解析、OCR、小工具、开放 API。架构与部署参考 [side](../side) 项目。
 
 ## 模块
 
 | 模块 | 路径 | 能力 |
 |------|------|------|
-| 资源预览 | `/assets` | WebP / SVG / Lottie 本地预览 |
+| 资源预览 | `/assets` | WebP / SVG / Lottie 等项目资源预览 |
 | 文件转换 | `/convert` | 图片格式互转、HEIC 转图、压缩（PDF 外链 iLovePDF） |
-| APK 解析 | `/apk` | 本地解压，Manifest、权限、组件、DEX/so、图标（反编译外链 [JADX](https://github.com/skylot/jadx)） |
-| 图文识别 | `/ocr` | 截图/扫描件 OCR，中英文本地识别 |
+| APK 解析 | `/apk` | APK 解压，Manifest、权限、组件、DEX/so、图标（反编译外链 [JADX](https://github.com/skylot/jadx)） |
+| 图文识别 | `/ocr` | 截图/扫描件 OCR，中英文识别 |
 | 小工具 | `/format` | JSON、正则、Base64、时间戳、URL 编码等 |
 | 开放 API | `/apis` | Mock 与开放接口精选，日常联调快查 |
 

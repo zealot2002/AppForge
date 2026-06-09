@@ -4,27 +4,27 @@ export default {
   siteName: 'AppForge',
   meta: {
     home: {
-      title: 'AppForge — App 开发者超级工具箱',
+      title: 'AppForge — App 开发工作站',
       description:
-        'Android/iOS 垂直领域开发者工具箱：资源预览、文件转换、APK 解析、开放 API、图文识别、小工具。纯浏览器本地运行，无后端。',
+        'App 开发工作站：资源预览、文件转换、APK 解析、开放 API、图文识别、小工具，一站式随手可用。',
       keywords:
         'App开发工具,Android工具,APK解析,iOS工具,SVG转PNG,WebP,OCR,图文识别,Lottie,JSON,正则,Base64',
     },
     assets: {
       title: '资源预览 — AppForge',
-      description: 'Web 端一键扫描预览 WebP、SVG、Lottie 动画，本地处理不上传。',
+      description: '扫描项目目录，预览 WebP、SVG、Lottie、Iconfont 等资源。',
     },
     convert: {
       title: '文件转换 — AppForge',
-      description: '图片格式互转、HEIC 转图、压缩，浏览器本地处理，文件不上传。',
+      description: '图片格式互转、HEIC 转图、批量压缩 — 开发素材一站式处理。',
     },
     apk: {
       title: 'APK 解析 — AppForge',
-      description: '本地解压 APK，查看包名、版本、权限、组件，提取图标与文件，不上传。',
+      description: '解压 APK，查看包名、版本、权限、组件，导出图标与资源文件。',
     },
     ocr: {
       title: '图文识别 — AppForge',
-      description: '截图、扫描件本地 OCR 识别，支持中英文，Tesseract 浏览器离线运行，不上传。',
+      description: '截图、扫描件 OCR 文字提取，支持中英文，可批量识别。',
     },
     format: {
       title: '小工具 — AppForge',
@@ -58,12 +58,12 @@ export default {
   nav: { home: '首页', modules: '模块' },
   lang: { zh: '简体中文', en: 'English' },
   home: {
-    h1: 'App 开发者超级工具箱',
-    intro: '把零散的工具、不成体系的文章',
-    introBold: '一站式整合',
-    introSuffix: '，覆盖 Android / iOS 日常高频刚需。纯浏览器本地运行，数据不上传。',
-    localBadge: '本地处理',
-    noBackendBadge: '无后端',
+    h1: 'App 开发工作站',
+    intro: '把零散工具',
+    introBold: '收进一个工作台',
+    introSuffix: '，覆盖资源、转换、解析、识别、联调等日常开发场景，随手可用。',
+    localBadge: '6 大模块',
+    noBackendBadge: '开箱即用',
   },
   modules: {
     assets: {
@@ -72,15 +72,15 @@ export default {
     },
     convert: {
       name: '文件转换',
-      desc: '图片格式互转、HEIC、压缩，本地处理不上传',
+      desc: '图片格式互转、HEIC、压缩 — 批量处理',
     },
     apk: {
       name: 'APK 解析',
-      desc: '包名、权限、组件、DEX/so、图标，本地解压',
+      desc: '包名、权限、组件、DEX/so、图标 — 快速体检',
     },
     ocr: {
       name: '图文识别',
-      desc: '截图/扫描件 OCR，中英文本地识别',
+      desc: '截图/扫描件 OCR，中英文识别',
     },
     format: {
       name: '小工具',
@@ -155,8 +155,7 @@ export default {
   },
   convert: {
     title: '文件转换',
-    intro: '图片格式互转、HEIC 转图、体积压缩 — 批量本地处理，无广告无上传。',
-    localBadge: '所有处理在浏览器本地完成，文件不会上传到服务器',
+    intro: '图片格式互转、HEIC 转图、体积压缩 — 支持批量处理，开发素材随手转换。',
     categoryImage: '图片',
     categoryPdf: 'PDF 工具（iLovePDF）',
     tabFormat: '格式互转',
@@ -179,13 +178,12 @@ export default {
   },
   ocr: {
     title: '图文识别',
-    intro: '上传截图或扫描图片，本地 OCR 提取文字 — 支持中英文，可批量识别、一键复制。',
-    localBadge: 'Tesseract 在浏览器本地运行，图片与识别结果不会上传',
+    intro: '上传截图或扫描图片，提取文字 — 支持中英文，可批量识别、一键复制。',
     language: '识别语言',
     langMixed: '中英文',
     langZh: '简体中文',
     langEn: 'English',
-    hint: '支持 PNG、JPG、WebP 等常见图片；语言包已内置，无需联网下载。',
+    hint: '支持 PNG、JPG、WebP 等常见图片；中英文语言包已内置。',
     dropHint: '拖拽图片到此处，或点击选择（不支持 PDF）',
     recognize: '识别 ({{count}})',
     copyAll: '复制全部结果',
@@ -198,9 +196,8 @@ export default {
   },
   apk: {
     title: 'APK 解析',
-    intro: '上传 APK，本地解压并解析 Manifest — 查看包名、版本、权限、四大组件，浏览并导出包内文件。DEX 反编译等进阶能力请用 JADX。',
-    localBadge: 'APK 在浏览器本地解压，不会上传到服务器',
-    categoryLocal: '本地解析',
+    intro: '上传 APK，解压并解析 Manifest — 查看包名、版本、权限、四大组件，浏览并导出包内资源。DEX 反编译等进阶能力请用 JADX。',
+    categoryLocal: 'APK 解析',
     categoryJadx: 'JADX（反编译）',
     dropHint: '拖拽 APK 到此处，或点击选择（单文件）',
     tabOverview: '概览',
@@ -246,7 +243,7 @@ export default {
   },
   format: {
     title: '小工具',
-    intro: '日常开发常备：JSON、正则、编码、时间戳、查表参考等，本地即用。',
+    intro: '日常开发常备：JSON、正则、编码、时间戳、查表参考等，即开即用。',
     tabJson: 'JSON',
     tabBase64: 'Base64',
     tabRegex: '正则',
@@ -312,7 +309,7 @@ export default {
   apis: {
     title: '开放 API',
     intro: '精选可免费试用的开放接口与 Mock 服务，方便 App 日常联调、列表造数。点击文档或试一试即可。',
-    hint: '带「Mock」标签的接口可直接返回 JSON，适合本地调试；「需 Key」请自行申请密钥。',
+    hint: '带「Mock」标签的接口可直接返回 JSON，适合联调造数；「需 Key」请自行申请密钥。',
     search: '搜索 API 名称或描述…',
     categoryAll: '全部',
     count: '共 {{count}} 个',
@@ -407,7 +404,7 @@ export default {
     },
   },
   footer: {
-    tagline: '本地处理 — 你的数据留在你的设备上。',
+    tagline: '移动开发，一站到位',
     privacy: '隐私',
     terms: '条款',
     disclaimer: '免责',
@@ -421,8 +418,8 @@ export default {
       intro: '说明 AppForge 如何处理您的信息。',
       sections: [
         {
-          title: '本地处理',
-          body: '核心工具逻辑在您的浏览器中运行。我们不会上传您的文件或代码到服务器。',
+          title: '数据与处理',
+          body: '工具在浏览器端运行，由您选择并处理文件。我们不会主动收集您的项目文件或代码内容。',
         },
         {
           title: '分析统计',
