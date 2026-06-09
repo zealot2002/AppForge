@@ -19,6 +19,9 @@ export default function Footer() {
           <Link to="/disclaimer" className="text-slate-600 hover:text-brand-600">
             {t('footer.disclaimer')}
           </Link>
+          <Link to="/feedback" className="text-slate-600 hover:text-brand-600">
+            {t('feedback.label')}
+          </Link>
           <a href={`mailto:${CONTACT_EMAIL}`} className="text-slate-600 hover:text-brand-600">
             {t('footer.contact')}
           </a>

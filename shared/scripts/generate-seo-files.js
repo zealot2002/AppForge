@@ -7,7 +7,7 @@ const publicDir = resolve(toolRoot, 'public')
 const defaultSiteUrl = process.env.VITE_DEFAULT_SITE_URL || 'https://example.pages.dev'
 const siteUrl = resolveSiteUrl(defaultSiteUrl)
 
-const staticRoutes = ['/', '/privacy', '/terms', '/disclaimer']
+const staticRoutes = ['/', '/feedback', '/privacy', '/terms', '/disclaimer']
 
 let moduleRoutes = []
 try {

@@ -54,6 +54,10 @@ export default {
       title: '免责声明 — AppForge',
       description: 'AppForge 免责声明。',
     },
+    feedback: {
+      title: '留言板 — AppForge',
+      description: '感谢使用 AppForge。我是一名 20+ 年 Android 架构师，欢迎反馈开发痛点与工具想法。',
+    },
   },
   nav: { home: '首页', modules: '模块' },
   lang: { zh: '简体中文', en: 'English' },
@@ -121,13 +125,13 @@ export default {
   assets: {
     title: '资源预览',
     whyTitle: '为什么需要这个工具？',
-    intro: 'App 项目资源一多（2000+），找一张图就要翻半个工程。这里是带搜索与筛选的资源浏览器 — IDE 搜不到、Finder 看不了的格式，都能在这里快速定位。',
+    intro: 'App 项目资源一多（2000+），找一张图就要翻半个工程。这里是只索引资源的浏览器 — IDE 全局搜索混进大量代码和无关文件、搜不准；Finder 看不了的 Vector、Iconfont，在这里都能快速定位。',
     usageHint: '打开即可查看示例；选择项目目录后扫描真实工程。Lottie / Iconfont 扫描路径可在工具内「路径配置」中自定义。',
     comparisons: [
       {
         id: 'ide',
         title: 'IDE',
-        desc: '可以预览单个资源，但不支持按文件名搜索、按类型筛选，资源一多就很难找',
+        desc: '可以预览单个资源，但全局搜索会混入代码、配置等大量无关结果，搜不准；也无法按资源类型筛选',
       },
       {
         id: 'finder',
@@ -430,6 +434,20 @@ export default {
     disclaimer: '免责',
     contact: '联系',
     copyright: '© {{year}} AppForge. All rights reserved.',
+  },
+  feedback: {
+    label: '留言板',
+    title: '留言板',
+    intro: '来自一位仍在一线编码的 Android 老兵。',
+    lead: '我是一名有 20 多年开发经验的 Android 架构师，至今仍在一线写代码。您现在遇到的那些重复又烦人的问题，我全都经历过。如果有什么拖慢了您的工作，或是您希望工具站增加某类能力，欢迎告诉我。',
+    paragraphs: [
+      '请发邮件描述您的场景或建议。每一封我都会仔细阅读，并且尽力把真正对大家有用的功能做出来。',
+      '我会持续维护、不断迭代这个工具站 —— 您的想法，很可能就是下一个上线的功能。您的反馈，比您想象的更重要。',
+    ],
+    closing: '祝您工作愉快！～',
+    emailLabel: '联系邮箱',
+    sendEmail: '发送邮件',
+    mailSubject: 'AppForge 工具建议与反馈',
   },
   legal: {
     lastUpdated: '最后更新：2026 年 6 月 8 日。',

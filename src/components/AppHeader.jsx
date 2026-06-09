@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import LanguageSwitcher from '@shared/components/LanguageSwitcher'
+import FeedbackBoard from '@shared/components/FeedbackBoard'
 import { VISIBLE_MODULES } from '../config/modules'
 import { useI18n } from '../i18n'
 
@@ -13,6 +14,7 @@ function ModuleIcon({ icon, className = 'h-5 w-5' }) {
     format: 'M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4',
     api: 'M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z',
     article: 'M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z',
+    feedback: 'M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z',
     more: 'M12 6v6m0 0v6m0-6h6m-6 0H6',
   }
   const d = paths[icon] || paths.more
@@ -60,6 +62,7 @@ export default function AppHeader() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <FeedbackBoard />
           <LanguageSwitcher />
           <button
             type="button"
@@ -92,6 +95,14 @@ export default function AppHeader() {
                 {t(`modules.${mod.id}.name`)}
               </Link>
             ))}
+            <Link
+              to="/feedback"
+              onClick={() => setMenuOpen(false)}
+              className="col-span-2 flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-brand-50"
+            >
+              <ModuleIcon icon="feedback" className="h-4 w-4 text-brand-600" />
+              {t('feedback.label')}
+            </Link>
           </div>
         </nav>
       )}

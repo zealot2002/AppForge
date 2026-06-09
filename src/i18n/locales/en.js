@@ -21,6 +21,10 @@ export default {
     privacy: { title: 'Privacy Policy — AppForge', description: 'AppForge privacy policy.' },
     terms: { title: 'Terms of Service — AppForge', description: 'AppForge terms of service.' },
     disclaimer: { title: 'Disclaimer — AppForge', description: 'AppForge disclaimer.' },
+    feedback: {
+      title: 'Feedback — AppForge',
+      description: 'Thank you for using AppForge. I\'m a 20+ year Android architect — share what\'s slowing you down or what tool you\'d like built.',
+    },
   },
   nav: { home: 'Home', modules: 'Modules' },
   lang: { zh: '简体中文', en: 'English' },
@@ -64,13 +68,13 @@ export default {
   assets: {
     title: 'Resource Preview',
     whyTitle: 'Why this tool?',
-    intro: 'When an app project grows past 2,000 assets, finding one file means digging through half the repo. This is a searchable, filterable asset browser — formats IDE can\'t search and Finder can\'t preview, all in one place.',
+    intro: 'When an app project grows past 2,000 assets, finding one file means digging through half the repo. This browser indexes assets only — IDE global search mixes in code and unrelated files, so results are noisy; Vector and Iconfont that Finder can\'t preview are easy to find here.',
     usageHint: 'Demo assets load on first visit; select your project directory to scan a real repo. Customize Lottie / Iconfont paths in Path Settings inside the tool.',
     comparisons: [
       {
         id: 'ide',
         title: 'IDE',
-        desc: 'Can preview individual assets, but no filename search or type filtering — hard to find files at scale',
+        desc: 'Can preview individual assets, but global search mixes in code, configs, and other noise — hard to pinpoint; no filter by asset type',
       },
       {
         id: 'finder',
@@ -373,6 +377,21 @@ export default {
     disclaimer: 'Disclaimer',
     contact: 'Contact',
     copyright: '© {{year}} AppForge. All rights reserved.',
+  },
+  feedback: {
+    label: 'Feedback',
+    title: 'Feedback',
+    intro: 'From a fellow developer who\'s been on the front lines for 20+ years.',
+    lead: 'Thanks for using AppForge!',
+    paragraphs: [
+      'I\'m a 20+ year Android architect who\'s been coding on the front lines this entire time. I\'ve lived through every annoying, repetitive problem you\'re dealing with right now. If something is slowing you down, or you have an idea for a tool that would make your life easier, please tell me.',
+      'Send me an email with your use case or suggestion. I read every single message myself, and I\'ll do my best to build anything that genuinely helps fellow developers.',
+      'I\'m actively shipping new tools on this site myself — your idea might be next. Your feedback matters more than you think.',
+    ],
+    closing: 'Happy coding! ~',
+    emailLabel: 'Email',
+    sendEmail: 'Send email',
+    mailSubject: 'AppForge tool suggestions & feedback',
   },
   legal: {
     lastUpdated: 'Last updated: June 8, 2026.',
