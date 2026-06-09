@@ -5,3 +5,4 @@ dist
 .env.local
 *.local
 data/articles/backups/
+data/articles/.pipeline-run.json

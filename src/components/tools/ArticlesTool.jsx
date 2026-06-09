@@ -2,6 +2,8 @@ import { useMemo, useState } from 'react'
 import { ARTICLE_CATEGORIES, ARTICLES } from '../../data/articles-db'
 import { useI18n } from '../../i18n'
 import { TabBar, ToolPanel } from '../ui'
+import ArticlesPipelineModal from './articles/ArticlesPipelineModal'
+import ArticlesValueBanner from './articles/ArticlesValueBanner'
 
 function ArticleTag({ tag }) {
   return (
@@ -14,17 +16,29 @@ function ArticleTag({ tag }) {
 function ArticleCard({ article }) {
   const { t, locale } = useI18n()
   const lang = locale === 'en' ? 'en' : 'zh'
+  const [showAi, setShowAi] = useState(false)
 
   return (
-    <article className="flex flex-col rounded-xl border border-slate-200 bg-slate-50/50 p-4 transition hover:border-brand-200 hover:bg-white">
+    <article
+      className="group relative flex flex-col rounded-xl border border-slate-200 bg-slate-50/50 p-4 transition hover:border-brand-200 hover:bg-white"
+      onMouseEnter={() => setShowAi(true)}
+      onMouseLeave={() => setShowAi(false)}
+    >
       <div className="mb-2 flex flex-wrap items-start justify-between gap-2">
         <h3 className="font-semibold leading-snug text-slate-900">{article.title[lang]}</h3>
         {article.curated === 'ai' && (
           <span className="shrink-0 rounded-full bg-violet-100 px-2 py-0.5 text-[10px] font-semibold text-violet-700">
             {t('articles.curated.ai')}
+            {article.aiScore != null ? ` ${article.aiScore}` : ''}
           </span>
         )}
       </div>
+
+      {showAi && article.aiReason && (
+        <div className="mb-2 rounded-lg border border-violet-100 bg-violet-50/80 px-2.5 py-2 text-xs leading-relaxed text-violet-900">
+          <span className="font-semibold">{t('articles.aiReasonLabel')}:</span> {article.aiReason}
+        </div>
+      )}
 
       {article.tags?.length > 0 && (
         <div className="mb-2 flex flex-wrap gap-1">
@@ -58,6 +72,7 @@ export default function ArticlesTool() {
   const lang = locale === 'en' ? 'en' : 'zh'
   const [category, setCategory] = useState('hot')
   const [query, setQuery] = useState('')
+  const [reportOpen, setReportOpen] = useState(false)
 
   const tabs = [
     ...ARTICLE_CATEGORIES.map((item) => ({
@@ -88,30 +103,33 @@ export default function ArticlesTool() {
   }, [category, query, lang, t])
 
   return (
-    <ToolPanel>
-      <p className="mb-4 text-sm text-slate-600">{t('articles.hint')}</p>
+    <>
+      <ArticlesValueBanner onOpenReport={() => setReportOpen(true)} />
+      <ArticlesPipelineModal open={reportOpen} onClose={() => setReportOpen(false)} />
 
-      <input
-        type="search"
-        value={query}
-        onChange={(e) => setQuery(e.target.value)}
-        placeholder={t('articles.search')}
-        className="mb-4 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"
-      />
+      <ToolPanel>
+        <input
+          type="search"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          placeholder={t('articles.search')}
+          className="mb-4 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"
+        />
 
-      <TabBar tabs={tabs} active={category} onChange={setCategory} />
+        <TabBar tabs={tabs} active={category} onChange={setCategory} />
 
-      <p className="mb-4 text-xs text-slate-500">{t('articles.count', { count: filtered.length })}</p>
+        <p className="mb-4 text-xs text-slate-500">{t('articles.count', { count: filtered.length })}</p>
 
-      {filtered.length === 0 ? (
-        <p className="text-sm text-slate-400">{t('articles.empty')}</p>
-      ) : (
-        <div className="grid gap-3 sm:grid-cols-2">
-          {filtered.map((article) => (
-            <ArticleCard key={article.id} article={article} />
-          ))}
-        </div>
-      )}
-    </ToolPanel>
+        {filtered.length === 0 ? (
+          <p className="text-sm text-slate-400">{t('articles.empty')}</p>
+        ) : (
+          <div className="grid gap-3 sm:grid-cols-2">
+            {filtered.map((article) => (
+              <ArticleCard key={article.id} article={article} />
+            ))}
+          </div>
+        )}
+      </ToolPanel>
+    </>
   )
 }

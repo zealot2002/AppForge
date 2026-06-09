@@ -13,6 +13,7 @@
 import { loadConfig } from './lib/config.js'
 import { backupArticles } from './lib/backup.js'
 import { ensureDb } from './lib/db.js'
+import { initPipelineRun, recordSyncStats } from './lib/report-buffer.js'
 import { touchSyncMeta, upsertCandidate } from './lib/repository.js'
 import { fetchDevToCandidates } from './sources/devto.js'
 import { fetchHackerNewsCandidates } from './sources/hackernews.js'
@@ -29,16 +30,24 @@ async function main() {
   }
 
   const config = loadConfig()
-  if (!args.dryRun) backupArticles({ reason: 'pre-sync' })
+  if (!args.dryRun) {
+    backupArticles({ reason: 'pre-sync' })
+    initPipelineRun()
+  }
   const db = ensureDb()
   const stats = { inserted: 0, updated: 0, skipped_archived: 0, would_insert: 0, would_update: 0 }
 
   const batches = []
+  const sourceCounts = {}
   if (config.sources?.devto?.enabled !== false) {
-    batches.push(await fetchDevToCandidates(config.sources.devto))
+    const devto = await fetchDevToCandidates(config.sources.devto)
+    batches.push(devto)
+    sourceCounts.devto = devto.length
   }
   if (config.sources?.hackernews?.enabled !== false) {
-    batches.push(await fetchHackerNewsCandidates(config.sources.hackernews))
+    const hn = await fetchHackerNewsCandidates(config.sources.hackernews)
+    batches.push(hn)
+    sourceCounts.hackernews = hn.length
   }
 
   const candidates = batches.flat()
@@ -52,6 +61,7 @@ async function main() {
   if (!args.dryRun) {
     touchSyncMeta(db, 'last_collect_at', new Date().toISOString())
     touchSyncMeta(db, 'last_collect_count', String(candidates.length))
+    recordSyncStats({ sourceCounts, stats, candidatesTotal: candidates.length })
   }
 
   db.close()

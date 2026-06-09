@@ -1,3 +1,4 @@
+import { getJudgeUserPromptTemplate } from '../lib/strategy.js'
 import { chatCompletion, parseJsonContent } from './client.js'
 
 export const VALID_CATEGORIES = ['android', 'ios', 'ai-agent', 'career', 'side-hustle']
@@ -41,34 +42,16 @@ export async function judgeArticle(article, config) {
   const system = config.prompts?.system || '你是移动开发技术策展人。'
   const scoreHint = config.prompts?.score || ''
 
-  const user = `请评价以下技术文章是否值得收录（外链阅读，只需元数据）。
-
-来源：${article.source}
-标题（英/原）：${article.title_en || article.title_zh}
-标题（中）：${article.title_zh || '无'}
-摘要：${article.summary_en || article.summary_zh || '无'}
-互动：点赞 ${article.metrics_likes}，评论 ${article.metrics_comments}，收藏 ${article.metrics_favorites}
-链接：${article.url}
-
-要求：
-- 拒绝标题党、挂羊头卖狗肉、纯搬运、无实质深度、与移动开发无关的水文
-- category 只能是：android | ios | ai-agent | career | side-hustle
-- tags 3～6 个英文小写技术标签
-- summaryZh / summaryEn 各 1～2 句客观概要（若缺中文请翻译生成）
-
-${scoreHint}
-
-请只输出 JSON：
-{
-  "score": 0-100,
-  "category": "android|ios|ai-agent|career|side-hustle",
-  "tags": ["tag1", "tag2"],
-  "summaryZh": "...",
-  "summaryEn": "...",
-  "titleZh": "中文标题（可翻译原标题）",
-  "isClickbait": false,
-  "reason": "一句话理由"
-}`
+  const user = getJudgeUserPromptTemplate()
+    .replace('{source}', article.source)
+    .replace('{titleEn}', article.title_en || article.title_zh)
+    .replace('{titleZh}', article.title_zh || '无')
+    .replace('{summary}', article.summary_en || article.summary_zh || '无')
+    .replace('{likes}', String(article.metrics_likes ?? 0))
+    .replace('{comments}', String(article.metrics_comments ?? 0))
+    .replace('{favorites}', String(article.metrics_favorites ?? 0))
+    .replace('{url}', article.url)
+    .replace('{scoreHint}', scoreHint)
 
   const content = await chatCompletion({
     model: llm.model || 'gpt-4o-mini',

@@ -20,6 +20,11 @@ export default function ModuleCard({ module: mod }) {
       </div>
       <h3 className="mb-2 text-lg font-bold text-slate-900 group-hover:text-brand-700">
         {t(`modules.${mod.id}.name`)}
+        {mod.id === 'articles' && (
+          <span className="ml-2 rounded-full bg-violet-100 px-2 py-0.5 text-[10px] font-semibold text-violet-700">
+            {t('modules.articles.badge')}
+          </span>
+        )}
         {isComing && (
           <span className="ml-2 rounded-full bg-slate-100 px-2 py-0.5 text-xs font-normal text-slate-500">
             {t('common.comingSoon')}

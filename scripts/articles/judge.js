@@ -13,6 +13,7 @@
 import { loadConfig } from './lib/config.js'
 import { backupArticles } from './lib/backup.js'
 import { ensureDb } from './lib/db.js'
+import { recordJudgeEvent, recordJudgeStats } from './lib/report-buffer.js'
 import {
   applyJudgeResult,
   listPendingArticles,
@@ -51,6 +52,10 @@ function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms))
 }
 
+function articleTitle(article) {
+  return article.title_zh || article.title_en || article.id
+}
+
 async function main() {
   const args = parseArgs(process.argv.slice(2))
   if (args.help) {
@@ -81,6 +86,16 @@ async function main() {
         archiveReason: hard.reason,
         dryRun: args.dryRun,
       })
+      if (!args.dryRun) {
+        recordJudgeEvent({
+          type: 'hard-filter',
+          id: article.id,
+          title: articleTitle(article),
+          source: article.source,
+          score: 0,
+          reason: hard.reason,
+        })
+      }
       console.log(`[joyjoy] ${action}: ${article.id} — ${hard.reason}`)
       stats.archived += 1
       continue
@@ -99,6 +114,17 @@ async function main() {
       console.log(
         `[joyjoy] ${action}: ${article.id} score=${result.score} — ${decision.reason}`,
       )
+      if (!args.dryRun) {
+        recordJudgeEvent({
+          type: decision.publish ? 'published' : 'archived',
+          id: article.id,
+          title: articleTitle(article),
+          source: article.source,
+          category: result.category,
+          score: result.score,
+          reason: decision.reason,
+        })
+      }
       if (decision.publish) stats.published += 1
       else stats.archived += 1
       await sleep(800)
@@ -110,6 +136,7 @@ async function main() {
 
   if (!args.dryRun) {
     touchSyncMeta(db, 'last_judge_at', new Date().toISOString())
+    recordJudgeStats(stats)
   }
 
   db.close()

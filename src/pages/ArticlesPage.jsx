@@ -11,7 +11,7 @@ export default function ArticlesPage() {
   return (
     <>
       <SeoHead title={meta.title} description={meta.description} path="/articles" />
-      <h1 className="mb-2 flex items-center gap-2 text-3xl font-bold text-slate-900">
+      <h1 className="mb-8 flex items-center gap-2 text-3xl font-bold text-slate-900">
         {t('articles.title')}
         <img
           src={ARTICLES_BADGE}
@@ -22,7 +22,6 @@ export default function ArticlesPage() {
           aria-hidden="true"
         />
       </h1>
-      <p className="mb-8 text-lg text-slate-600">{t('articles.intro')}</p>
       <ArticlesTool />
     </>
   )

@@ -41,6 +41,8 @@ jobs:
           commit_message: 'chore(articles): auto sync and AI curation'
           file_pattern: |
             src/data/articles-db.json
+            src/data/articles-report.json
+            src/data/articles-report-history.json
             data/articles/articles.db
             data/articles/meta.json
             data/articles/last-good/**

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "runs": [
+    {
+      "runAt": "2026-06-09T05:08:52.754Z",
+      "exportedAt": "2026-06-09T08:28:30.777Z",
+      "funnel": {
+        "candidates": null,
+        "hardFiltered": null,
+        "llmJudged": null,
+        "published": 9,
+        "archived": 0,
+        "skipped": null,
+        "errors": null
+      },
+      "publishedCount": 9
+    }
+  ]
+}
