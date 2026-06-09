@@ -5,6 +5,7 @@
  */
 
 import fs from 'node:fs'
+import path from 'node:path'
 import { META_PATH, backupArticles, saveLastGood } from './lib/backup.js'
 import { ensureDb, loadTagsForArticles, rowToArticle } from './lib/db.js'
 import { resolveExportOrThrow, safeWriteExport } from './lib/guard.js'
