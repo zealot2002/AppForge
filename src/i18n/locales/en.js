@@ -382,11 +382,10 @@ export default {
     label: 'Feedback',
     title: 'Feedback',
     intro: 'From a fellow developer who\'s been on the front lines for 20+ years.',
-    lead: 'Thanks for using AppForge!',
+    lead: 'I\'m a 20+ year Android architect who\'s been coding on the front lines this entire time. I\'ve lived through every annoying, repetitive problem you\'re dealing with right now. If something is slowing you down, or you have an idea for a tool that would make your life easier, please tell me.',
     paragraphs: [
-      'I\'m a 20+ year Android architect who\'s been coding on the front lines this entire time. I\'ve lived through every annoying, repetitive problem you\'re dealing with right now. If something is slowing you down, or you have an idea for a tool that would make your life easier, please tell me.',
       'Send me an email with your use case or suggestion. I read every single message myself, and I\'ll do my best to build anything that genuinely helps fellow developers.',
-      'I\'m actively shipping new tools on this site myself — your idea might be next. Your feedback matters more than you think.',
+      'I use this site myself every day, and I\'m constantly maintaining and improving it — your idea might be next. Your feedback matters more than you think.',
     ],
     closing: 'Happy coding! ~',
     emailLabel: 'Email',
