@@ -18,6 +18,8 @@
     "articles:judge": "node scripts/articles/judge.js",
     "articles:pipeline": "node scripts/articles/sync.js && node scripts/articles/judge.js && node scripts/articles/export-json.js",
     "articles:export": "node scripts/articles/export-json.js",
+    "articles:backup": "node scripts/articles/backup.js",
+    "articles:restore": "node scripts/articles/restore.js",
     "articles:query": "node scripts/articles/query.js",
     "articles:unpublish": "node scripts/articles/unpublish.js",
     "deploy": "npm run build && wrangler pages deploy dist --project-name=appforge"

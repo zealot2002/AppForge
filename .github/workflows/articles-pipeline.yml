@@ -43,3 +43,4 @@ jobs:
             src/data/articles-db.json
             data/articles/articles.db
             data/articles/meta.json
+            data/articles/last-good/**

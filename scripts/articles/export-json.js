@@ -1,25 +1,25 @@
 #!/usr/bin/env node
 /**
  * 导出已发布文章 → src/data/articles-db.json（前端 build 时读取）
+ * 严禁写入空 export。
  */
 
 import fs from 'node:fs'
-import path from 'node:path'
-import { DB_PATH, ROOT_DIR, ensureDb, loadTagsForArticles, rowToArticle } from './lib/db.js'
-
-const OUT_PATH = path.join(ROOT_DIR, 'src/data/articles-db.json')
-const META_PATH = path.join(ROOT_DIR, 'data/articles/meta.json')
+import { META_PATH, backupArticles, saveLastGood } from './lib/backup.js'
+import { ensureDb, loadTagsForArticles, rowToArticle } from './lib/db.js'
+import { resolveExportOrThrow, safeWriteExport } from './lib/guard.js'
+import { DB_PATH, EXPORT_PATH } from './lib/paths.js'
 
 function main() {
   if (!fs.existsSync(DB_PATH)) {
-    if (fs.existsSync(OUT_PATH)) {
-      console.log('[joyjoy] articles db missing, keeping existing export')
+    const resolved = resolveExportOrThrow({ publishedRows: [], context: 'export without db' })
+    if (resolved.kept) {
+      console.log(`[joyjoy] articles db missing, keeping ${resolved.source}`)
       return
     }
-    console.log('[joyjoy] articles db missing, writing empty export')
-    writeExport({ version: 1, exportedAt: new Date().toISOString(), articles: [] })
-    return
   }
+
+  backupArticles({ reason: 'pre-export' })
 
   const db = ensureDb()
   const rows = db
@@ -34,28 +34,24 @@ function main() {
   db.close()
 
   const articles = rows.map((row) => rowToArticle(row, tagMap.get(row.id) ?? []))
-  const exportedAt = new Date().toISOString()
+  const resolved = resolveExportOrThrow({ publishedRows: articles, context: 'export from db' })
 
-  if (articles.length === 0 && fs.existsSync(OUT_PATH)) {
-    const existing = JSON.parse(fs.readFileSync(OUT_PATH, 'utf8'))
-    if (existing.articles?.length > 0) {
-      console.log(
-        `[joyjoy] db has 0 published but export has ${existing.articles.length}, keeping existing export`,
-      )
-      db.close()
-      return
-    }
+  if (resolved.kept) {
+    console.log(
+      `[joyjoy] db has 0 published, keeping ${resolved.source} (${resolved.payload.articles.length} articles)`,
+    )
+    return
   }
 
-  writeExport({ version: 1, exportedAt, articles })
+  safeWriteExport(resolved.payload, { context: 'export from db', outPath: EXPORT_PATH })
 
   fs.mkdirSync(path.dirname(META_PATH), { recursive: true })
   fs.writeFileSync(
     META_PATH,
     JSON.stringify(
       {
-        exportedAt,
-        publishedCount: articles.length,
+        exportedAt: resolved.payload.exportedAt,
+        publishedCount: resolved.payload.articles.length,
         dbPath: 'data/articles/articles.db',
       },
       null,
@@ -63,12 +59,8 @@ function main() {
     ),
   )
 
-  console.log(`[joyjoy] exported ${articles.length} articles → ${OUT_PATH}`)
-}
-
-function writeExport(payload) {
-  fs.mkdirSync(path.dirname(OUT_PATH), { recursive: true })
-  fs.writeFileSync(OUT_PATH, `${JSON.stringify(payload, null, 2)}\n`)
+  saveLastGood({ reason: 'export' })
+  console.log(`[joyjoy] exported ${resolved.payload.articles.length} articles → ${EXPORT_PATH}`)
 }
 
 main()

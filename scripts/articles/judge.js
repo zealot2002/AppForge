@@ -11,6 +11,7 @@
  */
 
 import { loadConfig } from './lib/config.js'
+import { backupArticles } from './lib/backup.js'
 import { ensureDb } from './lib/db.js'
 import {
   applyJudgeResult,
@@ -58,6 +59,7 @@ async function main() {
   }
 
   const config = loadConfig()
+  if (!args.dryRun) backupArticles({ reason: 'pre-judge' })
   const db = ensureDb()
   const pending = listPendingArticles(db, { limit: args.limit })
   const stats = { published: 0, archived: 0, skipped: 0, errors: 0 }

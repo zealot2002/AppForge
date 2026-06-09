@@ -11,6 +11,7 @@
  */
 
 import { loadConfig } from './lib/config.js'
+import { backupArticles } from './lib/backup.js'
 import { ensureDb } from './lib/db.js'
 import { touchSyncMeta, upsertCandidate } from './lib/repository.js'
 import { fetchDevToCandidates } from './sources/devto.js'
@@ -28,6 +29,7 @@ async function main() {
   }
 
   const config = loadConfig()
+  if (!args.dryRun) backupArticles({ reason: 'pre-sync' })
   const db = ensureDb()
   const stats = { inserted: 0, updated: 0, skipped_archived: 0, would_insert: 0, would_update: 0 }
 

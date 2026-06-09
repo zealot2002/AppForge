@@ -1,12 +1,11 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import { fileURLToPath } from 'node:url'
 import { DatabaseSync } from 'node:sqlite'
+import { restoreDbFromLastGoodIfMissing } from './backup.js'
+import { createGuardedDb } from './guard.js'
+import { DB_PATH, ROOT_DIR, SCHEMA_PATH } from './paths.js'
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url))
-export const ROOT_DIR = path.resolve(__dirname, '../../..')
-export const DB_PATH = path.join(ROOT_DIR, 'data/articles/articles.db')
-export const SCHEMA_PATH = path.join(ROOT_DIR, 'scripts/articles/schema.sql')
+export { ROOT_DIR, DB_PATH, SCHEMA_PATH } from './paths.js'
 
 export function normalizeUrl(url) {
   try {
@@ -22,8 +21,10 @@ export function normalizeUrl(url) {
 }
 
 export function openDb({ readonly = false } = {}) {
+  restoreDbFromLastGoodIfMissing()
   fs.mkdirSync(path.dirname(DB_PATH), { recursive: true })
-  return new DatabaseSync(DB_PATH, readonly ? { readOnly: true } : {})
+  const db = new DatabaseSync(DB_PATH, readonly ? { readOnly: true } : {})
+  return readonly ? db : createGuardedDb(db)
 }
 
 export function initSchema(db) {
