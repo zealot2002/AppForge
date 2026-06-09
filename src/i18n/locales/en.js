@@ -73,6 +73,7 @@ export default {
     fileCount: '{{count}} / {{total}} files',
     typeAll: 'All',
     typeSvg: 'SVG',
+    typeVector: 'Vector',
     typeWebp: 'WebP',
     typePng: 'PNG',
     typeJpeg: 'JPEG',

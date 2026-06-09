@@ -15,6 +15,12 @@ export const DEMO_ASSETS = [
     url: '/demo-assets/app/src/main/res/drawable/ic_tab_home.svg',
   },
   {
+    name: 'ic_add.xml',
+    path: 'app/src/main/res/drawable/ic_add.xml',
+    type: 'vector',
+    url: '/demo-assets/app/src/main/res/drawable/ic_add.xml',
+  },
+  {
     name: 'img_banner.png',
     path: 'app/src/main/res/drawable-xxhdpi/img_banner.png',
     type: 'png',

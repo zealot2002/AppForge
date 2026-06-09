@@ -2,6 +2,10 @@ import { useEffect, useRef, useState, useCallback, useMemo } from 'react'
 import lottie from 'lottie-web'
 import { useI18n } from '../../i18n'
 import { buildDemoEntries, DEMO_PROJECT_NAME } from '../../data/demoAssets'
+import {
+  androidVectorToSvgBlobUrl,
+  tryParseVectorDrawable,
+} from '../../utils/assets/androidVector'
 import { ToolPanel } from '../ui'
 
 const SUPPORTED_TYPES = {
@@ -27,6 +31,7 @@ const TYPE_PLACEHOLDERS = {
   pdf: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23dc2626" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>',
   lottie: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%239333ea" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M12 8v4l3 1"/></svg>',
   iconfont: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23d97706" stroke-width="2"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>',
+  vector: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23059669" stroke-width="2"><polygon points="12 2 22 20 2 20"/><line x1="12" y1="6" x2="12" y2="14"/></svg>',
 }
 
 function getTypePlaceholder(type) {
@@ -103,6 +108,43 @@ async function resolveFileEntry(entry) {
   return null
 }
 
+async function buildScannedEntry(name, relativePath, fileSource, pathsConfig) {
+  const vector = await tryParseVectorDrawable(name, relativePath, fileSource)
+  if (vector) {
+    const base = {
+      name,
+      path: relativePath,
+      type: 'vector',
+      vectorXml: vector.vectorXml,
+    }
+    if (fileSource instanceof File) {
+      return { ...base, handle: fileSource, webkitFile: fileSource }
+    }
+    return { ...base, handle: fileSource }
+  }
+
+  const type = getAssetType(name, relativePath, pathsConfig)
+  if (!type) return null
+
+  if (fileSource instanceof File) {
+    return { name, path: relativePath, type, handle: fileSource, webkitFile: fileSource }
+  }
+  return { name, path: relativePath, type, handle: fileSource }
+}
+
+async function vectorPreviewUrl(entry, contentCache) {
+  const cacheKey = entry.name + entry.path
+  const cached = contentCache?.[cacheKey]
+  let xml = entry.vectorXml
+  if (!xml && typeof cached === 'string') xml = cached
+  if (!xml) {
+    const file = await resolveFileEntry(entry)
+    if (!file) return null
+    xml = await file.text()
+  }
+  return { url: androidVectorToSvgBlobUrl(xml), xml }
+}
+
 const IGNORED_DIRS = ['build', 'dist', 'node_modules', '.git', 'target', 'out']
 
 async function scanDirectory(dirHandle, basePath = '', pathsConfig = {}) {
@@ -116,22 +158,32 @@ async function scanDirectory(dirHandle, basePath = '', pathsConfig = {}) {
       const subFiles = await scanDirectory(entry, relativePath, pathsConfig)
       files.push(...subFiles)
     } else if (entry.kind === 'file') {
-      const type = getAssetType(entry.name, relativePath, pathsConfig)
-      if (!type) continue
-      files.push({
-        name: entry.name,
-        path: relativePath,
-        type,
-        handle: entry,
-      })
+      const scanned = await buildScannedEntry(entry.name, relativePath, entry, pathsConfig)
+      if (scanned) files.push(scanned)
     }
   }
 
   return files
 }
 
-function SvgPreview({ url }) {
-  return <img src={url} alt="" className="max-h-full max-w-full object-contain" />
+function SvgPreview({ url, checkerboard = false }) {
+  const img = <img src={url} alt="" className="max-h-[60vh] max-w-full object-contain" />
+  if (!checkerboard) return img
+
+  return (
+    <div
+      className="inline-flex items-center justify-center rounded-lg border border-slate-200 p-6"
+      style={{
+        backgroundColor: '#ffffff',
+        backgroundImage:
+          'linear-gradient(45deg, #cbd5e1 25%, transparent 25%), linear-gradient(-45deg, #cbd5e1 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #cbd5e1 75%), linear-gradient(-45deg, transparent 75%, #cbd5e1 75%)',
+        backgroundSize: '16px 16px',
+        backgroundPosition: '0 0, 0 8px, 8px -8px, -8px 0',
+      }}
+    >
+      {img}
+    </div>
+  )
 }
 
 function ImagePreview({ url }) {
@@ -315,6 +367,18 @@ function PreviewModal({ file, allFiles, onClose, contentCache }) {
             setContent(data)
             setLoading(false)
           }
+        } else if (file.type === 'vector') {
+          const preview = await vectorPreviewUrl(file, contentCache)
+          if (!preview) {
+            if (!cancelled) setLoading(false)
+            return
+          }
+          blobUrlRef.current = preview.url
+          if (contentCache) contentCache[cacheKey] = preview.xml
+          if (!cancelled) {
+            setContent(preview.url)
+            setLoading(false)
+          }
         } else if (file.type === 'iconfont') {
           const url = URL.createObjectURL(fileData)
           blobUrlRef.current = url
@@ -389,8 +453,8 @@ function PreviewModal({ file, allFiles, onClose, contentCache }) {
           {!loading && !error && file.type === 'lottie' && content && (
             <LottiePreview animationData={content} />
           )}
-          {!loading && !error && file.type === 'svg' && content && (
-            <SvgPreview url={content} />
+          {!loading && !error && (file.type === 'svg' || file.type === 'vector') && content && (
+            <SvgPreview url={content} checkerboard />
           )}
           {!loading && !error && (file.type === 'webp' || file.type === 'png' || file.type === 'jpeg' || file.type === 'gif') && content && (
             <ImagePreview url={content} />
@@ -507,7 +571,37 @@ export default function AssetPreviewTool() {
         try {
           const res = await fetch(file.presetUrl)
           if (res.ok) {
-            fileContentCache.current[cacheKey] = await res.blob()
+            const data = await res.blob()
+            if (file.type === 'vector') {
+              file.vectorXml = await data.text()
+              fileContentCache.current[cacheKey] = file.vectorXml
+              const url = androidVectorToSvgBlobUrl(file.vectorXml)
+              thumbnailCache.current[cacheKey] = url
+              file.thumbnail = url
+            } else {
+              fileContentCache.current[cacheKey] = data
+            }
+          }
+        } catch {
+          file.thumbnail = placeholder
+        }
+        continue
+      }
+
+      if (file.type === 'vector') {
+        try {
+          let xml = file.vectorXml
+          if (!xml) {
+            const fileData = await resolveFileEntry(file)
+            if (fileData) xml = await fileData.text()
+          }
+          if (xml) {
+            fileContentCache.current[cacheKey] = xml
+            const url = androidVectorToSvgBlobUrl(xml)
+            thumbnailCache.current[cacheKey] = url
+            file.thumbnail = url
+          } else {
+            file.thumbnail = placeholder
           }
         } catch {
           file.thumbnail = placeholder
@@ -593,6 +687,7 @@ export default function AssetPreviewTool() {
   const typeFilters = [
     { id: 'all', label: t('assets.typeAll') },
     { id: 'svg', label: t('assets.typeSvg') },
+    { id: 'vector', label: t('assets.typeVector') },
     { id: 'webp', label: t('assets.typeWebp') },
     { id: 'png', label: t('assets.typePng') },
     { id: 'jpeg', label: t('assets.typeJpeg') },
@@ -670,16 +765,8 @@ export default function AssetPreviewTool() {
     for (const file of items) {
       const path = file.webkitRelativePath || file.name
       if (IGNORED_DIRS.some((dir) => normalizePath(path).includes(`/${dir}/`))) continue
-      const type = getAssetType(file.name, path, pathsConfig)
-      if (type) {
-        scannedFiles.push({
-          name: file.name,
-          path,
-          type,
-          handle: file,
-          webkitFile: file,
-        })
-      }
+      const scanned = await buildScannedEntry(file.name, path, file, pathsConfig)
+      if (scanned) scannedFiles.push(scanned)
     }
 
     const filesWithThumbnails = await generateThumbnails(scannedFiles)
@@ -708,6 +795,7 @@ export default function AssetPreviewTool() {
 
   const typeLabels = {
     svg: 'SVG',
+    vector: 'Vector',
     webp: 'WebP',
     png: 'PNG',
     jpeg: 'JPEG',
@@ -721,6 +809,7 @@ export default function AssetPreviewTool() {
 
   const typeColors = {
     svg: 'bg-orange-100 text-orange-700',
+    vector: 'bg-teal-100 text-teal-700',
     webp: 'bg-blue-100 text-blue-700',
     png: 'bg-green-100 text-green-700',
     jpeg: 'bg-pink-100 text-pink-700',

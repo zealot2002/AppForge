@@ -130,6 +130,7 @@ export default {
     fileCount: '共 {{count}} / {{total}} 个文件',
     typeAll: '全部',
     typeSvg: 'SVG',
+    typeVector: 'Vector',
     typeWebp: 'WebP',
     typePng: 'PNG',
     typeJpeg: 'JPEG',
