@@ -12,7 +12,7 @@ export default {
     },
     assets: {
       title: '资源预览 — AppForge',
-      description: '扫描项目目录，预览 WebP、SVG、Lottie、Iconfont 等资源。',
+      description: '可搜索的项目资源浏览器 — Vector、Iconfont、Lottie 直接预览，补 IDE 与 Finder 的短板。',
     },
     convert: {
       title: '文件转换 — AppForge',
@@ -68,7 +68,7 @@ export default {
   modules: {
     assets: {
       name: '资源预览',
-      desc: 'WebP / SVG / Lottie 一键预览，省掉找图开软件的 3 步',
+      desc: '2000+ 资源可搜索浏览，Vector / Iconfont 直接预览',
     },
     convert: {
       name: '文件转换',
@@ -120,7 +120,26 @@ export default {
   },
   assets: {
     title: '资源预览',
-    intro: '打开即可查看示例资源；选择项目目录后扫描真实资源。Lottie / Iconfont 扫描路径可在「路径配置」中自定义。',
+    whyTitle: '为什么需要这个工具？',
+    intro: 'App 项目资源一多（2000+），找一张图就要翻半个工程。这里是带搜索与筛选的资源浏览器 — IDE 搜不到、Finder 看不了的格式，都能在这里快速定位。',
+    usageHint: '打开即可查看示例；选择项目目录后扫描真实工程。Lottie / Iconfont 扫描路径可在工具内「路径配置」中自定义。',
+    comparisons: [
+      {
+        id: 'ide',
+        title: 'IDE',
+        desc: '可以预览单个资源，但不支持按文件名搜索、按类型筛选，资源一多就很难找',
+      },
+      {
+        id: 'finder',
+        title: 'Finder / 资源管理器',
+        desc: '无法预览 Vector Drawable、Iconfont 字体图标、Lottie 动画',
+      },
+      {
+        id: 'tool',
+        title: '资源预览',
+        desc: '按文件名或路径搜索、按类型筛选，SVG / WebP / Vector / Lottie 等开发资源一键预览',
+      },
+    ],
     noPreview: '暂不支持预览此格式',
     fileInfo: '{{name}} · {{size}}',
     selectDir: '选择项目目录',
@@ -145,12 +164,12 @@ export default {
     close: '关闭',
     loading: '加载中...',
     loadError: '加载失败',
-    emptyTitle: '选择项目目录',
-    emptyDesc: '点击上方按钮选择 Android/iOS 项目根目录，自动扫描资源文件',
-    emptyHint: '支持 Chrome/Edge 完整目录扫描，或使用兼容模式选择文件夹',
+    emptyTitle: '扫描项目，开始搜索',
+    emptyDesc: '选择 Android/iOS 项目根目录，自动索引 res、assets 下的图片、Vector、Lottie、Iconfont 等资源',
+    emptyHint: '支持 Chrome/Edge 完整目录扫描；也可先加载示例体验搜索与预览',
     currentProject: '当前项目',
     selectProjectHint: '请选择 Android/iOS 项目根目录',
-    demoBanner: '当前为示例资源 — 点击表格中的「预览」体验功能；点击「选择项目目录」可扫描你自己的项目。',
+    demoBanner: '示例已加载 — 试试上方搜索框与类型筛选；点击「选择项目目录」可扫描你自己的工程。',
     loadDemo: '加载示例',
     iconfontNoCss: '未找到同目录 iconfont.css，显示默认 Unicode 区间 (U+E600 起)',
   },
