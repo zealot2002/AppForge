@@ -1,41 +1,7 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-09T09:54:40.193Z",
+  "exportedAt": "2026-06-09T14:47:12.998Z",
   "articles": [
-    {
-      "id": "hn-48446893",
-      "url": "https://www.wheresyoured.at/ai-is-slowing-down/",
-      "source": "hackernews",
-      "category": "ai-agent",
-      "tags": [
-        "ai-trends",
-        "hardware-bottleneck",
-        "llm",
-        "tech-industry"
-      ],
-      "title": {
-        "zh": "AI 的发展正在放缓",
-        "en": "AI is slowing down"
-      },
-      "summary": {
-        "zh": "本文通过详实的数据和财报分析，指出大模型能力提升放缓、硬件瓶颈凸显以及科技巨头AI投资回报率下降的现状。文章探讨了AI行业从狂热回归理性的趋势，对技术决策者评估AI落地具有参考价值。",
-        "en": "This article uses detailed data and financial reports to argue that LLM capability improvements are slowing down, hardware bottlenecks are emerging, and the ROI on AI investments by tech giants is declining. It discusses the tech industry's shift from hype to reality, offering valuable insights for technical decision-makers evaluating AI implementation."
-      },
-      "publishedAt": "2026-06-08T15:46:37.000Z",
-      "date": "2026-06-08",
-      "status": "published",
-      "curated": "ai",
-      "aiScore": 85,
-      "aiReason": "知名科技评论员基于详实数据对AI行业投资回报与技术瓶颈的深度剖析，虽非纯代码级技术文，但对把握移动端AI落地趋势极具宏观指导价值。",
-      "hotScore": 2702.4,
-      "metrics": {
-        "stars": 548,
-        "comments": 568,
-        "favorites": 0
-      },
-      "archivedAt": null,
-      "archivedReason": null
-    },
     {
       "id": "hn-48447935",
       "url": "https://lowtechguys.com/musicdecoy/",
@@ -45,61 +11,27 @@
         "apple-music",
         "automation",
         "ios",
-        "shortcuts"
+        "shortcuts",
+        "workaround"
       ],
       "title": {
         "zh": "阻止 Apple Music 应用自动启动",
         "en": "Stop the Apple Music app from launching"
       },
       "summary": {
-        "zh": "本文介绍了一种利用 iOS 快捷指令和系统机制阻止 Apple Music 应用自动启动的方法，解决了连接外设时音乐应用意外弹出的痛点。",
-        "en": "This article introduces a method using iOS Shortcuts and system mechanisms to prevent the Apple Music app from launching automatically, solving the pain point of the music app unexpectedly popping up when connecting peripherals."
+        "zh": "文章介绍了一种利用 iOS 快捷指令或系统设置组合来拦截并阻止 Apple Music 自动启动的巧妙方法，解决了 iOS 用户长期以来的痛点。",
+        "en": "The article introduces a clever workaround using iOS Shortcuts or system settings to intercept and prevent Apple Music from auto-launching, solving a long-standing pain point for iOS users."
       },
       "publishedAt": "2026-06-08T17:01:43.000Z",
       "date": "2026-06-08",
       "status": "published",
       "curated": "ai",
-      "aiScore": 78,
-      "aiReason": "文章针对 iOS 用户痛点提供了基于系统机制和快捷指令的实用解决方案，虽非底层硬核开发，但体现了对系统行为的深刻理解，具有较高的实用价值。",
-      "hotScore": 1634.4,
+      "aiScore": 80,
+      "aiReason": "文章提供了解决 iOS 经典痛点的巧妙系统级 Workaround，实用性极强且在 Hacker News 上引发了广泛共鸣。",
+      "hotScore": 1701.6,
       "metrics": {
-        "stars": 624,
-        "comments": 246,
-        "favorites": 0
-      },
-      "archivedAt": null,
-      "archivedReason": null
-    },
-    {
-      "id": "hn-48443258",
-      "url": "https://human-in-the-loop.bearblog.dev/replies-to-comments-on-my-llms-are-eroding-my-career-post/",
-      "source": "hackernews",
-      "category": "career",
-      "tags": [
-        "ai-impact",
-        "career",
-        "developer-life",
-        "llm",
-        "software-engineering"
-      ],
-      "title": {
-        "zh": "对我“LLM正在侵蚀我的职业生涯”一文的评论回复",
-        "en": "Replies to comments on my \"LLMs are eroding my career\" post"
-      },
-      "summary": {
-        "zh": "作者针对其关于“大语言模型正在侵蚀开发者职业生涯”的前作引发的讨论进行了详细回复，深入探讨了AI工具对软件工程行业及开发者个人职业发展的实际影响与应对策略。",
-        "en": "The author provides detailed replies to the discussions sparked by their previous post on LLMs eroding developer careers, exploring the practical impacts of AI tools on the software engineering industry and individual career development."
-      },
-      "publishedAt": "2026-06-08T09:52:03.000Z",
-      "date": "2026-06-08",
-      "status": "published",
-      "curated": "ai",
-      "aiScore": 75,
-      "aiReason": "文章深入探讨了AI对软件开发者职业生涯的实际影响，引发了HN社区的广泛高质量讨论，对开发者规划职业路径具有参考价值。",
-      "hotScore": 916.8,
-      "metrics": {
-        "stars": 149,
-        "comments": 205,
+        "stars": 638,
+        "comments": 260,
         "favorites": 0
       },
       "archivedAt": null,
@@ -112,64 +44,63 @@
       "category": "ai-agent",
       "tags": [
         "ai-agent",
-        "llm",
-        "mcp",
         "model-context-protocol",
-        "web-development"
+        "web-development",
+        "webmcp"
       ],
       "title": {
-        "zh": "我们很快会这样建网站吗？(webMCP 现场演示 🚀)",
+        "zh": "我们很快会这样构建网站吗？（webMCP 现场演示 🚀）",
         "en": "Is This How We'll Build Websites Soon? (webMCP Live Demo 🚀)"
       },
       "summary": {
-        "zh": "本文探讨了 Model Context Protocol (MCP) 在 Web 开发中的前沿应用，并通过实际演示展示了如何利用 webMCP 构建下一代网站。",
-        "en": "This article explores the cutting-edge application of Model Context Protocol (MCP) in web development, demonstrating how to build next-generation websites using webMCP through a live demo."
+        "zh": "文章回顾了Web开发从移动端适配到AI时代的演进，并通过Live Demo展示了webMCP（模型上下文协议）在Web构建中的实际应用与未来潜力。",
+        "en": "The article reviews the evolution of web development from mobile adaptation to the AI era, demonstrating the practical application and future potential of webMCP (Model Context Protocol) in web building through a live demo."
       },
       "publishedAt": "2026-06-03T07:11:55Z",
       "date": "2026-06-03",
       "status": "published",
       "curated": "ai",
-      "aiScore": 80,
-      "aiReason": "文章聚焦前沿的 webMCP 技术并提供实际演示，在 AI Agent 与 Web 结合领域具有较好的探索价值与时效性。",
-      "hotScore": 878.4,
+      "aiScore": 75,
+      "aiReason": "文章以移动端适配为切入点探讨AI时代的Web构建，webMCP概念新颖且时效性强，但作为社区文章技术深度偏向概念与演示。",
+      "hotScore": 896.4,
       "metrics": {
         "stars": 125,
-        "comments": 119,
+        "comments": 124,
         "favorites": 125
       },
       "archivedAt": null,
       "archivedReason": null
     },
     {
-      "id": "devto-3836822",
-      "url": "https://dev.to/chestly_ace/from-prototype-to-production-finishing-moonsu-link-a-chat-native-agricultural-marketplace-for-16bo",
-      "source": "devto",
-      "category": "side-hustle",
+      "id": "hn-48458586",
+      "url": "https://www.codingwithjesse.com/blog/rockstar-developers/",
+      "source": "hackernews",
+      "category": "ai-agent",
       "tags": [
-        "chat-integration",
-        "mobile-app",
-        "product-launch",
-        "system-design"
+        "ai-coding",
+        "code-quality",
+        "software-engineering",
+        "technical-debt"
       ],
       "title": {
-        "zh": "从原型到生产：完成 Moonsu Link，一款面向喀麦隆的聊天原生农业市场应用",
-        "en": "From Prototype to Production: Finishing Moonsu Link, a Chat-Native Agricultural Marketplace for Cameroon"
+        "zh": "清理AI明星开发者留下的烂摊子",
+        "en": "Cleaning up after AI rockstar developers"
       },
       "summary": {
-        "zh": "本文记录了作者参与 GitHub 挑战赛的项目 Moonsu Link，分享了这款面向喀麦隆的聊天原生农业市场应用从原型到生产环境的全过程，涵盖架构设计与落地经验。",
-        "en": "This article documents the journey of Moonsu Link, a chat-native agricultural marketplace for Cameroon, from prototype to production during the GitHub Finish-Up-A-Thon, covering architecture design and deployment experiences."
+        "zh": "本文探讨了团队中过度依赖AI工具生成代码所引发的技术债务问题，并分享了清理和维护这些“AI明星开发者”留下的代码烂摊子的工程实践与反思。",
+        "en": "This article explores the technical debt caused by over-relying on AI tools for code generation, sharing engineering practices and reflections on cleaning up and maintaining the resulting codebase."
       },
-      "publishedAt": "2026-06-07T23:58:08Z",
-      "date": "2026-06-07",
+      "publishedAt": "2026-06-09T09:10:10.000Z",
+      "date": "2026-06-09",
       "status": "published",
       "curated": "ai",
-      "aiScore": 75,
-      "aiReason": "文章真实记录了独立项目从原型到生产落地的完整过程，具备较高的实战参考价值，内容扎实且非标题党。",
-      "hotScore": 381.6,
+      "aiScore": 85,
+      "aiReason": "文章切中当前AI辅助编程带来的代码质量与技术债务痛点，结合HN高热度讨论，具有较高的工程实践指导价值与反思深度。",
+      "hotScore": 517.2,
       "metrics": {
-        "stars": 66,
-        "comments": 40,
-        "favorites": 66
+        "stars": 158,
+        "comments": 91,
+        "favorites": 0
       },
       "archivedAt": null,
       "archivedReason": null
@@ -190,55 +121,20 @@
         "en": "FrontierCode"
       },
       "summary": {
-        "zh": "Cognition AI 发布 FrontierCode，介绍其最新 AI 模型在代码生成和软件工程任务中的能力与基准测试表现。",
-        "en": "Cognition AI introduces FrontierCode, detailing its latest AI model capabilities and benchmark performance in code generation and software engineering tasks."
+        "zh": "Cognition AI 官方发布 FrontierCode，探讨其在代码生成与 AI 智能体领域的最新技术进展与模型能力。",
+        "en": "Cognition AI officially introduces FrontierCode, exploring the latest technical advancements and model capabilities in code generation and AI agents."
       },
       "publishedAt": "2026-06-08T20:45:03.000Z",
       "date": "2026-06-08",
       "status": "published",
       "curated": "ai",
-      "aiScore": 80,
-      "aiReason": "Cognition AI 官方发布的 AI 代码生成能力介绍，对 AI Agent 和辅助编程领域具有较高的参考价值和时效性。",
-      "hotScore": 345.6,
+      "aiScore": 82,
+      "aiReason": "Cognition AI 官方发布的前沿代码模型技术博客，探讨 AI 在代码生成与智能体领域的最新进展，具有较高的技术参考价值。",
+      "hotScore": 450,
       "metrics": {
-        "stars": 189,
-        "comments": 33,
+        "stars": 231,
+        "comments": 48,
         "favorites": 0
-      },
-      "archivedAt": null,
-      "archivedReason": null
-    },
-    {
-      "id": "devto-3803423",
-      "url": "https://dev.to/p0rt/your-ai-agent-isnt-failing-because-it-hallucinates-its-failing-because-of-rate-limits-2d60",
-      "source": "devto",
-      "category": "ai-agent",
-      "tags": [
-        "ai-agent",
-        "capacity-engineering",
-        "llm",
-        "rate-limiting",
-        "system-design"
-      ],
-      "title": {
-        "zh": "你的 AI Agent 失败不是因为幻觉，而是因为速率限制",
-        "en": "Your AI Agent Isn't Failing Because It Hallucinates — It's Failing Because of Rate Limits"
-      },
-      "summary": {
-        "zh": "本文指出大语言模型智能体在生产环境中的主要失败原因并非幻觉，而是速率限制与容量瓶颈。文章探讨了容量工程模式，以帮助智能体在高负载下保持稳定运行。",
-        "en": "The article argues that the primary failure mode for LLM agents in production is not hallucination, but rate limits and capacity bottlenecks. It explores capacity-engineering patterns to help agents remain stable under high load."
-      },
-      "publishedAt": "2026-06-02T13:09:00Z",
-      "date": "2026-06-02",
-      "status": "published",
-      "curated": "ai",
-      "aiScore": 75,
-      "aiReason": "文章切中 AI Agent 生产化落地的实际痛点，从容量工程角度提供反直觉但极具实用价值的架构模式，具有较高的技术深度与参考意义。",
-      "hotScore": 176.4,
-      "metrics": {
-        "stars": 32,
-        "comments": 17,
-        "favorites": 32
       },
       "archivedAt": null,
       "archivedReason": null
@@ -247,12 +143,12 @@
       "id": "hn-48443135",
       "url": "https://safedep.io/config-files-that-run-code/",
       "source": "hackernews",
-      "category": "android",
+      "category": "career",
       "tags": [
-        "build-system",
-        "cicd",
-        "devops",
-        "security",
+        "build-systems",
+        "ci-cd",
+        "devsecops",
+        "software-security",
         "supply-chain-security"
       ],
       "title": {
@@ -260,55 +156,90 @@
         "en": "Config Files That Run Code: Supply Chain Security Blindspot"
       },
       "summary": {
-        "zh": "本文剖析了构建工具与CI/CD系统中“配置文件即代码”引发的供应链安全盲区，揭示了攻击者利用配置脚本执行恶意代码的风险及缓解方案。",
-        "en": "This article analyzes the supply chain security blind spots caused by 'config files that run code' in build tools and CI/CD systems, revealing the risks of attackers executing malicious code via config scripts and proposing mitigation solutions."
+        "zh": "本文探讨了构建配置文件中隐藏的代码执行能力及其带来的供应链安全盲区，分析了攻击者如何利用这些配置进行恶意注入。文章呼吁开发者在依赖管理和CI/CD流程中加强对构建脚本的安全审计。",
+        "en": "This article explores the hidden code execution capabilities within build configuration files and the resulting blind spots in supply chain security. It analyzes how attackers exploit these configs for malicious injection and urges developers to enhance security audits of build scripts in CI/CD pipelines."
       },
       "publishedAt": "2026-06-08T09:35:19.000Z",
       "date": "2026-06-08",
       "status": "published",
       "curated": "ai",
       "aiScore": 78,
-      "aiReason": "文章深入剖析了构建系统配置文件执行代码带来的供应链安全风险，对依赖复杂构建工具（如Gradle）的移动开发安全具有重要警示和参考价值。",
-      "hotScore": 165.6,
+      "aiReason": "文章深入剖析了构建配置文件中的代码执行风险及供应链安全盲区，对移动端的依赖管理和CI/CD安全具有重要的警示与指导价值。",
+      "hotScore": 157.2,
       "metrics": {
-        "stars": 69,
-        "comments": 23,
+        "stars": 68,
+        "comments": 21,
         "favorites": 0
       },
       "archivedAt": null,
       "archivedReason": null
     },
     {
-      "id": "devto-3797965",
-      "url": "https://dev.to/nfrankel/ai-gateways-why-and-how-b5o",
+      "id": "devto-3711597",
+      "url": "https://dev.to/googlecloud/surviving-the-eviction-how-to-build-interrupt-resilient-ai-workloads-on-gke-5581",
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-gateway",
-        "apache-apisix",
-        "api-gateway",
-        "architecture",
-        "llm"
+        "ai-workloads",
+        "cloud-native",
+        "fault-tolerance",
+        "gke",
+        "kubernetes"
       ],
       "title": {
-        "zh": "AI 网关：为什么需要以及如何实现",
-        "en": "AI gateways: why and how"
+        "zh": "应对驱逐：如何在 GKE 上构建抗中断的 AI 工作负载",
+        "en": "Surviving the eviction: How to build interrupt-resilient AI workloads on GKE"
       },
       "summary": {
-        "zh": "本文探讨了AI网关的必要性及其实现方式，结合作者在Apache APISIX的经验，分析了AI网关在管理大模型流量和路由中的核心作用。",
-        "en": "This article explores the necessity and implementation of AI gateways, leveraging the author's experience with Apache APISIX to analyze their role in managing LLM traffic and routing."
+        "zh": "本文介绍了在 Google Kubernetes Engine (GKE) 上构建抗中断 AI 工作负载的策略，重点讲解了如何应对 Spot 虚拟机的驱逐问题以保证 AI 任务的连续性。",
+        "en": "This article explores strategies for building interrupt-resilient AI workloads on Google Kubernetes Engine (GKE), focusing on handling Spot VM evictions to ensure AI job continuity."
       },
-      "publishedAt": "2026-06-04T09:02:00Z",
-      "date": "2026-06-04",
+      "publishedAt": "2026-06-02T20:02:20Z",
+      "date": "2026-06-02",
       "status": "published",
       "curated": "ai",
       "aiScore": 75,
-      "aiReason": "文章由资深网关专家撰写，深入探讨AI网关架构与实现，虽偏后端基础设施，但对构建AI应用及Agent后端架构具有重要参考价值。",
-      "hotScore": 140.4,
+      "aiReason": "谷歌官方出品的云原生AI基础设施实践，技术扎实且具实用价值，虽偏向后端架构但为AI系统部署提供了重要参考。",
+      "hotScore": 129.6,
       "metrics": {
-        "stars": 25,
-        "comments": 14,
-        "favorites": 25
+        "stars": 31,
+        "comments": 5,
+        "favorites": 31
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-3822232",
+      "url": "https://dev.to/morganwilliscloud/inference-theft-your-ai-endpoint-is-someone-elses-free-model-579p",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-security",
+        "api-security",
+        "bot-detection",
+        "cost-optimization",
+        "llmops"
+      ],
+      "title": {
+        "zh": "推理盗窃：你的AI端点正成为他人的免费模型",
+        "en": "Inference Theft: Your AI Endpoint Is Someone Else's Free Model"
+      },
+      "summary": {
+        "zh": "本文探讨了如何防御AI端点免受推理盗窃和“拒绝钱包”攻击，介绍了机器人检测、安全护栏、成本感知路由和预算控制等具体防护策略。",
+        "en": "This article explores how to defend AI endpoints against inference theft and denial-of-wallet attacks, covering defense strategies like bot detection, guardrails, cost-aware routing, and budget controls."
+      },
+      "publishedAt": "2026-06-05T13:37:59Z",
+      "date": "2026-06-05",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "文章切中AI应用工程化中的成本与安全痛点，提供了具体的端点防护与成本控制策略，具有较高的实用价值与时效性。",
+      "hotScore": 104.4,
+      "metrics": {
+        "stars": 26,
+        "comments": 3,
+        "favorites": 26
       },
       "archivedAt": null,
       "archivedReason": null
