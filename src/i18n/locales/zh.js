@@ -120,7 +120,7 @@ export default {
   },
   assets: {
     title: '资源预览',
-    intro: '选择项目目录，一键扫描预览项目资源；Lottie / Iconfont 扫描路径可在「路径配置」中自定义。',
+    intro: '打开即可查看示例资源；选择项目目录后扫描真实资源。Lottie / Iconfont 扫描路径可在「路径配置」中自定义。',
     noPreview: '暂不支持预览此格式',
     fileInfo: '{{name}} · {{size}}',
     selectDir: '选择项目目录',
@@ -149,6 +149,8 @@ export default {
     emptyHint: '支持 Chrome/Edge 完整目录扫描，或使用兼容模式选择文件夹',
     currentProject: '当前项目',
     selectProjectHint: '请选择 Android/iOS 项目根目录',
+    demoBanner: '当前为示例资源 — 点击表格中的「预览」体验功能；点击「选择项目目录」可扫描你自己的项目。',
+    loadDemo: '加载示例',
     iconfontNoCss: '未找到同目录 iconfont.css，显示默认 Unicode 区间 (U+E600 起)',
   },
   convert: {

@@ -1,52 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://example.pages.dev/</loc>
+    <loc>https://appforge.pages.dev/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://example.pages.dev/privacy</loc>
+    <loc>https://appforge.pages.dev/privacy</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.pages.dev/terms</loc>
+    <loc>https://appforge.pages.dev/terms</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.pages.dev/disclaimer</loc>
+    <loc>https://appforge.pages.dev/disclaimer</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.pages.dev/assets</loc>
+    <loc>https://appforge.pages.dev/assets</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.pages.dev/convert</loc>
+    <loc>https://appforge.pages.dev/convert</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.pages.dev/apk</loc>
+    <loc>https://appforge.pages.dev/apk</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.pages.dev/ocr</loc>
+    <loc>https://appforge.pages.dev/ocr</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.pages.dev/format</loc>
+    <loc>https://appforge.pages.dev/format</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.pages.dev/apis</loc>
+    <loc>https://appforge.pages.dev/apis</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

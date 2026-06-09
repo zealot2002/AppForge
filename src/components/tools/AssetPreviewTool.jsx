@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, useCallback, useMemo } from 'react'
 import lottie from 'lottie-web'
 import { useI18n } from '../../i18n'
+import { buildDemoEntries, DEMO_PROJECT_NAME } from '../../data/demoAssets'
 import { ToolPanel } from '../ui'
 
 const SUPPORTED_TYPES = {
@@ -83,8 +84,18 @@ function getAssetType(filename, relativePath = '', pathsConfig = {}) {
 
 
 
-/** FileSystemFileHandle（目录扫描）或 File（webkitdirectory 兼容模式） */
+/** FileSystemFileHandle（目录扫描）、File（webkitdirectory）或预设 URL */
 async function resolveFileEntry(entry) {
+  if (entry.presetUrl) {
+    try {
+      const res = await fetch(entry.presetUrl)
+      if (!res.ok) return null
+      const blob = await res.blob()
+      return new File([blob], entry.name, { type: blob.type || 'application/octet-stream' })
+    } catch {
+      return null
+    }
+  }
   const source = entry.webkitFile || entry.handle
   if (!source) return null
   if (source instanceof File) return source
@@ -457,6 +468,7 @@ export default function AssetPreviewTool() {
   const [projectName, setProjectName] = useState('')
   const [showPathsConfig, setShowPathsConfig] = useState(false)
   const [pathsConfig, setPathsConfig] = useState(DEFAULT_PATHS_CONFIG)
+  const [isDemo, setIsDemo] = useState(false)
   const fileInputRef = useRef(null)
   const thumbnailCache = useRef({})
   const fileContentCache = useRef({})
@@ -488,6 +500,21 @@ export default function AssetPreviewTool() {
       }
 
       const placeholder = getTypePlaceholder(file.type)
+
+      if (file.presetUrl) {
+        const isImage = ['svg', 'webp', 'png', 'jpeg', 'gif'].includes(file.type)
+        file.thumbnail = isImage ? file.presetUrl : placeholder
+        try {
+          const res = await fetch(file.presetUrl)
+          if (res.ok) {
+            fileContentCache.current[cacheKey] = await res.blob()
+          }
+        } catch {
+          file.thumbnail = placeholder
+        }
+        continue
+      }
+
       const fileData = await resolveFileEntry(file)
 
       if (!fileData) {
@@ -514,19 +541,42 @@ export default function AssetPreviewTool() {
     return updatedFiles
   }, [])
 
-  useEffect(() => {
-    const savedData = getCookie(COOKIE_NAME)
-    if (!savedData) return
+  const loadDemoAssets = useCallback(async () => {
+    setScanning(true)
+    setProjectName(DEMO_PROJECT_NAME)
+    setIsDemo(true)
+    setSearchQuery('')
+    setActiveType('all')
     try {
-      const parsed = JSON.parse(decodeURIComponent(savedData))
-      if (parsed.files && parsed.projectName) {
-        setProjectName(parsed.projectName)
-        generateThumbnails(parsed.files).then(setFiles)
-      }
+      const withThumbs = await generateThumbnails(buildDemoEntries())
+      setFiles(withThumbs)
     } catch (e) {
-      console.error('[joyjoy] Failed to parse saved assets:', e)
+      console.error('[joyjoy] Failed to load demo assets:', e)
+    } finally {
+      setScanning(false)
     }
   }, [generateThumbnails])
+
+  useEffect(() => {
+    const init = async () => {
+      const savedData = getCookie(COOKIE_NAME)
+      if (savedData) {
+        try {
+          const parsed = JSON.parse(decodeURIComponent(savedData))
+          if (parsed.files?.length && parsed.projectName) {
+            setProjectName(parsed.projectName)
+            setIsDemo(false)
+            generateThumbnails(parsed.files).then(setFiles)
+            return
+          }
+        } catch (e) {
+          console.error('[joyjoy] Failed to parse saved assets:', e)
+        }
+      }
+      await loadDemoAssets()
+    }
+    init()
+  }, [generateThumbnails, loadDemoAssets])
 
   useEffect(() => {
     return () => {
@@ -590,6 +640,7 @@ export default function AssetPreviewTool() {
 
     try {
       setScanning(true)
+      setIsDemo(false)
       const dirHandle = await window.showDirectoryPicker()
       const projectName = dirHandle.name
       setProjectName(projectName)
@@ -611,6 +662,7 @@ export default function AssetPreviewTool() {
     if (!items?.length) return
 
     setScanning(true)
+    setIsDemo(false)
     const projectName = 'selected folder'
     setProjectName(projectName)
 
@@ -650,6 +702,8 @@ export default function AssetPreviewTool() {
     setSearchQuery('')
     setActiveType('all')
     setProjectName('')
+    setIsDemo(false)
+    document.cookie = `${COOKIE_NAME}=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/;SameSite=Lax`
   }
 
   const typeLabels = {
@@ -680,6 +734,11 @@ export default function AssetPreviewTool() {
 
   return (
     <ToolPanel>
+      {isDemo && (
+        <div className="mb-4 rounded-lg border border-brand-200 bg-brand-50 px-4 py-3 text-sm text-brand-800">
+          {t('assets.demoBanner')}
+        </div>
+      )}
       <div className="mb-6 space-y-4">
         <div className="flex flex-wrap items-center gap-3">
           <button
@@ -689,6 +748,15 @@ export default function AssetPreviewTool() {
           >
             {scanning ? t('assets.scanning') : t('assets.selectDir')}
           </button>
+          {!isDemo && visibleFiles.length === 0 && (
+            <button
+              onClick={loadDemoAssets}
+              disabled={scanning}
+              className="rounded-lg border border-brand-600 px-5 py-2.5 text-sm font-semibold text-brand-700 hover:bg-brand-50 disabled:opacity-50"
+            >
+              {t('assets.loadDemo')}
+            </button>
+          )}
           <span className="text-sm text-slate-500">
             {projectName ? `${t('assets.currentProject')}: ${projectName}` : t('assets.selectProjectHint')}
           </span>
@@ -865,6 +933,12 @@ export default function AssetPreviewTool() {
           <h3 className="mb-2 text-lg font-semibold text-slate-700">{t('assets.emptyTitle')}</h3>
           <p className="text-sm text-slate-500">{t('assets.emptyDesc')}</p>
           <p className="mt-4 text-xs text-slate-400">{t('assets.emptyHint')}</p>
+          <button
+            onClick={loadDemoAssets}
+            className="mt-6 rounded-lg border border-brand-600 px-5 py-2 text-sm font-semibold text-brand-700 hover:bg-brand-50"
+          >
+            {t('assets.loadDemo')}
+          </button>
         </div>
       )}
 

@@ -63,7 +63,7 @@ export default {
   },
   assets: {
     title: 'Resource Preview',
-    intro: 'Select a project directory to scan and preview assets; customize Lottie / Iconfont paths in Path Settings.',
+    intro: 'Demo assets load on first visit — select your project directory to scan real files. Customize Lottie / Iconfont paths in Path Settings.',
     noPreview: 'Preview not supported for this format',
     fileInfo: '{{name}} · {{size}}',
     selectDir: 'Select Project Directory',
@@ -92,6 +92,8 @@ export default {
     emptyHint: 'Full directory scanning supported in Chrome/Edge, or use compatibility mode to select folder.',
     currentProject: 'Current project',
     selectProjectHint: 'Please select Android/iOS project root directory',
+    demoBanner: 'Demo assets loaded — click Preview in the table to try it out; use Select Project Directory to scan your own project.',
+    loadDemo: 'Load demo',
     iconfontNoCss: 'No iconfont.css in same folder — showing default Unicode range from U+E600',
   },
   convert: {
