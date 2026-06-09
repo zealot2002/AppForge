@@ -41,10 +41,14 @@ export const MODULES = [
     status: 'ready',
     color: 'from-rose-500 to-pink-600',
   },
+  {
+    id: 'articles',
+    path: '/articles',
+    icon: 'article',
+    status: 'ready',
+    color: 'from-slate-600 to-slate-800',
+  },
 ]
 
 /** 导航与首页展示的模块（过滤 hidden） */
 export const VISIBLE_MODULES = MODULES.filter((m) => !m.hidden)
-
-// 暂时隐藏 articles 模块 — 数据源就绪后恢复 modules 条目与 App.jsx 路由
-// { id: 'articles', icon: 'article', status: 'ready', color: 'from-slate-600 to-slate-800' },

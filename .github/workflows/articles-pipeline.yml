@@ -1,0 +1,44 @@
+name: Articles Pipeline
+
+on:
+  schedule:
+    # 每 12 小时（UTC）
+    - cron: '0 */12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Init DB
+        run: npm run articles:init
+
+      - name: Sync → Judge → Export
+        env:
+          ARTICLES_LLM_API_KEY: ${{ secrets.ARTICLES_LLM_API_KEY }}
+          ARTICLES_LLM_BASE_URL: ${{ secrets.ARTICLES_LLM_BASE_URL }}
+        run: npm run articles:pipeline
+
+      - name: Commit curated articles
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: 'chore(articles): auto sync and AI curation'
+          file_pattern: |
+            src/data/articles-db.json
+            data/articles/articles.db
+            data/articles/meta.json

@@ -58,6 +58,10 @@ function baseName(filename) {
   return filename.replace(/\.[^.]+$/, '')
 }
 
+export function baseNameFromFilename(filename) {
+  return baseName(filename)
+}
+
 export async function convertSvgFileToPng(file, scale = 2) {
   const svgText = await file.text()
   const parsed = parseSvgText(svgText)

@@ -1,0 +1,33 @@
+{
+  "_policy": "仅使用公开 API 源；需登录或无 API 的站点（如掘金）不接入",
+  "schedule": "0 */12 * * *",
+  "llm": {
+    "model": "gpt-4o-mini",
+    "temperature": 0.2,
+    "_secrets": "ARTICLES_LLM_API_KEY、ARTICLES_LLM_BASE_URL（本地 .env 或 GitHub Actions Secrets）"
+  },
+  "sources": {
+    "devto": {
+      "enabled": true,
+      "tags": ["android", "kotlin", "ios", "swift", "ai", "programming"],
+      "perPage": 30,
+      "minLikes": 20,
+      "minComments": 3
+    },
+    "hackernews": {
+      "enabled": true,
+      "limit": 80,
+      "minScore": 50,
+      "minComments": 10
+    }
+  },
+  "filters": {
+    "minContentLength": 800,
+    "rejectTitlePatterns": ["震惊", "必看", "99%的人", "挂羊头"],
+    "aiScoreThreshold": 75
+  },
+  "prompts": {
+    "system": "你是移动开发技术策展人。只推荐高质量、有深度、非标题党的文章。",
+    "score": "根据标题、摘要、互动数据输出 score、category、tags、isClickbait、reason、summaryZh、summaryEn。"
+  }
+}

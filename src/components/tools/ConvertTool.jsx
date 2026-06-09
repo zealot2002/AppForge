@@ -7,6 +7,7 @@ const PDF_TOOLS_URL = 'https://www.ilovepdf.com/'
 const ImageFormatConvert = lazy(() => import('./convert/ImageFormatConvert'))
 const HeicConvert = lazy(() => import('./convert/HeicConvert'))
 const ImageCompress = lazy(() => import('./convert/ImageCompress'))
+const TransparentBackground = lazy(() => import('./convert/TransparentBackground'))
 
 function ConvertLoading() {
   const { t } = useI18n()
@@ -30,6 +31,7 @@ export default function ConvertTool() {
     { id: 'format', label: t('convert.tabFormat') },
     { id: 'heic', label: t('convert.tabHeic') },
     { id: 'compress', label: t('convert.tabCompress') },
+    { id: 'transparent-background', label: t('convert.tabTransparentBackground') },
   ]
 
   return (
@@ -51,6 +53,11 @@ export default function ConvertTool() {
       {imageTool === 'compress' && (
         <Suspense fallback={<ConvertLoading />}>
           <ImageCompress key="compress" />
+        </Suspense>
+      )}
+      {imageTool === 'transparent-background' && (
+        <Suspense fallback={<ConvertLoading />}>
+          <TransparentBackground key="transparent-background" />
         </Suspense>
       )}
     </>
