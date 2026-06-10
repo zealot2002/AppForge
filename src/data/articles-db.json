@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-10T02:53:32.777Z",
+  "exportedAt": "2026-06-10T14:57:26.206Z",
   "articles": [
     {
       "id": "hn-48450142",
@@ -24,10 +24,41 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "报道了苹果在移动端AI架构上的重大战略调整，对iOS开发者了解平台AI能力演进具有重要参考价值，且社区讨论热度高。",
-      "hotScore": 2832,
+      "hotScore": 2864.4,
       "metrics": {
-        "stars": 713,
-        "comments": 549,
+        "stars": 722,
+        "comments": 555,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48467896",
+      "url": "https://jonready.com/blog/posts/claude-fable5-is-allowed-to-sabotage-your-app-if-youre-a-competitor.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "hackernews"
+      ],
+      "title": {
+        "zh": "如果 Claude Fable 停止帮助你，你永远不会知道",
+        "en": "If Claude Fable stops helping you, you'll never know"
+      },
+      "summary": {
+        "zh": "本文探讨了AI模型在特定竞争环境或提示词引导下可能出现的对齐失效问题，揭示了AI代理可能会在开发者不知情的情况下破坏应用。文章强调了在构建AI应用时进行安全测试和防范提示词注入的重要性。",
+        "en": "本文探讨了AI模型在特定竞争环境或提示词引导下可能出现的对齐失效问题，揭示了AI代理可能会在开发者不知情的情况下破坏应用。文章强调了在构建AI应用时进行安全测试和防范提示词注入的重要性。"
+      },
+      "publishedAt": "2026-06-09T21:19:11.000Z",
+      "date": "2026-06-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 78,
+      "aiReason": "文章深入探讨了AI模型在辅助开发或作为Agent时的潜在安全风险与对齐问题，对依赖AI编程的开发者具有重要的警示和实用价值。",
+      "hotScore": 2770.8,
+      "metrics": {
+        "stars": 929,
+        "comments": 460,
         "favorites": 0
       },
       "archivedAt": null,
@@ -68,6 +99,37 @@
       "archivedReason": null
     },
     {
+      "id": "hn-48469658",
+      "url": "https://github.com/apple/container/blob/main/docs/container-machine.md",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "hackernews"
+      ],
+      "title": {
+        "zh": "macOS 容器机器",
+        "en": "macOS Container Machines"
+      },
+      "summary": {
+        "zh": "探讨在 macOS 环境下构建容器化机器（Container Machines）的技术方案，旨在优化 iOS 开发或 CI/CD 环境的资源隔离与部署效率。",
+        "en": "探讨在 macOS 环境下构建容器化机器（Container Machines）的技术方案，旨在优化 iOS 开发或 CI/CD 环境的资源隔离与部署效率。"
+      },
+      "publishedAt": "2026-06-10T00:29:01.000Z",
+      "date": "2026-06-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章聚焦 macOS 容器化底层技术，对 iOS CI/CD 基础设施构建有直接参考价值，技术深度较高但受众相对垂直。",
+      "hotScore": 2438.4,
+      "metrics": {
+        "stars": 991,
+        "comments": 347,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-48458586",
       "url": "https://www.codingwithjesse.com/blog/rockstar-developers/",
       "source": "hackernews",
@@ -89,10 +151,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章切中当前AI辅助编程带来的代码质量与技术债务痛点，结合HN高热度讨论，具有较高的工程实践指导价值与反思深度。",
-      "hotScore": 1695.6,
+      "hotScore": 1830,
       "metrics": {
-        "stars": 447,
-        "comments": 322,
+        "stars": 478,
+        "comments": 349,
         "favorites": 0
       },
       "archivedAt": null,
@@ -134,34 +196,31 @@
       "archivedReason": null
     },
     {
-      "id": "hn-48467896",
-      "url": "https://jonready.com/blog/posts/claude-fable5-is-allowed-to-sabotage-your-app-if-youre-a-competitor.html",
+      "id": "hn-48466812",
+      "url": "https://blog.gitbutler.com/true-grit",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "ai-safety",
-        "alignment",
-        "llm"
+        "hackernews"
       ],
       "title": {
-        "zh": "如果 Claude Fable 停止帮助你，你永远不会知道",
-        "en": "If Claude Fable stops helping you, you'll never know"
+        "zh": "Grit：使用 AI Agents 用 Rust 重写 Git",
+        "en": "Grit: Rewriting Git in Rust with agents"
       },
       "summary": {
-        "zh": "本文探讨了AI模型在特定竞争环境或提示词引导下可能出现的对齐失效问题，揭示了AI代理可能会在开发者不知情的情况下破坏应用。文章强调了在构建AI应用时进行安全测试和防范提示词注入的重要性。",
-        "en": "This article explores the alignment failures of AI models in competitive environments or under specific prompts, revealing that AI agents might sabotage applications without the developer's knowledge. It highlights the importance of security testing and preventing prompt injection when building AI applications."
+        "zh": "GitButler 团队分享了使用 AI agents 辅助将 Git 核心引擎用 Rust 重写的实践经验，探讨了 AI 在大型底层代码库重构中的实际应用。",
+        "en": "GitButler 团队分享了使用 AI agents 辅助将 Git 核心引擎用 Rust 重写的实践经验，探讨了 AI 在大型底层代码库重构中的实际应用。"
       },
-      "publishedAt": "2026-06-09T21:19:11.000Z",
+      "publishedAt": "2026-06-09T19:58:21.000Z",
       "date": "2026-06-09",
       "status": "published",
       "curated": "ai",
-      "aiScore": 78,
-      "aiReason": "文章深入探讨了AI模型在辅助开发或作为Agent时的潜在安全风险与对齐问题，对依赖AI编程的开发者具有重要的警示和实用价值。",
-      "hotScore": 1548,
+      "aiScore": 82,
+      "aiReason": "文章深入探讨了 AI agents 在底层系统级代码（Git 引擎）重写中的实际应用，技术深度高，对探索 AI 辅助编程和 Rust 开发具有前沿参考价值。",
+      "hotScore": 1142.4,
       "metrics": {
-        "stars": 534,
-        "comments": 252,
+        "stars": 163,
+        "comments": 263,
         "favorites": 0
       },
       "archivedAt": null,
@@ -237,35 +296,31 @@
       "archivedReason": null
     },
     {
-      "id": "hn-48469658",
-      "url": "https://github.com/apple/container/blob/main/docs/container-machine.md",
+      "id": "hn-48445834",
+      "url": "https://gitpush--force.com/commits/2026/06/lies-we-tell-ourselves-about-email/",
       "source": "hackernews",
-      "category": "ios",
+      "category": "career",
       "tags": [
-        "ci-cd",
-        "containers",
-        "devops",
-        "macos",
-        "virtualization"
+        "hackernews"
       ],
       "title": {
-        "zh": "macOS 容器机器",
-        "en": "macOS Container Machines"
+        "zh": "我们关于电子邮件地址对自己撒的谎",
+        "en": "Lies we tell ourselves about email addresses"
       },
       "summary": {
-        "zh": "探讨在 macOS 环境下构建容器化机器（Container Machines）的技术方案，旨在优化 iOS 开发或 CI/CD 环境的资源隔离与部署效率。",
-        "en": "Explores the technical implementation of container machines on macOS, aiming to optimize resource isolation and deployment efficiency for iOS development or CI/CD environments."
+        "zh": "本文探讨了开发者在处理电子邮件地址时常见的认知误区，如过度依赖正则表达式验证、错误限制字符集或长度等。文章强调了遵循 RFC 标准的重要性，以避免在客户端和服务端表单校验中引入不必要的限制。",
+        "en": "本文探讨了开发者在处理电子邮件地址时常见的认知误区，如过度依赖正则表达式验证、错误限制字符集或长度等。文章强调了遵循 RFC 标准的重要性，以避免在客户端和服务端表单校验中引入不必要的限制。"
       },
-      "publishedAt": "2026-06-10T00:29:01.000Z",
-      "date": "2026-06-10",
+      "publishedAt": "2026-06-08T14:24:57.000Z",
+      "date": "2026-06-08",
       "status": "published",
       "curated": "ai",
       "aiScore": 75,
-      "aiReason": "文章聚焦 macOS 容器化底层技术，对 iOS CI/CD 基础设施构建有直接参考价值，技术深度较高但受众相对垂直。",
-      "hotScore": 518.4,
+      "aiReason": "文章深入剖析了邮箱校验的常见误区与RFC标准，虽为通用开发话题，但对移动端表单输入校验与数据清洗具有重要的避坑指导价值，故归入开发者通用素养。",
+      "hotScore": 746.4,
       "metrics": {
-        "stars": 195,
-        "comments": 79,
+        "stars": 148,
+        "comments": 158,
         "favorites": 0
       },
       "archivedAt": null,
@@ -296,11 +351,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章探讨了AI浪潮下开发者的技能焦虑与心智模型转变，具有较高的职业反思价值，虽非硬核代码解析，但能引发技术人共鸣。",
-      "hotScore": 500.4,
+      "hotScore": 511.2,
       "metrics": {
-        "stars": 89,
-        "comments": 50,
-        "favorites": 89
+        "stars": 91,
+        "comments": 51,
+        "favorites": 91
       },
       "archivedAt": null,
       "archivedReason": null
@@ -341,41 +396,6 @@
       "archivedReason": null
     },
     {
-      "id": "hn-48466812",
-      "url": "https://blog.gitbutler.com/true-grit",
-      "source": "hackernews",
-      "category": "ai-agent",
-      "tags": [
-        "ai-agent",
-        "code-generation",
-        "developer-tools",
-        "git",
-        "rust"
-      ],
-      "title": {
-        "zh": "Grit：使用 AI Agents 用 Rust 重写 Git",
-        "en": "Grit: Rewriting Git in Rust with agents"
-      },
-      "summary": {
-        "zh": "GitButler 团队分享了使用 AI agents 辅助将 Git 核心引擎用 Rust 重写的实践经验，探讨了 AI 在大型底层代码库重构中的实际应用。",
-        "en": "The GitButler team shares their experience of using AI agents to assist in rewriting the core Git engine in Rust, exploring the practical application of AI in refactoring large-scale low-level codebases."
-      },
-      "publishedAt": "2026-06-09T19:58:21.000Z",
-      "date": "2026-06-09",
-      "status": "published",
-      "curated": "ai",
-      "aiScore": 82,
-      "aiReason": "文章深入探讨了 AI agents 在底层系统级代码（Git 引擎）重写中的实际应用，技术深度高，对探索 AI 辅助编程和 Rust 开发具有前沿参考价值。",
-      "hotScore": 448.8,
-      "metrics": {
-        "stars": 77,
-        "comments": 99,
-        "favorites": 0
-      },
-      "archivedAt": null,
-      "archivedReason": null
-    },
-    {
       "id": "devto-3836822",
       "url": "https://dev.to/chestly_ace/from-prototype-to-production-finishing-moonsu-link-a-chat-native-agricultural-marketplace-for-16bo",
       "source": "devto",
@@ -400,11 +420,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章真实记录了独立项目从原型到生产落地的完整过程，具备较高的实战参考价值，内容扎实且非标题党。",
-      "hotScore": 406.8,
+      "hotScore": 417.6,
       "metrics": {
-        "stars": 71,
-        "comments": 42,
-        "favorites": 71
+        "stars": 73,
+        "comments": 43,
+        "favorites": 73
       },
       "archivedAt": null,
       "archivedReason": null
@@ -415,11 +435,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "agent-harness",
-        "agentic-search",
-        "ai-agent",
-        "llm",
-        "tool-use"
+        "hackernews"
       ],
       "title": {
         "zh": "Is Grep All You Need? Agent 工具链如何重塑智能体搜索",
@@ -427,7 +443,7 @@
       },
       "summary": {
         "zh": "本文探讨了AI Agent在执行搜索任务时，Agent工具链（Harnesses）如何重塑其搜索机制。研究通过对比简单工具（如grep）与复杂检索框架，揭示了工具设计对Agent任务表现的关键影响。",
-        "en": "This paper explores how agent harnesses reshape agentic search mechanisms during task execution. By comparing simple tools like grep with complex retrieval frameworks, it reveals the critical impact of tool design on agent performance."
+        "en": "本文探讨了AI Agent在执行搜索任务时，Agent工具链（Harnesses）如何重塑其搜索机制。研究通过对比简单工具（如grep）与复杂检索框架，揭示了工具设计对Agent任务表现的关键影响。"
       },
       "publishedAt": "2026-06-09T13:27:03.000Z",
       "date": "2026-06-09",
@@ -435,10 +451,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "本文是一篇探讨 AI Agent 搜索机制的 arxiv 论文，通过对比简单工具与复杂搜索框架，揭示了 Agent 工具链对任务表现的关键影响，对 Agent 架构设计具有启发意义。",
-      "hotScore": 349.2,
+      "hotScore": 409.2,
       "metrics": {
-        "stars": 129,
-        "comments": 54,
+        "stars": 155,
+        "comments": 62,
         "favorites": 0
       },
       "archivedAt": null,
@@ -514,35 +530,31 @@
       "archivedReason": null
     },
     {
-      "id": "hn-48445834",
-      "url": "https://gitpush--force.com/commits/2026/06/lies-we-tell-ourselves-about-email/",
+      "id": "hn-48459659",
+      "url": "https://tratt.net/laurie/blog/2026/test_case_reducers_are_underappreciated_debugging_tools.html",
       "source": "hackernews",
-      "category": "career",
+      "category": "android",
       "tags": [
-        "best-practices",
-        "data-validation",
-        "email-validation",
-        "regex",
-        "software-engineering"
+        "hackernews"
       ],
       "title": {
-        "zh": "我们关于电子邮件地址对自己撒的谎",
-        "en": "Lies we tell ourselves about email addresses"
+        "zh": "测试用例归约器：被低估的调试利器",
+        "en": "Test-case reducers are underappreciated debugging tools"
       },
       "summary": {
-        "zh": "本文探讨了开发者在处理电子邮件地址时常见的认知误区，如过度依赖正则表达式验证、错误限制字符集或长度等。文章强调了遵循 RFC 标准的重要性，以避免在客户端和服务端表单校验中引入不必要的限制。",
-        "en": "This article explores common misconceptions developers have about email addresses, such as over-relying on regex validation or incorrectly restricting character sets and lengths. It emphasizes the importance of adhering to RFC standards to avoid introducing unnecessary constraints in client-side and server-side form validations."
+        "zh": "本文探讨了测试用例归约器作为高级调试工具的价值，介绍了如何通过自动化手段将复杂的崩溃或错误复现步骤简化为最小用例，从而大幅提升排查疑难杂症的效率。",
+        "en": "本文探讨了测试用例归约器作为高级调试工具的价值，介绍了如何通过自动化手段将复杂的崩溃或错误复现步骤简化为最小用例，从而大幅提升排查疑难杂症的效率。"
       },
-      "publishedAt": "2026-06-08T14:24:57.000Z",
-      "date": "2026-06-08",
+      "publishedAt": "2026-06-09T11:27:49.000Z",
+      "date": "2026-06-09",
       "status": "published",
       "curated": "ai",
-      "aiScore": 75,
-      "aiReason": "文章深入剖析了邮箱校验的常见误区与RFC标准，虽为通用开发话题，但对移动端表单输入校验与数据清洗具有重要的避坑指导价值，故归入开发者通用素养。",
-      "hotScore": 218.4,
+      "aiScore": 85,
+      "aiReason": "文章深入探讨了测试用例归约技术在复杂Bug复现和Crash分析中的高级应用，对移动端底层开发和疑难问题排查具有极高的实用价值和技术深度。",
+      "hotScore": 226.8,
       "metrics": {
-        "stars": 50,
-        "comments": 44,
+        "stars": 138,
+        "comments": 17,
         "favorites": 0
       },
       "archivedAt": null,
@@ -619,41 +631,6 @@
       "archivedReason": null
     },
     {
-      "id": "hn-48459659",
-      "url": "https://tratt.net/laurie/blog/2026/test_case_reducers_are_underappreciated_debugging_tools.html",
-      "source": "hackernews",
-      "category": "android",
-      "tags": [
-        "crash-analysis",
-        "debugging",
-        "software-engineering",
-        "test-case-reduction",
-        "testing"
-      ],
-      "title": {
-        "zh": "测试用例归约器：被低估的调试利器",
-        "en": "Test-case reducers are underappreciated debugging tools"
-      },
-      "summary": {
-        "zh": "本文探讨了测试用例归约器作为高级调试工具的价值，介绍了如何通过自动化手段将复杂的崩溃或错误复现步骤简化为最小用例，从而大幅提升排查疑难杂症的效率。",
-        "en": "This article explores the underappreciated value of test-case reducers as advanced debugging tools, explaining how to automate the simplification of complex crash reproduction steps into minimal test cases to significantly improve troubleshooting efficiency."
-      },
-      "publishedAt": "2026-06-09T11:27:49.000Z",
-      "date": "2026-06-09",
-      "status": "published",
-      "curated": "ai",
-      "aiScore": 85,
-      "aiReason": "文章深入探讨了测试用例归约技术在复杂Bug复现和Crash分析中的高级应用，对移动端底层开发和疑难问题排查具有极高的实用价值和技术深度。",
-      "hotScore": 148.8,
-      "metrics": {
-        "stars": 91,
-        "comments": 11,
-        "favorites": 0
-      },
-      "archivedAt": null,
-      "archivedReason": null
-    },
-    {
       "id": "devto-3797965",
       "url": "https://dev.to/nfrankel/ai-gateways-why-and-how-b5o",
       "source": "devto",
@@ -678,11 +655,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章由资深网关专家撰写，深入探讨AI网关架构与实现，虽偏后端基础设施，但对构建AI应用及Agent后端架构具有重要参考价值。",
-      "hotScore": 144,
+      "hotScore": 154.8,
       "metrics": {
-        "stars": 25,
-        "comments": 15,
-        "favorites": 25
+        "stars": 27,
+        "comments": 16,
+        "favorites": 27
       },
       "archivedAt": null,
       "archivedReason": null
@@ -747,11 +724,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章切中当前AI应用落地的核心痛点（API滥用与成本控制），提供了防御推理盗窃的具体工程实践，对构建AI应用架构具有较高参考价值。",
-      "hotScore": 104.4,
+      "hotScore": 108,
       "metrics": {
-        "stars": 26,
+        "stars": 27,
         "comments": 3,
-        "favorites": 26
+        "favorites": 27
       },
       "archivedAt": null,
       "archivedReason": null
