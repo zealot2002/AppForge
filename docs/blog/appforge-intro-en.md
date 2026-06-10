@@ -10,13 +10,19 @@ When things slowed down recently, I built a pure-frontend, all-in-one toolbox fo
 
 ---
 
-## Resource Preview: stop digging through folders
+## Resource Preview: find one icon in 2,870 files
 
-This was the first module I built — and the one I use most.
+This was the first module I built — and the one I use most — because it hits a daily pain point for our **40-person app team**.
 
-Finding assets is painful: deep directory trees, SVG/Lottie/Iconfont that won't preview in Finder. Pick a local project folder, AppForge scans everything, recognizes SVG, WebP, PNG, GIF, Lottie, audio/video, and more. Click to preview, search by keyword, filter by type. Results are cached locally so you don't rescan every time — great when onboarding to a new project or auditing redundant assets.
+One project scan surfaces **2,870** resource files. Search `close` and you get **80+** near-identical close icons: inconsistent names, scattered paths, zero discipline. Can I push the whole team to clean this up overnight? Honestly, no.
 
-![Resource preview — search, filter, instant preview](https://appforge-7tw.pages.dev/blog/screenshots/assets_en.png)
+But one missing asset blocks your whole flow. My take is simple: **if I can't fix the mess, I can at least find what I need in seconds.**
+
+Select a local project folder — AppForge scans everything and recognizes SVG, WebP, PNG, GIF, Lottie, Vector, Iconfont, and more. The screenshot shows it in action: search `close`, filter Vector, 81 matches with instant preview and full paths. No Finder spelunking, no guessing the rest of the filename.
+
+Results cache locally — reopen and you're ready. Onboarding legacy projects, auditing duplicate assets, or chasing "that little X close icon" — what used to take minutes now takes seconds.
+
+![Resource preview — search close among 2,870 assets](https://appforge-7tw.pages.dev/blog/screenshots/assets_en.png)
 
 ---
 
