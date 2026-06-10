@@ -4,8 +4,6 @@ import { useI18n } from '../../i18n'
 import { useDebouncedSearchTrack } from '../../utils/useDebouncedSearchTrack'
 import { trackArticles } from '../../utils/trackEvent'
 import { TabBar, ToolPanel } from '../ui'
-import ArticlesPipelineModal from './articles/ArticlesPipelineModal'
-import ArticlesValueBanner from './articles/ArticlesValueBanner'
 
 function ArticleTag({ tag }) {
   return (
@@ -75,15 +73,11 @@ export default function ArticlesTool() {
   const lang = locale === 'en' ? 'en' : 'zh'
   const [category, setCategory] = useState('hot')
   const [query, setQuery] = useState('')
-  const [reportOpen, setReportOpen] = useState(false)
 
-  const tabs = [
-    ...ARTICLE_CATEGORIES.map((item) => ({
-      id: item.id,
-      label: t(`articles.categories.${item.id}`),
-    })),
-    { id: 'all', label: t('articles.categoryAll') },
-  ]
+  const tabs = ARTICLE_CATEGORIES.map((item) => ({
+    id: item.id,
+    label: t(`articles.categories.${item.id}`),
+  }))
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase()
@@ -91,7 +85,7 @@ export default function ArticlesTool() {
 
     if (category === 'hot') {
       list = [...list].sort((a, b) => (b.hotScore ?? 0) - (a.hotScore ?? 0))
-    } else if (category !== 'all') {
+    } else {
       list = list.filter((article) => article.category === category)
     }
 
@@ -108,20 +102,7 @@ export default function ArticlesTool() {
   useDebouncedSearchTrack('articles_search', query, filtered.length)
 
   return (
-    <>
-      <ArticlesValueBanner
-        onOpenReport={() => {
-          trackArticles('pipeline_open', { place: 'articles' })
-          setReportOpen(true)
-        }}
-      />
-      <ArticlesPipelineModal
-        open={reportOpen}
-        onClose={() => setReportOpen(false)}
-        place="articles"
-      />
-
-      <ToolPanel>
+    <ToolPanel>
         <input
           type="search"
           value={query}
@@ -151,6 +132,5 @@ export default function ArticlesTool() {
           </div>
         )}
       </ToolPanel>
-    </>
   )
 }

@@ -1,11 +1,9 @@
-import { useMemo, useState } from 'react'
+import { useMemo } from 'react'
 import { Link } from 'react-router-dom'
 import { ARTICLES } from '../data/articles-db'
 import { ARTICLES_REPORT } from '../data/articles-report'
 import { useI18n } from '../i18n'
 import { trackArticles } from '../utils/trackEvent'
-import ArticlesFunnelSummary from './tools/articles/ArticlesFunnelSummary'
-import ArticlesPipelineModal from './tools/articles/ArticlesPipelineModal'
 
 const PREVIEW_COUNT = 3
 const ARTICLES_BADGE = '/images/articles-badge.png'
@@ -54,9 +52,7 @@ function PreviewCard({ article, lang, t }) {
 export default function HomeArticlesSpotlight() {
   const { t, locale } = useI18n()
   const lang = locale === 'en' ? 'en' : 'zh'
-  const [reportOpen, setReportOpen] = useState(false)
   const report = ARTICLES_REPORT
-  const funnel = report.funnel ?? {}
 
   const preview = useMemo(
     () => [...ARTICLES].sort((a, b) => (b.hotScore ?? 0) - (a.hotScore ?? 0)).slice(0, PREVIEW_COUNT),
@@ -93,10 +89,6 @@ export default function HomeArticlesSpotlight() {
           </div>
         </div>
 
-        <div className="mb-4">
-          <ArticlesFunnelSummary funnel={funnel} report={report} variant="compact" />
-        </div>
-
         <div className="mb-4 flex flex-wrap gap-2">
           {highlights.map((item) => (
             <span
@@ -128,16 +120,6 @@ export default function HomeArticlesSpotlight() {
           >
             {t('home.articlesSpotlight.viewAll')}
           </Link>
-          <button
-            type="button"
-            onClick={() => {
-              trackArticles('pipeline_open', { place: 'home' })
-              setReportOpen(true)
-            }}
-            className="rounded-lg border border-violet-200 bg-white px-4 py-2 text-sm font-semibold text-violet-700 hover:bg-violet-50"
-          >
-            {t('home.articlesSpotlight.viewPipeline')}
-          </button>
           <span className="text-xs text-slate-500">
             {t('home.articlesSpotlight.updated', {
               time: formatRelative(report.runAt || report.exportedAt, lang),
@@ -145,12 +127,6 @@ export default function HomeArticlesSpotlight() {
           </span>
         </div>
       </section>
-
-      <ArticlesPipelineModal
-        open={reportOpen}
-        onClose={() => setReportOpen(false)}
-        place="home"
-      />
     </>
   )
 }
