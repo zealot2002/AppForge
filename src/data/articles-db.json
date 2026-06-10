@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-09T10:09:53.951Z",
+  "exportedAt": "2026-06-10T00:41:29.260Z",
   "articles": [
     {
       "id": "hn-48446893",
@@ -77,10 +77,10 @@
       "source": "hackernews",
       "category": "ios",
       "tags": [
+        "apple-music",
+        "automation",
         "ios",
-        "media-control",
-        "reverse-engineering",
-        "system-events",
+        "shortcuts",
         "workaround"
       ],
       "title": {
@@ -88,20 +88,54 @@
         "en": "Stop the Apple Music app from launching"
       },
       "summary": {
-        "zh": "本文介绍了一种阻止 Apple Music 应用自动启动的方法，通过拦截或重定向 iOS/macOS 系统的媒体播放事件来解决这一长期痛点。文章探讨了系统底层的事件分发机制及相应的绕过方案。",
-        "en": "This article presents a method to prevent the Apple Music app from launching automatically by intercepting or redirecting media playback events in iOS/macOS. It explores the underlying system event dispatch mechanism and provides a practical workaround for a long-standing user pain point."
+        "zh": "文章介绍了一种利用 iOS 快捷指令或系统设置组合来拦截并阻止 Apple Music 自动启动的巧妙方法，解决了 iOS 用户长期以来的痛点。",
+        "en": "The article introduces a clever workaround using iOS Shortcuts or system settings to intercept and prevent Apple Music from auto-launching, solving a long-standing pain point for iOS users."
       },
       "publishedAt": "2026-06-08T17:01:43.000Z",
       "date": "2026-06-08",
       "status": "published",
       "curated": "ai",
-      "aiScore": 78,
-      "aiReason": "文章直击 iOS 系统媒体事件分发的痛点，提供了具体的拦截方案，对理解 iOS 系统底层事件处理机制及逆向工程有参考价值。",
-      "hotScore": 1586.4,
+      "aiScore": 80,
+      "aiReason": "文章提供了解决 iOS 经典痛点的巧妙系统级 Workaround，实用性极强且在 Hacker News 上引发了广泛共鸣。",
+      "hotScore": 1701.6,
       "metrics": {
-        "stars": 590,
-        "comments": 240,
+        "stars": 638,
+        "comments": 260,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-3806074",
+      "url": "https://dev.to/sylwia-lask/is-this-how-well-build-websites-soon-webmcp-live-demo--2e33",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "model-context-protocol",
+        "web-development",
+        "webmcp"
+      ],
+      "title": {
+        "zh": "我们很快会这样构建网站吗？（webMCP 现场演示 🚀）",
+        "en": "Is This How We'll Build Websites Soon? (webMCP Live Demo 🚀)"
+      },
+      "summary": {
+        "zh": "文章回顾了Web开发从移动端适配到AI时代的演进，并通过Live Demo展示了webMCP（模型上下文协议）在Web构建中的实际应用与未来潜力。",
+        "en": "The article reviews the evolution of web development from mobile adaptation to the AI era, demonstrating the practical application and future potential of webMCP (Model Context Protocol) in web building through a live demo."
+      },
+      "publishedAt": "2026-06-03T07:11:55Z",
+      "date": "2026-06-03",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章以移动端适配为切入点探讨AI时代的Web构建，webMCP概念新颖且时效性强，但作为社区文章技术深度偏向概念与演示。",
+      "hotScore": 896.4,
+      "metrics": {
+        "stars": 125,
+        "comments": 124,
+        "favorites": 125
       },
       "archivedAt": null,
       "archivedReason": null
@@ -142,36 +176,35 @@
       "archivedReason": null
     },
     {
-      "id": "devto-3806074",
-      "url": "https://dev.to/sylwia-lask/is-this-how-well-build-websites-soon-webmcp-live-demo--2e33",
-      "source": "devto",
+      "id": "hn-48458586",
+      "url": "https://www.codingwithjesse.com/blog/rockstar-developers/",
+      "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "llm",
-        "mcp",
-        "model-context-protocol",
-        "web-development"
+        "ai-coding",
+        "code-quality",
+        "software-engineering",
+        "technical-debt"
       ],
       "title": {
-        "zh": "我们很快会这样建网站吗？(webMCP 现场演示 🚀)",
-        "en": "Is This How We'll Build Websites Soon? (webMCP Live Demo 🚀)"
+        "zh": "清理AI明星开发者留下的烂摊子",
+        "en": "Cleaning up after AI rockstar developers"
       },
       "summary": {
-        "zh": "本文探讨了 Model Context Protocol (MCP) 在 Web 开发中的前沿应用，并通过实际演示展示了如何利用 webMCP 构建下一代网站。",
-        "en": "This article explores the cutting-edge application of Model Context Protocol (MCP) in web development, demonstrating how to build next-generation websites using webMCP through a live demo."
+        "zh": "本文探讨了团队中过度依赖AI工具生成代码所引发的技术债务问题，并分享了清理和维护这些“AI明星开发者”留下的代码烂摊子的工程实践与反思。",
+        "en": "This article explores the technical debt caused by over-relying on AI tools for code generation, sharing engineering practices and reflections on cleaning up and maintaining the resulting codebase."
       },
-      "publishedAt": "2026-06-03T07:11:55Z",
-      "date": "2026-06-03",
+      "publishedAt": "2026-06-09T09:10:10.000Z",
+      "date": "2026-06-09",
       "status": "published",
       "curated": "ai",
-      "aiScore": 80,
-      "aiReason": "文章聚焦前沿的 webMCP 技术并提供实际演示，在 AI Agent 与 Web 结合领域具有较好的探索价值与时效性。",
-      "hotScore": 878.4,
+      "aiScore": 85,
+      "aiReason": "文章切中当前AI辅助编程带来的代码质量与技术债务痛点，结合HN高热度讨论，具有较高的工程实践指导价值与反思深度。",
+      "hotScore": 517.2,
       "metrics": {
-        "stars": 125,
-        "comments": 118,
-        "favorites": 125
+        "stars": 158,
+        "comments": 91,
+        "favorites": 0
       },
       "archivedAt": null,
       "archivedReason": null
@@ -246,6 +279,40 @@
       "archivedReason": null
     },
     {
+      "id": "hn-48451723",
+      "url": "https://cognition.ai/blog/frontier-code",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "code-generation",
+        "cognition-ai",
+        "llm"
+      ],
+      "title": {
+        "zh": "FrontierCode",
+        "en": "FrontierCode"
+      },
+      "summary": {
+        "zh": "Cognition AI 官方发布 FrontierCode，探讨其在代码生成与 AI 智能体领域的最新技术进展与模型能力。",
+        "en": "Cognition AI officially introduces FrontierCode, exploring the latest technical advancements and model capabilities in code generation and AI agents."
+      },
+      "publishedAt": "2026-06-08T20:45:03.000Z",
+      "date": "2026-06-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "Cognition AI 官方发布的前沿代码模型技术博客，探讨 AI 在代码生成与智能体领域的最新进展，具有较高的技术参考价值。",
+      "hotScore": 450,
+      "metrics": {
+        "stars": 231,
+        "comments": 48,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "devto-3836822",
       "url": "https://dev.to/chestly_ace/from-prototype-to-production-finishing-moonsu-link-a-chat-native-agricultural-marketplace-for-16bo",
       "source": "devto",
@@ -310,41 +377,6 @@
         "stars": 54,
         "comments": 29,
         "favorites": 54
-      },
-      "archivedAt": null,
-      "archivedReason": null
-    },
-    {
-      "id": "hn-48451723",
-      "url": "https://cognition.ai/blog/frontier-code",
-      "source": "hackernews",
-      "category": "ai-agent",
-      "tags": [
-        "ai-agent",
-        "code-generation",
-        "cognition-ai",
-        "llm",
-        "software-engineering"
-      ],
-      "title": {
-        "zh": "FrontierCode：前沿代码生成与 AI 编程代理",
-        "en": "FrontierCode"
-      },
-      "summary": {
-        "zh": "Cognition AI 发布 FrontierCode，探讨前沿代码生成模型与 AI 编程代理的最新技术进展及能力评估。",
-        "en": "Cognition AI introduces FrontierCode, detailing the latest advancements and capability evaluations of frontier code generation models and AI coding agents."
-      },
-      "publishedAt": "2026-06-08T20:45:03.000Z",
-      "date": "2026-06-08",
-      "status": "published",
-      "curated": "ai",
-      "aiScore": 75,
-      "aiReason": "Cognition AI 官方发布的关于前沿代码生成与 AI 编程代理的技术博客，内容聚焦 AI Agent 在软件工程中的深度应用。",
-      "hotScore": 236.4,
-      "metrics": {
-        "stars": 120,
-        "comments": 20,
-        "favorites": 0
       },
       "archivedAt": null,
       "archivedReason": null
@@ -455,6 +487,41 @@
       "archivedReason": null
     },
     {
+      "id": "devto-3711597",
+      "url": "https://dev.to/googlecloud/surviving-the-eviction-how-to-build-interrupt-resilient-ai-workloads-on-gke-5581",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-workloads",
+        "cloud-native",
+        "fault-tolerance",
+        "gke",
+        "kubernetes"
+      ],
+      "title": {
+        "zh": "应对驱逐：如何在 GKE 上构建抗中断的 AI 工作负载",
+        "en": "Surviving the eviction: How to build interrupt-resilient AI workloads on GKE"
+      },
+      "summary": {
+        "zh": "本文介绍了在 Google Kubernetes Engine (GKE) 上构建抗中断 AI 工作负载的策略，重点讲解了如何应对 Spot 虚拟机的驱逐问题以保证 AI 任务的连续性。",
+        "en": "This article explores strategies for building interrupt-resilient AI workloads on Google Kubernetes Engine (GKE), focusing on handling Spot VM evictions to ensure AI job continuity."
+      },
+      "publishedAt": "2026-06-02T20:02:20Z",
+      "date": "2026-06-02",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "谷歌官方出品的云原生AI基础设施实践，技术扎实且具实用价值，虽偏向后端架构但为AI系统部署提供了重要参考。",
+      "hotScore": 129.6,
+      "metrics": {
+        "stars": 31,
+        "comments": 5,
+        "favorites": 31
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "devto-3822232",
       "url": "https://dev.to/morganwilliscloud/inference-theft-your-ai-endpoint-is-someone-elses-free-model-579p",
       "source": "devto",
@@ -462,23 +529,24 @@
       "tags": [
         "ai-security",
         "api-security",
+        "bot-detection",
         "cost-optimization",
-        "llm-ops"
+        "llmops"
       ],
       "title": {
-        "zh": "推理盗窃：你的AI端点正沦为他人的免费模型",
+        "zh": "推理盗窃：你的AI端点正成为他人的免费模型",
         "en": "Inference Theft: Your AI Endpoint Is Someone Else's Free Model"
       },
       "summary": {
-        "zh": "本文探讨了如何防御AI端点免受推理盗窃和拒绝钱包攻击，介绍了机器人检测、安全护栏、成本感知路由及预算控制等具体防御策略。",
-        "en": "This article explores how to defend AI endpoints against inference theft and denial-of-wallet attacks, detailing strategies like bot detection, guardrails, cost-aware routing, and budget controls."
+        "zh": "本文探讨了如何防御AI端点免受推理盗窃和“拒绝钱包”攻击，介绍了机器人检测、安全护栏、成本感知路由和预算控制等具体防护策略。",
+        "en": "This article explores how to defend AI endpoints against inference theft and denial-of-wallet attacks, covering defense strategies like bot detection, guardrails, cost-aware routing, and budget controls."
       },
       "publishedAt": "2026-06-05T13:37:59Z",
       "date": "2026-06-05",
       "status": "published",
       "curated": "ai",
-      "aiScore": 75,
-      "aiReason": "文章切中当前AI应用落地的核心痛点（API滥用与成本控制），提供了防御推理盗窃的具体工程实践，对构建AI应用架构具有较高参考价值。",
+      "aiScore": 82,
+      "aiReason": "文章切中AI应用工程化中的成本与安全痛点，提供了具体的端点防护与成本控制策略，具有较高的实用价值与时效性。",
       "hotScore": 104.4,
       "metrics": {
         "stars": 26,
