@@ -505,6 +505,30 @@ function TypeFilter({ activeType, onChange, filters }) {
 
 const COOKIE_NAME = 'appforge_assets'
 
+/** 跨路由 tab 切换时保留扫描结果（组件卸载不丢） */
+const assetsThumbnailCache = {}
+const assetsFileContentCache = {}
+let assetsSession = null
+
+function revokeAssetBlobUrls() {
+  Object.values(assetsThumbnailCache).forEach((url) => {
+    if (typeof url === 'string' && url.startsWith('blob:')) {
+      URL.revokeObjectURL(url)
+    }
+  })
+  Object.keys(assetsThumbnailCache).forEach((key) => delete assetsThumbnailCache[key])
+  Object.keys(assetsFileContentCache).forEach((key) => delete assetsFileContentCache[key])
+}
+
+function persistAssetsSession(state) {
+  assetsSession = state
+}
+
+function clearAssetsSession() {
+  revokeAssetBlobUrls()
+  assetsSession = null
+}
+
 function getCookie(name) {
   const value = `; ${document.cookie}`
   const parts = value.split(`; ${name}=`)
@@ -536,8 +560,6 @@ export default function AssetPreviewTool() {
   const [pathsConfig, setPathsConfig] = useState(DEFAULT_PATHS_CONFIG)
   const [isDemo, setIsDemo] = useState(false)
   const fileInputRef = useRef(null)
-  const thumbnailCache = useRef({})
-  const fileContentCache = useRef({})
 
   const saveToCookie = useCallback((fileList, project) => {
     try {
@@ -560,8 +582,8 @@ export default function AssetPreviewTool() {
     const updatedFiles = fileList.map((f) => ({ ...f }))
     for (const file of updatedFiles) {
       const cacheKey = file.name + file.path
-      if (thumbnailCache.current[cacheKey]) {
-        file.thumbnail = thumbnailCache.current[cacheKey]
+      if (assetsThumbnailCache[cacheKey]) {
+        file.thumbnail = assetsThumbnailCache[cacheKey]
         continue
       }
 
@@ -576,12 +598,12 @@ export default function AssetPreviewTool() {
             const data = await res.blob()
             if (file.type === 'vector') {
               file.vectorXml = await data.text()
-              fileContentCache.current[cacheKey] = file.vectorXml
+              assetsFileContentCache[cacheKey] = file.vectorXml
               const url = androidVectorToSvgBlobUrl(file.vectorXml)
-              thumbnailCache.current[cacheKey] = url
+              assetsThumbnailCache[cacheKey] = url
               file.thumbnail = url
             } else {
-              fileContentCache.current[cacheKey] = data
+              assetsFileContentCache[cacheKey] = data
             }
           }
         } catch {
@@ -598,9 +620,9 @@ export default function AssetPreviewTool() {
             if (fileData) xml = await fileData.text()
           }
           if (xml) {
-            fileContentCache.current[cacheKey] = xml
+            assetsFileContentCache[cacheKey] = xml
             const url = androidVectorToSvgBlobUrl(xml)
-            thumbnailCache.current[cacheKey] = url
+            assetsThumbnailCache[cacheKey] = url
             file.thumbnail = url
           } else {
             file.thumbnail = placeholder
@@ -621,11 +643,11 @@ export default function AssetPreviewTool() {
       try {
         if (file.type === 'svg' || file.type === 'webp' || file.type === 'png' || file.type === 'jpeg' || file.type === 'gif') {
           const url = URL.createObjectURL(fileData)
-          thumbnailCache.current[cacheKey] = url
+          assetsThumbnailCache[cacheKey] = url
           file.thumbnail = url
-          fileContentCache.current[cacheKey] = fileData
+          assetsFileContentCache[cacheKey] = fileData
         } else if (file.type === 'lottie' || file.type === 'audio' || file.type === 'video' || file.type === 'pdf') {
-          fileContentCache.current[cacheKey] = fileData
+          assetsFileContentCache[cacheKey] = fileData
           file.thumbnail = placeholder
         } else {
           file.thumbnail = placeholder
@@ -640,6 +662,7 @@ export default function AssetPreviewTool() {
   const loadDemoAssets = useCallback(async () => {
     trackAssets('scan', { source: 'demo' })
     setScanning(true)
+    revokeAssetBlobUrls()
     setProjectName(DEMO_PROJECT_NAME)
     setIsDemo(true)
     setSearchQuery('')
@@ -656,6 +679,16 @@ export default function AssetPreviewTool() {
 
   useEffect(() => {
     const init = async () => {
+      if (assetsSession?.files?.length) {
+        setFiles(assetsSession.files)
+        setProjectName(assetsSession.projectName || '')
+        setIsDemo(assetsSession.isDemo ?? false)
+        setPathsConfig(assetsSession.pathsConfig || DEFAULT_PATHS_CONFIG)
+        setSearchQuery(assetsSession.searchQuery || '')
+        setActiveType(assetsSession.activeType || 'all')
+        return
+      }
+
       const savedData = getCookie(COOKIE_NAME)
       if (savedData) {
         try {
@@ -676,16 +709,17 @@ export default function AssetPreviewTool() {
   }, [generateThumbnails, loadDemoAssets])
 
   useEffect(() => {
-    return () => {
-      Object.values(thumbnailCache.current).forEach(url => {
-        if (url.startsWith('blob:')) {
-          URL.revokeObjectURL(url)
-        }
+    if (files.length > 0 || isDemo) {
+      persistAssetsSession({
+        files,
+        projectName,
+        isDemo,
+        pathsConfig,
+        searchQuery,
+        activeType,
       })
-      thumbnailCache.current = {}
-      fileContentCache.current = {}
     }
-  }, [])
+  }, [files, projectName, isDemo, pathsConfig, searchQuery, activeType])
 
   const typeFilters = [
     { id: 'all', label: t('assets.typeAll') },
@@ -741,6 +775,7 @@ export default function AssetPreviewTool() {
     try {
       setScanning(true)
       setIsDemo(false)
+      revokeAssetBlobUrls()
       const dirHandle = await window.showDirectoryPicker()
       const projectName = dirHandle.name
       setProjectName(projectName)
@@ -764,6 +799,7 @@ export default function AssetPreviewTool() {
 
     setScanning(true)
     setIsDemo(false)
+    revokeAssetBlobUrls()
     const projectName = 'selected folder'
     setProjectName(projectName)
 
@@ -783,13 +819,7 @@ export default function AssetPreviewTool() {
   }
 
   const clearAll = () => {
-    Object.values(thumbnailCache.current).forEach(url => {
-      if (url.startsWith('blob:')) {
-        URL.revokeObjectURL(url)
-      }
-    })
-    thumbnailCache.current = {}
-    fileContentCache.current = {}
+    clearAssetsSession()
     setFiles([])
     setFilteredFiles([])
     setSearchQuery('')
@@ -1041,7 +1071,7 @@ export default function AssetPreviewTool() {
         <PreviewModal
           file={selectedFile}
           allFiles={files}
-          contentCache={fileContentCache.current}
+          contentCache={assetsFileContentCache}
           onClose={() => setSelectedFile(null)}
         />
       )}
