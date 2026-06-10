@@ -6,7 +6,7 @@
 
 趁着前段时间手头项目不忙，我干脆自己动手攒了一个纯前端的一站式工具站，把日常高频要用的功能整合进去，取名叫 **AppForge**。核心能力都在浏览器本地运行，文件不用上传到服务器；用着顺手，也踏实。
 
-![AppForge 首页 — AI 精选 + 实用工具](https://appforge.pages.dev/blog/screenshots/home.png)
+![AppForge 首页 — AI 精选 + 实用工具](https://appforge-7tw.pages.dev/blog/screenshots/home.png)
 
 ---
 
@@ -16,7 +16,7 @@
 
 平时找素材太麻烦：目录层级深，SVG、Lottie、Iconfont 没法直接预览，找一张图往往要开好几个工具。现在选中本地项目目录，自动扫描资源，识别 SVG、WebP、PNG、GIF、Lottie、音视频等格式，点一下就能预览，还支持关键词搜索和类型筛选。扫过一次会走本地缓存，下次打开不用重扫——接手新项目、排查冗余资源时，能省不少时间。
 
-![资源预览 — 搜索、筛选、即时预览](https://appforge.pages.dev/blog/screenshots/assets.png)
+![资源预览 — 搜索、筛选、即时预览](https://appforge-7tw.pages.dev/blog/screenshots/assets.png)
 
 ---
 
@@ -26,7 +26,7 @@
 
 以前要么开设计软件，要么找好几个在线工具来回传文件。现在转换模块支持常见格式互转、智能压缩、背景移除等，处理在本地完成，拖进去就能出结果。
 
-![文件转换 — 格式互转、HEIC、压缩](https://appforge.pages.dev/blog/screenshots/convert.png)
+![文件转换 — 格式互转、HEIC、压缩](https://appforge-7tw.pages.dev/blog/screenshots/convert.png)
 
 ---
 
@@ -36,7 +36,7 @@
 
 以前要么装桌面工具，要么找在线站点传安装包。现在在 AppForge 里本地拖拽 APK，就能查看包信息、Manifest、权限、组件等，也支持导出内部资源。需要反编译看代码时，可以一键跳转 JADX。
 
-![APK 解析 — 包信息、权限、组件](https://appforge.pages.dev/blog/screenshots/apk.png)
+![APK 解析 — 包信息、权限、组件](https://appforge-7tw.pages.dev/blog/screenshots/apk.png)
 
 ---
 
@@ -44,7 +44,7 @@
 
 报错堆栈、设计稿文案、文档里的代码片段——经常要从截图里提文字。OCR 模块基于本地引擎，支持中英文，可批量处理，识别完直接复制，文件不出本机。
 
-![图文识别 — 中英文 OCR](https://appforge.pages.dev/blog/screenshots/ocr.png)
+![图文识别 — 中英文 OCR](https://appforge-7tw.pages.dev/blog/screenshots/ocr.png)
 
 ---
 
@@ -52,7 +52,7 @@
 
 JSON 格式化、Base64 / URL / Unicode 编解码、正则测试、时间戳转换……都是些零散但离不了的小工具。以前书签里存了十几个站点，现在归到一处，还内置邮箱、手机号、身份证、IP 等常用正则预设，调试时切过来就能用。
 
-![小工具 — JSON、正则、Base64 等](https://appforge.pages.dev/blog/screenshots/format.png)
+![小工具 — JSON、正则、Base64 等](https://appforge-7tw.pages.dev/blog/screenshots/format.png)
 
 ---
 
@@ -62,7 +62,7 @@ JSON 格式化、Base64 / URL / Unicode 编解码、正则测试、时间戳转�
 
 所以我做了 **AI 精选技术文** 板块：从 DEV、Hacker News 等源抓取候选，由 LLM 逐篇评分筛选，只保留高质量内容；**每日更新，历史精选持续累加**，不是每天换一批把旧的冲掉。支持分类浏览和中英文阅读，相当于有人帮我把了第一道关。
 
-![AI 精选技术文 — 分类浏览、评分与推荐理由](https://appforge.pages.dev/blog/screenshots/articles.png)
+![AI 精选技术文 — 分类浏览、评分与推荐理由](https://appforge-7tw.pages.dev/blog/screenshots/articles.png)
 
 ---
 
@@ -70,7 +70,7 @@ JSON 格式化、Base64 / URL / Unicode 编解码、正则测试、时间戳转�
 
 写小 demo、测功能，经常要找免费开放接口，每次都要搜、试、记。我整理了一批常用 API，按类别分好，附带调用示例，要用时直接查。
 
-![开放 API — 分类速查](https://appforge.pages.dev/blog/screenshots/apis.png)
+![开放 API — 分类速查](https://appforge-7tw.pages.dev/blog/screenshots/apis.png)
 
 ---
 
@@ -90,6 +90,6 @@ JSON 格式化、Base64 / URL / Unicode 编解码、正则测试、时间戳转�
 
 ---
 
-**👉 立即体验：[https://appforge.pages.dev](https://appforge.pages.dev)**
+**👉 立即体验：[https://appforge-7tw.pages.dev](https://appforge-7tw.pages.dev)**
 
 **AppForge** —— AI 筛资讯，实用工具随开随用，一站式搞定。

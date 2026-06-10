@@ -6,7 +6,7 @@ Finding image assets means digging through folders layer by layer — SVG and Lo
 
 When things slowed down recently, I built a pure-frontend, all-in-one toolbox for the tasks I reach for every day. I call it **AppForge**. Core features run locally in the browser — files never leave your machine.
 
-![AppForge homepage — AI picks + dev tools](https://appforge.pages.dev/blog/screenshots/home_en.png)
+![AppForge homepage — AI picks + dev tools](https://appforge-7tw.pages.dev/blog/screenshots/home_en.png)
 
 ---
 
@@ -16,7 +16,7 @@ This was the first module I built — and the one I use most.
 
 Finding assets is painful: deep directory trees, SVG/Lottie/Iconfont that won't preview in Finder. Pick a local project folder, AppForge scans everything, recognizes SVG, WebP, PNG, GIF, Lottie, audio/video, and more. Click to preview, search by keyword, filter by type. Results are cached locally so you don't rescan every time — great when onboarding to a new project or auditing redundant assets.
 
-![Resource preview — search, filter, instant preview](https://appforge.pages.dev/blog/screenshots/assets_en.png)
+![Resource preview — search, filter, instant preview](https://appforge-7tw.pages.dev/blog/screenshots/assets_en.png)
 
 ---
 
@@ -26,7 +26,7 @@ After finding assets comes format work: SVG → PNG for multi-platform, PNG → 
 
 Instead of design software or multiple upload sites, the convert module handles format conversion, smart compression, and background removal — all locally. Drop files in, download results.
 
-![File conversion — formats, HEIC, compression](https://appforge.pages.dev/blog/screenshots/convert_en.png)
+![File conversion — formats, HEIC, compression](https://appforge-7tw.pages.dev/blog/screenshots/convert_en.png)
 
 ---
 
@@ -36,7 +36,7 @@ Android devs regularly need to inspect APKs: competitor package names and versio
 
 Drag an APK into AppForge to view package info, Manifest, permissions, components, and export internal assets. Need decompilation? One click to JADX.
 
-![APK inspector — package info, permissions, components](https://appforge.pages.dev/blog/screenshots/apk_en.png)
+![APK inspector — package info, permissions, components](https://appforge-7tw.pages.dev/blog/screenshots/apk_en.png)
 
 ---
 
@@ -44,7 +44,7 @@ Drag an APK into AppForge to view package info, Manifest, permissions, component
 
 Stack traces, design copy, code snippets in docs — often trapped in screenshots. The OCR module runs locally, supports Chinese and English, batch processing, one-click copy. Files stay on your machine.
 
-![Image OCR — Chinese & English](https://appforge.pages.dev/blog/screenshots/ocr_en.png)
+![Image OCR — Chinese & English](https://appforge-7tw.pages.dev/blog/screenshots/ocr_en.png)
 
 ---
 
@@ -52,7 +52,7 @@ Stack traces, design copy, code snippets in docs — often trapped in screenshot
 
 JSON formatting, Base64 / URL / Unicode encode-decode, regex testing, timestamp conversion — small but essential. Built-in presets for email, phone, ID, IP, and more.
 
-![Mini tools — JSON, regex, Base64, and more](https://appforge.pages.dev/blog/screenshots/format_en.png)
+![Mini tools — JSON, regex, Base64, and more](https://appforge-7tw.pages.dev/blog/screenshots/format_en.png)
 
 ---
 
@@ -62,7 +62,7 @@ Another big pain point. As a mobile developer I skim tons of tech content daily 
 
 The **AI-curated articles** section pulls candidates from DEV and Hacker News, scores each post with an LLM, and keeps only high-quality picks. **Updated daily with cumulative history** — past picks aren't wiped each run. Browse by category in Chinese or English — like having someone pre-filter for you.
 
-![AI-curated articles — categories, scores, and reasons](https://appforge.pages.dev/blog/screenshots/articles_en.png)
+![AI-curated articles — categories, scores, and reasons](https://appforge-7tw.pages.dev/blog/screenshots/articles_en.png)
 
 ---
 
@@ -70,7 +70,7 @@ The **AI-curated articles** section pulls candidates from DEV and Hacker News, s
 
 Building a small demo often means hunting for free APIs, testing endpoints, bookmarking docs. I curated common APIs by category with sample calls — look up when you need them.
 
-![Open APIs — categorized quick reference](https://appforge.pages.dev/blog/screenshots/apis_en.png)
+![Open APIs — categorized quick reference](https://appforge-7tw.pages.dev/blog/screenshots/apis_en.png)
 
 ---
 
@@ -90,6 +90,6 @@ What's missing from your dev workstation? Share the tools and workflow tricks yo
 
 ---
 
-**👉 Try it now: [https://appforge.pages.dev](https://appforge.pages.dev)**
+**👉 Try it now: [https://appforge-7tw.pages.dev](https://appforge-7tw.pages.dev)**
 
 **AppForge** — AI-curated reads and dev tools at your fingertips, all-in-one.
