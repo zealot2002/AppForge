@@ -38,8 +38,20 @@ export function assertNonEmptyExport(payload, context) {
   }
 }
 
+export function assertExportNotShrinking(nextCount, context = 'export') {
+  const fallback = getSafetyExportFallback()
+  const prevCount = fallback?.payload?.articles?.length ?? 0
+  if (prevCount > 0 && nextCount < prevCount) {
+    throw new DestructiveOperationError(
+      `[joyjoy] FORBIDDEN: ${context} would shrink published ${prevCount} → ${nextCount}. ` +
+        'Cumulative model requires DB reconcile before export. Run: npm run articles:reconcile',
+    )
+  }
+}
+
 export function safeWriteExport(payload, { context = 'export', outPath = EXPORT_PATH } = {}) {
   assertNonEmptyExport(payload, context)
+  assertExportNotShrinking(countPublishedInExport(payload), context)
   fs.mkdirSync(path.dirname(outPath), { recursive: true })
   fs.writeFileSync(outPath, `${JSON.stringify(payload, null, 2)}\n`)
 }

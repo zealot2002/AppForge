@@ -444,10 +444,10 @@ export default {
     },
     funnelSummary: {
       title: '本期筛选结果',
-      evaluated: '共评估',
-      passed: '最终通过',
-      passRate: '通过率',
-      rejectedHint: '未通过 {{count}} 篇 · 见下方样例',
+      evaluated: '本轮评估',
+      passed: '累计精选',
+      passRate: '本轮通过率',
+      rejectedHint: '本轮未通过 {{count}} 篇 · 见下方样例',
     },
     modal: {
       title: 'AI 精选 · 筛选过程',

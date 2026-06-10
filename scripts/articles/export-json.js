@@ -41,6 +41,7 @@ function main() {
     console.log(
       `[joyjoy] db has 0 published, keeping ${resolved.source} (${resolved.payload.articles.length} articles)`,
     )
+    console.log('[joyjoy] hint: run npm run articles:reconcile to sync JSON → DB before next pipeline')
     return
   }
 

@@ -128,24 +128,16 @@ function buildFunnel({ run, db }) {
         ? eventRejected
         : metaNumber(db, 'last_judge_rejected')
 
-  const collectAt = getMeta(db, 'last_collect_at')
-  const rejectedTotal = countRejected(db, { sinceIso: collectAt })
-  const rejectedFromDb = countRejected(db)
-  const rejected =
-    runRejected != null && runRejected > 0
-      ? runRejected
-      : rejectedTotal > 0
-        ? rejectedTotal
-        : rejectedFromDb
+  const publishedTotal = db.prepare(`SELECT COUNT(*) as c FROM articles WHERE status = 'published'`).get().c
+  const rejectedTotalAll = countRejected(db)
+  const rejectedThisRun = runRejected ?? 0
+  const publishedThisRun = runPublished ?? 0
 
-  const publishedOnSite = buildPublishedFromDb(db).length
-  const published = runPublished != null && runPublished > 0 ? runPublished : publishedOnSite
-
-  const evaluated = candidates ?? (published + rejected > 0 ? published + rejected : null)
+  const evaluated = candidates ?? null
 
   let passRate = null
-  if (evaluated != null && evaluated > 0 && published != null) {
-    passRate = Math.round((published / evaluated) * 1000) / 10
+  if (candidates != null && candidates > 0 && publishedThisRun > 0) {
+    passRate = Math.round((publishedThisRun / candidates) * 1000) / 10
   }
 
   return {
@@ -153,9 +145,10 @@ function buildFunnel({ run, db }) {
     evaluated,
     hardFiltered: hardFiltered || null,
     llmJudged: events.filter((e) => e.type === 'published' || e.type === 'archived').length || null,
-    published,
-    rejected,
-    rejectedTotal: rejectedTotal || rejected || 0,
+    published: publishedTotal,
+    publishedThisRun,
+    rejected: rejectedThisRun,
+    rejectedTotal: rejectedTotalAll,
     passRate,
     skipped: judgeStats.skipped ?? null,
     errors: judgeStats.errors ?? null,

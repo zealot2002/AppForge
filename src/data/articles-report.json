@@ -1,7 +1,7 @@
 {
   "version": 1,
   "runAt": "2026-06-09T03:51:21.323Z",
-  "exportedAt": "2026-06-09T09:08:29.714Z",
+  "exportedAt": "2026-06-09T10:09:50.331Z",
   "sources": {},
   "sync": null,
   "funnel": {
@@ -9,10 +9,11 @@
     "evaluated": 31,
     "hardFiltered": null,
     "llmJudged": null,
-    "published": 9,
+    "published": 14,
+    "publishedThisRun": 0,
     "rejected": 0,
     "rejectedTotal": 0,
-    "passRate": 29,
+    "passRate": null,
     "skipped": null,
     "errors": null
   },
@@ -108,6 +109,14 @@
   },
   "published": [
     {
+      "id": "hn-48446893",
+      "title": "AI 的发展正在放缓",
+      "score": 85,
+      "reason": "知名科技评论员基于详实数据对AI行业投资回报与技术瓶颈的深度剖析，虽非纯代码级技术文，但对把握移动端AI落地趋势极具宏观指导价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
       "id": "hn-48450142",
       "title": "苹果发布基于谷歌 Gemini 模型构建的全新 AI 架构",
       "score": 75,
@@ -132,6 +141,14 @@
       "category": "career"
     },
     {
+      "id": "devto-3806074",
+      "title": "我们很快会这样建网站吗？(webMCP 现场演示 🚀)",
+      "score": 80,
+      "reason": "文章聚焦前沿的 webMCP 技术并提供实际演示，在 AI Agent 与 Web 结合领域具有较好的探索价值与时效性。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
       "id": "hn-48449665",
       "title": "苹果核心 AI 框架",
       "score": 75,
@@ -146,6 +163,14 @@
       "reason": "文章探讨了AI浪潮下开发者的技能焦虑与心智模型转变，具有较高的职业反思价值，虽非硬核代码解析，但能引发技术人共鸣。",
       "source": "devto",
       "category": "career"
+    },
+    {
+      "id": "devto-3836822",
+      "title": "从原型到生产：完成 Moonsu Link，一款面向喀麦隆的聊天原生农业市场应用",
+      "score": 75,
+      "reason": "文章真实记录了独立项目从原型到生产落地的完整过程，具备较高的实战参考价值，内容扎实且非标题党。",
+      "source": "devto",
+      "category": "side-hustle"
     },
     {
       "id": "devto-3804163",
@@ -168,6 +193,22 @@
       "title": "你的AI Agent失败不是因为幻觉，而是因为速率限制",
       "score": 75,
       "reason": "文章切中LLM应用落地的真实工程痛点，探讨了常被忽视的API限流与容量规划问题，具有较高的实战参考价值。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48443135",
+      "title": "执行代码的配置文件：供应链安全盲区",
+      "score": 78,
+      "reason": "文章深入剖析了构建系统配置文件执行代码带来的供应链安全风险，对依赖复杂构建工具（如Gradle）的移动开发安全具有重要警示和参考价值。",
+      "source": "hackernews",
+      "category": "android"
+    },
+    {
+      "id": "devto-3797965",
+      "title": "AI 网关：为什么需要以及如何实现",
+      "score": 75,
+      "reason": "文章由资深网关专家撰写，深入探讨AI网关架构与实现，虽偏后端基础设施，但对构建AI应用及Agent后端架构具有重要参考价值。",
       "source": "devto",
       "category": "ai-agent"
     },

@@ -3,20 +3,21 @@
   "runs": [
     {
       "runAt": "2026-06-09T03:51:21.323Z",
-      "exportedAt": "2026-06-09T09:08:29.714Z",
+      "exportedAt": "2026-06-09T10:09:50.331Z",
       "funnel": {
         "candidates": 31,
         "evaluated": 31,
         "hardFiltered": null,
         "llmJudged": null,
-        "published": 9,
+        "published": 14,
+        "publishedThisRun": 0,
         "rejected": 0,
         "rejectedTotal": 0,
-        "passRate": 29,
+        "passRate": null,
         "skipped": null,
         "errors": null
       },
-      "publishedCount": 9
+      "publishedCount": 14
     },
     {
       "runAt": "2026-06-09T05:08:52.754Z",

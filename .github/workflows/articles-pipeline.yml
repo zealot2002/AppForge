@@ -28,21 +28,27 @@ jobs:
       - name: Init DB
         run: npm run articles:init
 
-      - name: Sync → Judge → Export
+      - name: Sync → Judge → Export → Verify
         env:
           ARTICLES_LLM_API_KEY: ${{ secrets.ARTICLES_LLM_API_KEY }}
           ARTICLES_LLM_BASE_URL: ${{ secrets.ARTICLES_LLM_BASE_URL }}
           ARTICLES_LLM_MODEL: ${{ secrets.ARTICLES_LLM_MODEL }}
         run: npm run articles:pipeline
 
-      - name: Commit curated articles
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: 'chore(articles): auto sync and AI curation'
-          file_pattern: |
-            src/data/articles-db.json
-            src/data/articles-report.json
-            src/data/articles-report-history.json
-            data/articles/articles.db
-            data/articles/meta.json
-            data/articles/last-good/**
+      - name: Commit curated articles (all artifacts)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add \
+            src/data/articles-db.json \
+            src/data/articles-report.json \
+            src/data/articles-report-history.json \
+            data/articles/articles.db \
+            data/articles/meta.json \
+            data/articles/last-good/
+          if git diff --staged --quiet; then
+            echo "[joyjoy] no article artifacts changed — skip commit"
+            exit 0
+          fi
+          git commit -m "chore(articles): auto sync and AI curation"
+          git push

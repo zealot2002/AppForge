@@ -419,10 +419,10 @@ export default {
     },
     funnelSummary: {
       title: 'This run',
-      evaluated: 'Evaluated',
-      passed: 'Published',
-      passRate: 'Pass rate',
-      rejectedHint: '{{count}} rejected · see samples below',
+      evaluated: 'Evaluated this run',
+      passed: 'Total curated',
+      passRate: 'Pass rate this run',
+      rejectedHint: '{{count}} rejected this run · see samples below',
     },
     modal: {
       title: 'AI curation · pipeline log',

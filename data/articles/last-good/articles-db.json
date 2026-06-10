@@ -1,7 +1,41 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-09T05:08:52.754Z",
+  "exportedAt": "2026-06-09T10:09:53.951Z",
   "articles": [
+    {
+      "id": "hn-48446893",
+      "url": "https://www.wheresyoured.at/ai-is-slowing-down/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-trends",
+        "hardware-bottleneck",
+        "llm",
+        "tech-industry"
+      ],
+      "title": {
+        "zh": "AI 的发展正在放缓",
+        "en": "AI is slowing down"
+      },
+      "summary": {
+        "zh": "本文通过详实的数据和财报分析，指出大模型能力提升放缓、硬件瓶颈凸显以及科技巨头AI投资回报率下降的现状。文章探讨了AI行业从狂热回归理性的趋势，对技术决策者评估AI落地具有参考价值。",
+        "en": "This article uses detailed data and financial reports to argue that LLM capability improvements are slowing down, hardware bottlenecks are emerging, and the ROI on AI investments by tech giants is declining. It discusses the tech industry's shift from hype to reality, offering valuable insights for technical decision-makers evaluating AI implementation."
+      },
+      "publishedAt": "2026-06-08T15:46:37.000Z",
+      "date": "2026-06-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "知名科技评论员基于详实数据对AI行业投资回报与技术瓶颈的深度剖析，虽非纯代码级技术文，但对把握移动端AI落地趋势极具宏观指导价值。",
+      "hotScore": 2702.4,
+      "metrics": {
+        "stars": 440,
+        "comments": 460,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48450142",
       "url": "https://www.macrumors.com/2026/06/08/apple-reveals-new-ai-architecture/",
@@ -30,8 +64,8 @@
       "aiReason": "报道了苹果在移动端AI架构上的重大战略调整，对iOS开发者了解平台AI能力演进具有重要参考价值，且社区讨论热度高。",
       "hotScore": 1850.4,
       "metrics": {
-        "stars": 447,
-        "comments": 365,
+        "stars": 416,
+        "comments": 350,
         "favorites": 0
       },
       "archivedAt": null,
@@ -65,8 +99,8 @@
       "aiReason": "文章直击 iOS 系统媒体事件分发的痛点，提供了具体的拦截方案，对理解 iOS 系统底层事件处理机制及逆向工程有参考价值。",
       "hotScore": 1586.4,
       "metrics": {
-        "stars": 596,
-        "comments": 242,
+        "stars": 590,
+        "comments": 240,
         "favorites": 0
       },
       "archivedAt": null,
@@ -100,9 +134,44 @@
       "aiReason": "文章深入探讨了AI大模型对软件开发者职业生涯的实际影响及应对思考，HN高互动量证明了其在开发者群体中的共鸣与参考价值。",
       "hotScore": 886.8,
       "metrics": {
-        "stars": 142,
-        "comments": 199,
+        "stars": 138,
+        "comments": 197,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-3806074",
+      "url": "https://dev.to/sylwia-lask/is-this-how-well-build-websites-soon-webmcp-live-demo--2e33",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "llm",
+        "mcp",
+        "model-context-protocol",
+        "web-development"
+      ],
+      "title": {
+        "zh": "我们很快会这样建网站吗？(webMCP 现场演示 🚀)",
+        "en": "Is This How We'll Build Websites Soon? (webMCP Live Demo 🚀)"
+      },
+      "summary": {
+        "zh": "本文探讨了 Model Context Protocol (MCP) 在 Web 开发中的前沿应用，并通过实际演示展示了如何利用 webMCP 构建下一代网站。",
+        "en": "This article explores the cutting-edge application of Model Context Protocol (MCP) in web development, demonstrating how to build next-generation websites using webMCP through a live demo."
+      },
+      "publishedAt": "2026-06-03T07:11:55Z",
+      "date": "2026-06-03",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "文章聚焦前沿的 webMCP 技术并提供实际演示，在 AI Agent 与 Web 结合领域具有较好的探索价值与时效性。",
+      "hotScore": 878.4,
+      "metrics": {
+        "stars": 125,
+        "comments": 118,
+        "favorites": 125
       },
       "archivedAt": null,
       "archivedReason": null
@@ -135,8 +204,8 @@
       "aiReason": "苹果官方开发者文档，聚焦 iOS 端侧 AI 框架集成，对移动端开发者有直接参考价值，但需注意苹果官方标准命名通常为 Core ML。",
       "hotScore": 483.6,
       "metrics": {
-        "stars": 238,
-        "comments": 55,
+        "stars": 226,
+        "comments": 48,
         "favorites": 0
       },
       "archivedAt": null,
@@ -172,6 +241,40 @@
         "stars": 87,
         "comments": 47,
         "favorites": 87
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-3836822",
+      "url": "https://dev.to/chestly_ace/from-prototype-to-production-finishing-moonsu-link-a-chat-native-agricultural-marketplace-for-16bo",
+      "source": "devto",
+      "category": "side-hustle",
+      "tags": [
+        "chat-integration",
+        "mobile-app",
+        "product-launch",
+        "system-design"
+      ],
+      "title": {
+        "zh": "从原型到生产：完成 Moonsu Link，一款面向喀麦隆的聊天原生农业市场应用",
+        "en": "From Prototype to Production: Finishing Moonsu Link, a Chat-Native Agricultural Marketplace for Cameroon"
+      },
+      "summary": {
+        "zh": "本文记录了作者参与 GitHub 挑战赛的项目 Moonsu Link，分享了这款面向喀麦隆的聊天原生农业市场应用从原型到生产环境的全过程，涵盖架构设计与落地经验。",
+        "en": "This article documents the journey of Moonsu Link, a chat-native agricultural marketplace for Cameroon, from prototype to production during the GitHub Finish-Up-A-Thon, covering architecture design and deployment experiences."
+      },
+      "publishedAt": "2026-06-07T23:58:08Z",
+      "date": "2026-06-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章真实记录了独立项目从原型到生产落地的完整过程，具备较高的实战参考价值，内容扎实且非标题党。",
+      "hotScore": 381.6,
+      "metrics": {
+        "stars": 65,
+        "comments": 39,
+        "favorites": 65
       },
       "archivedAt": null,
       "archivedReason": null
@@ -239,8 +342,8 @@
       "aiReason": "Cognition AI 官方发布的关于前沿代码生成与 AI 编程代理的技术博客，内容聚焦 AI Agent 在软件工程中的深度应用。",
       "hotScore": 236.4,
       "metrics": {
-        "stars": 128,
-        "comments": 23,
+        "stars": 120,
+        "comments": 20,
         "favorites": 0
       },
       "archivedAt": null,
@@ -277,6 +380,76 @@
         "stars": 32,
         "comments": 16,
         "favorites": 32
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48443135",
+      "url": "https://safedep.io/config-files-that-run-code/",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "build-system",
+        "cicd",
+        "devops",
+        "security",
+        "supply-chain-security"
+      ],
+      "title": {
+        "zh": "执行代码的配置文件：供应链安全盲区",
+        "en": "Config Files That Run Code: Supply Chain Security Blindspot"
+      },
+      "summary": {
+        "zh": "本文剖析了构建工具与CI/CD系统中“配置文件即代码”引发的供应链安全盲区，揭示了攻击者利用配置脚本执行恶意代码的风险及缓解方案。",
+        "en": "This article analyzes the supply chain security blind spots caused by 'config files that run code' in build tools and CI/CD systems, revealing the risks of attackers executing malicious code via config scripts and proposing mitigation solutions."
+      },
+      "publishedAt": "2026-06-08T09:35:19.000Z",
+      "date": "2026-06-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 78,
+      "aiReason": "文章深入剖析了构建系统配置文件执行代码带来的供应链安全风险，对依赖复杂构建工具（如Gradle）的移动开发安全具有重要警示和参考价值。",
+      "hotScore": 165.6,
+      "metrics": {
+        "stars": 68,
+        "comments": 21,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-3797965",
+      "url": "https://dev.to/nfrankel/ai-gateways-why-and-how-b5o",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-gateway",
+        "apache-apisix",
+        "api-gateway",
+        "architecture",
+        "llm"
+      ],
+      "title": {
+        "zh": "AI 网关：为什么需要以及如何实现",
+        "en": "AI gateways: why and how"
+      },
+      "summary": {
+        "zh": "本文探讨了AI网关的必要性及其实现方式，结合作者在Apache APISIX的经验，分析了AI网关在管理大模型流量和路由中的核心作用。",
+        "en": "This article explores the necessity and implementation of AI gateways, leveraging the author's experience with Apache APISIX to analyze their role in managing LLM traffic and routing."
+      },
+      "publishedAt": "2026-06-04T09:02:00Z",
+      "date": "2026-06-04",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章由资深网关专家撰写，深入探讨AI网关架构与实现，虽偏后端基础设施，但对构建AI应用及Agent后端架构具有重要参考价值。",
+      "hotScore": 140.4,
+      "metrics": {
+        "stars": 23,
+        "comments": 12,
+        "favorites": 23
       },
       "archivedAt": null,
       "archivedReason": null
