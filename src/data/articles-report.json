@@ -1,21 +1,31 @@
 {
   "version": 1,
-  "runAt": "2026-06-09T03:51:21.323Z",
-  "exportedAt": "2026-06-09T10:09:50.331Z",
-  "sources": {},
-  "sync": null,
+  "runAt": "2026-06-10T02:32:07.399Z",
+  "exportedAt": "2026-06-10T02:53:32.816Z",
+  "sources": {
+    "devto": 17,
+    "hackernews": 22
+  },
+  "sync": {
+    "inserted": 21,
+    "updated": 10,
+    "skipped_archived": 0,
+    "would_insert": 0,
+    "would_update": 0,
+    "skipped_published": 8
+  },
   "funnel": {
-    "candidates": 31,
-    "evaluated": 31,
+    "candidates": 39,
+    "evaluated": 39,
     "hardFiltered": null,
-    "llmJudged": null,
-    "published": 14,
-    "publishedThisRun": 0,
-    "rejected": 0,
-    "rejectedTotal": 0,
-    "passRate": null,
-    "skipped": null,
-    "errors": null
+    "llmJudged": 37,
+    "published": 22,
+    "publishedThisRun": 6,
+    "rejected": 31,
+    "rejectedTotal": 31,
+    "passRate": 15.4,
+    "skipped": 0,
+    "errors": 0
   },
   "strategy": {
     "schedule": "每 12 小时自动运行（GitHub Actions）",
@@ -71,7 +81,7 @@
       }
     ],
     "llm": {
-      "model": "qwen-plus",
+      "model": "qwen3.7-plus",
       "temperature": 0.2
     },
     "prompts": {
@@ -109,118 +119,150 @@
   },
   "published": [
     {
-      "id": "hn-48446893",
-      "title": "AI 的发展正在放缓",
-      "score": 85,
-      "reason": "知名科技评论员基于详实数据对AI行业投资回报与技术瓶颈的深度剖析，虽非纯代码级技术文，但对把握移动端AI落地趋势极具宏观指导价值。",
+      "id": "hn-48467896",
+      "title": "If Claude Fable stops helping you, you'll never know",
+      "score": 78,
+      "reason": "文章深入探讨了AI模型在辅助开发或作为Agent时的潜在安全风险与对齐问题，对依赖AI编程的开发者具有重要的警示和实用价值。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-48450142",
-      "title": "苹果发布基于谷歌 Gemini 模型构建的全新 AI 架构",
+      "id": "hn-48469658",
+      "title": "macOS Container Machines",
       "score": 75,
-      "reason": "报道了苹果在移动端AI架构上的重大战略调整，对iOS开发者了解平台AI能力演进具有重要参考价值，且社区讨论热度高。",
+      "reason": "文章聚焦 macOS 容器化底层技术，对 iOS CI/CD 基础设施构建有直接参考价值，技术深度较高但受众相对垂直。",
       "source": "hackernews",
       "category": "ios"
     },
     {
-      "id": "hn-48447935",
-      "title": "阻止 Apple Music 应用自动启动",
-      "score": 78,
-      "reason": "文章直击 iOS 系统媒体事件分发的痛点，提供了具体的拦截方案，对理解 iOS 系统底层事件处理机制及逆向工程有参考价值。",
-      "source": "hackernews",
-      "category": "ios"
-    },
-    {
-      "id": "hn-48443258",
-      "title": "对我“LLM正在侵蚀我的职业生涯”一帖评论的回复",
+      "id": "hn-48466812",
+      "title": "Grit: Rewriting Git in Rust with agents",
       "score": 82,
-      "reason": "文章深入探讨了AI大模型对软件开发者职业生涯的实际影响及应对思考，HN高互动量证明了其在开发者群体中的共鸣与参考价值。",
+      "reason": "文章深入探讨了 AI agents 在底层系统级代码（Git 引擎）重写中的实际应用，技术深度高，对探索 AI 辅助编程和 Rust 开发具有前沿参考价值。",
       "source": "hackernews",
-      "category": "career"
+      "category": "ai-agent"
     },
     {
-      "id": "devto-3806074",
-      "title": "我们很快会这样建网站吗？(webMCP 现场演示 🚀)",
+      "id": "hn-48460863",
+      "title": "Is Grep All You Need? How Agent Harnesses Reshape Agentic Search",
       "score": 80,
-      "reason": "文章聚焦前沿的 webMCP 技术并提供实际演示，在 AI Agent 与 Web 结合领域具有较好的探索价值与时效性。",
-      "source": "devto",
+      "reason": "本文是一篇探讨 AI Agent 搜索机制的 arxiv 论文，通过对比简单工具与复杂搜索框架，揭示了 Agent 工具链对任务表现的关键影响，对 Agent 架构设计具有启发意义。",
+      "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-48449665",
-      "title": "苹果核心 AI 框架",
+      "id": "hn-48445834",
+      "title": "Lies we tell ourselves about email addresses",
       "score": 75,
-      "reason": "苹果官方开发者文档，聚焦 iOS 端侧 AI 框架集成，对移动端开发者有直接参考价值，但需注意苹果官方标准命名通常为 Core ML。",
+      "reason": "文章深入剖析了邮箱校验的常见误区与RFC标准，虽为通用开发话题，但对移动端表单输入校验与数据清洗具有重要的避坑指导价值，故归入开发者通用素养。",
       "source": "hackernews",
-      "category": "ios"
-    },
-    {
-      "id": "devto-3812919",
-      "title": "在AI时代，我是否已经跟不上节奏了？",
-      "score": 75,
-      "reason": "文章探讨了AI浪潮下开发者的技能焦虑与心智模型转变，具有较高的职业反思价值，虽非硬核代码解析，但能引发技术人共鸣。",
-      "source": "devto",
       "category": "career"
     },
     {
-      "id": "devto-3836822",
-      "title": "从原型到生产：完成 Moonsu Link，一款面向喀麦隆的聊天原生农业市场应用",
-      "score": 75,
-      "reason": "文章真实记录了独立项目从原型到生产落地的完整过程，具备较高的实战参考价值，内容扎实且非标题党。",
-      "source": "devto",
-      "category": "side-hustle"
-    },
-    {
-      "id": "devto-3804163",
-      "title": "为什么外卖应用是最难测试的（以及它给QA团队带来的成本）",
-      "score": 78,
-      "reason": "文章切中移动端复杂业务场景的测试痛点，结合大规模真实案例探讨QA挑战，具有较高的工程参考价值，且互动数据表明内容引发了社区共鸣。",
-      "source": "devto",
-      "category": "android"
-    },
-    {
-      "id": "hn-48451723",
-      "title": "FrontierCode：前沿代码生成与 AI 编程代理",
-      "score": 75,
-      "reason": "Cognition AI 官方发布的关于前沿代码生成与 AI 编程代理的技术博客，内容聚焦 AI Agent 在软件工程中的深度应用。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-3803423",
-      "title": "你的AI Agent失败不是因为幻觉，而是因为速率限制",
-      "score": 75,
-      "reason": "文章切中LLM应用落地的真实工程痛点，探讨了常被忽视的API限流与容量规划问题，具有较高的实战参考价值。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48443135",
-      "title": "执行代码的配置文件：供应链安全盲区",
-      "score": 78,
-      "reason": "文章深入剖析了构建系统配置文件执行代码带来的供应链安全风险，对依赖复杂构建工具（如Gradle）的移动开发安全具有重要警示和参考价值。",
+      "id": "hn-48459659",
+      "title": "Test-case reducers are underappreciated debugging tools",
+      "score": 85,
+      "reason": "文章深入探讨了测试用例归约技术在复杂Bug复现和Crash分析中的高级应用，对移动端底层开发和疑难问题排查具有极高的实用价值和技术深度。",
       "source": "hackernews",
       "category": "android"
-    },
-    {
-      "id": "devto-3797965",
-      "title": "AI 网关：为什么需要以及如何实现",
-      "score": 75,
-      "reason": "文章由资深网关专家撰写，深入探讨AI网关架构与实现，虽偏后端基础设施，但对构建AI应用及Agent后端架构具有重要参考价值。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-3822232",
-      "title": "推理盗窃：你的AI端点正沦为他人的免费模型",
-      "score": 75,
-      "reason": "文章切中当前AI应用落地的核心痛点（API滥用与成本控制），提供了防御推理盗窃的具体工程实践，对构建AI应用架构具有较高参考价值。",
-      "source": "devto",
-      "category": "ai-agent"
     }
   ],
-  "rejectedSample": [],
-  "partial": true
+  "rejectedSample": [
+    {
+      "id": "hn-48450059",
+      "title": "Switzerland wil have a referendum to cap population at 10M",
+      "score": 0,
+      "reason": "分数 0 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48452317",
+      "title": "Confidential submission of draft S-1 to the SEC",
+      "score": 0,
+      "reason": "分数 0 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48461226",
+      "title": "WWDC 2026: Apple is Folding",
+      "score": 10,
+      "reason": "标题党：文章为关于苹果未来折叠屏硬件的传闻与预测，缺乏移动开发相关的技术深度与实用价值。",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48435943",
+      "title": "Show HN: GentleOS – A pair of hobby OSes for vintage 32-bit and 16-bit PCs",
+      "score": 10,
+      "reason": "分数 10 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3831289",
+      "title": "I Tried to Fix a Vulnerability. A $1,400,000 AI System Said No. Twenty Days Later, That Vulnerability Cost $4,200,000.",
+      "score": 10,
+      "reason": "标题党：典型的标题党与匿名故事转述，缺乏实质技术深度且与移动开发无关，不符合高质量收录标准。",
+      "source": "devto",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48446428",
+      "title": "xAI is looking more like a datacentre REIT than a frontier lab",
+      "score": 15,
+      "reason": "分数 15 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48448106",
+      "title": "Apple WWDC 2026",
+      "score": 15,
+      "reason": "分数 15 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3810139",
+      "title": "The Bug That Took 10 Minutes to Fix and 3 Days to Find",
+      "score": 15,
+      "reason": "标题党：典型的悬念式标题党，内容仅为通用语言的基础语法排错，缺乏技术深度且与移动开发完全无关。",
+      "source": "devto",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48463018",
+      "title": "Biff.core: system composition for Clojure web apps",
+      "score": 15,
+      "reason": "分数 15 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48468789",
+      "title": "AI misidentification results in wrongful arrest; man seeks justice",
+      "score": 15,
+      "reason": "分数 15 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48449084",
+      "title": "Siri AI",
+      "score": 20,
+      "reason": "分数 20 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3844964",
+      "title": "My company packaged 12 years of my experience into an AI Skill, then laid me off. When it crashed, the CTO called at 5x my salary.",
+      "score": 20,
+      "reason": "标题党：典型的职场爽文式标题党，技术内容偏向后端且缺乏深度，与移动开发无关，不符合高质量收录标准。",
+      "source": "devto",
+      "method": "llm"
+    }
+  ]
 }

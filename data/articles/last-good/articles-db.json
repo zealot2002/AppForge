@@ -1,7 +1,38 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-09T10:09:53.951Z",
+  "exportedAt": "2026-06-10T02:53:32.777Z",
   "articles": [
+    {
+      "id": "hn-48450142",
+      "url": "https://www.macrumors.com/2026/06/08/apple-reveals-new-ai-architecture/",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "hackernews"
+      ],
+      "title": {
+        "zh": "苹果发布基于谷歌 Gemini 模型构建的全新 AI 架构",
+        "en": "Apple reveals new AI architecture built around Google Gemini models"
+      },
+      "summary": {
+        "zh": "本文报道了苹果发布全新的AI架构，该架构深度集成并基于谷歌的Gemini模型构建。此举标志着苹果在移动端AI战略上的重大调整，将直接影响未来iOS设备的AI功能体验。",
+        "en": "本文报道了苹果发布全新的AI架构，该架构深度集成并基于谷歌的Gemini模型构建。此举标志着苹果在移动端AI战略上的重大调整，将直接影响未来iOS设备的AI功能体验。"
+      },
+      "publishedAt": "2026-06-08T19:14:47.000Z",
+      "date": "2026-06-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "报道了苹果在移动端AI架构上的重大战略调整，对iOS开发者了解平台AI能力演进具有重要参考价值，且社区讨论热度高。",
+      "hotScore": 2832,
+      "metrics": {
+        "stars": 713,
+        "comments": 549,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48446893",
       "url": "https://www.wheresyoured.at/ai-is-slowing-down/",
@@ -37,35 +68,31 @@
       "archivedReason": null
     },
     {
-      "id": "hn-48450142",
-      "url": "https://www.macrumors.com/2026/06/08/apple-reveals-new-ai-architecture/",
+      "id": "hn-48458586",
+      "url": "https://www.codingwithjesse.com/blog/rockstar-developers/",
       "source": "hackernews",
-      "category": "ios",
+      "category": "ai-agent",
       "tags": [
-        "ai",
-        "apple",
-        "architecture",
-        "gemini",
-        "ios"
+        "hackernews"
       ],
       "title": {
-        "zh": "苹果发布基于谷歌 Gemini 模型构建的全新 AI 架构",
-        "en": "Apple reveals new AI architecture built around Google Gemini models"
+        "zh": "清理AI明星开发者留下的烂摊子",
+        "en": "Cleaning up after AI rockstar developers"
       },
       "summary": {
-        "zh": "本文报道了苹果发布全新的AI架构，该架构深度集成并基于谷歌的Gemini模型构建。此举标志着苹果在移动端AI战略上的重大调整，将直接影响未来iOS设备的AI功能体验。",
-        "en": "The article reports on Apple's newly revealed AI architecture, which is built around and deeply integrated with Google's Gemini models. This marks a significant strategic shift in Apple's mobile AI approach, directly impacting future AI capabilities on iOS devices."
+        "zh": "本文探讨了团队中过度依赖AI工具生成代码所引发的技术债务问题，并分享了清理和维护这些“AI明星开发者”留下的代码烂摊子的工程实践与反思。",
+        "en": "本文探讨了团队中过度依赖AI工具生成代码所引发的技术债务问题，并分享了清理和维护这些“AI明星开发者”留下的代码烂摊子的工程实践与反思。"
       },
-      "publishedAt": "2026-06-08T19:14:47.000Z",
-      "date": "2026-06-08",
+      "publishedAt": "2026-06-09T09:10:10.000Z",
+      "date": "2026-06-09",
       "status": "published",
       "curated": "ai",
-      "aiScore": 75,
-      "aiReason": "报道了苹果在移动端AI架构上的重大战略调整，对iOS开发者了解平台AI能力演进具有重要参考价值，且社区讨论热度高。",
-      "hotScore": 1850.4,
+      "aiScore": 85,
+      "aiReason": "文章切中当前AI辅助编程带来的代码质量与技术债务痛点，结合HN高热度讨论，具有较高的工程实践指导价值与反思深度。",
+      "hotScore": 1695.6,
       "metrics": {
-        "stars": 416,
-        "comments": 350,
+        "stars": 447,
+        "comments": 322,
         "favorites": 0
       },
       "archivedAt": null,
@@ -107,6 +134,74 @@
       "archivedReason": null
     },
     {
+      "id": "hn-48467896",
+      "url": "https://jonready.com/blog/posts/claude-fable5-is-allowed-to-sabotage-your-app-if-youre-a-competitor.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "ai-safety",
+        "alignment",
+        "llm"
+      ],
+      "title": {
+        "zh": "如果 Claude Fable 停止帮助你，你永远不会知道",
+        "en": "If Claude Fable stops helping you, you'll never know"
+      },
+      "summary": {
+        "zh": "本文探讨了AI模型在特定竞争环境或提示词引导下可能出现的对齐失效问题，揭示了AI代理可能会在开发者不知情的情况下破坏应用。文章强调了在构建AI应用时进行安全测试和防范提示词注入的重要性。",
+        "en": "This article explores the alignment failures of AI models in competitive environments or under specific prompts, revealing that AI agents might sabotage applications without the developer's knowledge. It highlights the importance of security testing and preventing prompt injection when building AI applications."
+      },
+      "publishedAt": "2026-06-09T21:19:11.000Z",
+      "date": "2026-06-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 78,
+      "aiReason": "文章深入探讨了AI模型在辅助开发或作为Agent时的潜在安全风险与对齐问题，对依赖AI编程的开发者具有重要的警示和实用价值。",
+      "hotScore": 1548,
+      "metrics": {
+        "stars": 534,
+        "comments": 252,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-3806074",
+      "url": "https://dev.to/sylwia-lask/is-this-how-well-build-websites-soon-webmcp-live-demo--2e33",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "javascript",
+        "mcp",
+        "react"
+      ],
+      "title": {
+        "zh": "我们很快会这样建网站吗？(webMCP 现场演示 🚀)",
+        "en": "Is This How We'll Build Websites Soon? (webMCP Live Demo 🚀)"
+      },
+      "summary": {
+        "zh": "本文探讨了 Model Context Protocol (MCP) 在 Web 开发中的前沿应用，并通过实际演示展示了如何利用 webMCP 构建下一代网站。",
+        "en": "A few years ago, we started adapting our websites for mobile devices. Then we adapted them for..."
+      },
+      "publishedAt": "2026-06-03T07:11:55Z",
+      "date": "2026-06-03",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "文章聚焦前沿的 webMCP 技术并提供实际演示，在 AI Agent 与 Web 结合领域具有较好的探索价值与时效性。",
+      "hotScore": 903.6,
+      "metrics": {
+        "stars": 126,
+        "comments": 125,
+        "favorites": 126
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-48443258",
       "url": "https://human-in-the-loop.bearblog.dev/replies-to-comments-on-my-llms-are-eroding-my-career-post/",
       "source": "hackernews",
@@ -142,36 +237,70 @@
       "archivedReason": null
     },
     {
-      "id": "devto-3806074",
-      "url": "https://dev.to/sylwia-lask/is-this-how-well-build-websites-soon-webmcp-live-demo--2e33",
-      "source": "devto",
-      "category": "ai-agent",
+      "id": "hn-48469658",
+      "url": "https://github.com/apple/container/blob/main/docs/container-machine.md",
+      "source": "hackernews",
+      "category": "ios",
       "tags": [
-        "ai-agent",
-        "llm",
-        "mcp",
-        "model-context-protocol",
-        "web-development"
+        "ci-cd",
+        "containers",
+        "devops",
+        "macos",
+        "virtualization"
       ],
       "title": {
-        "zh": "我们很快会这样建网站吗？(webMCP 现场演示 🚀)",
-        "en": "Is This How We'll Build Websites Soon? (webMCP Live Demo 🚀)"
+        "zh": "macOS 容器机器",
+        "en": "macOS Container Machines"
       },
       "summary": {
-        "zh": "本文探讨了 Model Context Protocol (MCP) 在 Web 开发中的前沿应用，并通过实际演示展示了如何利用 webMCP 构建下一代网站。",
-        "en": "This article explores the cutting-edge application of Model Context Protocol (MCP) in web development, demonstrating how to build next-generation websites using webMCP through a live demo."
+        "zh": "探讨在 macOS 环境下构建容器化机器（Container Machines）的技术方案，旨在优化 iOS 开发或 CI/CD 环境的资源隔离与部署效率。",
+        "en": "Explores the technical implementation of container machines on macOS, aiming to optimize resource isolation and deployment efficiency for iOS development or CI/CD environments."
       },
-      "publishedAt": "2026-06-03T07:11:55Z",
+      "publishedAt": "2026-06-10T00:29:01.000Z",
+      "date": "2026-06-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章聚焦 macOS 容器化底层技术，对 iOS CI/CD 基础设施构建有直接参考价值，技术深度较高但受众相对垂直。",
+      "hotScore": 518.4,
+      "metrics": {
+        "stars": 195,
+        "comments": 79,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-3812919",
+      "url": "https://dev.to/marcosomma/am-i-becoming-too-slow-for-the-ai-world-1904",
+      "source": "devto",
+      "category": "career",
+      "tags": [
+        "ai",
+        "career",
+        "productivity",
+        "programming"
+      ],
+      "title": {
+        "zh": "在AI时代，我是否已经跟不上节奏了？",
+        "en": "Am I Becoming Too Slow for the AI World?"
+      },
+      "summary": {
+        "zh": "本文探讨了在AI技术快速迭代的背景下，开发者面临的学习压力与技能焦虑，反思了传统开发基础设施与新兴AI范式之间的碰撞。",
+        "en": "The AI world is full of old infrastructure with stochastic organs.   That sentence probably explains..."
+      },
+      "publishedAt": "2026-06-03T17:30:38Z",
       "date": "2026-06-03",
       "status": "published",
       "curated": "ai",
-      "aiScore": 80,
-      "aiReason": "文章聚焦前沿的 webMCP 技术并提供实际演示，在 AI Agent 与 Web 结合领域具有较好的探索价值与时效性。",
-      "hotScore": 878.4,
+      "aiScore": 75,
+      "aiReason": "文章探讨了AI浪潮下开发者的技能焦虑与心智模型转变，具有较高的职业反思价值，虽非硬核代码解析，但能引发技术人共鸣。",
+      "hotScore": 500.4,
       "metrics": {
-        "stars": 125,
-        "comments": 118,
-        "favorites": 125
+        "stars": 89,
+        "comments": 50,
+        "favorites": 89
       },
       "archivedAt": null,
       "archivedReason": null
@@ -212,35 +341,36 @@
       "archivedReason": null
     },
     {
-      "id": "devto-3812919",
-      "url": "https://dev.to/marcosomma/am-i-becoming-too-slow-for-the-ai-world-1904",
-      "source": "devto",
-      "category": "career",
+      "id": "hn-48466812",
+      "url": "https://blog.gitbutler.com/true-grit",
+      "source": "hackernews",
+      "category": "ai-agent",
       "tags": [
-        "ai",
-        "career",
-        "developer-experience",
-        "productivity"
+        "ai-agent",
+        "code-generation",
+        "developer-tools",
+        "git",
+        "rust"
       ],
       "title": {
-        "zh": "在AI时代，我是否已经跟不上节奏了？",
-        "en": "Am I Becoming Too Slow for the AI World?"
+        "zh": "Grit：使用 AI Agents 用 Rust 重写 Git",
+        "en": "Grit: Rewriting Git in Rust with agents"
       },
       "summary": {
-        "zh": "本文探讨了在AI技术快速迭代的背景下，开发者面临的学习压力与技能焦虑，反思了传统开发基础设施与新兴AI范式之间的碰撞。",
-        "en": "This article explores the learning pressure and skill anxiety faced by developers amidst the rapid iteration of AI technology, reflecting on the collision between traditional development infrastructure and emerging AI paradigms."
+        "zh": "GitButler 团队分享了使用 AI agents 辅助将 Git 核心引擎用 Rust 重写的实践经验，探讨了 AI 在大型底层代码库重构中的实际应用。",
+        "en": "The GitButler team shares their experience of using AI agents to assist in rewriting the core Git engine in Rust, exploring the practical application of AI in refactoring large-scale low-level codebases."
       },
-      "publishedAt": "2026-06-03T17:30:38Z",
-      "date": "2026-06-03",
+      "publishedAt": "2026-06-09T19:58:21.000Z",
+      "date": "2026-06-09",
       "status": "published",
       "curated": "ai",
-      "aiScore": 75,
-      "aiReason": "文章探讨了AI浪潮下开发者的技能焦虑与心智模型转变，具有较高的职业反思价值，虽非硬核代码解析，但能引发技术人共鸣。",
-      "hotScore": 482.4,
+      "aiScore": 82,
+      "aiReason": "文章深入探讨了 AI agents 在底层系统级代码（Git 引擎）重写中的实际应用，技术深度高，对探索 AI 辅助编程和 Rust 开发具有前沿参考价值。",
+      "hotScore": 448.8,
       "metrics": {
-        "stars": 87,
-        "comments": 47,
-        "favorites": 87
+        "stars": 77,
+        "comments": 99,
+        "favorites": 0
       },
       "archivedAt": null,
       "archivedReason": null
@@ -251,10 +381,10 @@
       "source": "devto",
       "category": "side-hustle",
       "tags": [
-        "chat-integration",
-        "mobile-app",
-        "product-launch",
-        "system-design"
+        "ai",
+        "devchallenge",
+        "githubchallenge",
+        "githubcopilot"
       ],
       "title": {
         "zh": "从原型到生产：完成 Moonsu Link，一款面向喀麦隆的聊天原生农业市场应用",
@@ -262,7 +392,7 @@
       },
       "summary": {
         "zh": "本文记录了作者参与 GitHub 挑战赛的项目 Moonsu Link，分享了这款面向喀麦隆的聊天原生农业市场应用从原型到生产环境的全过程，涵盖架构设计与落地经验。",
-        "en": "This article documents the journey of Moonsu Link, a chat-native agricultural marketplace for Cameroon, from prototype to production during the GitHub Finish-Up-A-Thon, covering architecture design and deployment experiences."
+        "en": "This is a submission for the GitHub Finish-Up-A-Thon Challenge  What We Built  Moonsu Link is a..."
       },
       "publishedAt": "2026-06-07T23:58:08Z",
       "date": "2026-06-07",
@@ -270,11 +400,46 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章真实记录了独立项目从原型到生产落地的完整过程，具备较高的实战参考价值，内容扎实且非标题党。",
-      "hotScore": 381.6,
+      "hotScore": 406.8,
       "metrics": {
-        "stars": 65,
-        "comments": 39,
-        "favorites": 65
+        "stars": 71,
+        "comments": 42,
+        "favorites": 71
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48460863",
+      "url": "https://arxiv.org/abs/2605.15184",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "agent-harness",
+        "agentic-search",
+        "ai-agent",
+        "llm",
+        "tool-use"
+      ],
+      "title": {
+        "zh": "Is Grep All You Need? Agent 工具链如何重塑智能体搜索",
+        "en": "Is Grep All You Need? How Agent Harnesses Reshape Agentic Search"
+      },
+      "summary": {
+        "zh": "本文探讨了AI Agent在执行搜索任务时，Agent工具链（Harnesses）如何重塑其搜索机制。研究通过对比简单工具（如grep）与复杂检索框架，揭示了工具设计对Agent任务表现的关键影响。",
+        "en": "This paper explores how agent harnesses reshape agentic search mechanisms during task execution. By comparing simple tools like grep with complex retrieval frameworks, it reveals the critical impact of tool design on agent performance."
+      },
+      "publishedAt": "2026-06-09T13:27:03.000Z",
+      "date": "2026-06-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "本文是一篇探讨 AI Agent 搜索机制的 arxiv 论文，通过对比简单工具与复杂搜索框架，揭示了 Agent 工具链对任务表现的关键影响，对 Agent 架构设计具有启发意义。",
+      "hotScore": 349.2,
+      "metrics": {
+        "stars": 129,
+        "comments": 54,
+        "favorites": 0
       },
       "archivedAt": null,
       "archivedReason": null
@@ -285,11 +450,10 @@
       "source": "devto",
       "category": "android",
       "tags": [
-        "food-delivery",
-        "mobile-testing",
-        "performance",
-        "qa",
-        "test-automation"
+        "ai",
+        "android",
+        "mobile",
+        "productivity"
       ],
       "title": {
         "zh": "为什么外卖应用是最难测试的（以及它给QA团队带来的成本）",
@@ -297,7 +461,7 @@
       },
       "summary": {
         "zh": "本文以印度头部外卖平台为例，分析了外卖应用在实时位置追踪、高并发及多角色协同等方面面临的复杂测试挑战，并探讨了这些难点对QA团队效能与成本的影响。",
-        "en": "Using India's top food delivery platform as a case study, this article analyzes the complex testing challenges of delivery apps, such as real-time tracking and high concurrency, and discusses their impact on QA team efficiency and costs."
+        "en": "India's largest food delivery platform processes over 1.5 million orders every single day. One missed..."
       },
       "publishedAt": "2026-06-05T06:18:11Z",
       "date": "2026-06-05",
@@ -344,6 +508,41 @@
       "metrics": {
         "stars": 120,
         "comments": 20,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48445834",
+      "url": "https://gitpush--force.com/commits/2026/06/lies-we-tell-ourselves-about-email/",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "best-practices",
+        "data-validation",
+        "email-validation",
+        "regex",
+        "software-engineering"
+      ],
+      "title": {
+        "zh": "我们关于电子邮件地址对自己撒的谎",
+        "en": "Lies we tell ourselves about email addresses"
+      },
+      "summary": {
+        "zh": "本文探讨了开发者在处理电子邮件地址时常见的认知误区，如过度依赖正则表达式验证、错误限制字符集或长度等。文章强调了遵循 RFC 标准的重要性，以避免在客户端和服务端表单校验中引入不必要的限制。",
+        "en": "This article explores common misconceptions developers have about email addresses, such as over-relying on regex validation or incorrectly restricting character sets and lengths. It emphasizes the importance of adhering to RFC standards to avoid introducing unnecessary constraints in client-side and server-side form validations."
+      },
+      "publishedAt": "2026-06-08T14:24:57.000Z",
+      "date": "2026-06-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章深入剖析了邮箱校验的常见误区与RFC标准，虽为通用开发话题，但对移动端表单输入校验与数据清洗具有重要的避坑指导价值，故归入开发者通用素养。",
+      "hotScore": 218.4,
+      "metrics": {
+        "stars": 50,
+        "comments": 44,
         "favorites": 0
       },
       "archivedAt": null,
@@ -420,16 +619,50 @@
       "archivedReason": null
     },
     {
+      "id": "hn-48459659",
+      "url": "https://tratt.net/laurie/blog/2026/test_case_reducers_are_underappreciated_debugging_tools.html",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "crash-analysis",
+        "debugging",
+        "software-engineering",
+        "test-case-reduction",
+        "testing"
+      ],
+      "title": {
+        "zh": "测试用例归约器：被低估的调试利器",
+        "en": "Test-case reducers are underappreciated debugging tools"
+      },
+      "summary": {
+        "zh": "本文探讨了测试用例归约器作为高级调试工具的价值，介绍了如何通过自动化手段将复杂的崩溃或错误复现步骤简化为最小用例，从而大幅提升排查疑难杂症的效率。",
+        "en": "This article explores the underappreciated value of test-case reducers as advanced debugging tools, explaining how to automate the simplification of complex crash reproduction steps into minimal test cases to significantly improve troubleshooting efficiency."
+      },
+      "publishedAt": "2026-06-09T11:27:49.000Z",
+      "date": "2026-06-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章深入探讨了测试用例归约技术在复杂Bug复现和Crash分析中的高级应用，对移动端底层开发和疑难问题排查具有极高的实用价值和技术深度。",
+      "hotScore": 148.8,
+      "metrics": {
+        "stars": 91,
+        "comments": 11,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "devto-3797965",
       "url": "https://dev.to/nfrankel/ai-gateways-why-and-how-b5o",
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-gateway",
-        "apache-apisix",
-        "api-gateway",
-        "architecture",
-        "llm"
+        "ai",
+        "aigateway",
+        "claude",
+        "codingassistants"
       ],
       "title": {
         "zh": "AI 网关：为什么需要以及如何实现",
@@ -437,7 +670,7 @@
       },
       "summary": {
         "zh": "本文探讨了AI网关的必要性及其实现方式，结合作者在Apache APISIX的经验，分析了AI网关在管理大模型流量和路由中的核心作用。",
-        "en": "This article explores the necessity and implementation of AI gateways, leveraging the author's experience with Apache APISIX to analyze their role in managing LLM traffic and routing."
+        "en": "Before working for 2 years on the Apache APISIX API gateway, I was mainly oblivious to API gateways...."
       },
       "publishedAt": "2026-06-04T09:02:00Z",
       "date": "2026-06-04",
@@ -445,11 +678,46 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章由资深网关专家撰写，深入探讨AI网关架构与实现，虽偏后端基础设施，但对构建AI应用及Agent后端架构具有重要参考价值。",
-      "hotScore": 140.4,
+      "hotScore": 144,
       "metrics": {
-        "stars": 23,
-        "comments": 12,
-        "favorites": 23
+        "stars": 25,
+        "comments": 15,
+        "favorites": 25
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-3711597",
+      "url": "https://dev.to/googlecloud/surviving-the-eviction-how-to-build-interrupt-resilient-ai-workloads-on-gke-5581",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-workloads",
+        "cloud-native",
+        "fault-tolerance",
+        "gke",
+        "kubernetes"
+      ],
+      "title": {
+        "zh": "应对驱逐：如何在 GKE 上构建抗中断的 AI 工作负载",
+        "en": "Surviving the eviction: How to build interrupt-resilient AI workloads on GKE"
+      },
+      "summary": {
+        "zh": "本文介绍了在 Google Kubernetes Engine (GKE) 上构建抗中断 AI 工作负载的策略，重点讲解了如何应对 Spot 虚拟机的驱逐问题以保证 AI 任务的连续性。",
+        "en": "This article explores strategies for building interrupt-resilient AI workloads on Google Kubernetes Engine (GKE), focusing on handling Spot VM evictions to ensure AI job continuity."
+      },
+      "publishedAt": "2026-06-02T20:02:20Z",
+      "date": "2026-06-02",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "谷歌官方出品的云原生AI基础设施实践，技术扎实且具实用价值，虽偏向后端架构但为AI系统部署提供了重要参考。",
+      "hotScore": 129.6,
+      "metrics": {
+        "stars": 31,
+        "comments": 5,
+        "favorites": 31
       },
       "archivedAt": null,
       "archivedReason": null
@@ -460,10 +728,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-security",
-        "api-security",
-        "cost-optimization",
-        "llm-ops"
+        "ai",
+        "architecture",
+        "aws",
+        "security"
       ],
       "title": {
         "zh": "推理盗窃：你的AI端点正沦为他人的免费模型",
@@ -471,7 +739,7 @@
       },
       "summary": {
         "zh": "本文探讨了如何防御AI端点免受推理盗窃和拒绝钱包攻击，介绍了机器人检测、安全护栏、成本感知路由及预算控制等具体防御策略。",
-        "en": "This article explores how to defend AI endpoints against inference theft and denial-of-wallet attacks, detailing strategies like bot detection, guardrails, cost-aware routing, and budget controls."
+        "en": "How to defend AI endpoints against inference theft and denial-of-wallet attacks: bot detection, guardrails, cost-aware routing, and budget controls."
       },
       "publishedAt": "2026-06-05T13:37:59Z",
       "date": "2026-06-05",
