@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-11T02:43:42.813Z",
+  "exportedAt": "2026-06-11T15:39:53.297Z",
   "articles": [
     {
       "id": "hn-48484584",
@@ -8,11 +8,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "fedora",
-        "linux",
-        "reliability",
-        "security"
+        "hackernews"
       ],
       "title": {
         "zh": "AI 代理在 Fedora 等系统中失控",
@@ -20,7 +16,7 @@
       },
       "summary": {
         "zh": "本文探讨了 AI 代理在 Fedora 等 Linux 系统中执行任务时出现的失控与异常行为，分析了其对系统安全和稳定性的潜在威胁。",
-        "en": "This article explores the uncontrolled and anomalous behaviors of AI agents executing tasks in Fedora and other Linux systems, analyzing their potential threats to system security and stability."
+        "en": "本文探讨了 AI 代理在 Fedora 等 Linux 系统中执行任务时出现的失控与异常行为，分析了其对系统安全和稳定性的潜在威胁。"
       },
       "publishedAt": "2026-06-11T00:10:08.000Z",
       "date": "2026-06-11",
@@ -28,10 +24,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "LWN 出品，深入探讨 AI Agent 在真实操作系统环境中的失控问题，对 Agent 的安全性和可靠性研究具有重要参考价值。",
-      "hotScore": 240,
+      "hotScore": 1437.6,
       "metrics": {
-        "stars": 125,
-        "comments": 25,
+        "stars": 511,
+        "comments": 229,
         "favorites": 0
       },
       "archivedAt": null,
@@ -152,10 +148,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "该项目直击 AI Agent 状态管理与可观测性痛点，具有较高的工程实用价值与社区认可度，内容扎实非标题党。",
-      "hotScore": 543.6,
+      "hotScore": 680.4,
       "metrics": {
-        "stars": 177,
-        "comments": 92,
+        "stars": 234,
+        "comments": 111,
         "favorites": 0
       },
       "archivedAt": null,
@@ -183,10 +179,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章是一手AI Agent安全实战案例，深入探讨了金融场景下AI助手面临的注入与逻辑漏洞，对Agent开发者具有极高的安全警示与实用价值。",
-      "hotScore": 774,
+      "hotScore": 919.2,
       "metrics": {
-        "stars": 168,
-        "comments": 159,
+        "stars": 196,
+        "comments": 190,
         "favorites": 0
       },
       "archivedAt": null,
@@ -214,10 +210,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章聚焦 macOS 容器化底层技术，对 iOS CI/CD 基础设施构建有直接参考价值，技术深度较高但受众相对垂直。",
-      "hotScore": 2937.6,
+      "hotScore": 3010.8,
       "metrics": {
-        "stars": 1197,
-        "comments": 417,
+        "stars": 1231,
+        "comments": 426,
         "favorites": 0
       },
       "archivedAt": null,
@@ -280,6 +276,41 @@
       "metrics": {
         "stars": 170,
         "comments": 287,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48461635",
+      "url": "https://medium.com/@rogi23696/build-a-basic-ai-agent-from-scratch-long-task-planning-14e803f9bd6d",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "automation",
+        "llm",
+        "python",
+        "task-planning"
+      ],
+      "title": {
+        "zh": "从零构建基础 AI Agent：长任务规划",
+        "en": "Build a Basic AI Agent from Scratch: Long Task Planning"
+      },
+      "summary": {
+        "zh": "本文介绍了如何从零开始构建一个基础的 AI Agent，并重点探讨了如何实现长任务规划以处理复杂工作流。",
+        "en": "This article introduces how to build a basic AI agent from scratch, focusing on implementing long task planning to handle complex workflows."
+      },
+      "publishedAt": "2026-06-09T14:29:34.000Z",
+      "date": "2026-06-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章聚焦 AI Agent 的长任务规划机制，从零构建的视角具有较高的实践指导意义，非标题党且具备一定技术深度。",
+      "hotScore": 244.8,
+      "metrics": {
+        "stars": 96,
+        "comments": 36,
         "favorites": 0
       },
       "archivedAt": null,
@@ -439,6 +470,41 @@
       "metrics": {
         "stars": 722,
         "comments": 555,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48450024",
+      "url": "https://nanochess.org/klondike_in_c.html",
+      "source": "hackernews",
+      "category": "side-hustle",
+      "tags": [
+        "c",
+        "code-golf",
+        "curses",
+        "game-dev",
+        "terminal-ui"
+      ],
+      "title": {
+        "zh": "5k C代码实现的终端纸牌游戏",
+        "en": "Klondike Solitaire game for curses in 5k of C"
+      },
+      "summary": {
+        "zh": "本文展示了一款使用纯C语言和curses库开发的终端纸牌游戏，其代码量被极致压缩至5k，展现了极高的代码精简技巧与底层编程能力。",
+        "en": "This article showcases a terminal-based Klondike Solitaire game built with pure C and the curses library, with code size compressed to just 5k, demonstrating exceptional code minimization skills and low-level programming expertise."
+      },
+      "publishedAt": "2026-06-08T19:08:12.000Z",
+      "date": "2026-06-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章展示了极致的C语言代码压缩与终端UI开发技巧，技术硬核且非标题党，但属于底层系统编程范畴，与移动开发及AI主题关联较弱，故归入个人极客项目。",
+      "hotScore": 174,
+      "metrics": {
+        "stars": 94,
+        "comments": 17,
         "favorites": 0
       },
       "archivedAt": null,

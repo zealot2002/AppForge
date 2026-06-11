@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-11T02:41:59.006Z",
-  "exportedAt": "2026-06-11T02:43:42.851Z",
+  "runAt": "2026-06-11T15:35:58.988Z",
+  "exportedAt": "2026-06-11T15:39:53.334Z",
   "sources": {
-    "devto": 9,
-    "hackernews": 26
+    "devto": 7,
+    "hackernews": 22
   },
   "sync": {
-    "inserted": 2,
+    "inserted": 6,
     "updated": 0,
-    "skipped_archived": 25,
-    "skipped_stale": 0,
+    "skipped_archived": 17,
+    "skipped_stale": 2,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 8
+    "skipped_published": 4
   },
   "funnel": {
-    "candidates": 35,
-    "evaluated": 35,
+    "candidates": 29,
+    "evaluated": 29,
     "hardFiltered": null,
-    "llmJudged": 2,
-    "published": 28,
-    "publishedThisRun": 1,
-    "rejected": 1,
-    "rejectedTotal": 53,
-    "passRate": 2.9,
+    "llmJudged": 6,
+    "published": 30,
+    "publishedThisRun": 2,
+    "rejected": 4,
+    "rejectedTotal": 57,
+    "passRate": 6.9,
     "skipped": 0,
     "errors": 0
   },
@@ -141,20 +141,52 @@
   },
   "published": [
     {
-      "id": "hn-48484584",
-      "title": "AI agent runs amok in Fedora and elsewhere",
-      "score": 82,
-      "reason": "LWN 出品，深入探讨 AI Agent 在真实操作系统环境中的失控问题，对 Agent 的安全性和可靠性研究具有重要参考价值。",
+      "id": "hn-48461635",
+      "title": "Build a Basic AI Agent from Scratch: Long Task Planning",
+      "score": 75,
+      "reason": "文章聚焦 AI Agent 的长任务规划机制，从零构建的视角具有较高的实践指导意义，非标题党且具备一定技术深度。",
       "source": "hackernews",
       "category": "ai-agent"
+    },
+    {
+      "id": "hn-48450024",
+      "title": "Klondike Solitaire game for curses in 5k of C",
+      "score": 75,
+      "reason": "文章展示了极致的C语言代码压缩与终端UI开发技巧，技术硬核且非标题党，但属于底层系统编程范畴，与移动开发及AI主题关联较弱，故归入个人极客项目。",
+      "source": "hackernews",
+      "category": "side-hustle"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48479852",
-      "title": "GeoLibre 1.0",
-      "score": 60,
-      "reason": "分数 60 < 75",
+      "id": "hn-48487029",
+      "title": "Pokémon Go Scans Trained the Navigation Tech for Military Drones",
+      "score": 35,
+      "reason": "标题党：标题利用“宝可梦”与“军用无人机”的强烈反差博取眼球，虽揭示了消费级移动端 AR 数据的跨界应用，但缺乏底层算法与工程实现的实质性技术深度。",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48490057",
+      "title": "Workers are spending over 6 hours a week botsitting AI, fueling job frustration",
+      "score": 55,
+      "reason": "分数 55 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3865867",
+      "title": "Stop Whispering to the Model, Start Furnishing Its Brain",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "devto",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48487540",
+      "title": "Why AI hasn't replaced software engineers, and won't",
+      "score": 68,
+      "reason": "分数 68 < 75",
       "source": "hackernews",
       "method": "llm"
     }
