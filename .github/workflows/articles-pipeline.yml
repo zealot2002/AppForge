@@ -6,6 +6,10 @@ on:
     - cron: '0 */12 * * *'
   workflow_dispatch:
 
+concurrency:
+  group: articles-pipeline
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -51,4 +55,5 @@ jobs:
             exit 0
           fi
           git commit -m "chore(articles): auto sync and AI curation"
-          git push
+          git pull --rebase origin main
+          git push origin main
