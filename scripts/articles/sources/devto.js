@@ -48,13 +48,36 @@ export async function fetchDevToCandidates(config) {
 
   const tags = config.tags?.length
     ? config.tags
-    : ['android', 'kotlin', 'ios', 'swift', 'ai', 'programming']
+    : [
+        'android',
+        'kotlin',
+        'ios',
+        'swift',
+        'programming',
+        'ai',
+        'agent',
+        'agents',
+        'claude',
+        'codex',
+        'harness',
+        'vibecoding',
+        'vibe',
+        'llm',
+        'machinelearning',
+        'openai',
+        'chatgpt',
+        'generativeai',
+        'nlp',
+        'deeplearning',
+        'mcp',
+      ]
   const perPage = config.perPage ?? 30
+  const topDays = config.topDays ?? 3
   const candidates = []
   const seen = new Set()
 
   for (const tag of tags) {
-    const url = `${DEV_API}/articles?tag=${encodeURIComponent(tag)}&per_page=${perPage}&top=7`
+    const url = `${DEV_API}/articles?tag=${encodeURIComponent(tag)}&per_page=${perPage}&top=${topDays}`
     console.log(`[joyjoy] devto fetch tag=${tag}`)
     const batch = await fetchJson(url)
     for (const item of batch) {

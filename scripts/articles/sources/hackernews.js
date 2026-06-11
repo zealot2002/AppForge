@@ -10,7 +10,10 @@ function isTechStory(story) {
   const text = `${story.title || ''} ${story.url || ''}`.toLowerCase()
   const keywords = [
     'android', 'ios', 'swift', 'kotlin', 'mobile', 'app', 'programming',
-    'developer', 'ai', 'llm', 'agent', 'startup', 'software',
+    'developer', 'software',
+    'ai', 'llm', 'agent', 'agents', 'mcp', 'rag', 'gpt', 'claude', 'codex', 'gemini', 'openai',
+    'anthropic', 'cursor', 'harness', 'vibecoding', 'vibe coding',
+    'machine learning', 'machinelearning', 'genai', 'generative',
   ]
   return keywords.some((k) => text.includes(k))
 }

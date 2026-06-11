@@ -12,11 +12,12 @@
 
 import { loadConfig } from './lib/config.js'
 import { backupArticles } from './lib/backup.js'
-import { ensureDb } from './lib/db.js'
+import { ensureDb, normalizeUrl } from './lib/db.js'
 import { initPipelineRun, recordSyncStats } from './lib/report-buffer.js'
 import { touchSyncMeta, upsertCandidate } from './lib/repository.js'
 import { fetchDevToCandidates } from './sources/devto.js'
 import { fetchHackerNewsCandidates } from './sources/hackernews.js'
+import { getMaxAgeHours, isWithinFreshnessWindow } from './lib/freshness.js'
 
 function parseArgs(argv) {
   return { dryRun: argv.includes('--dry-run'), help: argv.includes('--help') || argv.includes('-h') }
@@ -35,7 +36,15 @@ async function main() {
     initPipelineRun()
   }
   const db = ensureDb()
-  const stats = { inserted: 0, updated: 0, skipped_archived: 0, would_insert: 0, would_update: 0 }
+  const maxAgeHours = getMaxAgeHours(config)
+  const stats = {
+    inserted: 0,
+    updated: 0,
+    skipped_archived: 0,
+    skipped_stale: 0,
+    would_insert: 0,
+    would_update: 0,
+  }
 
   const batches = []
   const sourceCounts = {}
@@ -51,9 +60,20 @@ async function main() {
   }
 
   const candidates = batches.flat()
-  console.log(`[joyjoy] total candidates: ${candidates.length}`)
+  console.log(`[joyjoy] total candidates: ${candidates.length}${maxAgeHours ? ` (freshness ≤ ${maxAgeHours}h)` : ''}`)
 
   for (const candidate of candidates) {
+    const urlNormalized = normalizeUrl(candidate.url)
+    const existing = db
+      .prepare('SELECT status FROM articles WHERE url_normalized = ? OR url = ?')
+      .get(urlNormalized, candidate.url)
+
+    const allowStale = existing?.status === 'published'
+    if (!allowStale && !isWithinFreshnessWindow(candidate.published_at, maxAgeHours)) {
+      stats.skipped_stale += 1
+      continue
+    }
+
     const result = upsertCandidate(db, candidate, { dryRun: args.dryRun })
     stats[result.action] = (stats[result.action] || 0) + 1
   }

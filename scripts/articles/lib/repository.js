@@ -3,7 +3,7 @@ import { computeHotScore, normalizeUrl } from './db.js'
 function guessCategoryFromTags(tags = []) {
   const t = tags.map((x) => x.toLowerCase())
   if (t.some((x) => ['ios', 'swift', 'swiftui', 'apple'].includes(x))) return 'ios'
-  if (t.some((x) => ['ai', 'llm', 'agent', 'mcp', 'machinelearning'].includes(x))) return 'ai-agent'
+  if (t.some((x) => ['ai', 'llm', 'agent', 'agents', 'mcp', 'machinelearning', 'genai', 'generativeai', 'chatgpt', 'openai', 'nlp', 'deeplearning', 'rag', 'claude', 'codex', 'anthropic', 'harness', 'vibecoding', 'vibe'].includes(x))) return 'ai-agent'
   if (t.some((x) => ['career', 'productivity', 'leadership'].includes(x))) return 'career'
   if (t.some((x) => ['startup', 'indie', 'sideproject', 'freelance'].includes(x))) return 'side-hustle'
   return 'android'

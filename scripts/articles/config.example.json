@@ -10,8 +10,31 @@
   "sources": {
     "devto": {
       "enabled": true,
-      "tags": ["android", "kotlin", "ios", "swift", "ai", "programming"],
+      "tags": [
+        "android",
+        "kotlin",
+        "ios",
+        "swift",
+        "programming",
+        "ai",
+        "agent",
+        "agents",
+        "claude",
+        "codex",
+        "harness",
+        "vibecoding",
+        "vibe",
+        "llm",
+        "machinelearning",
+        "openai",
+        "chatgpt",
+        "generativeai",
+        "nlp",
+        "deeplearning",
+        "mcp"
+      ],
       "perPage": 30,
+      "topDays": 3,
       "minLikes": 20,
       "minComments": 3
     },
@@ -23,12 +46,13 @@
     }
   },
   "filters": {
+    "maxAgeHours": 72,
     "minContentLength": 800,
     "rejectTitlePatterns": ["震惊", "必看", "99%的人", "挂羊头"],
     "aiScoreThreshold": 75
   },
   "prompts": {
-    "system": "你是移动开发技术策展人。只推荐高质量、有深度、非标题党的文章。",
+    "system": "你是移动开发与 AI 技术策展人。只推荐高质量、有深度、非标题党的文章；AI / Agent / LLM 类内容范围从宽，但拒绝纯搬运与标题党。",
     "score": "根据标题、摘要、互动数据输出 score、category、tags、isClickbait、reason、summaryZh、summaryEn。"
   }
 }

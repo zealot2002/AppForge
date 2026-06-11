@@ -12,6 +12,30 @@ llm:
 sources:
   devto:
     enabled: true
+    tags:
+      - android
+      - kotlin
+      - ios
+      - swift
+      - programming
+      - ai
+      - agent
+      - agents
+      - claude
+      - codex
+      - harness
+      - vibecoding
+      - vibe
+      - llm
+      - machinelearning
+      - openai
+      - chatgpt
+      - generativeai
+      - nlp
+      - deeplearning
+      - mcp
+    perPage: 30
+    topDays: 3
     minLikes: 20
     minComments: 3
   hackernews:
@@ -20,6 +44,7 @@ sources:
     minComments: 10
 
 filters:
+  maxAgeHours: 72
   minContentLength: 800
   rejectTitlePatterns:
     - 震惊
