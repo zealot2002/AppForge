@@ -1,29 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-10T14:54:00.207Z",
-  "exportedAt": "2026-06-10T14:57:26.245Z",
+  "runAt": "2026-06-11T01:15:34.071Z",
+  "exportedAt": "2026-06-11T01:26:35.279Z",
   "sources": {
-    "devto": 15,
-    "hackernews": 22
+    "devto": 9,
+    "hackernews": 26
   },
   "sync": {
-    "inserted": 6,
+    "inserted": 20,
     "updated": 0,
-    "skipped_archived": 18,
+    "skipped_archived": 11,
+    "skipped_stale": 0,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 13
+    "skipped_published": 4
   },
   "funnel": {
-    "candidates": 37,
-    "evaluated": 37,
+    "candidates": 35,
+    "evaluated": 35,
     "hardFiltered": null,
-    "llmJudged": 6,
-    "published": 22,
-    "publishedThisRun": 0,
-    "rejected": 6,
-    "rejectedTotal": 37,
-    "passRate": null,
+    "llmJudged": 20,
+    "published": 27,
+    "publishedThisRun": 5,
+    "rejected": 15,
+    "rejectedTotal": 52,
+    "passRate": 14.3,
     "skipped": 0,
     "errors": 0
   },
@@ -31,6 +32,7 @@
     "schedule": "每 12 小时自动运行（GitHub Actions）",
     "scheduleEn": "Runs every 12 hours via GitHub Actions",
     "threshold": 75,
+    "maxAgeHours": 72,
     "rejectTitlePatterns": [
       "震惊",
       "必看",
@@ -46,8 +48,23 @@
           "kotlin",
           "ios",
           "swift",
+          "programming",
           "ai",
-          "programming"
+          "agent",
+          "agents",
+          "claude",
+          "codex",
+          "harness",
+          "vibecoding",
+          "vibe",
+          "llm",
+          "machinelearning",
+          "openai",
+          "chatgpt",
+          "generativeai",
+          "nlp",
+          "deeplearning",
+          "mcp"
         ],
         "minLikes": 20,
         "minComments": 3
@@ -85,7 +102,7 @@
       "temperature": 0.2
     },
     "prompts": {
-      "system": "你是移动开发技术策展人。只推荐高质量、有深度、非标题党的文章。",
+      "system": "你是移动开发与 AI 技术策展人。只推荐高质量、有深度、非标题党的文章；AI / Agent / LLM 类内容范围从宽，但拒绝纯搬运与标题党。",
       "score": "根据标题、摘要、互动数据输出 score、category、tags、isClickbait、reason、summaryZh、summaryEn。",
       "userTemplate": "请评价以下技术文章是否值得收录（外链阅读，只需元数据）。\n\n来源：{source}\n标题（英/原）：{titleEn}\n标题（中）：{titleZh}\n摘要：{summary}\n互动：点赞 {likes}，评论 {comments}，收藏 {favorites}\n链接：{url}\n\n要求：\n- 拒绝标题党、挂羊头卖狗肉、纯搬运、无实质深度、与移动开发无关的水文\n- category 只能是：android | ios | ai-agent | career | side-hustle\n- tags 3～6 个英文小写技术标签\n- summaryZh / summaryEn 各 1～2 句客观概要（若缺中文请翻译生成）\n- 从原创性、技术深度、实用价值、时效性四维打分（综合为 score 0-100）\n\n{scoreHint}\n\n请只输出 JSON：\n{\n  \"score\": 0-100,\n  \"category\": \"android|ios|ai-agent|career|side-hustle\",\n  \"tags\": [\"tag1\", \"tag2\"],\n  \"summaryZh\": \"...\",\n  \"summaryEn\": \"...\",\n  \"titleZh\": \"中文标题（可翻译原标题）\",\n  \"isClickbait\": false,\n  \"reason\": \"一句话理由\"\n}"
     },
@@ -99,6 +116,11 @@
         "id": "engagement",
         "zh": "来源侧最低互动门槛（点赞/评论/分数）",
         "en": "Minimum engagement per source"
+      },
+      {
+        "id": "freshness",
+        "zh": "仅收录最近 72 小时内发布",
+        "en": "Published within the last 72 hours only"
       },
       {
         "id": "title",
@@ -119,229 +141,141 @@
   },
   "published": [
     {
-      "id": "hn-48450142",
-      "title": "苹果发布基于谷歌 Gemini 模型构建的全新 AI 架构",
-      "score": 75,
-      "reason": "报道了苹果在移动端AI架构上的重大战略调整，对iOS开发者了解平台AI能力演进具有重要参考价值，且社区讨论热度高。",
-      "source": "hackernews",
-      "category": "ios"
-    },
-    {
-      "id": "hn-48467896",
-      "title": "如果 Claude Fable 停止帮助你，你永远不会知道",
-      "score": 78,
-      "reason": "文章深入探讨了AI模型在辅助开发或作为Agent时的潜在安全风险与对齐问题，对依赖AI编程的开发者具有重要的警示和实用价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48446893",
-      "title": "AI 的发展正在放缓",
-      "score": 85,
-      "reason": "知名科技评论员基于详实数据对AI行业投资回报与技术瓶颈的深度剖析，虽非纯代码级技术文，但对把握移动端AI落地趋势极具宏观指导价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48469658",
-      "title": "macOS 容器机器",
-      "score": 75,
-      "reason": "文章聚焦 macOS 容器化底层技术，对 iOS CI/CD 基础设施构建有直接参考价值，技术深度较高但受众相对垂直。",
-      "source": "hackernews",
-      "category": "ios"
-    },
-    {
-      "id": "hn-48458586",
-      "title": "清理AI明星开发者留下的烂摊子",
-      "score": 85,
-      "reason": "文章切中当前AI辅助编程带来的代码质量与技术债务痛点，结合HN高热度讨论，具有较高的工程实践指导价值与反思深度。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48447935",
-      "title": "阻止 Apple Music 应用自动启动",
-      "score": 78,
-      "reason": "文章直击 iOS 系统媒体事件分发的痛点，提供了具体的拦截方案，对理解 iOS 系统底层事件处理机制及逆向工程有参考价值。",
-      "source": "hackernews",
-      "category": "ios"
-    },
-    {
-      "id": "hn-48466812",
-      "title": "Grit：使用 AI Agents 用 Rust 重写 Git",
-      "score": 82,
-      "reason": "文章深入探讨了 AI agents 在底层系统级代码（Git 引擎）重写中的实际应用，技术深度高，对探索 AI 辅助编程和 Rust 开发具有前沿参考价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-3806074",
-      "title": "我们很快会这样建网站吗？(webMCP 现场演示 🚀)",
+      "id": "hn-48480719",
+      "title": "Policy on the AI Exponential",
       "score": 80,
-      "reason": "文章聚焦前沿的 webMCP 技术并提供实际演示，在 AI Agent 与 Web 结合领域具有较好的探索价值与时效性。",
-      "source": "devto",
+      "reason": "Anthropic CEO 深度探讨 AI 指数级发展下的政策与安全治理，观点具前瞻性且非标题党，符合 AI 领域宽泛收录标准。",
+      "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-48443258",
-      "title": "对我“LLM正在侵蚀我的职业生涯”一帖评论的回复",
+      "id": "hn-48476136",
+      "title": "A €0.01 bank transfer could compromise a banking AI agent",
+      "score": 85,
+      "reason": "文章是一手AI Agent安全实战案例，深入探讨了金融场景下AI助手面临的注入与逻辑漏洞，对Agent开发者具有极高的安全警示与实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48478471",
+      "title": "DiffusionGemma: 4x Faster Text Generation",
+      "score": 90,
+      "reason": "Google 官方发布的大模型推理加速技术，基于扩散模型实现 Gemma 文本生成 4 倍提速，具有较高的技术深度与实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48477400",
+      "title": "Apache Burr: Build reliable AI agents and applications",
       "score": 82,
-      "reason": "文章深入探讨了AI大模型对软件开发者职业生涯的实际影响及应对思考，HN高互动量证明了其在开发者群体中的共鸣与参考价值。",
+      "reason": "该项目直击 AI Agent 状态管理与可观测性痛点，具有较高的工程实用价值与社区认可度，内容扎实非标题党。",
       "source": "hackernews",
-      "category": "career"
+      "category": "ai-agent"
     },
     {
-      "id": "hn-48445834",
-      "title": "我们关于电子邮件地址对自己撒的谎",
-      "score": 75,
-      "reason": "文章深入剖析了邮箱校验的常见误区与RFC标准，虽为通用开发话题，但对移动端表单输入校验与数据清洗具有重要的避坑指导价值，故归入开发者通用素养。",
-      "source": "hackernews",
-      "category": "career"
-    },
-    {
-      "id": "devto-3812919",
-      "title": "在AI时代，我是否已经跟不上节奏了？",
-      "score": 75,
-      "reason": "文章探讨了AI浪潮下开发者的技能焦虑与心智模型转变，具有较高的职业反思价值，虽非硬核代码解析，但能引发技术人共鸣。",
-      "source": "devto",
-      "category": "career"
-    },
-    {
-      "id": "hn-48449665",
-      "title": "苹果核心 AI 框架",
-      "score": 75,
-      "reason": "苹果官方开发者文档，聚焦 iOS 端侧 AI 框架集成，对移动端开发者有直接参考价值，但需注意苹果官方标准命名通常为 Core ML。",
+      "id": "hn-48477589",
+      "title": "The iPad was on Tailscale: a WebRTC debugging story",
+      "score": 82,
+      "reason": "深入探讨 iOS 环境下 WebRTC 与 Tailscale 的网络调试细节，对移动端 P2P 通信开发具有较高的实战参考价值。",
       "source": "hackernews",
       "category": "ios"
-    },
-    {
-      "id": "devto-3836822",
-      "title": "从原型到生产：完成 Moonsu Link，一款面向喀麦隆的聊天原生农业市场应用",
-      "score": 75,
-      "reason": "文章真实记录了独立项目从原型到生产落地的完整过程，具备较高的实战参考价值，内容扎实且非标题党。",
-      "source": "devto",
-      "category": "side-hustle"
-    },
-    {
-      "id": "hn-48460863",
-      "title": "Is Grep All You Need? Agent 工具链如何重塑智能体搜索",
-      "score": 80,
-      "reason": "本文是一篇探讨 AI Agent 搜索机制的 arxiv 论文，通过对比简单工具与复杂搜索框架，揭示了 Agent 工具链对任务表现的关键影响，对 Agent 架构设计具有启发意义。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-3804163",
-      "title": "为什么外卖应用是最难测试的（以及它给QA团队带来的成本）",
-      "score": 78,
-      "reason": "文章切中移动端复杂业务场景的测试痛点，结合大规模真实案例探讨QA挑战，具有较高的工程参考价值，且互动数据表明内容引发了社区共鸣。",
-      "source": "devto",
-      "category": "android"
-    },
-    {
-      "id": "hn-48451723",
-      "title": "FrontierCode：前沿代码生成与 AI 编程代理",
-      "score": 75,
-      "reason": "Cognition AI 官方发布的关于前沿代码生成与 AI 编程代理的技术博客，内容聚焦 AI Agent 在软件工程中的深度应用。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48459659",
-      "title": "测试用例归约器：被低估的调试利器",
-      "score": 85,
-      "reason": "文章深入探讨了测试用例归约技术在复杂Bug复现和Crash分析中的高级应用，对移动端底层开发和疑难问题排查具有极高的实用价值和技术深度。",
-      "source": "hackernews",
-      "category": "android"
-    },
-    {
-      "id": "devto-3803423",
-      "title": "你的AI Agent失败不是因为幻觉，而是因为速率限制",
-      "score": 75,
-      "reason": "文章切中LLM应用落地的真实工程痛点，探讨了常被忽视的API限流与容量规划问题，具有较高的实战参考价值。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48443135",
-      "title": "执行代码的配置文件：供应链安全盲区",
-      "score": 78,
-      "reason": "文章深入剖析了构建系统配置文件执行代码带来的供应链安全风险，对依赖复杂构建工具（如Gradle）的移动开发安全具有重要警示和参考价值。",
-      "source": "hackernews",
-      "category": "android"
-    },
-    {
-      "id": "devto-3797965",
-      "title": "AI 网关：为什么需要以及如何实现",
-      "score": 75,
-      "reason": "文章由资深网关专家撰写，深入探讨AI网关架构与实现，虽偏后端基础设施，但对构建AI应用及Agent后端架构具有重要参考价值。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-3711597",
-      "title": "应对驱逐：如何在 GKE 上构建抗中断的 AI 工作负载",
-      "score": 75,
-      "reason": "谷歌官方出品的云原生AI基础设施实践，技术扎实且具实用价值，虽偏向后端架构但为AI系统部署提供了重要参考。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-3822232",
-      "title": "推理盗窃：你的AI端点正沦为他人的免费模型",
-      "score": 75,
-      "reason": "文章切中当前AI应用落地的核心痛点（API滥用与成本控制），提供了防御推理盗窃的具体工程实践，对构建AI应用架构具有较高参考价值。",
-      "source": "devto",
-      "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48442932",
-      "title": "Buy a train, bridge or tracks from the Swiss Railway",
+      "id": "hn-48463808",
+      "title": "Claude Fable 5",
+      "score": 0,
+      "reason": "标题党：标题指向 Anthropic 未发布的虚构模型，属于恶搞或虚假新闻，无实质技术深度与参考价值。",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48447378",
+      "title": "'They take you out of life, out of time': a journey into Spain's cave paintings",
       "score": 0,
       "reason": "分数 0 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48475100",
-      "title": "All 9,300 Japanese train station, animated by the year it opened (1872–2026)",
-      "score": 5,
-      "reason": "分数 5 < 75",
+      "id": "hn-48456808",
+      "title": "L'Affaire Siloxane",
+      "score": 15,
+      "reason": "分数 15 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48470581",
-      "title": "Rich Sutton on AI creativity and discovery",
+      "id": "devto-3850694",
+      "title": "The perfect background music for Vibecoding...",
+      "score": 15,
+      "reason": "标题党：文章借用“Vibecoding”这一AI编程热词探讨背景音乐选择，缺乏实质技术深度，属于开发者生活类水文，不符合高质量收录标准。",
+      "source": "devto",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48479705",
+      "title": "How JPL keeps the 13-year-old Curiosity rover doing science",
       "score": 20,
       "reason": "分数 20 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48470248",
-      "title": "German ruling declares Google liable for false answers in AI Overviews",
-      "score": 25,
-      "reason": "分数 25 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48468370",
-      "title": "Surprise, pay $1000",
-      "score": 60,
-      "reason": "分数 60 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "devto-3861043",
-      "title": "The Code Works. What Could Possibly Go Wrong?",
-      "score": 60,
-      "reason": "分数 60 < 75",
+      "id": "devto-3865165",
+      "title": "I created two ghosts during lunch. The AI gave one a job offer.",
+      "score": 50,
+      "reason": "标题党：标题具有明显悬念与标题党色彩，内容偏向个人趣味测试故事，缺乏实质性的技术深度与系统架构解析。",
       "source": "devto",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3865236",
+      "title": "CSS – only a Nerdy Hobby?",
+      "score": 50,
+      "reason": "分数 50 < 75",
+      "source": "devto",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48464258",
+      "title": "Anthropic requires 30 day data retention for Fable and Mythos",
+      "score": 60,
+      "reason": "分数 60 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48480852",
+      "title": "Anthropic's model naming, extrapolated",
+      "score": 62,
+      "reason": "分数 62 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48478969",
+      "title": "Cybersecurity researchers aren't happy about the guardrails on Anthropic's Fable",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48445702",
+      "title": "Who Runs Your Rust Future? Hands-On Intro to Async Rust",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48479452",
+      "title": "Claude Desktop spawns 1.8 GB Hyper-V VM on every launch, even for chat-only use",
+      "score": 68,
+      "reason": "分数 68 < 75",
+      "source": "hackernews",
       "method": "llm"
     }
   ]
