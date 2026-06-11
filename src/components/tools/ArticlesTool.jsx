@@ -83,9 +83,7 @@ export default function ArticlesTool() {
     const q = query.trim().toLowerCase()
     let list = ARTICLES
 
-    if (category === 'hot') {
-      list = [...list].sort((a, b) => (b.hotScore ?? 0) - (a.hotScore ?? 0))
-    } else {
+    if (category !== 'hot') {
       list = list.filter((article) => article.category === category)
     }
 

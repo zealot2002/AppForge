@@ -25,7 +25,7 @@ function main() {
   const db = ensureDb()
   const rows = db
     .prepare(
-      `SELECT * FROM articles WHERE status = 'published' ORDER BY hot_score DESC, published_at DESC`,
+      `SELECT * FROM articles WHERE status = 'published' ORDER BY published_at DESC`,
     )
     .all()
   const tagMap = loadTagsForArticles(

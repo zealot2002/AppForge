@@ -54,10 +54,7 @@ export default function HomeArticlesSpotlight() {
   const lang = locale === 'en' ? 'en' : 'zh'
   const report = ARTICLES_REPORT
 
-  const preview = useMemo(
-    () => [...ARTICLES].sort((a, b) => (b.hotScore ?? 0) - (a.hotScore ?? 0)).slice(0, PREVIEW_COUNT),
-    [],
-  )
+  const preview = useMemo(() => ARTICLES.slice(0, PREVIEW_COUNT), [])
 
   const highlights = [
     t('articles.banner.highlights.gate'),
