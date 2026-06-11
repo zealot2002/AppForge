@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-11T01:15:34.071Z",
-  "exportedAt": "2026-06-11T01:26:35.279Z",
+  "runAt": "2026-06-11T02:41:59.006Z",
+  "exportedAt": "2026-06-11T02:43:42.851Z",
   "sources": {
     "devto": 9,
     "hackernews": 26
   },
   "sync": {
-    "inserted": 20,
+    "inserted": 2,
     "updated": 0,
-    "skipped_archived": 11,
+    "skipped_archived": 25,
     "skipped_stale": 0,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 4
+    "skipped_published": 8
   },
   "funnel": {
     "candidates": 35,
     "evaluated": 35,
     "hardFiltered": null,
-    "llmJudged": 20,
-    "published": 27,
-    "publishedThisRun": 5,
-    "rejected": 15,
-    "rejectedTotal": 52,
-    "passRate": 14.3,
+    "llmJudged": 2,
+    "published": 28,
+    "publishedThisRun": 1,
+    "rejected": 1,
+    "rejectedTotal": 53,
+    "passRate": 2.9,
     "skipped": 0,
     "errors": 0
   },
@@ -141,140 +141,20 @@
   },
   "published": [
     {
-      "id": "hn-48480719",
-      "title": "Policy on the AI Exponential",
-      "score": 80,
-      "reason": "Anthropic CEO 深度探讨 AI 指数级发展下的政策与安全治理，观点具前瞻性且非标题党，符合 AI 领域宽泛收录标准。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48476136",
-      "title": "A €0.01 bank transfer could compromise a banking AI agent",
-      "score": 85,
-      "reason": "文章是一手AI Agent安全实战案例，深入探讨了金融场景下AI助手面临的注入与逻辑漏洞，对Agent开发者具有极高的安全警示与实用价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48478471",
-      "title": "DiffusionGemma: 4x Faster Text Generation",
-      "score": 90,
-      "reason": "Google 官方发布的大模型推理加速技术，基于扩散模型实现 Gemma 文本生成 4 倍提速，具有较高的技术深度与实用价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48477400",
-      "title": "Apache Burr: Build reliable AI agents and applications",
+      "id": "hn-48484584",
+      "title": "AI agent runs amok in Fedora and elsewhere",
       "score": 82,
-      "reason": "该项目直击 AI Agent 状态管理与可观测性痛点，具有较高的工程实用价值与社区认可度，内容扎实非标题党。",
+      "reason": "LWN 出品，深入探讨 AI Agent 在真实操作系统环境中的失控问题，对 Agent 的安全性和可靠性研究具有重要参考价值。",
       "source": "hackernews",
       "category": "ai-agent"
-    },
-    {
-      "id": "hn-48477589",
-      "title": "The iPad was on Tailscale: a WebRTC debugging story",
-      "score": 82,
-      "reason": "深入探讨 iOS 环境下 WebRTC 与 Tailscale 的网络调试细节，对移动端 P2P 通信开发具有较高的实战参考价值。",
-      "source": "hackernews",
-      "category": "ios"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48463808",
-      "title": "Claude Fable 5",
-      "score": 0,
-      "reason": "标题党：标题指向 Anthropic 未发布的虚构模型，属于恶搞或虚假新闻，无实质技术深度与参考价值。",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48447378",
-      "title": "'They take you out of life, out of time': a journey into Spain's cave paintings",
-      "score": 0,
-      "reason": "分数 0 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48456808",
-      "title": "L'Affaire Siloxane",
-      "score": 15,
-      "reason": "分数 15 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "devto-3850694",
-      "title": "The perfect background music for Vibecoding...",
-      "score": 15,
-      "reason": "标题党：文章借用“Vibecoding”这一AI编程热词探讨背景音乐选择，缺乏实质技术深度，属于开发者生活类水文，不符合高质量收录标准。",
-      "source": "devto",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48479705",
-      "title": "How JPL keeps the 13-year-old Curiosity rover doing science",
-      "score": 20,
-      "reason": "分数 20 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "devto-3865165",
-      "title": "I created two ghosts during lunch. The AI gave one a job offer.",
-      "score": 50,
-      "reason": "标题党：标题具有明显悬念与标题党色彩，内容偏向个人趣味测试故事，缺乏实质性的技术深度与系统架构解析。",
-      "source": "devto",
-      "method": "llm"
-    },
-    {
-      "id": "devto-3865236",
-      "title": "CSS – only a Nerdy Hobby?",
-      "score": 50,
-      "reason": "分数 50 < 75",
-      "source": "devto",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48464258",
-      "title": "Anthropic requires 30 day data retention for Fable and Mythos",
+      "id": "hn-48479852",
+      "title": "GeoLibre 1.0",
       "score": 60,
       "reason": "分数 60 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48480852",
-      "title": "Anthropic's model naming, extrapolated",
-      "score": 62,
-      "reason": "分数 62 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48478969",
-      "title": "Cybersecurity researchers aren't happy about the guardrails on Anthropic's Fable",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48445702",
-      "title": "Who Runs Your Rust Future? Hands-On Intro to Async Rust",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48479452",
-      "title": "Claude Desktop spawns 1.8 GB Hyper-V VM on every launch, even for chat-only use",
-      "score": 68,
-      "reason": "分数 68 < 75",
       "source": "hackernews",
       "method": "llm"
     }

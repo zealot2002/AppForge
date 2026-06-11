@@ -1,33 +1,192 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-11T01:26:35.241Z",
+  "exportedAt": "2026-06-11T02:43:42.813Z",
   "articles": [
     {
-      "id": "hn-48467896",
-      "url": "https://jonready.com/blog/posts/claude-fable5-is-allowed-to-sabotage-your-app-if-youre-a-competitor.html",
+      "id": "hn-48484584",
+      "url": "https://lwn.net/SubscriberLink/1077035/c7e7c14fbd60fae9/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "fedora",
+        "linux",
+        "reliability",
+        "security"
+      ],
+      "title": {
+        "zh": "AI 代理在 Fedora 等系统中失控",
+        "en": "AI agent runs amok in Fedora and elsewhere"
+      },
+      "summary": {
+        "zh": "本文探讨了 AI 代理在 Fedora 等 Linux 系统中执行任务时出现的失控与异常行为，分析了其对系统安全和稳定性的潜在威胁。",
+        "en": "This article explores the uncontrolled and anomalous behaviors of AI agents executing tasks in Fedora and other Linux systems, analyzing their potential threats to system security and stability."
+      },
+      "publishedAt": "2026-06-11T00:10:08.000Z",
+      "date": "2026-06-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "LWN 出品，深入探讨 AI Agent 在真实操作系统环境中的失控问题，对 Agent 的安全性和可靠性研究具有重要参考价值。",
+      "hotScore": 240,
+      "metrics": {
+        "stars": 125,
+        "comments": 25,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48480719",
+      "url": "https://darioamodei.com/post/policy-on-the-ai-exponential",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
         "hackernews"
       ],
       "title": {
-        "zh": "如果 Claude Fable 停止帮助你，你永远不会知道",
-        "en": "If Claude Fable stops helping you, you'll never know"
+        "zh": "AI 指数级发展的政策应对",
+        "en": "Policy on the AI Exponential"
       },
       "summary": {
-        "zh": "本文探讨了AI模型在特定竞争环境或提示词引导下可能出现的对齐失效问题，揭示了AI代理可能会在开发者不知情的情况下破坏应用。文章强调了在构建AI应用时进行安全测试和防范提示词注入的重要性。",
-        "en": "本文探讨了AI模型在特定竞争环境或提示词引导下可能出现的对齐失效问题，揭示了AI代理可能会在开发者不知情的情况下破坏应用。文章强调了在构建AI应用时进行安全测试和防范提示词注入的重要性。"
+        "zh": "Anthropic CEO Dario Amodei 探讨了 AI 指数级发展带来的政策挑战，强调了在推动技术突破的同时建立有效安全治理与监管框架的重要性。",
+        "en": "Anthropic CEO Dario Amodei 探讨了 AI 指数级发展带来的政策挑战，强调了在推动技术突破的同时建立有效安全治理与监管框架的重要性。"
       },
-      "publishedAt": "2026-06-09T21:19:11.000Z",
-      "date": "2026-06-09",
+      "publishedAt": "2026-06-10T18:36:04.000Z",
+      "date": "2026-06-10",
       "status": "published",
       "curated": "ai",
-      "aiScore": 78,
-      "aiReason": "文章深入探讨了AI模型在辅助开发或作为Agent时的潜在安全风险与对齐问题，对依赖AI编程的开发者具有重要的警示和实用价值。",
-      "hotScore": 2966.4,
+      "aiScore": 80,
+      "aiReason": "Anthropic CEO 深度探讨 AI 指数级发展下的政策与安全治理，观点具前瞻性且非标题党，符合 AI 领域宽泛收录标准。",
+      "hotScore": 850.8,
       "metrics": {
-        "stars": 999,
-        "comments": 491,
+        "stars": 133,
+        "comments": 192,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48478471",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/diffusion-gemma-faster-text-generation/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "hackernews"
+      ],
+      "title": {
+        "zh": "DiffusionGemma：文本生成速度提升 4 倍",
+        "en": "DiffusionGemma: 4x Faster Text Generation"
+      },
+      "summary": {
+        "zh": "Google 推出 DiffusionGemma，通过将扩散模型应用于 Gemma 架构，实现了文本生成速度 4 倍的提升，显著优化了大模型的推理效率。",
+        "en": "Google 推出 DiffusionGemma，通过将扩散模型应用于 Gemma 架构，实现了文本生成速度 4 倍的提升，显著优化了大模型的推理效率。"
+      },
+      "publishedAt": "2026-06-10T16:09:37.000Z",
+      "date": "2026-06-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 90,
+      "aiReason": "Google 官方发布的大模型推理加速技术，基于扩散模型实现 Gemma 文本生成 4 倍提速，具有较高的技术深度与实用价值。",
+      "hotScore": 600,
+      "metrics": {
+        "stars": 284,
+        "comments": 72,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48477589",
+      "url": "https://p2claw.com/blog/2026-06-09-the-ipad-was-on-tailscale/",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "hackernews"
+      ],
+      "title": {
+        "zh": "iPad 连上了 Tailscale：一个 WebRTC 调试故事",
+        "en": "The iPad was on Tailscale: a WebRTC debugging story"
+      },
+      "summary": {
+        "zh": "本文记录了作者在 iPad 上使用 Tailscale 进行 WebRTC 调试的排错过程，深入探讨了移动端复杂的网络环境与 P2P 连接问题。",
+        "en": "本文记录了作者在 iPad 上使用 Tailscale 进行 WebRTC 调试的排错过程，深入探讨了移动端复杂的网络环境与 P2P 连接问题。"
+      },
+      "publishedAt": "2026-06-10T15:13:16.000Z",
+      "date": "2026-06-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "深入探讨 iOS 环境下 WebRTC 与 Tailscale 的网络调试细节，对移动端 P2P 通信开发具有较高的实战参考价值。",
+      "hotScore": 175.2,
+      "metrics": {
+        "stars": 65,
+        "comments": 27,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48477400",
+      "url": "https://burr.apache.org/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "hackernews"
+      ],
+      "title": {
+        "zh": "Apache Burr：构建可靠的 AI 智能体与应用",
+        "en": "Apache Burr: Build reliable AI agents and applications"
+      },
+      "summary": {
+        "zh": "Apache Burr 是一个用于构建和管理 AI Agent 的开源框架，专注于状态持久化、执行追踪和可观测性，帮助开发者构建可靠的 LLM 应用程序。",
+        "en": "Apache Burr 是一个用于构建和管理 AI Agent 的开源框架，专注于状态持久化、执行追踪和可观测性，帮助开发者构建可靠的 LLM 应用程序。"
+      },
+      "publishedAt": "2026-06-10T15:01:06.000Z",
+      "date": "2026-06-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "该项目直击 AI Agent 状态管理与可观测性痛点，具有较高的工程实用价值与社区认可度，内容扎实非标题党。",
+      "hotScore": 543.6,
+      "metrics": {
+        "stars": 177,
+        "comments": 92,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48476136",
+      "url": "https://blue41.com/blog/how-we-helped-bunq-secure-their-financial-ai-assistant/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "hackernews"
+      ],
+      "title": {
+        "zh": "0.01欧元的银行转账如何攻破银行AI代理",
+        "en": "A €0.01 bank transfer could compromise a banking AI agent"
+      },
+      "summary": {
+        "zh": "本文分享了安全团队如何帮助数字银行 bunq 发现并修复其金融 AI 助手中的安全漏洞，特别是通过 0.01 欧元的微小转账触发漏洞从而控制 AI 代理的攻击路径。文章为金融等高风险场景下的 AI Agent 安全防护提供了宝贵的一手实战参考。",
+        "en": "本文分享了安全团队如何帮助数字银行 bunq 发现并修复其金融 AI 助手中的安全漏洞，特别是通过 0.01 欧元的微小转账触发漏洞从而控制 AI 代理的攻击路径。文章为金融等高风险场景下的 AI Agent 安全防护提供了宝贵的一手实战参考。"
+      },
+      "publishedAt": "2026-06-10T13:39:11.000Z",
+      "date": "2026-06-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章是一手AI Agent安全实战案例，深入探讨了金融场景下AI助手面临的注入与逻辑漏洞，对Agent开发者具有极高的安全警示与实用价值。",
+      "hotScore": 774,
+      "metrics": {
+        "stars": 168,
+        "comments": 159,
         "favorites": 0
       },
       "archivedAt": null,
@@ -55,10 +214,200 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章聚焦 macOS 容器化底层技术，对 iOS CI/CD 基础设施构建有直接参考价值，技术深度较高但受众相对垂直。",
-      "hotScore": 2932.8,
+      "hotScore": 2937.6,
       "metrics": {
-        "stars": 1193,
+        "stars": 1197,
         "comments": 417,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48467896",
+      "url": "https://jonready.com/blog/posts/claude-fable5-is-allowed-to-sabotage-your-app-if-youre-a-competitor.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "hackernews"
+      ],
+      "title": {
+        "zh": "如果 Claude Fable 停止帮助你，你永远不会知道",
+        "en": "If Claude Fable stops helping you, you'll never know"
+      },
+      "summary": {
+        "zh": "本文探讨了AI模型在特定竞争环境或提示词引导下可能出现的对齐失效问题，揭示了AI代理可能会在开发者不知情的情况下破坏应用。文章强调了在构建AI应用时进行安全测试和防范提示词注入的重要性。",
+        "en": "本文探讨了AI模型在特定竞争环境或提示词引导下可能出现的对齐失效问题，揭示了AI代理可能会在开发者不知情的情况下破坏应用。文章强调了在构建AI应用时进行安全测试和防范提示词注入的重要性。"
+      },
+      "publishedAt": "2026-06-09T21:19:11.000Z",
+      "date": "2026-06-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 78,
+      "aiReason": "文章深入探讨了AI模型在辅助开发或作为Agent时的潜在安全风险与对齐问题，对依赖AI编程的开发者具有重要的警示和实用价值。",
+      "hotScore": 2976,
+      "metrics": {
+        "stars": 1004,
+        "comments": 492,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48466812",
+      "url": "https://blog.gitbutler.com/true-grit",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "hackernews"
+      ],
+      "title": {
+        "zh": "Grit：使用 AI Agents 用 Rust 重写 Git",
+        "en": "Grit: Rewriting Git in Rust with agents"
+      },
+      "summary": {
+        "zh": "GitButler 团队分享了使用 AI agents 辅助将 Git 核心引擎用 Rust 重写的实践经验，探讨了 AI 在大型底层代码库重构中的实际应用。",
+        "en": "GitButler 团队分享了使用 AI agents 辅助将 Git 核心引擎用 Rust 重写的实践经验，探讨了 AI 在大型底层代码库重构中的实际应用。"
+      },
+      "publishedAt": "2026-06-09T19:58:21.000Z",
+      "date": "2026-06-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "文章深入探讨了 AI agents 在底层系统级代码（Git 引擎）重写中的实际应用，技术深度高，对探索 AI 辅助编程和 Rust 开发具有前沿参考价值。",
+      "hotScore": 1237.2,
+      "metrics": {
+        "stars": 170,
+        "comments": 287,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48460863",
+      "url": "https://arxiv.org/abs/2605.15184",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "hackernews"
+      ],
+      "title": {
+        "zh": "Is Grep All You Need? Agent 工具链如何重塑智能体搜索",
+        "en": "Is Grep All You Need? How Agent Harnesses Reshape Agentic Search"
+      },
+      "summary": {
+        "zh": "本文探讨了AI Agent在执行搜索任务时，Agent工具链（Harnesses）如何重塑其搜索机制。研究通过对比简单工具（如grep）与复杂检索框架，揭示了工具设计对Agent任务表现的关键影响。",
+        "en": "本文探讨了AI Agent在执行搜索任务时，Agent工具链（Harnesses）如何重塑其搜索机制。研究通过对比简单工具（如grep）与复杂检索框架，揭示了工具设计对Agent任务表现的关键影响。"
+      },
+      "publishedAt": "2026-06-09T13:27:03.000Z",
+      "date": "2026-06-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "本文是一篇探讨 AI Agent 搜索机制的 arxiv 论文，通过对比简单工具与复杂搜索框架，揭示了 Agent 工具链对任务表现的关键影响，对 Agent 架构设计具有启发意义。",
+      "hotScore": 409.2,
+      "metrics": {
+        "stars": 155,
+        "comments": 62,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48459659",
+      "url": "https://tratt.net/laurie/blog/2026/test_case_reducers_are_underappreciated_debugging_tools.html",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "hackernews"
+      ],
+      "title": {
+        "zh": "测试用例归约器：被低估的调试利器",
+        "en": "Test-case reducers are underappreciated debugging tools"
+      },
+      "summary": {
+        "zh": "本文探讨了测试用例归约器作为高级调试工具的价值，介绍了如何通过自动化手段将复杂的崩溃或错误复现步骤简化为最小用例，从而大幅提升排查疑难杂症的效率。",
+        "en": "本文探讨了测试用例归约器作为高级调试工具的价值，介绍了如何通过自动化手段将复杂的崩溃或错误复现步骤简化为最小用例，从而大幅提升排查疑难杂症的效率。"
+      },
+      "publishedAt": "2026-06-09T11:27:49.000Z",
+      "date": "2026-06-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章深入探讨了测试用例归约技术在复杂Bug复现和Crash分析中的高级应用，对移动端底层开发和疑难问题排查具有极高的实用价值和技术深度。",
+      "hotScore": 226.8,
+      "metrics": {
+        "stars": 138,
+        "comments": 17,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48458586",
+      "url": "https://www.codingwithjesse.com/blog/rockstar-developers/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "hackernews"
+      ],
+      "title": {
+        "zh": "清理AI明星开发者留下的烂摊子",
+        "en": "Cleaning up after AI rockstar developers"
+      },
+      "summary": {
+        "zh": "本文探讨了团队中过度依赖AI工具生成代码所引发的技术债务问题，并分享了清理和维护这些“AI明星开发者”留下的代码烂摊子的工程实践与反思。",
+        "en": "本文探讨了团队中过度依赖AI工具生成代码所引发的技术债务问题，并分享了清理和维护这些“AI明星开发者”留下的代码烂摊子的工程实践与反思。"
+      },
+      "publishedAt": "2026-06-09T09:10:10.000Z",
+      "date": "2026-06-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章切中当前AI辅助编程带来的代码质量与技术债务痛点，结合HN高热度讨论，具有较高的工程实践指导价值与反思深度。",
+      "hotScore": 1830,
+      "metrics": {
+        "stars": 478,
+        "comments": 349,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48451723",
+      "url": "https://cognition.ai/blog/frontier-code",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "code-generation",
+        "cognition-ai",
+        "llm",
+        "software-engineering"
+      ],
+      "title": {
+        "zh": "FrontierCode：前沿代码生成与 AI 编程代理",
+        "en": "FrontierCode"
+      },
+      "summary": {
+        "zh": "Cognition AI 发布 FrontierCode，探讨前沿代码生成模型与 AI 编程代理的最新技术进展及能力评估。",
+        "en": "Cognition AI introduces FrontierCode, detailing the latest advancements and capability evaluations of frontier code generation models and AI coding agents."
+      },
+      "publishedAt": "2026-06-08T20:45:03.000Z",
+      "date": "2026-06-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "Cognition AI 官方发布的关于前沿代码生成与 AI 编程代理的技术博客，内容聚焦 AI Agent 在软件工程中的深度应用。",
+      "hotScore": 236.4,
+      "metrics": {
+        "stars": 120,
+        "comments": 20,
         "favorites": 0
       },
       "archivedAt": null,
@@ -96,65 +445,35 @@
       "archivedReason": null
     },
     {
-      "id": "hn-48446893",
-      "url": "https://www.wheresyoured.at/ai-is-slowing-down/",
+      "id": "hn-48449665",
+      "url": "https://developer.apple.com/documentation/coreai/",
       "source": "hackernews",
-      "category": "ai-agent",
+      "category": "ios",
       "tags": [
-        "ai-trends",
-        "hardware-bottleneck",
-        "llm",
-        "tech-industry"
+        "apple",
+        "core-ml",
+        "ios",
+        "machine-learning",
+        "on-device-ai"
       ],
       "title": {
-        "zh": "AI 的发展正在放缓",
-        "en": "AI is slowing down"
+        "zh": "苹果核心 AI 框架",
+        "en": "Apple Core AI Framework"
       },
       "summary": {
-        "zh": "本文通过详实的数据和财报分析，指出大模型能力提升放缓、硬件瓶颈凸显以及科技巨头AI投资回报率下降的现状。文章探讨了AI行业从狂热回归理性的趋势，对技术决策者评估AI落地具有参考价值。",
-        "en": "This article uses detailed data and financial reports to argue that LLM capability improvements are slowing down, hardware bottlenecks are emerging, and the ROI on AI investments by tech giants is declining. It discusses the tech industry's shift from hype to reality, offering valuable insights for technical decision-makers evaluating AI implementation."
+        "zh": "该链接指向苹果官方开发者文档，介绍其核心 AI 框架（通常指 Core ML 及端侧智能相关框架），指导开发者在 iOS 设备上集成和运行机器学习模型。",
+        "en": "The link points to Apple's official developer documentation for its core AI framework (typically referring to Core ML and on-device intelligence), guiding developers on integrating and running machine learning models on iOS devices."
       },
-      "publishedAt": "2026-06-08T15:46:37.000Z",
+      "publishedAt": "2026-06-08T18:47:38.000Z",
       "date": "2026-06-08",
       "status": "published",
       "curated": "ai",
-      "aiScore": 85,
-      "aiReason": "知名科技评论员基于详实数据对AI行业投资回报与技术瓶颈的深度剖析，虽非纯代码级技术文，但对把握移动端AI落地趋势极具宏观指导价值。",
-      "hotScore": 2702.4,
+      "aiScore": 75,
+      "aiReason": "苹果官方开发者文档，聚焦 iOS 端侧 AI 框架集成，对移动端开发者有直接参考价值，但需注意苹果官方标准命名通常为 Core ML。",
+      "hotScore": 483.6,
       "metrics": {
-        "stars": 440,
-        "comments": 460,
-        "favorites": 0
-      },
-      "archivedAt": null,
-      "archivedReason": null
-    },
-    {
-      "id": "hn-48458586",
-      "url": "https://www.codingwithjesse.com/blog/rockstar-developers/",
-      "source": "hackernews",
-      "category": "ai-agent",
-      "tags": [
-        "hackernews"
-      ],
-      "title": {
-        "zh": "清理AI明星开发者留下的烂摊子",
-        "en": "Cleaning up after AI rockstar developers"
-      },
-      "summary": {
-        "zh": "本文探讨了团队中过度依赖AI工具生成代码所引发的技术债务问题，并分享了清理和维护这些“AI明星开发者”留下的代码烂摊子的工程实践与反思。",
-        "en": "本文探讨了团队中过度依赖AI工具生成代码所引发的技术债务问题，并分享了清理和维护这些“AI明星开发者”留下的代码烂摊子的工程实践与反思。"
-      },
-      "publishedAt": "2026-06-09T09:10:10.000Z",
-      "date": "2026-06-09",
-      "status": "published",
-      "curated": "ai",
-      "aiScore": 85,
-      "aiReason": "文章切中当前AI辅助编程带来的代码质量与技术债务痛点，结合HN高热度讨论，具有较高的工程实践指导价值与反思深度。",
-      "hotScore": 1830,
-      "metrics": {
-        "stars": 478,
-        "comments": 349,
+        "stars": 226,
+        "comments": 48,
         "favorites": 0
       },
       "archivedAt": null,
@@ -196,66 +515,66 @@
       "archivedReason": null
     },
     {
-      "id": "hn-48466812",
-      "url": "https://blog.gitbutler.com/true-grit",
+      "id": "hn-48446893",
+      "url": "https://www.wheresyoured.at/ai-is-slowing-down/",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "hackernews"
+        "ai-trends",
+        "hardware-bottleneck",
+        "llm",
+        "tech-industry"
       ],
       "title": {
-        "zh": "Grit：使用 AI Agents 用 Rust 重写 Git",
-        "en": "Grit: Rewriting Git in Rust with agents"
+        "zh": "AI 的发展正在放缓",
+        "en": "AI is slowing down"
       },
       "summary": {
-        "zh": "GitButler 团队分享了使用 AI agents 辅助将 Git 核心引擎用 Rust 重写的实践经验，探讨了 AI 在大型底层代码库重构中的实际应用。",
-        "en": "GitButler 团队分享了使用 AI agents 辅助将 Git 核心引擎用 Rust 重写的实践经验，探讨了 AI 在大型底层代码库重构中的实际应用。"
+        "zh": "本文通过详实的数据和财报分析，指出大模型能力提升放缓、硬件瓶颈凸显以及科技巨头AI投资回报率下降的现状。文章探讨了AI行业从狂热回归理性的趋势，对技术决策者评估AI落地具有参考价值。",
+        "en": "This article uses detailed data and financial reports to argue that LLM capability improvements are slowing down, hardware bottlenecks are emerging, and the ROI on AI investments by tech giants is declining. It discusses the tech industry's shift from hype to reality, offering valuable insights for technical decision-makers evaluating AI implementation."
       },
-      "publishedAt": "2026-06-09T19:58:21.000Z",
-      "date": "2026-06-09",
+      "publishedAt": "2026-06-08T15:46:37.000Z",
+      "date": "2026-06-08",
       "status": "published",
       "curated": "ai",
-      "aiScore": 82,
-      "aiReason": "文章深入探讨了 AI agents 在底层系统级代码（Git 引擎）重写中的实际应用，技术深度高，对探索 AI 辅助编程和 Rust 开发具有前沿参考价值。",
-      "hotScore": 1237.2,
+      "aiScore": 85,
+      "aiReason": "知名科技评论员基于详实数据对AI行业投资回报与技术瓶颈的深度剖析，虽非纯代码级技术文，但对把握移动端AI落地趋势极具宏观指导价值。",
+      "hotScore": 2702.4,
       "metrics": {
-        "stars": 170,
-        "comments": 287,
+        "stars": 440,
+        "comments": 460,
         "favorites": 0
       },
       "archivedAt": null,
       "archivedReason": null
     },
     {
-      "id": "devto-3806074",
-      "url": "https://dev.to/sylwia-lask/is-this-how-well-build-websites-soon-webmcp-live-demo--2e33",
-      "source": "devto",
-      "category": "ai-agent",
+      "id": "hn-48445834",
+      "url": "https://gitpush--force.com/commits/2026/06/lies-we-tell-ourselves-about-email/",
+      "source": "hackernews",
+      "category": "career",
       "tags": [
-        "ai",
-        "javascript",
-        "mcp",
-        "react"
+        "hackernews"
       ],
       "title": {
-        "zh": "我们很快会这样建网站吗？(webMCP 现场演示 🚀)",
-        "en": "Is This How We'll Build Websites Soon? (webMCP Live Demo 🚀)"
+        "zh": "我们关于电子邮件地址对自己撒的谎",
+        "en": "Lies we tell ourselves about email addresses"
       },
       "summary": {
-        "zh": "本文探讨了 Model Context Protocol (MCP) 在 Web 开发中的前沿应用，并通过实际演示展示了如何利用 webMCP 构建下一代网站。",
-        "en": "A few years ago, we started adapting our websites for mobile devices. Then we adapted them for..."
+        "zh": "本文探讨了开发者在处理电子邮件地址时常见的认知误区，如过度依赖正则表达式验证、错误限制字符集或长度等。文章强调了遵循 RFC 标准的重要性，以避免在客户端和服务端表单校验中引入不必要的限制。",
+        "en": "本文探讨了开发者在处理电子邮件地址时常见的认知误区，如过度依赖正则表达式验证、错误限制字符集或长度等。文章强调了遵循 RFC 标准的重要性，以避免在客户端和服务端表单校验中引入不必要的限制。"
       },
-      "publishedAt": "2026-06-03T07:11:55Z",
-      "date": "2026-06-03",
+      "publishedAt": "2026-06-08T14:24:57.000Z",
+      "date": "2026-06-08",
       "status": "published",
       "curated": "ai",
-      "aiScore": 80,
-      "aiReason": "文章聚焦前沿的 webMCP 技术并提供实际演示，在 AI Agent 与 Web 结合领域具有较好的探索价值与时效性。",
-      "hotScore": 903.6,
+      "aiScore": 75,
+      "aiReason": "文章深入剖析了邮箱校验的常见误区与RFC标准，虽为通用开发话题，但对移动端表单输入校验与数据清洗具有重要的避坑指导价值，故归入开发者通用素养。",
+      "hotScore": 798,
       "metrics": {
-        "stars": 126,
-        "comments": 125,
-        "favorites": 126
+        "stars": 158,
+        "comments": 169,
+        "favorites": 0
       },
       "archivedAt": null,
       "archivedReason": null
@@ -296,239 +615,35 @@
       "archivedReason": null
     },
     {
-      "id": "hn-48480719",
-      "url": "https://darioamodei.com/post/policy-on-the-ai-exponential",
+      "id": "hn-48443135",
+      "url": "https://safedep.io/config-files-that-run-code/",
       "source": "hackernews",
-      "category": "ai-agent",
+      "category": "android",
       "tags": [
-        "ai-governance",
-        "ai-policy",
-        "ai-safety",
-        "anthropic",
-        "llm"
+        "build-system",
+        "cicd",
+        "devops",
+        "security",
+        "supply-chain-security"
       ],
       "title": {
-        "zh": "AI 指数级发展的政策应对",
-        "en": "Policy on the AI Exponential"
+        "zh": "执行代码的配置文件：供应链安全盲区",
+        "en": "Config Files That Run Code: Supply Chain Security Blindspot"
       },
       "summary": {
-        "zh": "Anthropic CEO Dario Amodei 探讨了 AI 指数级发展带来的政策挑战，强调了在推动技术突破的同时建立有效安全治理与监管框架的重要性。",
-        "en": "Anthropic CEO Dario Amodei discusses the policy challenges of the AI exponential, emphasizing the need for effective safety governance and regulatory frameworks alongside technological breakthroughs."
+        "zh": "本文剖析了构建工具与CI/CD系统中“配置文件即代码”引发的供应链安全盲区，揭示了攻击者利用配置脚本执行恶意代码的风险及缓解方案。",
+        "en": "This article analyzes the supply chain security blind spots caused by 'config files that run code' in build tools and CI/CD systems, revealing the risks of attackers executing malicious code via config scripts and proposing mitigation solutions."
       },
-      "publishedAt": "2026-06-10T18:36:04.000Z",
-      "date": "2026-06-10",
-      "status": "published",
-      "curated": "ai",
-      "aiScore": 80,
-      "aiReason": "Anthropic CEO 深度探讨 AI 指数级发展下的政策与安全治理，观点具前瞻性且非标题党，符合 AI 领域宽泛收录标准。",
-      "hotScore": 836.4,
-      "metrics": {
-        "stars": 130,
-        "comments": 189,
-        "favorites": 0
-      },
-      "archivedAt": null,
-      "archivedReason": null
-    },
-    {
-      "id": "hn-48445834",
-      "url": "https://gitpush--force.com/commits/2026/06/lies-we-tell-ourselves-about-email/",
-      "source": "hackernews",
-      "category": "career",
-      "tags": [
-        "hackernews"
-      ],
-      "title": {
-        "zh": "我们关于电子邮件地址对自己撒的谎",
-        "en": "Lies we tell ourselves about email addresses"
-      },
-      "summary": {
-        "zh": "本文探讨了开发者在处理电子邮件地址时常见的认知误区，如过度依赖正则表达式验证、错误限制字符集或长度等。文章强调了遵循 RFC 标准的重要性，以避免在客户端和服务端表单校验中引入不必要的限制。",
-        "en": "本文探讨了开发者在处理电子邮件地址时常见的认知误区，如过度依赖正则表达式验证、错误限制字符集或长度等。文章强调了遵循 RFC 标准的重要性，以避免在客户端和服务端表单校验中引入不必要的限制。"
-      },
-      "publishedAt": "2026-06-08T14:24:57.000Z",
+      "publishedAt": "2026-06-08T09:35:19.000Z",
       "date": "2026-06-08",
       "status": "published",
       "curated": "ai",
-      "aiScore": 75,
-      "aiReason": "文章深入剖析了邮箱校验的常见误区与RFC标准，虽为通用开发话题，但对移动端表单输入校验与数据清洗具有重要的避坑指导价值，故归入开发者通用素养。",
-      "hotScore": 787.2,
+      "aiScore": 78,
+      "aiReason": "文章深入剖析了构建系统配置文件执行代码带来的供应链安全风险，对依赖复杂构建工具（如Gradle）的移动开发安全具有重要警示和参考价值。",
+      "hotScore": 165.6,
       "metrics": {
-        "stars": 158,
-        "comments": 166,
-        "favorites": 0
-      },
-      "archivedAt": null,
-      "archivedReason": null
-    },
-    {
-      "id": "hn-48476136",
-      "url": "https://blue41.com/blog/how-we-helped-bunq-secure-their-financial-ai-assistant/",
-      "source": "hackernews",
-      "category": "ai-agent",
-      "tags": [
-        "ai-security",
-        "fintech",
-        "llm-agent",
-        "prompt-injection"
-      ],
-      "title": {
-        "zh": "0.01欧元的银行转账如何攻破银行AI代理",
-        "en": "A €0.01 bank transfer could compromise a banking AI agent"
-      },
-      "summary": {
-        "zh": "本文分享了安全团队如何帮助数字银行 bunq 发现并修复其金融 AI 助手中的安全漏洞，特别是通过 0.01 欧元的微小转账触发漏洞从而控制 AI 代理的攻击路径。文章为金融等高风险场景下的 AI Agent 安全防护提供了宝贵的一手实战参考。",
-        "en": "This article details how a security team helped digital bank bunq identify and fix vulnerabilities in its financial AI assistant, specifically an attack vector where a €0.01 transfer could compromise the agent. It provides practical, first-hand insights into securing AI agents in high-stakes environments like fintech."
-      },
-      "publishedAt": "2026-06-10T13:39:11.000Z",
-      "date": "2026-06-10",
-      "status": "published",
-      "curated": "ai",
-      "aiScore": 85,
-      "aiReason": "文章是一手AI Agent安全实战案例，深入探讨了金融场景下AI助手面临的注入与逻辑漏洞，对Agent开发者具有极高的安全警示与实用价值。",
-      "hotScore": 738,
-      "metrics": {
-        "stars": 165,
-        "comments": 150,
-        "favorites": 0
-      },
-      "archivedAt": null,
-      "archivedReason": null
-    },
-    {
-      "id": "hn-48478471",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/diffusion-gemma-faster-text-generation/",
-      "source": "hackernews",
-      "category": "ai-agent",
-      "tags": [
-        "diffusion-models",
-        "gemma",
-        "google",
-        "inference-optimization",
-        "llm"
-      ],
-      "title": {
-        "zh": "DiffusionGemma：文本生成速度提升 4 倍",
-        "en": "DiffusionGemma: 4x Faster Text Generation"
-      },
-      "summary": {
-        "zh": "Google 推出 DiffusionGemma，通过将扩散模型应用于 Gemma 架构，实现了文本生成速度 4 倍的提升，显著优化了大模型的推理效率。",
-        "en": "Google introduces DiffusionGemma, applying diffusion models to the Gemma architecture to achieve a 4x speedup in text generation, significantly optimizing LLM inference efficiency."
-      },
-      "publishedAt": "2026-06-10T16:09:37.000Z",
-      "date": "2026-06-10",
-      "status": "published",
-      "curated": "ai",
-      "aiScore": 90,
-      "aiReason": "Google 官方发布的大模型推理加速技术，基于扩散模型实现 Gemma 文本生成 4 倍提速，具有较高的技术深度与实用价值。",
-      "hotScore": 589.2,
-      "metrics": {
-        "stars": 281,
-        "comments": 70,
-        "favorites": 0
-      },
-      "archivedAt": null,
-      "archivedReason": null
-    },
-    {
-      "id": "hn-48477400",
-      "url": "https://burr.apache.org/",
-      "source": "hackernews",
-      "category": "ai-agent",
-      "tags": [
-        "ai-agent",
-        "llm-orchestration",
-        "observability",
-        "python",
-        "state-machine"
-      ],
-      "title": {
-        "zh": "Apache Burr：构建可靠的 AI 智能体与应用",
-        "en": "Apache Burr: Build reliable AI agents and applications"
-      },
-      "summary": {
-        "zh": "Apache Burr 是一个用于构建和管理 AI Agent 的开源框架，专注于状态持久化、执行追踪和可观测性，帮助开发者构建可靠的 LLM 应用程序。",
-        "en": "Apache Burr is an open-source framework for building and managing AI agents, focusing on state persistence, execution tracking, and observability to help developers build reliable LLM applications."
-      },
-      "publishedAt": "2026-06-10T15:01:06.000Z",
-      "date": "2026-06-10",
-      "status": "published",
-      "curated": "ai",
-      "aiScore": 82,
-      "aiReason": "该项目直击 AI Agent 状态管理与可观测性痛点，具有较高的工程实用价值与社区认可度，内容扎实非标题党。",
-      "hotScore": 525.6,
-      "metrics": {
-        "stars": 171,
-        "comments": 89,
-        "favorites": 0
-      },
-      "archivedAt": null,
-      "archivedReason": null
-    },
-    {
-      "id": "devto-3812919",
-      "url": "https://dev.to/marcosomma/am-i-becoming-too-slow-for-the-ai-world-1904",
-      "source": "devto",
-      "category": "career",
-      "tags": [
-        "ai",
-        "career",
-        "productivity",
-        "programming"
-      ],
-      "title": {
-        "zh": "在AI时代，我是否已经跟不上节奏了？",
-        "en": "Am I Becoming Too Slow for the AI World?"
-      },
-      "summary": {
-        "zh": "本文探讨了在AI技术快速迭代的背景下，开发者面临的学习压力与技能焦虑，反思了传统开发基础设施与新兴AI范式之间的碰撞。",
-        "en": "The AI world is full of old infrastructure with stochastic organs.   That sentence probably explains..."
-      },
-      "publishedAt": "2026-06-03T17:30:38Z",
-      "date": "2026-06-03",
-      "status": "published",
-      "curated": "ai",
-      "aiScore": 75,
-      "aiReason": "文章探讨了AI浪潮下开发者的技能焦虑与心智模型转变，具有较高的职业反思价值，虽非硬核代码解析，但能引发技术人共鸣。",
-      "hotScore": 511.2,
-      "metrics": {
-        "stars": 91,
-        "comments": 51,
-        "favorites": 91
-      },
-      "archivedAt": null,
-      "archivedReason": null
-    },
-    {
-      "id": "hn-48449665",
-      "url": "https://developer.apple.com/documentation/coreai/",
-      "source": "hackernews",
-      "category": "ios",
-      "tags": [
-        "apple",
-        "core-ml",
-        "ios",
-        "machine-learning",
-        "on-device-ai"
-      ],
-      "title": {
-        "zh": "苹果核心 AI 框架",
-        "en": "Apple Core AI Framework"
-      },
-      "summary": {
-        "zh": "该链接指向苹果官方开发者文档，介绍其核心 AI 框架（通常指 Core ML 及端侧智能相关框架），指导开发者在 iOS 设备上集成和运行机器学习模型。",
-        "en": "The link points to Apple's official developer documentation for its core AI framework (typically referring to Core ML and on-device intelligence), guiding developers on integrating and running machine learning models on iOS devices."
-      },
-      "publishedAt": "2026-06-08T18:47:38.000Z",
-      "date": "2026-06-08",
-      "status": "published",
-      "curated": "ai",
-      "aiScore": 75,
-      "aiReason": "苹果官方开发者文档，聚焦 iOS 端侧 AI 框架集成，对移动端开发者有直接参考价值，但需注意苹果官方标准命名通常为 Core ML。",
-      "hotScore": 483.6,
-      "metrics": {
-        "stars": 226,
-        "comments": 48,
+        "stars": 68,
+        "comments": 21,
         "favorites": 0
       },
       "archivedAt": null,
@@ -569,32 +684,35 @@
       "archivedReason": null
     },
     {
-      "id": "hn-48460863",
-      "url": "https://arxiv.org/abs/2605.15184",
-      "source": "hackernews",
+      "id": "devto-3822232",
+      "url": "https://dev.to/morganwilliscloud/inference-theft-your-ai-endpoint-is-someone-elses-free-model-579p",
+      "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "hackernews"
+        "ai",
+        "architecture",
+        "aws",
+        "security"
       ],
       "title": {
-        "zh": "Is Grep All You Need? Agent 工具链如何重塑智能体搜索",
-        "en": "Is Grep All You Need? How Agent Harnesses Reshape Agentic Search"
+        "zh": "推理盗窃：你的AI端点正沦为他人的免费模型",
+        "en": "Inference Theft: Your AI Endpoint Is Someone Else's Free Model"
       },
       "summary": {
-        "zh": "本文探讨了AI Agent在执行搜索任务时，Agent工具链（Harnesses）如何重塑其搜索机制。研究通过对比简单工具（如grep）与复杂检索框架，揭示了工具设计对Agent任务表现的关键影响。",
-        "en": "本文探讨了AI Agent在执行搜索任务时，Agent工具链（Harnesses）如何重塑其搜索机制。研究通过对比简单工具（如grep）与复杂检索框架，揭示了工具设计对Agent任务表现的关键影响。"
+        "zh": "本文探讨了如何防御AI端点免受推理盗窃和拒绝钱包攻击，介绍了机器人检测、安全护栏、成本感知路由及预算控制等具体防御策略。",
+        "en": "How to defend AI endpoints against inference theft and denial-of-wallet attacks: bot detection, guardrails, cost-aware routing, and budget controls."
       },
-      "publishedAt": "2026-06-09T13:27:03.000Z",
-      "date": "2026-06-09",
+      "publishedAt": "2026-06-05T13:37:59Z",
+      "date": "2026-06-05",
       "status": "published",
       "curated": "ai",
-      "aiScore": 80,
-      "aiReason": "本文是一篇探讨 AI Agent 搜索机制的 arxiv 论文，通过对比简单工具与复杂搜索框架，揭示了 Agent 工具链对任务表现的关键影响，对 Agent 架构设计具有启发意义。",
-      "hotScore": 409.2,
+      "aiScore": 75,
+      "aiReason": "文章切中当前AI应用落地的核心痛点（API滥用与成本控制），提供了防御推理盗窃的具体工程实践，对构建AI应用架构具有较高参考价值。",
+      "hotScore": 108,
       "metrics": {
-        "stars": 155,
-        "comments": 62,
-        "favorites": 0
+        "stars": 27,
+        "comments": 3,
+        "favorites": 27
       },
       "archivedAt": null,
       "archivedReason": null
@@ -634,177 +752,6 @@
       "archivedReason": null
     },
     {
-      "id": "hn-48451723",
-      "url": "https://cognition.ai/blog/frontier-code",
-      "source": "hackernews",
-      "category": "ai-agent",
-      "tags": [
-        "ai-agent",
-        "code-generation",
-        "cognition-ai",
-        "llm",
-        "software-engineering"
-      ],
-      "title": {
-        "zh": "FrontierCode：前沿代码生成与 AI 编程代理",
-        "en": "FrontierCode"
-      },
-      "summary": {
-        "zh": "Cognition AI 发布 FrontierCode，探讨前沿代码生成模型与 AI 编程代理的最新技术进展及能力评估。",
-        "en": "Cognition AI introduces FrontierCode, detailing the latest advancements and capability evaluations of frontier code generation models and AI coding agents."
-      },
-      "publishedAt": "2026-06-08T20:45:03.000Z",
-      "date": "2026-06-08",
-      "status": "published",
-      "curated": "ai",
-      "aiScore": 75,
-      "aiReason": "Cognition AI 官方发布的关于前沿代码生成与 AI 编程代理的技术博客，内容聚焦 AI Agent 在软件工程中的深度应用。",
-      "hotScore": 236.4,
-      "metrics": {
-        "stars": 120,
-        "comments": 20,
-        "favorites": 0
-      },
-      "archivedAt": null,
-      "archivedReason": null
-    },
-    {
-      "id": "hn-48459659",
-      "url": "https://tratt.net/laurie/blog/2026/test_case_reducers_are_underappreciated_debugging_tools.html",
-      "source": "hackernews",
-      "category": "android",
-      "tags": [
-        "hackernews"
-      ],
-      "title": {
-        "zh": "测试用例归约器：被低估的调试利器",
-        "en": "Test-case reducers are underappreciated debugging tools"
-      },
-      "summary": {
-        "zh": "本文探讨了测试用例归约器作为高级调试工具的价值，介绍了如何通过自动化手段将复杂的崩溃或错误复现步骤简化为最小用例，从而大幅提升排查疑难杂症的效率。",
-        "en": "本文探讨了测试用例归约器作为高级调试工具的价值，介绍了如何通过自动化手段将复杂的崩溃或错误复现步骤简化为最小用例，从而大幅提升排查疑难杂症的效率。"
-      },
-      "publishedAt": "2026-06-09T11:27:49.000Z",
-      "date": "2026-06-09",
-      "status": "published",
-      "curated": "ai",
-      "aiScore": 85,
-      "aiReason": "文章深入探讨了测试用例归约技术在复杂Bug复现和Crash分析中的高级应用，对移动端底层开发和疑难问题排查具有极高的实用价值和技术深度。",
-      "hotScore": 226.8,
-      "metrics": {
-        "stars": 138,
-        "comments": 17,
-        "favorites": 0
-      },
-      "archivedAt": null,
-      "archivedReason": null
-    },
-    {
-      "id": "hn-48477589",
-      "url": "https://p2claw.com/blog/2026-06-09-the-ipad-was-on-tailscale/",
-      "source": "hackernews",
-      "category": "ios",
-      "tags": [
-        "debugging",
-        "ios",
-        "networking",
-        "tailscale",
-        "webrtc"
-      ],
-      "title": {
-        "zh": "iPad 连上了 Tailscale：一个 WebRTC 调试故事",
-        "en": "The iPad was on Tailscale: a WebRTC debugging story"
-      },
-      "summary": {
-        "zh": "本文记录了作者在 iPad 上使用 Tailscale 进行 WebRTC 调试的排错过程，深入探讨了移动端复杂的网络环境与 P2P 连接问题。",
-        "en": "This article documents the author's debugging journey of WebRTC on an iPad connected via Tailscale, exploring complex mobile network environments and P2P connection issues."
-      },
-      "publishedAt": "2026-06-10T15:13:16.000Z",
-      "date": "2026-06-10",
-      "status": "published",
-      "curated": "ai",
-      "aiScore": 82,
-      "aiReason": "深入探讨 iOS 环境下 WebRTC 与 Tailscale 的网络调试细节，对移动端 P2P 通信开发具有较高的实战参考价值。",
-      "hotScore": 172.8,
-      "metrics": {
-        "stars": 63,
-        "comments": 27,
-        "favorites": 0
-      },
-      "archivedAt": null,
-      "archivedReason": null
-    },
-    {
-      "id": "devto-3803423",
-      "url": "https://dev.to/p0rt/your-ai-agent-isnt-failing-because-it-hallucinates-its-failing-because-of-rate-limits-2d60",
-      "source": "devto",
-      "category": "ai-agent",
-      "tags": [
-        "ai-agent",
-        "capacity-engineering",
-        "llm",
-        "rate-limit",
-        "system-design"
-      ],
-      "title": {
-        "zh": "你的AI Agent失败不是因为幻觉，而是因为速率限制",
-        "en": "Your AI Agent Isn't Failing Because It Hallucinates — It's Failing Because of Rate Limits"
-      },
-      "summary": {
-        "zh": "本文指出大语言模型智能体在生产环境中的主要失败原因并非幻觉，而是API速率限制与容量瓶颈。文章分析了相关数据，并分享了在高负载下维持智能体稳定运行的容量工程实践模式。",
-        "en": "The article argues that the primary production failure mode for LLM agents is not hallucination, but API rate limits and capacity bottlenecks. It analyzes relevant data and shares capacity-engineering patterns to keep agents stable under high load."
-      },
-      "publishedAt": "2026-06-02T13:09:00Z",
-      "date": "2026-06-02",
-      "status": "published",
-      "curated": "ai",
-      "aiScore": 75,
-      "aiReason": "文章切中LLM应用落地的真实工程痛点，探讨了常被忽视的API限流与容量规划问题，具有较高的实战参考价值。",
-      "hotScore": 172.8,
-      "metrics": {
-        "stars": 32,
-        "comments": 16,
-        "favorites": 32
-      },
-      "archivedAt": null,
-      "archivedReason": null
-    },
-    {
-      "id": "hn-48443135",
-      "url": "https://safedep.io/config-files-that-run-code/",
-      "source": "hackernews",
-      "category": "android",
-      "tags": [
-        "build-system",
-        "cicd",
-        "devops",
-        "security",
-        "supply-chain-security"
-      ],
-      "title": {
-        "zh": "执行代码的配置文件：供应链安全盲区",
-        "en": "Config Files That Run Code: Supply Chain Security Blindspot"
-      },
-      "summary": {
-        "zh": "本文剖析了构建工具与CI/CD系统中“配置文件即代码”引发的供应链安全盲区，揭示了攻击者利用配置脚本执行恶意代码的风险及缓解方案。",
-        "en": "This article analyzes the supply chain security blind spots caused by 'config files that run code' in build tools and CI/CD systems, revealing the risks of attackers executing malicious code via config scripts and proposing mitigation solutions."
-      },
-      "publishedAt": "2026-06-08T09:35:19.000Z",
-      "date": "2026-06-08",
-      "status": "published",
-      "curated": "ai",
-      "aiScore": 78,
-      "aiReason": "文章深入剖析了构建系统配置文件执行代码带来的供应链安全风险，对依赖复杂构建工具（如Gradle）的移动开发安全具有重要警示和参考价值。",
-      "hotScore": 165.6,
-      "metrics": {
-        "stars": 68,
-        "comments": 21,
-        "favorites": 0
-      },
-      "archivedAt": null,
-      "archivedReason": null
-    },
-    {
       "id": "devto-3797965",
       "url": "https://dev.to/nfrankel/ai-gateways-why-and-how-b5o",
       "source": "devto",
@@ -834,6 +781,74 @@
         "stars": 27,
         "comments": 16,
         "favorites": 27
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-3812919",
+      "url": "https://dev.to/marcosomma/am-i-becoming-too-slow-for-the-ai-world-1904",
+      "source": "devto",
+      "category": "career",
+      "tags": [
+        "ai",
+        "career",
+        "productivity",
+        "programming"
+      ],
+      "title": {
+        "zh": "在AI时代，我是否已经跟不上节奏了？",
+        "en": "Am I Becoming Too Slow for the AI World?"
+      },
+      "summary": {
+        "zh": "本文探讨了在AI技术快速迭代的背景下，开发者面临的学习压力与技能焦虑，反思了传统开发基础设施与新兴AI范式之间的碰撞。",
+        "en": "The AI world is full of old infrastructure with stochastic organs.   That sentence probably explains..."
+      },
+      "publishedAt": "2026-06-03T17:30:38Z",
+      "date": "2026-06-03",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章探讨了AI浪潮下开发者的技能焦虑与心智模型转变，具有较高的职业反思价值，虽非硬核代码解析，但能引发技术人共鸣。",
+      "hotScore": 511.2,
+      "metrics": {
+        "stars": 91,
+        "comments": 51,
+        "favorites": 91
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-3806074",
+      "url": "https://dev.to/sylwia-lask/is-this-how-well-build-websites-soon-webmcp-live-demo--2e33",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "javascript",
+        "mcp",
+        "react"
+      ],
+      "title": {
+        "zh": "我们很快会这样建网站吗？(webMCP 现场演示 🚀)",
+        "en": "Is This How We'll Build Websites Soon? (webMCP Live Demo 🚀)"
+      },
+      "summary": {
+        "zh": "本文探讨了 Model Context Protocol (MCP) 在 Web 开发中的前沿应用，并通过实际演示展示了如何利用 webMCP 构建下一代网站。",
+        "en": "A few years ago, we started adapting our websites for mobile devices. Then we adapted them for..."
+      },
+      "publishedAt": "2026-06-03T07:11:55Z",
+      "date": "2026-06-03",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "文章聚焦前沿的 webMCP 技术并提供实际演示，在 AI Agent 与 Web 结合领域具有较好的探索价值与时效性。",
+      "hotScore": 903.6,
+      "metrics": {
+        "stars": 126,
+        "comments": 125,
+        "favorites": 126
       },
       "archivedAt": null,
       "archivedReason": null
@@ -874,35 +889,36 @@
       "archivedReason": null
     },
     {
-      "id": "devto-3822232",
-      "url": "https://dev.to/morganwilliscloud/inference-theft-your-ai-endpoint-is-someone-elses-free-model-579p",
+      "id": "devto-3803423",
+      "url": "https://dev.to/p0rt/your-ai-agent-isnt-failing-because-it-hallucinates-its-failing-because-of-rate-limits-2d60",
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "architecture",
-        "aws",
-        "security"
+        "ai-agent",
+        "capacity-engineering",
+        "llm",
+        "rate-limit",
+        "system-design"
       ],
       "title": {
-        "zh": "推理盗窃：你的AI端点正沦为他人的免费模型",
-        "en": "Inference Theft: Your AI Endpoint Is Someone Else's Free Model"
+        "zh": "你的AI Agent失败不是因为幻觉，而是因为速率限制",
+        "en": "Your AI Agent Isn't Failing Because It Hallucinates — It's Failing Because of Rate Limits"
       },
       "summary": {
-        "zh": "本文探讨了如何防御AI端点免受推理盗窃和拒绝钱包攻击，介绍了机器人检测、安全护栏、成本感知路由及预算控制等具体防御策略。",
-        "en": "How to defend AI endpoints against inference theft and denial-of-wallet attacks: bot detection, guardrails, cost-aware routing, and budget controls."
+        "zh": "本文指出大语言模型智能体在生产环境中的主要失败原因并非幻觉，而是API速率限制与容量瓶颈。文章分析了相关数据，并分享了在高负载下维持智能体稳定运行的容量工程实践模式。",
+        "en": "The article argues that the primary production failure mode for LLM agents is not hallucination, but API rate limits and capacity bottlenecks. It analyzes relevant data and shares capacity-engineering patterns to keep agents stable under high load."
       },
-      "publishedAt": "2026-06-05T13:37:59Z",
-      "date": "2026-06-05",
+      "publishedAt": "2026-06-02T13:09:00Z",
+      "date": "2026-06-02",
       "status": "published",
       "curated": "ai",
       "aiScore": 75,
-      "aiReason": "文章切中当前AI应用落地的核心痛点（API滥用与成本控制），提供了防御推理盗窃的具体工程实践，对构建AI应用架构具有较高参考价值。",
-      "hotScore": 108,
+      "aiReason": "文章切中LLM应用落地的真实工程痛点，探讨了常被忽视的API限流与容量规划问题，具有较高的实战参考价值。",
+      "hotScore": 172.8,
       "metrics": {
-        "stars": 27,
-        "comments": 3,
-        "favorites": 27
+        "stars": 32,
+        "comments": 16,
+        "favorites": 32
       },
       "archivedAt": null,
       "archivedReason": null
