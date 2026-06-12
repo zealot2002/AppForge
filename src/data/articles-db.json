@@ -1,7 +1,147 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-11T15:39:53.297Z",
+  "exportedAt": "2026-06-12T02:45:22.019Z",
   "articles": [
+    {
+      "id": "hn-48498573",
+      "url": "https://simonwillison.net/2026/Jun/11/fable-is-relentlessly-proactive/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "ai-behavior",
+        "anthropic",
+        "claude",
+        "llm"
+      ],
+      "title": {
+        "zh": "Claude Fable 表现出极度的主动性",
+        "en": "Claude Fable is relentlessly proactive"
+      },
+      "summary": {
+        "zh": "Simon Willison 深入探讨了 Claude 表现出的极度主动性行为，分析了该特性在 AI 代理场景下的优势与潜在挑战。",
+        "en": "Simon Willison explores the highly proactive behavior of Claude, analyzing its advantages and potential challenges in AI agent scenarios."
+      },
+      "publishedAt": "2026-06-12T01:06:51.000Z",
+      "date": "2026-06-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "Simon Willison 对 AI Agent 主动性行为的深度观察，具有极高的技术洞察与实用参考价值。",
+      "hotScore": 250.8,
+      "metrics": {
+        "stars": 74,
+        "comments": 45,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48498385",
+      "url": "https://web.mit.edu/nelsonr/www/Repenning=Sterman_CMR_su01_.pdf",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "career-growth",
+        "engineering-management",
+        "organizational-behavior",
+        "risk-management",
+        "system-dynamics"
+      ],
+      "title": {
+        "zh": "没人会因为解决了从未发生过的问题而获得认可 (2001)",
+        "en": "Nobody ever gets credit for fixing problems that never happened (2001) [pdf]"
+      },
+      "summary": {
+        "zh": "本文探讨了组织管理中“预防问题”的价值困境，指出由于成功预防的问题不会发生，导致预防者往往得不到认可，并提出了改善这一系统性缺陷的建议。",
+        "en": "This paper explores the dilemma of valuing problem prevention in organizational management, noting that preventers are often unrewarded because successfully prevented problems never happen, and proposes solutions to this systemic flaw."
+      },
+      "publishedAt": "2026-06-12T00:38:11.000Z",
+      "date": "2026-06-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "MIT经典管理学论文，深刻揭示工程团队中“预防问题”的价值困境，对技术管理与职业认知极具启发。",
+      "hotScore": 254.4,
+      "metrics": {
+        "stars": 110,
+        "comments": 34,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48495575",
+      "url": "https://www.kennethpayne.uk/p/shall-we-play-a-game",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "game-theory",
+        "llm",
+        "simulation",
+        "strategy"
+      ],
+      "title": {
+        "zh": "我们来玩个游戏？我的 AI 核战略模拟实验",
+        "en": "Shall we play a game? My AI nuclear simulation"
+      },
+      "summary": {
+        "zh": "作者分享了一个基于 AI 的核战略模拟实验，探讨了 LLM 和 AI Agent 在复杂地缘政治博弈中的行为逻辑与局限性。文章结合了战略学视角与 AI 实践，展示了多智能体模拟在极端场景下的表现。",
+        "en": "The author shares an AI-driven nuclear strategy simulation experiment, exploring the behavioral logic and limitations of LLMs and AI agents in complex geopolitical games. Combining strategic perspectives with AI practice, it demonstrates the performance of multi-agent simulations in extreme scenarios."
+      },
+      "publishedAt": "2026-06-11T19:54:54.000Z",
+      "date": "2026-06-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 78,
+      "aiReason": "文章探讨了基于 AI 的核战略模拟实验，展示了多智能体在复杂博弈中的行为与局限，对 AI Agent 和 LLM 应用具有启发意义，非标题党且具备一定深度。",
+      "hotScore": 849.6,
+      "metrics": {
+        "stars": 183,
+        "comments": 175,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48492533",
+      "url": "https://zed.dev/blog/introducing-deltadb",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "architecture",
+        "database",
+        "deltadb",
+        "local-first",
+        "state-management"
+      ],
+      "title": {
+        "zh": "软件是在提交之间构建的",
+        "en": "Software is made between commits"
+      },
+      "summary": {
+        "zh": "Zed 团队推出 DeltaDB，旨在管理代码提交之间的增量状态变化，重点探讨了本地优先架构与协同编辑场景下的底层状态管理设计。",
+        "en": "The Zed team introduces DeltaDB, a system designed to manage incremental state changes between commits, emphasizing local-first architecture and collaborative editing."
+      },
+      "publishedAt": "2026-06-11T16:28:24.000Z",
+      "date": "2026-06-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "Zed 团队分享其自研的 DeltaDB 技术，深入探讨本地优先架构下的增量状态管理，具有较高的底层架构设计参考价值。",
+      "hotScore": 829.2,
+      "metrics": {
+        "stars": 208,
+        "comments": 161,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48484584",
       "url": "https://lwn.net/SubscriberLink/1077035/c7e7c14fbd60fae9/",
@@ -24,10 +164,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "LWN 出品，深入探讨 AI Agent 在真实操作系统环境中的失控问题，对 Agent 的安全性和可靠性研究具有重要参考价值。",
-      "hotScore": 1437.6,
+      "hotScore": 1503.6,
       "metrics": {
-        "stars": 511,
-        "comments": 229,
+        "stars": 539,
+        "comments": 238,
         "favorites": 0
       },
       "archivedAt": null,
@@ -282,16 +422,47 @@
       "archivedReason": null
     },
     {
+      "id": "hn-48462928",
+      "url": "https://github.com/denoland/clawpatrol",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "deno",
+        "firewall",
+        "llm",
+        "security"
+      ],
+      "title": {
+        "zh": "Show HN: Claw Patrol，专为 AI Agent 打造的安全防火墙",
+        "en": "Show HN: Claw Patrol, a security firewall for agents"
+      },
+      "summary": {
+        "zh": "Deno 团队推出的一款专为 AI Agent 设计的安全防火墙，旨在拦截和防范 Agent 运行过程中的恶意请求与越权操作。该项目直击当前 AI Agent 落地过程中的安全合规痛点，提供了开箱即用的防护方案。",
+        "en": "Claw Patrol is a security firewall specifically designed for AI agents by the Deno team, aiming to intercept and prevent malicious requests and unauthorized operations during agent execution. It directly addresses the security and compliance pain points in current AI agent deployments, providing an out-of-the-box protection solution."
+      },
+      "publishedAt": "2026-06-09T16:06:50.000Z",
+      "date": "2026-06-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "Deno官方出品的AI Agent安全防火墙，切中当前Agent工程化落地的核心安全痛点，具有较高的前瞻性与实用价值。",
+      "hotScore": 196.8,
+      "metrics": {
+        "stars": 86,
+        "comments": 26,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-48461635",
       "url": "https://medium.com/@rogi23696/build-a-basic-ai-agent-from-scratch-long-task-planning-14e803f9bd6d",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "automation",
-        "llm",
-        "python",
-        "task-planning"
+        "hackernews"
       ],
       "title": {
         "zh": "从零构建基础 AI Agent：长任务规划",
@@ -299,7 +470,7 @@
       },
       "summary": {
         "zh": "本文介绍了如何从零开始构建一个基础的 AI Agent，并重点探讨了如何实现长任务规划以处理复杂工作流。",
-        "en": "This article introduces how to build a basic AI agent from scratch, focusing on implementing long task planning to handle complex workflows."
+        "en": "本文介绍了如何从零开始构建一个基础的 AI Agent，并重点探讨了如何实现长任务规划以处理复杂工作流。"
       },
       "publishedAt": "2026-06-09T14:29:34.000Z",
       "date": "2026-06-09",
@@ -307,10 +478,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章聚焦 AI Agent 的长任务规划机制，从零构建的视角具有较高的实践指导意义，非标题党且具备一定技术深度。",
-      "hotScore": 244.8,
+      "hotScore": 334.8,
       "metrics": {
-        "stars": 96,
-        "comments": 36,
+        "stars": 126,
+        "comments": 51,
         "favorites": 0
       },
       "archivedAt": null,

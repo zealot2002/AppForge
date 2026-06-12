@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-11T15:35:58.988Z",
-  "exportedAt": "2026-06-11T15:39:53.334Z",
+  "runAt": "2026-06-12T02:37:30.671Z",
+  "exportedAt": "2026-06-12T02:45:22.057Z",
   "sources": {
     "devto": 7,
-    "hackernews": 22
+    "hackernews": 17
   },
   "sync": {
-    "inserted": 6,
+    "inserted": 12,
     "updated": 0,
-    "skipped_archived": 17,
-    "skipped_stale": 2,
+    "skipped_archived": 6,
+    "skipped_stale": 4,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 4
+    "skipped_published": 2
   },
   "funnel": {
-    "candidates": 29,
-    "evaluated": 29,
+    "candidates": 24,
+    "evaluated": 24,
     "hardFiltered": null,
-    "llmJudged": 6,
-    "published": 30,
-    "publishedThisRun": 2,
-    "rejected": 4,
-    "rejectedTotal": 57,
-    "passRate": 6.9,
+    "llmJudged": 12,
+    "published": 35,
+    "publishedThisRun": 5,
+    "rejected": 7,
+    "rejectedTotal": 64,
+    "passRate": 20.8,
     "skipped": 0,
     "errors": 0
   },
@@ -141,53 +141,101 @@
   },
   "published": [
     {
-      "id": "hn-48461635",
-      "title": "Build a Basic AI Agent from Scratch: Long Task Planning",
-      "score": 75,
-      "reason": "文章聚焦 AI Agent 的长任务规划机制，从零构建的视角具有较高的实践指导意义，非标题党且具备一定技术深度。",
+      "id": "hn-48495575",
+      "title": "Shall we play a game? My AI nuclear simulation",
+      "score": 78,
+      "reason": "文章探讨了基于 AI 的核战略模拟实验，展示了多智能体在复杂博弈中的行为与局限，对 AI Agent 和 LLM 应用具有启发意义，非标题党且具备一定深度。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-48450024",
-      "title": "Klondike Solitaire game for curses in 5k of C",
-      "score": 75,
-      "reason": "文章展示了极致的C语言代码压缩与终端UI开发技巧，技术硬核且非标题党，但属于底层系统编程范畴，与移动开发及AI主题关联较弱，故归入个人极客项目。",
+      "id": "hn-48492533",
+      "title": "Software is made between commits",
+      "score": 82,
+      "reason": "Zed 团队分享其自研的 DeltaDB 技术，深入探讨本地优先架构下的增量状态管理，具有较高的底层架构设计参考价值。",
       "source": "hackernews",
-      "category": "side-hustle"
+      "category": "career"
+    },
+    {
+      "id": "hn-48498385",
+      "title": "Nobody ever gets credit for fixing problems that never happened (2001) [pdf]",
+      "score": 82,
+      "reason": "MIT经典管理学论文，深刻揭示工程团队中“预防问题”的价值困境，对技术管理与职业认知极具启发。",
+      "source": "hackernews",
+      "category": "career"
+    },
+    {
+      "id": "hn-48498573",
+      "title": "Claude Fable is relentlessly proactive",
+      "score": 85,
+      "reason": "Simon Willison 对 AI Agent 主动性行为的深度观察，具有极高的技术洞察与实用参考价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48462928",
+      "title": "Show HN: Claw Patrol, a security firewall for agents",
+      "score": 82,
+      "reason": "Deno官方出品的AI Agent安全防火墙，切中当前Agent工程化落地的核心安全痛点，具有较高的前瞻性与实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48487029",
-      "title": "Pokémon Go Scans Trained the Navigation Tech for Military Drones",
+      "id": "hn-48474274",
+      "title": "Emacs appearances in pop culture",
+      "score": 15,
+      "reason": "分数 15 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48486486",
+      "title": "OpenAI mulls slashing prices as it competes with Anthropic for users",
+      "score": 20,
+      "reason": "分数 20 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48495751",
+      "title": "Travel locally, where you are",
+      "score": 30,
+      "reason": "分数 30 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3851626",
+      "title": "My daughter asked if developers used to write code by hand, but it was the follow-up question that surprised me.",
       "score": 35,
-      "reason": "标题党：标题利用“宝可梦”与“军用无人机”的强烈反差博取眼球，虽揭示了消费级移动端 AR 数据的跨界应用，但缺乏底层算法与工程实现的实质性技术深度。",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48490057",
-      "title": "Workers are spending over 6 hours a week botsitting AI, fueling job frustration",
-      "score": 55,
-      "reason": "分数 55 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "devto-3865867",
-      "title": "Stop Whispering to the Model, Start Furnishing Its Brain",
-      "score": 65,
-      "reason": "分数 65 < 75",
+      "reason": "标题党：标题采用典型的悬念式故事包装，属于标题党；内容偏向AI编程工具的感悟与推广，缺乏实质性的技术深度与干货。",
       "source": "devto",
       "method": "llm"
     },
     {
-      "id": "hn-48487540",
-      "title": "Why AI hasn't replaced software engineers, and won't",
-      "score": 68,
-      "reason": "分数 68 < 75",
+      "id": "hn-48489229",
+      "title": "Anthropic apologizes for invisible Claude Fable guardrails",
+      "score": 65,
+      "reason": "分数 65 < 75",
       "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48492210",
+      "title": "Claude Fable 5: mid-tier results on coding tasks",
+      "score": 70,
+      "reason": "分数 70 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3846240",
+      "title": "The Loop Is Not the Product",
+      "score": 72,
+      "reason": "分数 72 < 75",
+      "source": "devto",
       "method": "llm"
     }
   ]
