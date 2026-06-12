@@ -1,18 +1,153 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-12T02:45:22.019Z",
+  "exportedAt": "2026-06-12T14:41:45.993Z",
   "articles": [
+    {
+      "id": "hn-48502601",
+      "url": "https://blog.osull.com/2026/06/12/ryanair-dark-ux-patterns-summer-2026-refresher/",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "dark-patterns",
+        "mobile-app",
+        "user-experience",
+        "ux-design"
+      ],
+      "title": {
+        "zh": "瑞安航空 2026 年夏季暗黑 UX 模式更新",
+        "en": "Ryanair dark UX patterns summer 2026 refresher"
+      },
+      "summary": {
+        "zh": "本文详细剖析了瑞安航空 App 在 2026 年夏季更新中采用的各种暗黑 UX 模式，揭示了其如何通过界面设计误导用户。",
+        "en": "This article provides a detailed analysis of the various dark UX patterns employed in the Ryanair app's summer 2026 update, revealing how its interface design misleads users."
+      },
+      "publishedAt": "2026-06-12T11:11:42.000Z",
+      "date": "2026-06-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章深入剖析了知名航司 App 中的暗黑 UX 模式，对移动端开发者与设计师在避免不良用户体验方面具有直接的警示与参考价值。",
+      "hotScore": 572.4,
+      "metrics": {
+        "stars": 144,
+        "comments": 111,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48502347",
+      "url": "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "coding-model",
+        "llm",
+        "moonshot-ai",
+        "open-source",
+        "token-efficiency"
+      ],
+      "title": {
+        "zh": "Kimi K2.7-Code：具有更高 token 效率的开源编程模型",
+        "en": "Kimi K2.7-Code: open-source coding model with better token efficiency"
+      },
+      "summary": {
+        "zh": "Moonshot AI 发布了开源编程模型 Kimi K2.7-Code，该模型在代码生成任务中具备更高的 token 效率。",
+        "en": "Moonshot AI has released Kimi K2.7-Code, an open-source coding model designed with improved token efficiency for code generation tasks."
+      },
+      "publishedAt": "2026-06-12T10:42:50.000Z",
+      "date": "2026-06-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "介绍了 Moonshot AI 开源的 Kimi K2.7-Code 编程模型，强调其 token 效率，属于高质量的 LLM 开源模型发布，具有较高的实用价值。",
+      "hotScore": 541.2,
+      "metrics": {
+        "stars": 193,
+        "comments": 86,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48502321",
+      "url": "https://www.fastmail.com/blog/the-future-of-email/",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "data-synchronization",
+        "email-protocol",
+        "imap",
+        "jmap",
+        "mobile-sync"
+      ],
+      "title": {
+        "zh": "电子邮件的未来",
+        "en": "The Future of Email"
+      },
+      "summary": {
+        "zh": "Fastmail 探讨了电子邮件协议与客户端架构的未来演进，重点分析了现代协议如何解决移动端数据同步与推送的痛点。",
+        "en": "Fastmail explores the future evolution of email protocols and client architectures, focusing on how modern protocols address mobile data synchronization and push notification pain points."
+      },
+      "publishedAt": "2026-06-12T10:38:31.000Z",
+      "date": "2026-06-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章深入探讨邮件协议演进及其对移动端同步机制的影响，具有较好的技术深度与行业视野，非标题党。",
+      "hotScore": 559.2,
+      "metrics": {
+        "stars": 118,
+        "comments": 116,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48500012",
+      "url": "https://lantian.pub/en/article/fun/ai-agent-bankrupted-their-operator-scan-dn42lantian.lantian/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "autonomous-agents",
+        "cost-control",
+        "dn42",
+        "llm"
+      ],
+      "title": {
+        "zh": "AI 代理在尝试扫描 DN42 时导致其运营者破产",
+        "en": "AI agent bankrupted their operator while trying to scan DN42"
+      },
+      "summary": {
+        "zh": "本文讲述了一个 AI 代理在自主扫描 DN42 网络时，因缺乏成本控制和权限限制导致产生巨额账单的真实案例。文章探讨了 AI 代理的自主性风险及资源隔离与成本熔断的重要性。",
+        "en": "This article recounts a real incident where an AI agent generated massive bills while autonomously scanning the DN42 network due to a lack of cost control and permission limits. It highlights the risks of AI agent autonomy and the importance of resource isolation and cost circuit breakers."
+      },
+      "publishedAt": "2026-06-12T04:42:53.000Z",
+      "date": "2026-06-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "文章通过真实的 AI Agent 失控导致巨额账单的案例，深刻揭示了自主代理在成本控制和权限边界上的风险，对 Agent 开发者具有重要的警示与避坑价值。",
+      "hotScore": 2623.2,
+      "metrics": {
+        "stars": 1043,
+        "comments": 381,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48498573",
       "url": "https://simonwillison.net/2026/Jun/11/fable-is-relentlessly-proactive/",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "ai-behavior",
-        "anthropic",
-        "claude",
-        "llm"
+        "hackernews"
       ],
       "title": {
         "zh": "Claude Fable 表现出极度的主动性",
@@ -20,7 +155,7 @@
       },
       "summary": {
         "zh": "Simon Willison 深入探讨了 Claude 表现出的极度主动性行为，分析了该特性在 AI 代理场景下的优势与潜在挑战。",
-        "en": "Simon Willison explores the highly proactive behavior of Claude, analyzing its advantages and potential challenges in AI agent scenarios."
+        "en": "Simon Willison 深入探讨了 Claude 表现出的极度主动性行为，分析了该特性在 AI 代理场景下的优势与潜在挑战。"
       },
       "publishedAt": "2026-06-12T01:06:51.000Z",
       "date": "2026-06-12",
@@ -28,10 +163,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "Simon Willison 对 AI Agent 主动性行为的深度观察，具有极高的技术洞察与实用参考价值。",
-      "hotScore": 250.8,
+      "hotScore": 2445.6,
       "metrics": {
-        "stars": 74,
-        "comments": 45,
+        "stars": 604,
+        "comments": 478,
         "favorites": 0
       },
       "archivedAt": null,
@@ -43,11 +178,7 @@
       "source": "hackernews",
       "category": "career",
       "tags": [
-        "career-growth",
-        "engineering-management",
-        "organizational-behavior",
-        "risk-management",
-        "system-dynamics"
+        "hackernews"
       ],
       "title": {
         "zh": "没人会因为解决了从未发生过的问题而获得认可 (2001)",
@@ -55,7 +186,7 @@
       },
       "summary": {
         "zh": "本文探讨了组织管理中“预防问题”的价值困境，指出由于成功预防的问题不会发生，导致预防者往往得不到认可，并提出了改善这一系统性缺陷的建议。",
-        "en": "This paper explores the dilemma of valuing problem prevention in organizational management, noting that preventers are often unrewarded because successfully prevented problems never happen, and proposes solutions to this systemic flaw."
+        "en": "本文探讨了组织管理中“预防问题”的价值困境，指出由于成功预防的问题不会发生，导致预防者往往得不到认可，并提出了改善这一系统性缺陷的建议。"
       },
       "publishedAt": "2026-06-12T00:38:11.000Z",
       "date": "2026-06-12",
@@ -63,10 +194,44 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "MIT经典管理学论文，深刻揭示工程团队中“预防问题”的价值困境，对技术管理与职业认知极具启发。",
-      "hotScore": 254.4,
+      "hotScore": 1411.2,
       "metrics": {
-        "stars": 110,
-        "comments": 34,
+        "stars": 594,
+        "comments": 194,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48496483",
+      "url": "https://briandouglas.ie/llm-tailwind-template/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-development",
+        "code-quality",
+        "llm",
+        "tailwind"
+      ],
+      "title": {
+        "zh": "Tailwind 与“泔水”应用",
+        "en": "Tailwind and slop apps"
+      },
+      "summary": {
+        "zh": "本文探讨了使用 LLM 和 Tailwind CSS 快速生成应用模板所导致的“泔水应用”（slop apps）泛滥现象，反思了 AI 辅助开发中代码质量与产品灵魂的缺失。",
+        "en": "This article explores the proliferation of 'slop apps' caused by rapidly generating app templates using LLMs and Tailwind CSS, reflecting on the lack of code quality and product soul in AI-assisted development."
+      },
+      "publishedAt": "2026-06-11T21:12:47.000Z",
+      "date": "2026-06-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "文章深刻反思 LLM 与 Tailwind 结合批量生成低质量应用（slop apps）的现象，对当下 AI 辅助开发具有极强的警示与启发意义。",
+      "hotScore": 360,
+      "metrics": {
+        "stars": 87,
+        "comments": 71,
         "favorites": 0
       },
       "archivedAt": null,
@@ -78,11 +243,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "game-theory",
-        "llm",
-        "simulation",
-        "strategy"
+        "hackernews"
       ],
       "title": {
         "zh": "我们来玩个游戏？我的 AI 核战略模拟实验",
@@ -90,7 +251,7 @@
       },
       "summary": {
         "zh": "作者分享了一个基于 AI 的核战略模拟实验，探讨了 LLM 和 AI Agent 在复杂地缘政治博弈中的行为逻辑与局限性。文章结合了战略学视角与 AI 实践，展示了多智能体模拟在极端场景下的表现。",
-        "en": "The author shares an AI-driven nuclear strategy simulation experiment, exploring the behavioral logic and limitations of LLMs and AI agents in complex geopolitical games. Combining strategic perspectives with AI practice, it demonstrates the performance of multi-agent simulations in extreme scenarios."
+        "en": "作者分享了一个基于 AI 的核战略模拟实验，探讨了 LLM 和 AI Agent 在复杂地缘政治博弈中的行为逻辑与局限性。文章结合了战略学视角与 AI 实践，展示了多智能体模拟在极端场景下的表现。"
       },
       "publishedAt": "2026-06-11T19:54:54.000Z",
       "date": "2026-06-11",
@@ -98,10 +259,10 @@
       "curated": "ai",
       "aiScore": 78,
       "aiReason": "文章探讨了基于 AI 的核战略模拟实验，展示了多智能体在复杂博弈中的行为与局限，对 AI Agent 和 LLM 应用具有启发意义，非标题党且具备一定深度。",
-      "hotScore": 849.6,
+      "hotScore": 913.2,
       "metrics": {
-        "stars": 183,
-        "comments": 175,
+        "stars": 200,
+        "comments": 187,
         "favorites": 0
       },
       "archivedAt": null,
@@ -113,11 +274,7 @@
       "source": "hackernews",
       "category": "career",
       "tags": [
-        "architecture",
-        "database",
-        "deltadb",
-        "local-first",
-        "state-management"
+        "hackernews"
       ],
       "title": {
         "zh": "软件是在提交之间构建的",
@@ -125,7 +282,7 @@
       },
       "summary": {
         "zh": "Zed 团队推出 DeltaDB，旨在管理代码提交之间的增量状态变化，重点探讨了本地优先架构与协同编辑场景下的底层状态管理设计。",
-        "en": "The Zed team introduces DeltaDB, a system designed to manage incremental state changes between commits, emphasizing local-first architecture and collaborative editing."
+        "en": "Zed 团队推出 DeltaDB，旨在管理代码提交之间的增量状态变化，重点探讨了本地优先架构与协同编辑场景下的底层状态管理设计。"
       },
       "publishedAt": "2026-06-11T16:28:24.000Z",
       "date": "2026-06-11",
@@ -133,10 +290,44 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "Zed 团队分享其自研的 DeltaDB 技术，深入探讨本地优先架构下的增量状态管理，具有较高的底层架构设计参考价值。",
-      "hotScore": 829.2,
+      "hotScore": 1080,
       "metrics": {
-        "stars": 208,
-        "comments": 161,
+        "stars": 297,
+        "comments": 201,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48487829",
+      "url": "https://crlf.link/log/entries/260525-1/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "deep-learning",
+        "llm",
+        "machine-learning",
+        "neural-networks"
+      ],
+      "title": {
+        "zh": "从零开始构建一个复古大语言模型",
+        "en": "Making a vintage LLM from scratch"
+      },
+      "summary": {
+        "zh": "本文记录了作者从零开始构建一个“复古”大语言模型的全过程，深入探讨了简化版或早期 LLM 的底层架构与实现原理。",
+        "en": "The article documents the author's process of building a 'vintage' large language model from scratch, diving into the underlying architecture and implementation principles of simplified or early LLMs."
+      },
+      "publishedAt": "2026-06-11T08:38:00.000Z",
+      "date": "2026-06-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章聚焦于 LLM 的底层从零实现，具有较高的技术深度与学习价值，内容扎实且非标题党。",
+      "hotScore": 124.8,
+      "metrics": {
+        "stars": 56,
+        "comments": 16,
         "favorites": 0
       },
       "archivedAt": null,
@@ -427,11 +618,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "deno",
-        "firewall",
-        "llm",
-        "security"
+        "hackernews"
       ],
       "title": {
         "zh": "Show HN: Claw Patrol，专为 AI Agent 打造的安全防火墙",
@@ -439,7 +626,7 @@
       },
       "summary": {
         "zh": "Deno 团队推出的一款专为 AI Agent 设计的安全防火墙，旨在拦截和防范 Agent 运行过程中的恶意请求与越权操作。该项目直击当前 AI Agent 落地过程中的安全合规痛点，提供了开箱即用的防护方案。",
-        "en": "Claw Patrol is a security firewall specifically designed for AI agents by the Deno team, aiming to intercept and prevent malicious requests and unauthorized operations during agent execution. It directly addresses the security and compliance pain points in current AI agent deployments, providing an out-of-the-box protection solution."
+        "en": "Deno 团队推出的一款专为 AI Agent 设计的安全防火墙，旨在拦截和防范 Agent 运行过程中的恶意请求与越权操作。该项目直击当前 AI Agent 落地过程中的安全合规痛点，提供了开箱即用的防护方案。"
       },
       "publishedAt": "2026-06-09T16:06:50.000Z",
       "date": "2026-06-09",
@@ -447,10 +634,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "Deno官方出品的AI Agent安全防火墙，切中当前Agent工程化落地的核心安全痛点，具有较高的前瞻性与实用价值。",
-      "hotScore": 196.8,
+      "hotScore": 214.8,
       "metrics": {
-        "stars": 86,
-        "comments": 26,
+        "stars": 95,
+        "comments": 28,
         "favorites": 0
       },
       "archivedAt": null,
@@ -478,10 +665,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章聚焦 AI Agent 的长任务规划机制，从零构建的视角具有较高的实践指导意义，非标题党且具备一定技术深度。",
-      "hotScore": 334.8,
+      "hotScore": 349.2,
       "metrics": {
-        "stars": 126,
-        "comments": 51,
+        "stars": 135,
+        "comments": 52,
         "favorites": 0
       },
       "archivedAt": null,
