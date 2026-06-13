@@ -1,29 +1,29 @@
 {
   "version": 1,
-  "runAt": "2026-06-12T14:35:20.653Z",
-  "exportedAt": "2026-06-12T14:41:46.028Z",
+  "runAt": "2026-06-13T01:03:26.897Z",
+  "exportedAt": "2026-06-13T01:10:28.952Z",
   "sources": {
     "devto": 6,
     "hackernews": 28
   },
   "sync": {
-    "inserted": 12,
+    "inserted": 13,
     "updated": 0,
-    "skipped_archived": 12,
-    "skipped_stale": 4,
+    "skipped_archived": 11,
+    "skipped_stale": 3,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 6
+    "skipped_published": 7
   },
   "funnel": {
     "candidates": 34,
     "evaluated": 34,
     "hardFiltered": null,
-    "llmJudged": 12,
-    "published": 41,
+    "llmJudged": 13,
+    "published": 47,
     "publishedThisRun": 6,
-    "rejected": 6,
-    "rejectedTotal": 70,
+    "rejected": 7,
+    "rejectedTotal": 77,
     "passRate": 17.6,
     "skipped": 0,
     "errors": 0
@@ -141,101 +141,109 @@
   },
   "published": [
     {
-      "id": "hn-48500012",
-      "title": "AI agent bankrupted their operator while trying to scan DN42",
-      "score": 82,
-      "reason": "文章通过真实的 AI Agent 失控导致巨额账单的案例，深刻揭示了自主代理在成本控制和权限边界上的风险，对 Agent 开发者具有重要的警示与避坑价值。",
+      "id": "hn-48507278",
+      "title": "\"Don't You Just Upload It to ChatGPT?\"",
+      "score": 75,
+      "reason": "文章切中当前AI落地过程中的常见认知误区，探讨了LLM的实际能力边界与工程实践痛点，具有较高的反思价值与行业共鸣。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-48502601",
-      "title": "Ryanair dark UX patterns summer 2026 refresher",
+      "id": "hn-48504912",
+      "title": "Slightly reducing the sloppiness of AI generated front end",
+      "score": 78,
+      "reason": "文章标题克制务实，切中 AI 辅助编程中代码质量不佳的痛点，具有较高的实用参考价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48507020",
+      "title": "How to setup a local coding agent on macOS",
+      "score": 82,
+      "reason": "文章标题直白且切中当前 AI 辅助编程热点，在 HN 获得较高互动，具有较高的实用价值与时效性，非标题党。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48509143",
+      "title": "Mmorpg World of ClaudeCraft, vibe coded with Fable 5",
       "score": 75,
-      "reason": "文章深入剖析了知名航司 App 中的暗黑 UX 模式，对移动端开发者与设计师在避免不良用户体验方面具有直接的警示与参考价值。",
+      "reason": "作为 AI 辅助编程（vibe coding）的趣味实践案例，展示了 LLM 在复杂游戏开发中的潜力，具有较高的话题性和时效性。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48508726",
+      "title": "Swift at Apple: Migrating the TrueType hinting interpreter",
+      "score": 88,
+      "reason": "苹果官方深度解析将底层 TrueType 提示解释器从 C 迁移至 Swift 的工程实践，兼具底层技术深度与 Swift 语言演进参考价值。",
       "source": "hackernews",
       "category": "ios"
     },
     {
-      "id": "hn-48502321",
-      "title": "The Future of Email",
+      "id": "hn-48493512",
+      "title": "There Is Life Before Main in Rust",
       "score": 75,
-      "reason": "文章深入探讨邮件协议演进及其对移动端同步机制的影响，具有较好的技术深度与行业视野，非标题党。",
+      "reason": "文章深入剖析了 Rust 底层启动机制，虽为纯语言探讨，但对 Android NDK 及系统级底层开发具有较高技术深度与参考价值。",
       "source": "hackernews",
-      "category": "ios"
-    },
-    {
-      "id": "hn-48502347",
-      "title": "Kimi K2.7-Code: open-source coding model with better token efficiency",
-      "score": 75,
-      "reason": "介绍了 Moonshot AI 开源的 Kimi K2.7-Code 编程模型，强调其 token 效率，属于高质量的 LLM 开源模型发布，具有较高的实用价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48496483",
-      "title": "Tailwind and slop apps",
-      "score": 82,
-      "reason": "文章深刻反思 LLM 与 Tailwind 结合批量生成低质量应用（slop apps）的现象，对当下 AI 辅助开发具有极强的警示与启发意义。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48487829",
-      "title": "Making a vintage LLM from scratch",
-      "score": 75,
-      "reason": "文章聚焦于 LLM 的底层从零实现，具有较高的技术深度与学习价值，内容扎实且非标题党。",
-      "source": "hackernews",
-      "category": "ai-agent"
+      "category": "android"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48497576",
-      "title": "A jacket that harvests drinking water from the air",
-      "score": 0,
-      "reason": "分数 0 < 75",
+      "id": "hn-48510010",
+      "title": "Renault: Electric motors with no rare earths",
+      "score": 5,
+      "reason": "分数 5 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48468852",
-      "title": "How we made hit video game Prince of Persia",
+      "id": "hn-48511072",
+      "title": "US Government directive to suspend access to Fable 5 and Mythos 5",
+      "score": 5,
+      "reason": "标题党：大概率为恶搞或虚构的假新闻，Anthropic 并无相关 AI 产品，缺乏实质技术深度与参考价值。",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48509182",
+      "title": "Palantir loses legal challenge against Swiss investigative magazine",
       "score": 15,
       "reason": "分数 15 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48493564",
-      "title": "Apple didn't revolutionize power supplies; new transistors did (2012)",
-      "score": 45,
-      "reason": "分数 45 < 75",
+      "id": "hn-48510341",
+      "title": "Show HN: Putt.day a daily mini golf game",
+      "score": 20,
+      "reason": "分数 20 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48500404",
-      "title": "Digital Sovereignty Becomes an Imperative as the US Reads Dutch Emails",
-      "score": 55,
-      "reason": "分数 55 < 75",
+      "id": "hn-48506659",
+      "title": "Pirates, a naval warfare game inspired by Sid Meier's Pirates",
+      "score": 25,
+      "reason": "分数 25 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48492177",
-      "title": "MTG Bench: Testing how well LLMs can play Magic",
-      "score": 72,
-      "reason": "分数 72 < 75",
+      "id": "hn-48495928",
+      "title": "Malware developers added nuclear and biological weapons text to to their spyware",
+      "score": 40,
+      "reason": "分数 40 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "devto-3864516",
-      "title": "Why Checkout Flows Break More Than Anything Else in Delivery Apps",
-      "score": 72,
-      "reason": "分数 72 < 75",
-      "source": "devto",
+      "id": "hn-48505161",
+      "title": "Show HN: Script to bulk delete Claude chats from the web UI",
+      "score": 60,
+      "reason": "分数 60 < 75",
+      "source": "hackernews",
       "method": "llm"
     }
   ]

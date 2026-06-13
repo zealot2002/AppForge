@@ -1,17 +1,190 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-12T14:41:45.993Z",
+  "exportedAt": "2026-06-13T01:10:28.910Z",
   "articles": [
+    {
+      "id": "hn-48509143",
+      "url": "https://worldofclaudecraft.com/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-coding",
+        "claude",
+        "game-dev",
+        "llm",
+        "vibe-coding"
+      ],
+      "title": {
+        "zh": "MMORPG 游戏 World of ClaudeCraft：基于 Fable 5 的氛围编程实践",
+        "en": "Mmorpg World of ClaudeCraft, vibe coded with Fable 5"
+      },
+      "summary": {
+        "zh": "该项目展示了使用 Claude 进行“氛围编程”（vibe coding）开发一款 MMORPG 游戏的实践。它作为 AI 辅助代码生成的前沿案例，引发了关于 LLM 在复杂项目中应用边界的讨论。",
+        "en": "This project demonstrates the practice of 'vibe coding' an MMORPG game using Claude. It serves as a cutting-edge case study for AI-assisted code generation, sparking discussions on the boundaries of LLM applications in complex projects."
+      },
+      "publishedAt": "2026-06-12T20:34:42.000Z",
+      "date": "2026-06-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "作为 AI 辅助编程（vibe coding）的趣味实践案例，展示了 LLM 在复杂游戏开发中的潜力，具有较高的话题性和时效性。",
+      "hotScore": 433.2,
+      "metrics": {
+        "stars": 85,
+        "comments": 92,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48508726",
+      "url": "https://www.swift.org/blog/migrating-truetype-hinting-to-swift/",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "font-rendering",
+        "memory-safety",
+        "performance",
+        "swift",
+        "truetype"
+      ],
+      "title": {
+        "zh": "Swift at Apple: 迁移 TrueType 提示解释器",
+        "en": "Swift at Apple: Migrating the TrueType hinting interpreter"
+      },
+      "summary": {
+        "zh": "苹果官方分享了将底层 TrueType 提示解释器从 C 语言迁移至 Swift 的工程实践，探讨了内存安全、性能优化及 C/Swift 互操作等核心技术挑战。",
+        "en": "Apple shares the engineering practice of migrating the low-level TrueType hinting interpreter from C to Swift, exploring core technical challenges such as memory safety, performance optimization, and C/Swift interoperability."
+      },
+      "publishedAt": "2026-06-12T19:54:27.000Z",
+      "date": "2026-06-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 88,
+      "aiReason": "苹果官方深度解析将底层 TrueType 提示解释器从 C 迁移至 Swift 的工程实践，兼具底层技术深度与 Swift 语言演进参考价值。",
+      "hotScore": 340.8,
+      "metrics": {
+        "stars": 125,
+        "comments": 53,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48507278",
+      "url": "https://correresmidestino.com/dont-you-just-upload-it-to-chatgpt/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-misconceptions",
+        "chatgpt",
+        "llm",
+        "prompt-engineering",
+        "software-engineering"
+      ],
+      "title": {
+        "zh": "“你直接把它上传到ChatGPT不就行了？”",
+        "en": "\"Don't You Just Upload It to ChatGPT?\""
+      },
+      "summary": {
+        "zh": "本文探讨了外界对大语言模型的常见误解，即认为只需将文件上传给ChatGPT即可解决所有复杂问题。文章剖析了这种认知在实际工程落地中的局限性，强调了上下文处理、数据隐私及提示词工程的真实挑战。",
+        "en": "This article explores the common misconception that simply uploading files to ChatGPT can solve all complex problems. It analyzes the limitations of this mindset in practical engineering, highlighting the real challenges of context handling, data privacy, and prompt engineering."
+      },
+      "publishedAt": "2026-06-12T17:52:46.000Z",
+      "date": "2026-06-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章切中当前AI落地过程中的常见认知误区，探讨了LLM的实际能力边界与工程实践痛点，具有较高的反思价值与行业共鸣。",
+      "hotScore": 1279.2,
+      "metrics": {
+        "stars": 295,
+        "comments": 257,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48507020",
+      "url": "https://ikyle.me/blog/2026/how-to-setup-a-local-coding-agent-on-macos",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "coding-agent",
+        "developer-tools",
+        "local-llm",
+        "macos"
+      ],
+      "title": {
+        "zh": "如何在 macOS 上搭建本地编码代理",
+        "en": "How to setup a local coding agent on macOS"
+      },
+      "summary": {
+        "zh": "本文详细介绍了在 macOS 系统上配置和运行本地 AI 编码代理的完整流程。通过整合本地大模型与开发工具链，帮助开发者实现隐私安全的 AI 辅助编程。",
+        "en": "This article details the complete process of configuring and running a local AI coding agent on macOS. By integrating local LLMs with development toolchains, it helps developers achieve privacy-focused AI-assisted coding."
+      },
+      "publishedAt": "2026-06-12T17:34:55.000Z",
+      "date": "2026-06-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "文章标题直白且切中当前 AI 辅助编程热点，在 HN 获得较高互动，具有较高的实用价值与时效性，非标题党。",
+      "hotScore": 550.8,
+      "metrics": {
+        "stars": 246,
+        "comments": 71,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48504912",
+      "url": "https://envs.net/~volpe/blog/posts/reduce-slop.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-coding",
+        "code-quality",
+        "frontend",
+        "llm",
+        "prompt-engineering"
+      ],
+      "title": {
+        "zh": "稍微减少 AI 生成前端代码的粗糙感",
+        "en": "Slightly reducing the sloppiness of AI generated front end"
+      },
+      "summary": {
+        "zh": "本文探讨了如何减少 AI 生成前端代码时的粗糙与不严谨问题，分享了通过优化提示词和上下文约束来提升代码质量的实践经验。",
+        "en": "This article explores how to reduce the sloppiness in AI-generated frontend code, sharing practical experiences on improving code quality through prompt optimization and context constraints."
+      },
+      "publishedAt": "2026-06-12T14:48:38.000Z",
+      "date": "2026-06-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 78,
+      "aiReason": "文章标题克制务实，切中 AI 辅助编程中代码质量不佳的痛点，具有较高的实用参考价值。",
+      "hotScore": 589.2,
+      "metrics": {
+        "stars": 164,
+        "comments": 109,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48502601",
       "url": "https://blog.osull.com/2026/06/12/ryanair-dark-ux-patterns-summer-2026-refresher/",
       "source": "hackernews",
       "category": "ios",
       "tags": [
-        "dark-patterns",
-        "mobile-app",
-        "user-experience",
-        "ux-design"
+        "hackernews"
       ],
       "title": {
         "zh": "瑞安航空 2026 年夏季暗黑 UX 模式更新",
@@ -19,7 +192,7 @@
       },
       "summary": {
         "zh": "本文详细剖析了瑞安航空 App 在 2026 年夏季更新中采用的各种暗黑 UX 模式，揭示了其如何通过界面设计误导用户。",
-        "en": "This article provides a detailed analysis of the various dark UX patterns employed in the Ryanair app's summer 2026 update, revealing how its interface design misleads users."
+        "en": "本文详细剖析了瑞安航空 App 在 2026 年夏季更新中采用的各种暗黑 UX 模式，揭示了其如何通过界面设计误导用户。"
       },
       "publishedAt": "2026-06-12T11:11:42.000Z",
       "date": "2026-06-12",
@@ -27,10 +200,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章深入剖析了知名航司 App 中的暗黑 UX 模式，对移动端开发者与设计师在避免不良用户体验方面具有直接的警示与参考价值。",
-      "hotScore": 572.4,
+      "hotScore": 951.6,
       "metrics": {
-        "stars": 144,
-        "comments": 111,
+        "stars": 238,
+        "comments": 185,
         "favorites": 0
       },
       "archivedAt": null,
@@ -42,11 +215,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "coding-model",
-        "llm",
-        "moonshot-ai",
-        "open-source",
-        "token-efficiency"
+        "hackernews"
       ],
       "title": {
         "zh": "Kimi K2.7-Code：具有更高 token 效率的开源编程模型",
@@ -54,7 +223,7 @@
       },
       "summary": {
         "zh": "Moonshot AI 发布了开源编程模型 Kimi K2.7-Code，该模型在代码生成任务中具备更高的 token 效率。",
-        "en": "Moonshot AI has released Kimi K2.7-Code, an open-source coding model designed with improved token efficiency for code generation tasks."
+        "en": "Moonshot AI 发布了开源编程模型 Kimi K2.7-Code，该模型在代码生成任务中具备更高的 token 效率。"
       },
       "publishedAt": "2026-06-12T10:42:50.000Z",
       "date": "2026-06-12",
@@ -62,10 +231,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "介绍了 Moonshot AI 开源的 Kimi K2.7-Code 编程模型，强调其 token 效率，属于高质量的 LLM 开源模型发布，具有较高的实用价值。",
-      "hotScore": 541.2,
+      "hotScore": 1250.4,
       "metrics": {
-        "stars": 193,
-        "comments": 86,
+        "stars": 400,
+        "comments": 214,
         "favorites": 0
       },
       "archivedAt": null,
@@ -112,11 +281,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "autonomous-agents",
-        "cost-control",
-        "dn42",
-        "llm"
+        "hackernews"
       ],
       "title": {
         "zh": "AI 代理在尝试扫描 DN42 时导致其运营者破产",
@@ -124,7 +289,7 @@
       },
       "summary": {
         "zh": "本文讲述了一个 AI 代理在自主扫描 DN42 网络时，因缺乏成本控制和权限限制导致产生巨额账单的真实案例。文章探讨了 AI 代理的自主性风险及资源隔离与成本熔断的重要性。",
-        "en": "This article recounts a real incident where an AI agent generated massive bills while autonomously scanning the DN42 network due to a lack of cost control and permission limits. It highlights the risks of AI agent autonomy and the importance of resource isolation and cost circuit breakers."
+        "en": "本文讲述了一个 AI 代理在自主扫描 DN42 网络时，因缺乏成本控制和权限限制导致产生巨额账单的真实案例。文章探讨了 AI 代理的自主性风险及资源隔离与成本熔断的重要性。"
       },
       "publishedAt": "2026-06-12T04:42:53.000Z",
       "date": "2026-06-12",
@@ -132,10 +297,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "文章通过真实的 AI Agent 失控导致巨额账单的案例，深刻揭示了自主代理在成本控制和权限边界上的风险，对 Agent 开发者具有重要的警示与避坑价值。",
-      "hotScore": 2623.2,
+      "hotScore": 3476.4,
       "metrics": {
-        "stars": 1043,
-        "comments": 381,
+        "stars": 1388,
+        "comments": 503,
         "favorites": 0
       },
       "archivedAt": null,
@@ -163,10 +328,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "Simon Willison 对 AI Agent 主动性行为的深度观察，具有极高的技术洞察与实用参考价值。",
-      "hotScore": 2445.6,
+      "hotScore": 3129.6,
       "metrics": {
-        "stars": 604,
-        "comments": 478,
+        "stars": 727,
+        "comments": 627,
         "favorites": 0
       },
       "archivedAt": null,
@@ -194,10 +359,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "MIT经典管理学论文，深刻揭示工程团队中“预防问题”的价值困境，对技术管理与职业认知极具启发。",
-      "hotScore": 1411.2,
+      "hotScore": 1743.6,
       "metrics": {
-        "stars": 594,
-        "comments": 194,
+        "stars": 724,
+        "comments": 243,
         "favorites": 0
       },
       "archivedAt": null,
@@ -209,10 +374,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-development",
-        "code-quality",
-        "llm",
-        "tailwind"
+        "hackernews"
       ],
       "title": {
         "zh": "Tailwind 与“泔水”应用",
@@ -220,7 +382,7 @@
       },
       "summary": {
         "zh": "本文探讨了使用 LLM 和 Tailwind CSS 快速生成应用模板所导致的“泔水应用”（slop apps）泛滥现象，反思了 AI 辅助开发中代码质量与产品灵魂的缺失。",
-        "en": "This article explores the proliferation of 'slop apps' caused by rapidly generating app templates using LLMs and Tailwind CSS, reflecting on the lack of code quality and product soul in AI-assisted development."
+        "en": "本文探讨了使用 LLM 和 Tailwind CSS 快速生成应用模板所导致的“泔水应用”（slop apps）泛滥现象，反思了 AI 辅助开发中代码质量与产品灵魂的缺失。"
       },
       "publishedAt": "2026-06-11T21:12:47.000Z",
       "date": "2026-06-11",
@@ -228,10 +390,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "文章深刻反思 LLM 与 Tailwind 结合批量生成低质量应用（slop apps）的现象，对当下 AI 辅助开发具有极强的警示与启发意义。",
-      "hotScore": 360,
+      "hotScore": 399.6,
       "metrics": {
-        "stars": 87,
-        "comments": 71,
+        "stars": 102,
+        "comments": 77,
         "favorites": 0
       },
       "archivedAt": null,
@@ -263,6 +425,41 @@
       "metrics": {
         "stars": 200,
         "comments": 187,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48493512",
+      "url": "https://grack.com/blog/2026/06/11/life-before-main/",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "android-ndk",
+        "linker",
+        "runtime",
+        "rust",
+        "systems-programming"
+      ],
+      "title": {
+        "zh": "Rust 中 main 函数之前的生命周期",
+        "en": "There Is Life Before Main in Rust"
+      },
+      "summary": {
+        "zh": "本文深入探讨了 Rust 程序在 main 函数执行前的生命周期与初始化机制，涉及底层运行时、链接器及全局状态初始化。该内容对从事 Android NDK 或系统级底层开发的工程师具有较高的参考价值。",
+        "en": "This article delves into the lifecycle and initialization mechanisms of a Rust program before the main function executes, covering low-level runtime, linker, and global state initialization. It offers valuable insights for engineers working on Android NDK or system-level development."
+      },
+      "publishedAt": "2026-06-11T17:32:35.000Z",
+      "date": "2026-06-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章深入剖析了 Rust 底层启动机制，虽为纯语言探讨，但对 Android NDK 及系统级底层开发具有较高技术深度与参考价值。",
+      "hotScore": 141.6,
+      "metrics": {
+        "stars": 67,
+        "comments": 17,
         "favorites": 0
       },
       "archivedAt": null,
@@ -305,10 +502,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "deep-learning",
-        "llm",
-        "machine-learning",
-        "neural-networks"
+        "hackernews"
       ],
       "title": {
         "zh": "从零开始构建一个复古大语言模型",
@@ -316,7 +510,7 @@
       },
       "summary": {
         "zh": "本文记录了作者从零开始构建一个“复古”大语言模型的全过程，深入探讨了简化版或早期 LLM 的底层架构与实现原理。",
-        "en": "The article documents the author's process of building a 'vintage' large language model from scratch, diving into the underlying architecture and implementation principles of simplified or early LLMs."
+        "en": "本文记录了作者从零开始构建一个“复古”大语言模型的全过程，深入探讨了简化版或早期 LLM 的底层架构与实现原理。"
       },
       "publishedAt": "2026-06-11T08:38:00.000Z",
       "date": "2026-06-11",
@@ -324,10 +518,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章聚焦于 LLM 的底层从零实现，具有较高的技术深度与学习价值，内容扎实且非标题党。",
-      "hotScore": 124.8,
+      "hotScore": 210,
       "metrics": {
-        "stars": 56,
-        "comments": 16,
+        "stars": 94,
+        "comments": 27,
         "favorites": 0
       },
       "archivedAt": null,
