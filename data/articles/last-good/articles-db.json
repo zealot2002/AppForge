@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-13T02:32:36.921Z",
+  "exportedAt": "2026-06-13T13:29:02.363Z",
   "articles": [
     {
       "id": "hn-48509143",
@@ -43,11 +43,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "code-generation",
-        "llm",
-        "multi-agent",
-        "token-optimization"
+        "hackernews"
       ],
       "title": {
         "zh": "/architect：通过Fable编排与审查、Codex构建，将Token消耗降低80%",
@@ -55,7 +51,7 @@
       },
       "summary": {
         "zh": "该项目展示了一种多Agent协作的AI编程工作流，通过让Fable负责编排与代码审查、Codex负责代码构建，成功将Token消耗降低了80%。",
-        "en": "The project demonstrates a multi-agent AI coding workflow where Fable handles orchestration and code review while Codex handles code building, successfully reducing token consumption by 80%."
+        "en": "该项目展示了一种多Agent协作的AI编程工作流，通过让Fable负责编排与代码审查、Codex负责代码构建，成功将Token消耗降低了80%。"
       },
       "publishedAt": "2026-06-12T20:33:22.000Z",
       "date": "2026-06-12",
@@ -63,10 +59,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "介绍了一种多Agent协作的AI编程工作流，通过明确分工显著降低了Token消耗，切中当前AI辅助开发的成本与质量痛点，具有较高的实用价值。",
-      "hotScore": 157.2,
+      "hotScore": 243.6,
       "metrics": {
-        "stars": 50,
-        "comments": 27,
+        "stars": 95,
+        "comments": 36,
         "favorites": 0
       },
       "archivedAt": null,
@@ -94,10 +90,10 @@
       "curated": "ai",
       "aiScore": 88,
       "aiReason": "苹果官方深度解析将底层 TrueType 提示解释器从 C 迁移至 Swift 的工程实践，兼具底层技术深度与 Swift 语言演进参考价值。",
-      "hotScore": 414,
+      "hotScore": 607.2,
       "metrics": {
-        "stars": 147,
-        "comments": 66,
+        "stars": 212,
+        "comments": 98,
         "favorites": 0
       },
       "archivedAt": null,
@@ -125,10 +121,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章切中当前AI落地过程中的常见认知误区，探讨了LLM的实际能力边界与工程实践痛点，具有较高的反思价值与行业共鸣。",
-      "hotScore": 1372.8,
+      "hotScore": 1748.4,
       "metrics": {
-        "stars": 325,
-        "comments": 273,
+        "stars": 428,
+        "comments": 343,
         "favorites": 0
       },
       "archivedAt": null,
@@ -156,10 +152,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "文章标题直白且切中当前 AI 辅助编程热点，在 HN 获得较高互动，具有较高的实用价值与时效性，非标题党。",
-      "hotScore": 588,
+      "hotScore": 858,
       "metrics": {
-        "stars": 277,
-        "comments": 71,
+        "stars": 409,
+        "comments": 102,
         "favorites": 0
       },
       "archivedAt": null,
@@ -187,10 +183,10 @@
       "curated": "ai",
       "aiScore": 78,
       "aiReason": "文章标题克制务实，切中 AI 辅助编程中代码质量不佳的痛点，具有较高的实用参考价值。",
-      "hotScore": 598.8,
+      "hotScore": 698.4,
       "metrics": {
-        "stars": 166,
-        "comments": 111,
+        "stars": 207,
+        "comments": 125,
         "favorites": 0
       },
       "archivedAt": null,
@@ -202,10 +198,7 @@
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "architecture",
-        "collaboration",
-        "cryptography",
-        "e2ee"
+        "hackernews"
       ],
       "title": {
         "zh": "加密空间：协作应用的一种架构设计",
@@ -213,7 +206,7 @@
       },
       "summary": {
         "zh": "本文探讨了协作应用的加密空间架构，详细阐述了如何在分布式和端到端加密环境下实现安全的数据同步与状态管理。该架构设计对移动端离线优先及本地加密协作应用的开发具有重要参考价值。",
-        "en": "This article explores the architecture of encrypted spaces for collaborative applications, detailing how to achieve secure data synchronization and state management in distributed and end-to-end encrypted environments. The design offers valuable insights for developing offline-first and locally encrypted collaborative mobile apps."
+        "en": "本文探讨了协作应用的加密空间架构，详细阐述了如何在分布式和端到端加密环境下实现安全的数据同步与状态管理。该架构设计对移动端离线优先及本地加密协作应用的开发具有重要参考价值。"
       },
       "publishedAt": "2026-06-12T12:22:07.000Z",
       "date": "2026-06-12",
@@ -221,9 +214,9 @@
       "curated": "ai",
       "aiScore": 78,
       "aiReason": "文章深入探讨了协作应用的端到端加密架构，技术深度良好，对移动端客户端加密与同步设计有直接借鉴意义，无标题党嫌疑。",
-      "hotScore": 117.6,
+      "hotScore": 128.4,
       "metrics": {
-        "stars": 68,
+        "stars": 77,
         "comments": 10,
         "favorites": 0
       },
@@ -283,10 +276,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "介绍了 Moonshot AI 开源的 Kimi K2.7-Code 编程模型，强调其 token 效率，属于高质量的 LLM 开源模型发布，具有较高的实用价值。",
-      "hotScore": 1257.6,
+      "hotScore": 1345.2,
       "metrics": {
-        "stars": 406,
-        "comments": 214,
+        "stars": 437,
+        "comments": 228,
         "favorites": 0
       },
       "archivedAt": null,
@@ -349,10 +342,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "文章通过真实的 AI Agent 失控导致巨额账单的案例，深刻揭示了自主代理在成本控制和权限边界上的风险，对 Agent 开发者具有重要的警示与避坑价值。",
-      "hotScore": 3495.6,
+      "hotScore": 3570,
       "metrics": {
-        "stars": 1395,
-        "comments": 506,
+        "stars": 1424,
+        "comments": 517,
         "favorites": 0
       },
       "archivedAt": null,
@@ -380,10 +373,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "Simon Willison 对 AI Agent 主动性行为的深度观察，具有极高的技术洞察与实用参考价值。",
-      "hotScore": 3130.8,
+      "hotScore": 3235.2,
       "metrics": {
-        "stars": 728,
-        "comments": 627,
+        "stars": 749,
+        "comments": 649,
         "favorites": 0
       },
       "archivedAt": null,
@@ -411,10 +404,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "MIT经典管理学论文，深刻揭示工程团队中“预防问题”的价值困境，对技术管理与职业认知极具启发。",
-      "hotScore": 1746,
+      "hotScore": 1814.4,
       "metrics": {
-        "stars": 726,
-        "comments": 243,
+        "stars": 747,
+        "comments": 255,
         "favorites": 0
       },
       "archivedAt": null,
@@ -504,9 +497,9 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章深入剖析了 Rust 底层启动机制，虽为纯语言探讨，但对 Android NDK 及系统级底层开发具有较高技术深度与参考价值。",
-      "hotScore": 163.2,
+      "hotScore": 180,
       "metrics": {
-        "stars": 73,
+        "stars": 87,
         "comments": 21,
         "favorites": 0
       },
@@ -566,9 +559,9 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章聚焦于 LLM 的底层从零实现，具有较高的技术深度与学习价值，内容扎实且非标题党。",
-      "hotScore": 216,
+      "hotScore": 219.6,
       "metrics": {
-        "stars": 96,
+        "stars": 99,
         "comments": 28,
         "favorites": 0
       },

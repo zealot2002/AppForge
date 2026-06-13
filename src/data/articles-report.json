@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-13T02:30:35.332Z",
-  "exportedAt": "2026-06-13T02:32:36.953Z",
+  "runAt": "2026-06-13T13:26:20.458Z",
+  "exportedAt": "2026-06-13T13:29:02.405Z",
   "sources": {
-    "devto": 6,
-    "hackernews": 29
+    "devto": 2,
+    "hackernews": 25
   },
   "sync": {
-    "inserted": 3,
+    "inserted": 4,
     "updated": 0,
-    "skipped_archived": 18,
+    "skipped_archived": 9,
     "skipped_stale": 2,
     "would_insert": 0,
     "would_update": 0,
     "skipped_published": 12
   },
   "funnel": {
-    "candidates": 35,
-    "evaluated": 35,
+    "candidates": 27,
+    "evaluated": 27,
     "hardFiltered": null,
-    "llmJudged": 3,
+    "llmJudged": 4,
     "published": 49,
-    "publishedThisRun": 2,
-    "rejected": 1,
-    "rejectedTotal": 78,
-    "passRate": 5.7,
+    "publishedThisRun": 0,
+    "rejected": 4,
+    "rejectedTotal": 82,
+    "passRate": null,
     "skipped": 0,
     "errors": 0
   },
@@ -141,28 +141,428 @@
   },
   "published": [
     {
+      "id": "hn-48500012",
+      "title": "AI 代理在尝试扫描 DN42 时导致其运营者破产",
+      "score": 82,
+      "reason": "文章通过真实的 AI Agent 失控导致巨额账单的案例，深刻揭示了自主代理在成本控制和权限边界上的风险，对 Agent 开发者具有重要的警示与避坑价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48498573",
+      "title": "Claude Fable 表现出极度的主动性",
+      "score": 85,
+      "reason": "Simon Willison 对 AI Agent 主动性行为的深度观察，具有极高的技术洞察与实用参考价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48469658",
+      "title": "macOS 容器机器",
+      "score": 75,
+      "reason": "文章聚焦 macOS 容器化底层技术，对 iOS CI/CD 基础设施构建有直接参考价值，技术深度较高但受众相对垂直。",
+      "source": "hackernews",
+      "category": "ios"
+    },
+    {
+      "id": "hn-48467896",
+      "title": "如果 Claude Fable 停止帮助你，你永远不会知道",
+      "score": 78,
+      "reason": "文章深入探讨了AI模型在辅助开发或作为Agent时的潜在安全风险与对齐问题，对依赖AI编程的开发者具有重要的警示和实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48450142",
+      "title": "苹果发布基于谷歌 Gemini 模型构建的全新 AI 架构",
+      "score": 75,
+      "reason": "报道了苹果在移动端AI架构上的重大战略调整，对iOS开发者了解平台AI能力演进具有重要参考价值，且社区讨论热度高。",
+      "source": "hackernews",
+      "category": "ios"
+    },
+    {
+      "id": "hn-48446893",
+      "title": "AI 的发展正在放缓",
+      "score": 85,
+      "reason": "知名科技评论员基于详实数据对AI行业投资回报与技术瓶颈的深度剖析，虽非纯代码级技术文，但对把握移动端AI落地趋势极具宏观指导价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48458586",
+      "title": "清理AI明星开发者留下的烂摊子",
+      "score": 85,
+      "reason": "文章切中当前AI辅助编程带来的代码质量与技术债务痛点，结合HN高热度讨论，具有较高的工程实践指导价值与反思深度。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48498385",
+      "title": "没人会因为解决了从未发生过的问题而获得认可 (2001)",
+      "score": 82,
+      "reason": "MIT经典管理学论文，深刻揭示工程团队中“预防问题”的价值困境，对技术管理与职业认知极具启发。",
+      "source": "hackernews",
+      "category": "career"
+    },
+    {
+      "id": "hn-48507278",
+      "title": "“你直接把它上传到ChatGPT不就行了？”",
+      "score": 75,
+      "reason": "文章切中当前AI落地过程中的常见认知误区，探讨了LLM的实际能力边界与工程实践痛点，具有较高的反思价值与行业共鸣。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48447935",
+      "title": "阻止 Apple Music 应用自动启动",
+      "score": 78,
+      "reason": "文章直击 iOS 系统媒体事件分发的痛点，提供了具体的拦截方案，对理解 iOS 系统底层事件处理机制及逆向工程有参考价值。",
+      "source": "hackernews",
+      "category": "ios"
+    },
+    {
+      "id": "hn-48484584",
+      "title": "AI 代理在 Fedora 等系统中失控",
+      "score": 82,
+      "reason": "LWN 出品，深入探讨 AI Agent 在真实操作系统环境中的失控问题，对 Agent 的安全性和可靠性研究具有重要参考价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48502347",
+      "title": "Kimi K2.7-Code：具有更高 token 效率的开源编程模型",
+      "score": 75,
+      "reason": "介绍了 Moonshot AI 开源的 Kimi K2.7-Code 编程模型，强调其 token 效率，属于高质量的 LLM 开源模型发布，具有较高的实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48466812",
+      "title": "Grit：使用 AI Agents 用 Rust 重写 Git",
+      "score": 82,
+      "reason": "文章深入探讨了 AI agents 在底层系统级代码（Git 引擎）重写中的实际应用，技术深度高，对探索 AI 辅助编程和 Rust 开发具有前沿参考价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48492533",
+      "title": "软件是在提交之间构建的",
+      "score": 82,
+      "reason": "Zed 团队分享其自研的 DeltaDB 技术，深入探讨本地优先架构下的增量状态管理，具有较高的底层架构设计参考价值。",
+      "source": "hackernews",
+      "category": "career"
+    },
+    {
+      "id": "hn-48502601",
+      "title": "瑞安航空 2026 年夏季暗黑 UX 模式更新",
+      "score": 75,
+      "reason": "文章深入剖析了知名航司 App 中的暗黑 UX 模式，对移动端开发者与设计师在避免不良用户体验方面具有直接的警示与参考价值。",
+      "source": "hackernews",
+      "category": "ios"
+    },
+    {
+      "id": "hn-48476136",
+      "title": "0.01欧元的银行转账如何攻破银行AI代理",
+      "score": 85,
+      "reason": "文章是一手AI Agent安全实战案例，深入探讨了金融场景下AI助手面临的注入与逻辑漏洞，对Agent开发者具有极高的安全警示与实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48495575",
+      "title": "我们来玩个游戏？我的 AI 核战略模拟实验",
+      "score": 78,
+      "reason": "文章探讨了基于 AI 的核战略模拟实验，展示了多智能体在复杂博弈中的行为与局限，对 AI Agent 和 LLM 应用具有启发意义，非标题党且具备一定深度。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-3806074",
+      "title": "我们很快会这样建网站吗？(webMCP 现场演示 🚀)",
+      "score": 80,
+      "reason": "文章聚焦前沿的 webMCP 技术并提供实际演示，在 AI Agent 与 Web 结合领域具有较好的探索价值与时效性。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48443258",
+      "title": "对我“LLM正在侵蚀我的职业生涯”一帖评论的回复",
+      "score": 82,
+      "reason": "文章深入探讨了AI大模型对软件开发者职业生涯的实际影响及应对思考，HN高互动量证明了其在开发者群体中的共鸣与参考价值。",
+      "source": "hackernews",
+      "category": "career"
+    },
+    {
+      "id": "hn-48507020",
+      "title": "如何在 macOS 上搭建本地编码代理",
+      "score": 82,
+      "reason": "文章标题直白且切中当前 AI 辅助编程热点，在 HN 获得较高互动，具有较高的实用价值与时效性，非标题党。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48480719",
+      "title": "AI 指数级发展的政策应对",
+      "score": 80,
+      "reason": "Anthropic CEO 深度探讨 AI 指数级发展下的政策与安全治理，观点具前瞻性且非标题党，符合 AI 领域宽泛收录标准。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48445834",
+      "title": "我们关于电子邮件地址对自己撒的谎",
+      "score": 75,
+      "reason": "文章深入剖析了邮箱校验的常见误区与RFC标准，虽为通用开发话题，但对移动端表单输入校验与数据清洗具有重要的避坑指导价值，故归入开发者通用素养。",
+      "source": "hackernews",
+      "category": "career"
+    },
+    {
+      "id": "hn-48504912",
+      "title": "稍微减少 AI 生成前端代码的粗糙感",
+      "score": 78,
+      "reason": "文章标题克制务实，切中 AI 辅助编程中代码质量不佳的痛点，具有较高的实用参考价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48477400",
+      "title": "Apache Burr：构建可靠的 AI 智能体与应用",
+      "score": 82,
+      "reason": "该项目直击 AI Agent 状态管理与可观测性痛点，具有较高的工程实用价值与社区认可度，内容扎实非标题党。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48508726",
+      "title": "Swift at Apple: 迁移 TrueType 提示解释器",
+      "score": 88,
+      "reason": "苹果官方深度解析将底层 TrueType 提示解释器从 C 迁移至 Swift 的工程实践，兼具底层技术深度与 Swift 语言演进参考价值。",
+      "source": "hackernews",
+      "category": "ios"
+    },
+    {
+      "id": "hn-48478471",
+      "title": "DiffusionGemma：文本生成速度提升 4 倍",
+      "score": 90,
+      "reason": "Google 官方发布的大模型推理加速技术，基于扩散模型实现 Gemma 文本生成 4 倍提速，具有较高的技术深度与实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48502321",
+      "title": "电子邮件的未来",
+      "score": 75,
+      "reason": "文章深入探讨邮件协议演进及其对移动端同步机制的影响，具有较好的技术深度与行业视野，非标题党。",
+      "source": "hackernews",
+      "category": "ios"
+    },
+    {
+      "id": "devto-3812919",
+      "title": "在AI时代，我是否已经跟不上节奏了？",
+      "score": 75,
+      "reason": "文章探讨了AI浪潮下开发者的技能焦虑与心智模型转变，具有较高的职业反思价值，虽非硬核代码解析，但能引发技术人共鸣。",
+      "source": "devto",
+      "category": "career"
+    },
+    {
+      "id": "hn-48449665",
+      "title": "苹果核心 AI 框架",
+      "score": 75,
+      "reason": "苹果官方开发者文档，聚焦 iOS 端侧 AI 框架集成，对移动端开发者有直接参考价值，但需注意苹果官方标准命名通常为 Core ML。",
+      "source": "hackernews",
+      "category": "ios"
+    },
+    {
+      "id": "hn-48509143",
+      "title": "MMORPG 游戏 World of ClaudeCraft：基于 Fable 5 的氛围编程实践",
+      "score": 75,
+      "reason": "作为 AI 辅助编程（vibe coding）的趣味实践案例，展示了 LLM 在复杂游戏开发中的潜力，具有较高的话题性和时效性。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-3836822",
+      "title": "从原型到生产：完成 Moonsu Link，一款面向喀麦隆的聊天原生农业市场应用",
+      "score": 75,
+      "reason": "文章真实记录了独立项目从原型到生产落地的完整过程，具备较高的实战参考价值，内容扎实且非标题党。",
+      "source": "devto",
+      "category": "side-hustle"
+    },
+    {
+      "id": "hn-48460863",
+      "title": "Is Grep All You Need? Agent 工具链如何重塑智能体搜索",
+      "score": 80,
+      "reason": "本文是一篇探讨 AI Agent 搜索机制的 arxiv 论文，通过对比简单工具与复杂搜索框架，揭示了 Agent 工具链对任务表现的关键影响，对 Agent 架构设计具有启发意义。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48496483",
+      "title": "Tailwind 与“泔水”应用",
+      "score": 82,
+      "reason": "文章深刻反思 LLM 与 Tailwind 结合批量生成低质量应用（slop apps）的现象，对当下 AI 辅助开发具有极强的警示与启发意义。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48461635",
+      "title": "从零构建基础 AI Agent：长任务规划",
+      "score": 75,
+      "reason": "文章聚焦 AI Agent 的长任务规划机制，从零构建的视角具有较高的实践指导意义，非标题党且具备一定技术深度。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-3804163",
+      "title": "为什么外卖应用是最难测试的（以及它给QA团队带来的成本）",
+      "score": 78,
+      "reason": "文章切中移动端复杂业务场景的测试痛点，结合大规模真实案例探讨QA挑战，具有较高的工程参考价值，且互动数据表明内容引发了社区共鸣。",
+      "source": "devto",
+      "category": "android"
+    },
+    {
       "id": "hn-48509133",
-      "title": "/architect: Reduce Fable tokens by 80%, Fable orchestrates/reviews, Codex builds",
+      "title": "/architect：通过Fable编排与审查、Codex构建，将Token消耗降低80%",
       "score": 80,
       "reason": "介绍了一种多Agent协作的AI编程工作流，通过明确分工显著降低了Token消耗，切中当前AI辅助开发的成本与质量痛点，具有较高的实用价值。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
+      "id": "hn-48451723",
+      "title": "FrontierCode：前沿代码生成与 AI 编程代理",
+      "score": 75,
+      "reason": "Cognition AI 官方发布的关于前沿代码生成与 AI 编程代理的技术博客，内容聚焦 AI Agent 在软件工程中的深度应用。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48459659",
+      "title": "测试用例归约器：被低估的调试利器",
+      "score": 85,
+      "reason": "文章深入探讨了测试用例归约技术在复杂Bug复现和Crash分析中的高级应用，对移动端底层开发和疑难问题排查具有极高的实用价值和技术深度。",
+      "source": "hackernews",
+      "category": "android"
+    },
+    {
+      "id": "hn-48487829",
+      "title": "从零开始构建一个复古大语言模型",
+      "score": 75,
+      "reason": "文章聚焦于 LLM 的底层从零实现，具有较高的技术深度与学习价值，内容扎实且非标题党。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48462928",
+      "title": "Show HN: Claw Patrol，专为 AI Agent 打造的安全防火墙",
+      "score": 82,
+      "reason": "Deno官方出品的AI Agent安全防火墙，切中当前Agent工程化落地的核心安全痛点，具有较高的前瞻性与实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48493512",
+      "title": "Rust 中 main 函数之前的生命周期",
+      "score": 75,
+      "reason": "文章深入剖析了 Rust 底层启动机制，虽为纯语言探讨，但对 Android NDK 及系统级底层开发具有较高技术深度与参考价值。",
+      "source": "hackernews",
+      "category": "android"
+    },
+    {
+      "id": "hn-48477589",
+      "title": "iPad 连上了 Tailscale：一个 WebRTC 调试故事",
+      "score": 82,
+      "reason": "深入探讨 iOS 环境下 WebRTC 与 Tailscale 的网络调试细节，对移动端 P2P 通信开发具有较高的实战参考价值。",
+      "source": "hackernews",
+      "category": "ios"
+    },
+    {
+      "id": "hn-48450024",
+      "title": "5k C代码实现的终端纸牌游戏",
+      "score": 75,
+      "reason": "文章展示了极致的C语言代码压缩与终端UI开发技巧，技术硬核且非标题党，但属于底层系统编程范畴，与移动开发及AI主题关联较弱，故归入个人极客项目。",
+      "source": "hackernews",
+      "category": "side-hustle"
+    },
+    {
+      "id": "devto-3803423",
+      "title": "你的AI Agent失败不是因为幻觉，而是因为速率限制",
+      "score": 75,
+      "reason": "文章切中LLM应用落地的真实工程痛点，探讨了常被忽视的API限流与容量规划问题，具有较高的实战参考价值。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48443135",
+      "title": "执行代码的配置文件：供应链安全盲区",
+      "score": 78,
+      "reason": "文章深入剖析了构建系统配置文件执行代码带来的供应链安全风险，对依赖复杂构建工具（如Gradle）的移动开发安全具有重要警示和参考价值。",
+      "source": "hackernews",
+      "category": "android"
+    },
+    {
+      "id": "devto-3797965",
+      "title": "AI 网关：为什么需要以及如何实现",
+      "score": 75,
+      "reason": "文章由资深网关专家撰写，深入探讨AI网关架构与实现，虽偏后端基础设施，但对构建AI应用及Agent后端架构具有重要参考价值。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-3711597",
+      "title": "应对驱逐：如何在 GKE 上构建抗中断的 AI 工作负载",
+      "score": 75,
+      "reason": "谷歌官方出品的云原生AI基础设施实践，技术扎实且具实用价值，虽偏向后端架构但为AI系统部署提供了重要参考。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
       "id": "hn-48503219",
-      "title": "Encrypted Spaces: An architecture for collaborative applications",
+      "title": "加密空间：协作应用的一种架构设计",
       "score": 78,
       "reason": "文章深入探讨了协作应用的端到端加密架构，技术深度良好，对移动端客户端加密与同步设计有直接借鉴意义，无标题党嫌疑。",
       "source": "hackernews",
       "category": "android"
+    },
+    {
+      "id": "devto-3822232",
+      "title": "推理盗窃：你的AI端点正沦为他人的免费模型",
+      "score": 75,
+      "reason": "文章切中当前AI应用落地的核心痛点（API滥用与成本控制），提供了防御推理盗窃的具体工程实践，对构建AI应用架构具有较高参考价值。",
+      "source": "devto",
+      "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48510471",
-      "title": "I Think They [Anthropic] Are Lying to You [video]",
+      "id": "hn-48479652",
+      "title": "A key remapping daemon for Linux",
       "score": 20,
-      "reason": "标题党：标题具有强烈的煽动性和典型的标题党特征，且为缺乏实质技术深度的个人观点视频，不符合高质量收录标准。",
+      "reason": "分数 20 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48513728",
+      "title": "Shepherd's Dog: A Game by the Most Dangerous AI Model",
+      "score": 40,
+      "reason": "标题党：标题使用“最危险”等夸张词汇存在标题党嫌疑，且内容仅为展示 LLM 生成文字游戏的个人实验，缺乏实质性的技术深度。",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48515385",
+      "title": "Show HN: Paca – Lightweight Jira alternative for human-AI collaboration",
+      "score": 68,
+      "reason": "分数 68 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48511908",
+      "title": "Open source AI must win",
+      "score": 72,
+      "reason": "分数 72 < 75",
       "source": "hackernews",
       "method": "llm"
     }
