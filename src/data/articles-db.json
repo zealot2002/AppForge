@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-13T01:10:28.910Z",
+  "exportedAt": "2026-06-13T02:32:36.921Z",
   "articles": [
     {
       "id": "hn-48509143",
@@ -38,17 +38,47 @@
       "archivedReason": null
     },
     {
+      "id": "hn-48509133",
+      "url": "https://github.com/DanMcInerney/architect-loop",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "code-generation",
+        "llm",
+        "multi-agent",
+        "token-optimization"
+      ],
+      "title": {
+        "zh": "/architect：通过Fable编排与审查、Codex构建，将Token消耗降低80%",
+        "en": "/architect: Reduce Fable tokens by 80%, Fable orchestrates/reviews, Codex builds"
+      },
+      "summary": {
+        "zh": "该项目展示了一种多Agent协作的AI编程工作流，通过让Fable负责编排与代码审查、Codex负责代码构建，成功将Token消耗降低了80%。",
+        "en": "The project demonstrates a multi-agent AI coding workflow where Fable handles orchestration and code review while Codex handles code building, successfully reducing token consumption by 80%."
+      },
+      "publishedAt": "2026-06-12T20:33:22.000Z",
+      "date": "2026-06-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "介绍了一种多Agent协作的AI编程工作流，通过明确分工显著降低了Token消耗，切中当前AI辅助开发的成本与质量痛点，具有较高的实用价值。",
+      "hotScore": 157.2,
+      "metrics": {
+        "stars": 50,
+        "comments": 27,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-48508726",
       "url": "https://www.swift.org/blog/migrating-truetype-hinting-to-swift/",
       "source": "hackernews",
       "category": "ios",
       "tags": [
-        "apple",
-        "font-rendering",
-        "memory-safety",
-        "performance",
-        "swift",
-        "truetype"
+        "hackernews"
       ],
       "title": {
         "zh": "Swift at Apple: 迁移 TrueType 提示解释器",
@@ -56,7 +86,7 @@
       },
       "summary": {
         "zh": "苹果官方分享了将底层 TrueType 提示解释器从 C 语言迁移至 Swift 的工程实践，探讨了内存安全、性能优化及 C/Swift 互操作等核心技术挑战。",
-        "en": "Apple shares the engineering practice of migrating the low-level TrueType hinting interpreter from C to Swift, exploring core technical challenges such as memory safety, performance optimization, and C/Swift interoperability."
+        "en": "苹果官方分享了将底层 TrueType 提示解释器从 C 语言迁移至 Swift 的工程实践，探讨了内存安全、性能优化及 C/Swift 互操作等核心技术挑战。"
       },
       "publishedAt": "2026-06-12T19:54:27.000Z",
       "date": "2026-06-12",
@@ -64,10 +94,10 @@
       "curated": "ai",
       "aiScore": 88,
       "aiReason": "苹果官方深度解析将底层 TrueType 提示解释器从 C 迁移至 Swift 的工程实践，兼具底层技术深度与 Swift 语言演进参考价值。",
-      "hotScore": 340.8,
+      "hotScore": 414,
       "metrics": {
-        "stars": 125,
-        "comments": 53,
+        "stars": 147,
+        "comments": 66,
         "favorites": 0
       },
       "archivedAt": null,
@@ -79,11 +109,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-misconceptions",
-        "chatgpt",
-        "llm",
-        "prompt-engineering",
-        "software-engineering"
+        "hackernews"
       ],
       "title": {
         "zh": "“你直接把它上传到ChatGPT不就行了？”",
@@ -91,7 +117,7 @@
       },
       "summary": {
         "zh": "本文探讨了外界对大语言模型的常见误解，即认为只需将文件上传给ChatGPT即可解决所有复杂问题。文章剖析了这种认知在实际工程落地中的局限性，强调了上下文处理、数据隐私及提示词工程的真实挑战。",
-        "en": "This article explores the common misconception that simply uploading files to ChatGPT can solve all complex problems. It analyzes the limitations of this mindset in practical engineering, highlighting the real challenges of context handling, data privacy, and prompt engineering."
+        "en": "本文探讨了外界对大语言模型的常见误解，即认为只需将文件上传给ChatGPT即可解决所有复杂问题。文章剖析了这种认知在实际工程落地中的局限性，强调了上下文处理、数据隐私及提示词工程的真实挑战。"
       },
       "publishedAt": "2026-06-12T17:52:46.000Z",
       "date": "2026-06-12",
@@ -99,10 +125,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章切中当前AI落地过程中的常见认知误区，探讨了LLM的实际能力边界与工程实践痛点，具有较高的反思价值与行业共鸣。",
-      "hotScore": 1279.2,
+      "hotScore": 1372.8,
       "metrics": {
-        "stars": 295,
-        "comments": 257,
+        "stars": 325,
+        "comments": 273,
         "favorites": 0
       },
       "archivedAt": null,
@@ -114,11 +140,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "coding-agent",
-        "developer-tools",
-        "local-llm",
-        "macos"
+        "hackernews"
       ],
       "title": {
         "zh": "如何在 macOS 上搭建本地编码代理",
@@ -126,7 +148,7 @@
       },
       "summary": {
         "zh": "本文详细介绍了在 macOS 系统上配置和运行本地 AI 编码代理的完整流程。通过整合本地大模型与开发工具链，帮助开发者实现隐私安全的 AI 辅助编程。",
-        "en": "This article details the complete process of configuring and running a local AI coding agent on macOS. By integrating local LLMs with development toolchains, it helps developers achieve privacy-focused AI-assisted coding."
+        "en": "本文详细介绍了在 macOS 系统上配置和运行本地 AI 编码代理的完整流程。通过整合本地大模型与开发工具链，帮助开发者实现隐私安全的 AI 辅助编程。"
       },
       "publishedAt": "2026-06-12T17:34:55.000Z",
       "date": "2026-06-12",
@@ -134,9 +156,9 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "文章标题直白且切中当前 AI 辅助编程热点，在 HN 获得较高互动，具有较高的实用价值与时效性，非标题党。",
-      "hotScore": 550.8,
+      "hotScore": 588,
       "metrics": {
-        "stars": 246,
+        "stars": 277,
         "comments": 71,
         "favorites": 0
       },
@@ -149,11 +171,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-coding",
-        "code-quality",
-        "frontend",
-        "llm",
-        "prompt-engineering"
+        "hackernews"
       ],
       "title": {
         "zh": "稍微减少 AI 生成前端代码的粗糙感",
@@ -161,7 +179,7 @@
       },
       "summary": {
         "zh": "本文探讨了如何减少 AI 生成前端代码时的粗糙与不严谨问题，分享了通过优化提示词和上下文约束来提升代码质量的实践经验。",
-        "en": "This article explores how to reduce the sloppiness in AI-generated frontend code, sharing practical experiences on improving code quality through prompt optimization and context constraints."
+        "en": "本文探讨了如何减少 AI 生成前端代码时的粗糙与不严谨问题，分享了通过优化提示词和上下文约束来提升代码质量的实践经验。"
       },
       "publishedAt": "2026-06-12T14:48:38.000Z",
       "date": "2026-06-12",
@@ -169,10 +187,44 @@
       "curated": "ai",
       "aiScore": 78,
       "aiReason": "文章标题克制务实，切中 AI 辅助编程中代码质量不佳的痛点，具有较高的实用参考价值。",
-      "hotScore": 589.2,
+      "hotScore": 598.8,
       "metrics": {
-        "stars": 164,
-        "comments": 109,
+        "stars": 166,
+        "comments": 111,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48503219",
+      "url": "https://encryptedspaces.org/",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "architecture",
+        "collaboration",
+        "cryptography",
+        "e2ee"
+      ],
+      "title": {
+        "zh": "加密空间：协作应用的一种架构设计",
+        "en": "Encrypted Spaces: An architecture for collaborative applications"
+      },
+      "summary": {
+        "zh": "本文探讨了协作应用的加密空间架构，详细阐述了如何在分布式和端到端加密环境下实现安全的数据同步与状态管理。该架构设计对移动端离线优先及本地加密协作应用的开发具有重要参考价值。",
+        "en": "This article explores the architecture of encrypted spaces for collaborative applications, detailing how to achieve secure data synchronization and state management in distributed and end-to-end encrypted environments. The design offers valuable insights for developing offline-first and locally encrypted collaborative mobile apps."
+      },
+      "publishedAt": "2026-06-12T12:22:07.000Z",
+      "date": "2026-06-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 78,
+      "aiReason": "文章深入探讨了协作应用的端到端加密架构，技术深度良好，对移动端客户端加密与同步设计有直接借鉴意义，无标题党嫌疑。",
+      "hotScore": 117.6,
+      "metrics": {
+        "stars": 68,
+        "comments": 10,
         "favorites": 0
       },
       "archivedAt": null,
@@ -200,10 +252,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章深入剖析了知名航司 App 中的暗黑 UX 模式，对移动端开发者与设计师在避免不良用户体验方面具有直接的警示与参考价值。",
-      "hotScore": 951.6,
+      "hotScore": 957.6,
       "metrics": {
-        "stars": 238,
-        "comments": 185,
+        "stars": 240,
+        "comments": 186,
         "favorites": 0
       },
       "archivedAt": null,
@@ -231,9 +283,9 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "介绍了 Moonshot AI 开源的 Kimi K2.7-Code 编程模型，强调其 token 效率，属于高质量的 LLM 开源模型发布，具有较高的实用价值。",
-      "hotScore": 1250.4,
+      "hotScore": 1257.6,
       "metrics": {
-        "stars": 400,
+        "stars": 406,
         "comments": 214,
         "favorites": 0
       },
@@ -297,10 +349,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "文章通过真实的 AI Agent 失控导致巨额账单的案例，深刻揭示了自主代理在成本控制和权限边界上的风险，对 Agent 开发者具有重要的警示与避坑价值。",
-      "hotScore": 3476.4,
+      "hotScore": 3495.6,
       "metrics": {
-        "stars": 1388,
-        "comments": 503,
+        "stars": 1395,
+        "comments": 506,
         "favorites": 0
       },
       "archivedAt": null,
@@ -328,9 +380,9 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "Simon Willison 对 AI Agent 主动性行为的深度观察，具有极高的技术洞察与实用参考价值。",
-      "hotScore": 3129.6,
+      "hotScore": 3130.8,
       "metrics": {
-        "stars": 727,
+        "stars": 728,
         "comments": 627,
         "favorites": 0
       },
@@ -359,9 +411,9 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "MIT经典管理学论文，深刻揭示工程团队中“预防问题”的价值困境，对技术管理与职业认知极具启发。",
-      "hotScore": 1743.6,
+      "hotScore": 1746,
       "metrics": {
-        "stars": 724,
+        "stars": 726,
         "comments": 243,
         "favorites": 0
       },
@@ -436,11 +488,7 @@
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "android-ndk",
-        "linker",
-        "runtime",
-        "rust",
-        "systems-programming"
+        "hackernews"
       ],
       "title": {
         "zh": "Rust 中 main 函数之前的生命周期",
@@ -448,7 +496,7 @@
       },
       "summary": {
         "zh": "本文深入探讨了 Rust 程序在 main 函数执行前的生命周期与初始化机制，涉及底层运行时、链接器及全局状态初始化。该内容对从事 Android NDK 或系统级底层开发的工程师具有较高的参考价值。",
-        "en": "This article delves into the lifecycle and initialization mechanisms of a Rust program before the main function executes, covering low-level runtime, linker, and global state initialization. It offers valuable insights for engineers working on Android NDK or system-level development."
+        "en": "本文深入探讨了 Rust 程序在 main 函数执行前的生命周期与初始化机制，涉及底层运行时、链接器及全局状态初始化。该内容对从事 Android NDK 或系统级底层开发的工程师具有较高的参考价值。"
       },
       "publishedAt": "2026-06-11T17:32:35.000Z",
       "date": "2026-06-11",
@@ -456,10 +504,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章深入剖析了 Rust 底层启动机制，虽为纯语言探讨，但对 Android NDK 及系统级底层开发具有较高技术深度与参考价值。",
-      "hotScore": 141.6,
+      "hotScore": 163.2,
       "metrics": {
-        "stars": 67,
-        "comments": 17,
+        "stars": 73,
+        "comments": 21,
         "favorites": 0
       },
       "archivedAt": null,
@@ -518,10 +566,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章聚焦于 LLM 的底层从零实现，具有较高的技术深度与学习价值，内容扎实且非标题党。",
-      "hotScore": 210,
+      "hotScore": 216,
       "metrics": {
-        "stars": 94,
-        "comments": 27,
+        "stars": 96,
+        "comments": 28,
         "favorites": 0
       },
       "archivedAt": null,
