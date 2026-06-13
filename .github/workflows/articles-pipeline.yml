@@ -40,6 +40,7 @@ jobs:
         run: npm run articles:pipeline
 
       - name: Commit curated articles (all artifacts)
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -52,8 +53,30 @@ jobs:
             data/articles/last-good/
           if git diff --staged --quiet; then
             echo "[joyjoy] no article artifacts changed — skip commit"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git commit -m "chore(articles): auto sync and AI curation"
           git pull --rebase origin main
           git push origin main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # 文章 JSON 在 build 时打进 bundle；bot push 不一定触发 Pages 重建，用 Deploy Hook 兜底
+      - name: Deploy Cloudflare Pages
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          CF_PAGES_DEPLOY_HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$CF_PAGES_DEPLOY_HOOK" ]; then
+            echo "[joyjoy] CF_PAGES_DEPLOY_HOOK not set — skip deploy"
+            echo "[joyjoy] add Deploy Hook URL in GitHub Secrets to auto-rebuild after articles update"
+            exit 0
+          fi
+          echo "[joyjoy] triggering Cloudflare Pages deploy hook"
+          status=$(curl -sS -o /tmp/cf-deploy.json -w "%{http_code}" -X POST "$CF_PAGES_DEPLOY_HOOK")
+          echo "[joyjoy] deploy hook HTTP $status"
+          cat /tmp/cf-deploy.json
+          if [ "$status" -lt 200 ] || [ "$status" -ge 300 ]; then
+            echo "[joyjoy] deploy hook failed"
+            exit 1
+          fi

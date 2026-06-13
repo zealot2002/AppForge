@@ -200,6 +200,7 @@ Articles AI 精选管线专用，**OpenAI 兼容接口**：
 | `ARTICLES_LLM_API_KEY` | `sk-...` | 必填 |
 | `ARTICLES_LLM_BASE_URL` | `https://dashscope.aliyuncs.com/compatible-mode/v1` | 可选，默认 OpenAI |
 | `ARTICLES_LLM_MODEL` | `qwen-plus` | 模型名 |
+| `CF_PAGES_DEPLOY_HOOK` | `https://api.cloudflare.com/client/v4/pages/webhooks/deploy/...` | 文章更新后触发 Pages 重建（见 §9） |
 
 本地调试：在项目根 `.env` 写同名变量，或 `export` 后跑 `npm run articles:pipeline`。
 
@@ -313,6 +314,13 @@ reconcile-db-from-export   # JSON ↔ SQLite 对齐
 - `data/articles/meta.json`
 - `data/articles/last-good/*`
 
+**文章更新后自动部署站点**（`articles-db.json` 在 build 时打进 JS bundle，仅 push 到 GitHub 不够）：
+
+1. Cloudflare Dashboard → **Pages → appforge → Settings → Deploy hooks**
+2. **Add deploy hook**（例如名称 `articles-pipeline`）→ 复制 URL
+3. GitHub → **Settings → Secrets → Actions** → 新建 `CF_PAGES_DEPLOY_HOOK`，粘贴 URL
+4. Pipeline 在 `git push` 成功且 artifacts 有变更时 `POST` 该 URL，触发 Cloudflare 从 `main` 重新 build
+
 **数据模型要点**：
 
 - SQLite 为 source of truth（Node 22 内置 `node:sqlite`）
@@ -419,6 +427,7 @@ npm run deploy       # build + wrangler pages deploy
 | `appforge.pages.dev` 被占 | canonical 指向别人网站 | 用真实 Pages URL 或自定义域 |
 | Private 仓库 raw 链接 | 博客图片 404 | 放 `public/`，用 Pages URL |
 | Cookie 存大列表 | 资源扫描结果无法持久化 | 模块级 session 缓存；刷新仍需重扫 |
+| CI push 后站点不更新 | 仅 bot push，Pages 未 rebuild | 配置 `CF_PAGES_DEPLOY_HOOK`（§9） |
 | CI + 本地分叉 push | rejected non-fast-forward | `git pull --rebase origin main` |
 | export-json 漏 import | CI 只提交了 JSON 没 DB | pipeline 显式 `git add` 全部 artifacts + verify |
 | LLM 只跑 top N | 历史文章被替换而非累加 | 累计模型 + reconcile + skip judged URL |
