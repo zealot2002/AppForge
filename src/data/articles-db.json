@@ -1,18 +1,119 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-14T02:47:47.492Z",
+  "exportedAt": "2026-06-14T13:32:28.263Z",
   "articles": [
+    {
+      "id": "hn-48524084",
+      "url": "https://martinfowler.com/architecture/",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "engineering-practices",
+        "martin-fowler",
+        "microservices",
+        "software-architecture",
+        "system-design"
+      ],
+      "title": {
+        "zh": "软件架构指南 (2019)",
+        "en": "Software Architecture Guide (2019)"
+      },
+      "summary": {
+        "zh": "Martin Fowler 提供的软件架构综合指南，深入探讨了架构模式、微服务、演进式架构等核心概念，是构建复杂系统的经典参考。",
+        "en": "A comprehensive guide to software architecture by Martin Fowler, exploring core concepts like architectural patterns, microservices, and evolutionary architecture for building complex systems."
+      },
+      "publishedAt": "2026-06-14T04:07:37.000Z",
+      "date": "2026-06-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 90,
+      "aiReason": "Martin Fowler 的经典架构指南，内容极具深度与权威性，架构思维是高级开发者职业进阶的核心基石。",
+      "hotScore": 207.6,
+      "metrics": {
+        "stars": 77,
+        "comments": 32,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48523752",
+      "url": "https://www.anthropic.com/research/making-claude-a-chemist",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-research",
+        "anthropic",
+        "chemistry",
+        "llm",
+        "model-evaluation"
+      ],
+      "title": {
+        "zh": "让 Claude 成为化学家",
+        "en": "Making Claude a Chemist"
+      },
+      "summary": {
+        "zh": "Anthropic 官方研究探讨了如何赋予 Claude 大语言模型专业的化学领域知识与推理能力，分享了在垂直科学领域构建 AI 专家模型的方法。",
+        "en": "Anthropic's official research explores how to equip the Claude LLM with professional chemistry knowledge and reasoning capabilities, sharing methods for building AI expert models in vertical scientific domains."
+      },
+      "publishedAt": "2026-06-14T02:55:36.000Z",
+      "date": "2026-06-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "Anthropic 官方研究文章，深入探讨大语言模型在化学垂直领域的专业化能力构建，具有较高的技术深度与原创性。",
+      "hotScore": 265.2,
+      "metrics": {
+        "stars": 53,
+        "comments": 56,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-3892801",
+      "url": "https://dev.to/lovestaco/teach-your-agent-to-forget-on-purpose-38dh",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "code-review",
+        "context-management",
+        "llm",
+        "memory-management"
+      ],
+      "title": {
+        "zh": "教你的 Agent 学会（有意）遗忘",
+        "en": "Teach Your Agent to Forget (On Purpose)"
+      },
+      "summary": {
+        "zh": "作者结合构建微型 AI 代码审查工具的经验，探讨了如何为 AI Agent 设计主动遗忘机制以优化上下文管理。文章分析了在有限上下文窗口下，通过裁剪无关信息来提升 Agent 专注度与性能的具体策略。",
+        "en": "Drawing from the experience of building a micro AI code reviewer, the author explores how to design intentional forgetting mechanisms for AI agents to optimize context management. The article analyzes specific strategies for pruning irrelevant information to enhance agent focus and performance within limited context windows."
+      },
+      "publishedAt": "2026-06-13T17:26:10Z",
+      "date": "2026-06-13",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "文章结合实战经验探讨 AI Agent 的上下文与记忆管理，切中当前 LLM 应用开发的痛点，具有较高的技术深度与实用价值。",
+      "hotScore": 115.2,
+      "metrics": {
+        "stars": 22,
+        "comments": 10,
+        "favorites": 22
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48518969",
       "url": "https://stephen.bochinski.dev/blog/2026/06/13/ai-coding-at-home-without-going-broke/",
       "source": "hackernews",
       "category": "side-hustle",
       "tags": [
-        "ai-coding",
-        "cost-optimization",
-        "developer-tools",
-        "indie-hacker",
-        "local-llm"
+        "hackernews"
       ],
       "title": {
         "zh": "在家低成本使用 AI 编程指南",
@@ -20,7 +121,7 @@
       },
       "summary": {
         "zh": "本文探讨了个人开发者如何在不增加高昂 API 费用的情况下，通过本地部署开源模型和优化工作流来低成本使用 AI 辅助编程。文章在 Hacker News 上引发了关于 AI 工具成本与效率的热烈讨论。",
-        "en": "This article explores how individual developers can leverage AI for coding at a low cost by deploying local open-source models and optimizing workflows to avoid expensive API bills. It sparked a lively discussion on Hacker News regarding the cost and efficiency of AI development tools."
+        "en": "本文探讨了个人开发者如何在不增加高昂 API 费用的情况下，通过本地部署开源模型和优化工作流来低成本使用 AI 辅助编程。文章在 Hacker News 上引发了关于 AI 工具成本与效率的热烈讨论。"
       },
       "publishedAt": "2026-06-13T16:45:03.000Z",
       "date": "2026-06-13",
@@ -28,10 +129,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "文章探讨个人开发者如何低成本使用 AI 辅助编程，在 Hacker News 引发热烈讨论，具有较高的实用价值与独立开发者参考价值。",
-      "hotScore": 1058.4,
+      "hotScore": 1305.6,
       "metrics": {
-        "stars": 240,
-        "comments": 214,
+        "stars": 314,
+        "comments": 258,
         "favorites": 0
       },
       "archivedAt": null,
@@ -43,11 +144,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "data-privacy",
-        "differential-privacy",
-        "noise-injection",
-        "public-policy",
-        "statistics"
+        "hackernews"
       ],
       "title": {
         "zh": "美国人口普查局禁止在统计产品中使用噪声注入技术",
@@ -55,7 +152,7 @@
       },
       "summary": {
         "zh": "美国人口普查局因政策原因禁止在统计产品中使用噪声注入（差分隐私）技术。文章深入分析了该禁令对数据隐私保护、统计学及公共政策带来的深远影响。",
-        "en": "The US Census Bureau has banned noise infusion (differential privacy) in its statistical products due to policy reasons. The article analyzes the profound impacts of this ban on data privacy, statistics, and public policy."
+        "en": "美国人口普查局因政策原因禁止在统计产品中使用噪声注入（差分隐私）技术。文章深入分析了该禁令对数据隐私保护、统计学及公共政策带来的深远影响。"
       },
       "publishedAt": "2026-06-13T13:54:56.000Z",
       "date": "2026-06-13",
@@ -63,10 +160,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "探讨差分隐私技术的政策禁令及其对数据隐私的影响，虽非直接移动开发，但对AI数据安全与隐私保护领域有较高参考价值。",
-      "hotScore": 2608.8,
+      "hotScore": 2944.8,
       "metrics": {
-        "stars": 752,
-        "comments": 474,
+        "stars": 849,
+        "comments": 535,
         "favorites": 0
       },
       "archivedAt": null,
@@ -222,10 +319,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "文章标题直白且切中当前 AI 辅助编程热点，在 HN 获得较高互动，具有较高的实用价值与时效性，非标题党。",
-      "hotScore": 988.8,
+      "hotScore": 1010.4,
       "metrics": {
-        "stars": 473,
-        "comments": 117,
+        "stars": 485,
+        "comments": 119,
         "favorites": 0
       },
       "archivedAt": null,
