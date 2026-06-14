@@ -1,7 +1,77 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-13T13:29:02.363Z",
+  "exportedAt": "2026-06-14T02:47:47.492Z",
   "articles": [
+    {
+      "id": "hn-48518969",
+      "url": "https://stephen.bochinski.dev/blog/2026/06/13/ai-coding-at-home-without-going-broke/",
+      "source": "hackernews",
+      "category": "side-hustle",
+      "tags": [
+        "ai-coding",
+        "cost-optimization",
+        "developer-tools",
+        "indie-hacker",
+        "local-llm"
+      ],
+      "title": {
+        "zh": "在家低成本使用 AI 编程指南",
+        "en": "AI coding at home without going broke"
+      },
+      "summary": {
+        "zh": "本文探讨了个人开发者如何在不增加高昂 API 费用的情况下，通过本地部署开源模型和优化工作流来低成本使用 AI 辅助编程。文章在 Hacker News 上引发了关于 AI 工具成本与效率的热烈讨论。",
+        "en": "This article explores how individual developers can leverage AI for coding at a low cost by deploying local open-source models and optimizing workflows to avoid expensive API bills. It sparked a lively discussion on Hacker News regarding the cost and efficiency of AI development tools."
+      },
+      "publishedAt": "2026-06-13T16:45:03.000Z",
+      "date": "2026-06-13",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "文章探讨个人开发者如何低成本使用 AI 辅助编程，在 Hacker News 引发热烈讨论，具有较高的实用价值与独立开发者参考价值。",
+      "hotScore": 1058.4,
+      "metrics": {
+        "stars": 240,
+        "comments": 214,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48517377",
+      "url": "https://desfontain.es/blog/banning-noise.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "data-privacy",
+        "differential-privacy",
+        "noise-injection",
+        "public-policy",
+        "statistics"
+      ],
+      "title": {
+        "zh": "美国人口普查局禁止在统计产品中使用噪声注入技术",
+        "en": "Noise infusion banned from statistical products published by Census Bureau"
+      },
+      "summary": {
+        "zh": "美国人口普查局因政策原因禁止在统计产品中使用噪声注入（差分隐私）技术。文章深入分析了该禁令对数据隐私保护、统计学及公共政策带来的深远影响。",
+        "en": "The US Census Bureau has banned noise infusion (differential privacy) in its statistical products due to policy reasons. The article analyzes the profound impacts of this ban on data privacy, statistics, and public policy."
+      },
+      "publishedAt": "2026-06-13T13:54:56.000Z",
+      "date": "2026-06-13",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "探讨差分隐私技术的政策禁令及其对数据隐私的影响，虽非直接移动开发，但对AI数据安全与隐私保护领域有较高参考价值。",
+      "hotScore": 2608.8,
+      "metrics": {
+        "stars": 752,
+        "comments": 474,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48509143",
       "url": "https://worldofclaudecraft.com/",
@@ -90,10 +160,10 @@
       "curated": "ai",
       "aiScore": 88,
       "aiReason": "苹果官方深度解析将底层 TrueType 提示解释器从 C 迁移至 Swift 的工程实践，兼具底层技术深度与 Swift 语言演进参考价值。",
-      "hotScore": 607.2,
+      "hotScore": 721.2,
       "metrics": {
-        "stars": 212,
-        "comments": 98,
+        "stars": 235,
+        "comments": 122,
         "favorites": 0
       },
       "archivedAt": null,
@@ -152,10 +222,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "文章标题直白且切中当前 AI 辅助编程热点，在 HN 获得较高互动，具有较高的实用价值与时效性，非标题党。",
-      "hotScore": 858,
+      "hotScore": 988.8,
       "metrics": {
-        "stars": 409,
-        "comments": 102,
+        "stars": 473,
+        "comments": 117,
         "favorites": 0
       },
       "archivedAt": null,
@@ -404,10 +474,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "MIT经典管理学论文，深刻揭示工程团队中“预防问题”的价值困境，对技术管理与职业认知极具启发。",
-      "hotScore": 1814.4,
+      "hotScore": 1844.4,
       "metrics": {
-        "stars": 747,
-        "comments": 255,
+        "stars": 766,
+        "comments": 257,
         "favorites": 0
       },
       "archivedAt": null,
