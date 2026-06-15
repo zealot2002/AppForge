@@ -1,7 +1,180 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-14T13:32:28.263Z",
+  "exportedAt": "2026-06-15T02:54:12.074Z",
   "articles": [
+    {
+      "id": "hn-48532178",
+      "url": "https://www.theregister.com/ai-and-ml/2026/06/14/ai-is-code-and-cant-be-prompted-into-being-smarter/5254141",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-architecture",
+        "llm",
+        "prompt-engineering",
+        "software-engineering"
+      ],
+      "title": {
+        "zh": "AI 即代码——无法通过提示词让它变得更聪明",
+        "en": "AI is code – and can't be prompted into being smarter"
+      },
+      "summary": {
+        "zh": "本文探讨了人工智能的本质，指出 AI 归根结底是代码，并论证了仅靠优化提示词无法从根本上提升模型的智能水平。",
+        "en": "The article explores the fundamental nature of AI, arguing that it is essentially code and that its intelligence cannot be fundamentally improved merely through prompt engineering."
+      },
+      "publishedAt": "2026-06-14T20:17:54.000Z",
+      "date": "2026-06-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章探讨了大语言模型的本质与提示词工程的局限性，观点明确且引发社区热议，对 AI 开发者理解模型能力边界具有启发价值。",
+      "hotScore": 288,
+      "metrics": {
+        "stars": 87,
+        "comments": 51,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48532116",
+      "url": "https://yusufaytas.com/vibe-coder-vs-software-engineer",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-programming",
+        "career",
+        "llm",
+        "software-engineering",
+        "vibe-coding"
+      ],
+      "title": {
+        "zh": "氛围编程者 vs 软件工程师",
+        "en": "Vibe Coder vs. Software Engineer"
+      },
+      "summary": {
+        "zh": "本文探讨了“氛围编程”（Vibe Coding）与传统软件工程师的区别，分析了在 AI 辅助编程时代开发者角色的转变及所需的核心能力。",
+        "en": "This article explores the differences between 'Vibe Coding' and traditional software engineering, analyzing the shift in developer roles and core competencies required in the era of AI-assisted programming."
+      },
+      "publishedAt": "2026-06-14T20:12:42.000Z",
+      "date": "2026-06-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章紧跟 AI 编程最新趋势，深入探讨了 Vibe Coding 与传统软件工程的差异及开发者角色转型，具有较高的时效性和启发价值。",
+      "hotScore": 151.2,
+      "metrics": {
+        "stars": 57,
+        "comments": 23,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48527700",
+      "url": "https://gabrielweinberg.com/p/people-are-consuming-ai-like-they",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-adoption",
+        "product-management",
+        "tech-trends",
+        "user-behavior"
+      ],
+      "title": {
+        "zh": "并非所有人都在用AI做所有事",
+        "en": "Not everyone is using AI for everything"
+      },
+      "summary": {
+        "zh": "DuckDuckGo CEO 探讨了当前 AI 技术的实际采用情况，指出并非所有用户都在将所有任务交给 AI，反思了行业对 AI 普及率的过度炒作。文章基于真实产品洞察与用户行为，为 AI 应用的产品设计提供了务实视角。",
+        "en": "DuckDuckGo CEO Gabriel Weinberg explores the actual adoption of AI, pointing out that not everyone is using it for everything and pushing back against industry hype. Based on real product insights, it offers a pragmatic perspective for AI application design."
+      },
+      "publishedAt": "2026-06-14T14:44:29.000Z",
+      "date": "2026-06-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "DuckDuckGo CEO 对 AI 实际采用率与用户行为的冷静反思，为 AI 产品设计提供务实视角，HN 高热度讨论印证其启发性。",
+      "hotScore": 2205.6,
+      "metrics": {
+        "stars": 431,
+        "comments": 469,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48526661",
+      "url": "https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "javascript",
+        "language-design",
+        "software-architecture",
+        "tech-culture",
+        "tech-history"
+      ],
+      "title": {
+        "zh": "JavaScript 的诞生与死亡 (2014)",
+        "en": "The Birth and Death of JavaScript (2014)"
+      },
+      "summary": {
+        "zh": "本文是 Gary Bernhardt 的经典演讲，以幽默讽刺的方式回顾了 JavaScript 的崛起，并深刻探讨了编程语言演进、平台化趋势以及抽象泄漏等技术哲学问题。",
+        "en": "This classic talk by Gary Bernhardt humorously traces the rise of JavaScript and deeply explores technical philosophies such as language evolution, platformization, and leaky abstractions."
+      },
+      "publishedAt": "2026-06-14T12:38:31.000Z",
+      "date": "2026-06-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "Gary Bernhardt 的经典技术哲学演讲，以幽默方式深刻探讨语言演进与平台化趋势，虽年代久远但对拓宽技术视野极具启发意义。",
+      "hotScore": 700.8,
+      "metrics": {
+        "stars": 215,
+        "comments": 123,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48526633",
+      "url": "https://blog.janestreet.com/formal-methods-at-jane-street-index/?from_theconsensus=1",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "formal-methods",
+        "ocaml",
+        "programming-paradigms",
+        "software-engineering",
+        "system-reliability"
+      ],
+      "title": {
+        "zh": "形式化方法与编程的未来",
+        "en": "Formal methods and the future of programming"
+      },
+      "summary": {
+        "zh": "Jane Street 深入探讨了形式化方法在工业界的实际应用，并分析了其对构建高可靠性系统及未来编程范式的深远影响。",
+        "en": "Jane Street explores the industrial application of formal methods and analyzes their profound impact on building highly reliable systems and the future of programming paradigms."
+      },
+      "publishedAt": "2026-06-14T12:35:27.000Z",
+      "date": "2026-06-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "Jane Street 出品的硬核技术文章，深度剖析形式化方法与编程未来，虽非直接针对移动端，但对提升高级软件工程思维与技术视野极具价值。",
+      "hotScore": 511.2,
+      "metrics": {
+        "stars": 204,
+        "comments": 74,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48524084",
       "url": "https://martinfowler.com/architecture/",
@@ -43,11 +216,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-research",
-        "anthropic",
-        "chemistry",
-        "llm",
-        "model-evaluation"
+        "hackernews"
       ],
       "title": {
         "zh": "让 Claude 成为化学家",
@@ -55,7 +224,7 @@
       },
       "summary": {
         "zh": "Anthropic 官方研究探讨了如何赋予 Claude 大语言模型专业的化学领域知识与推理能力，分享了在垂直科学领域构建 AI 专家模型的方法。",
-        "en": "Anthropic's official research explores how to equip the Claude LLM with professional chemistry knowledge and reasoning capabilities, sharing methods for building AI expert models in vertical scientific domains."
+        "en": "Anthropic 官方研究探讨了如何赋予 Claude 大语言模型专业的化学领域知识与推理能力，分享了在垂直科学领域构建 AI 专家模型的方法。"
       },
       "publishedAt": "2026-06-14T02:55:36.000Z",
       "date": "2026-06-14",
@@ -63,10 +232,45 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "Anthropic 官方研究文章，深入探讨大语言模型在化学垂直领域的专业化能力构建，具有较高的技术深度与原创性。",
-      "hotScore": 265.2,
+      "hotScore": 402,
       "metrics": {
-        "stars": 53,
-        "comments": 56,
+        "stars": 86,
+        "comments": 83,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48521236",
+      "url": "https://traceapp.info",
+      "source": "hackernews",
+      "category": "side-hustle",
+      "tags": [
+        "local-ai",
+        "macos",
+        "offline-transcription",
+        "productivity",
+        "speech-to-text"
+      ],
+      "title": {
+        "zh": "Show HN: Trace – 支持通话中实时标记的 Mac 离线会议转录工具",
+        "en": "Show HN: Trace – Offline Mac meeting transcripts you can flag mid-call"
+      },
+      "summary": {
+        "zh": "Trace 是一款 macOS 离线会议转录工具，支持在通话过程中实时标记重点。该项目展示了本地语音识别技术在生产力场景中的实际应用。",
+        "en": "Trace is an offline Mac meeting transcription tool that allows users to flag key moments mid-call, demonstrating the practical application of local speech recognition in productivity scenarios."
+      },
+      "publishedAt": "2026-06-13T20:41:58.000Z",
+      "date": "2026-06-13",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "一款实用的 macOS 离线会议转录工具，展示了本地 AI 语音识别在生产力场景的落地，对独立开发者有参考价值。",
+      "hotScore": 285.6,
+      "metrics": {
+        "stars": 106,
+        "comments": 44,
         "favorites": 0
       },
       "archivedAt": null,
@@ -78,11 +282,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "code-review",
-        "context-management",
-        "llm",
-        "memory-management"
+        "ai",
+        "beginners",
+        "machinelearning",
+        "programming"
       ],
       "title": {
         "zh": "教你的 Agent 学会（有意）遗忘",
@@ -90,7 +293,7 @@
       },
       "summary": {
         "zh": "作者结合构建微型 AI 代码审查工具的经验，探讨了如何为 AI Agent 设计主动遗忘机制以优化上下文管理。文章分析了在有限上下文窗口下，通过裁剪无关信息来提升 Agent 专注度与性能的具体策略。",
-        "en": "Drawing from the experience of building a micro AI code reviewer, the author explores how to design intentional forgetting mechanisms for AI agents to optimize context management. The article analyzes specific strategies for pruning irrelevant information to enhance agent focus and performance within limited context windows."
+        "en": "Hello, I'm Maneshwar. I'm building git-lrc, a Micro AI code reviewer that runs on every commit. It is..."
       },
       "publishedAt": "2026-06-13T17:26:10Z",
       "date": "2026-06-13",
@@ -98,11 +301,11 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "文章结合实战经验探讨 AI Agent 的上下文与记忆管理，切中当前 LLM 应用开发的痛点，具有较高的技术深度与实用价值。",
-      "hotScore": 115.2,
+      "hotScore": 122.4,
       "metrics": {
-        "stars": 22,
+        "stars": 24,
         "comments": 10,
-        "favorites": 22
+        "favorites": 24
       },
       "archivedAt": null,
       "archivedReason": null
@@ -160,10 +363,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "探讨差分隐私技术的政策禁令及其对数据隐私的影响，虽非直接移动开发，但对AI数据安全与隐私保护领域有较高参考价值。",
-      "hotScore": 2944.8,
+      "hotScore": 3108,
       "metrics": {
-        "stars": 849,
-        "comments": 535,
+        "stars": 874,
+        "comments": 572,
         "favorites": 0
       },
       "archivedAt": null,

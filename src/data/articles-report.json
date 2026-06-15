@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-14T13:29:03.322Z",
-  "exportedAt": "2026-06-14T13:32:28.298Z",
+  "runAt": "2026-06-15T02:47:01.014Z",
+  "exportedAt": "2026-06-15T02:54:12.112Z",
   "sources": {
-    "devto": 3,
-    "hackernews": 16
+    "devto": 1,
+    "hackernews": 17
   },
   "sync": {
-    "inserted": 5,
+    "inserted": 12,
     "updated": 0,
-    "skipped_archived": 10,
+    "skipped_archived": 2,
     "skipped_stale": 1,
     "would_insert": 0,
     "would_update": 0,
     "skipped_published": 3
   },
   "funnel": {
-    "candidates": 19,
-    "evaluated": 19,
+    "candidates": 18,
+    "evaluated": 18,
     "hardFiltered": null,
-    "llmJudged": 5,
-    "published": 54,
-    "publishedThisRun": 3,
-    "rejected": 2,
-    "rejectedTotal": 92,
-    "passRate": 15.8,
+    "llmJudged": 12,
+    "published": 60,
+    "publishedThisRun": 6,
+    "rejected": 6,
+    "rejectedTotal": 98,
+    "passRate": 33.3,
     "skipped": 0,
     "errors": 0
   },
@@ -141,45 +141,101 @@
   },
   "published": [
     {
-      "id": "hn-48523752",
-      "title": "Making Claude a Chemist",
-      "score": 85,
-      "reason": "Anthropic 官方研究文章，深入探讨大语言模型在化学垂直领域的专业化能力构建，具有较高的技术深度与原创性。",
+      "id": "hn-48527700",
+      "title": "Not everyone is using AI for everything",
+      "score": 80,
+      "reason": "DuckDuckGo CEO 对 AI 实际采用率与用户行为的冷静反思，为 AI 产品设计提供务实视角，HN 高热度讨论印证其启发性。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-48524084",
-      "title": "Software Architecture Guide (2019)",
-      "score": 90,
-      "reason": "Martin Fowler 的经典架构指南，内容极具深度与权威性，架构思维是高级开发者职业进阶的核心基石。",
+      "id": "hn-48526661",
+      "title": "The Birth and Death of JavaScript (2014)",
+      "score": 80,
+      "reason": "Gary Bernhardt 的经典技术哲学演讲，以幽默方式深刻探讨语言演进与平台化趋势，虽年代久远但对拓宽技术视野极具启发意义。",
       "source": "hackernews",
       "category": "career"
     },
     {
-      "id": "devto-3892801",
-      "title": "Teach Your Agent to Forget (On Purpose)",
-      "score": 80,
-      "reason": "文章结合实战经验探讨 AI Agent 的上下文与记忆管理，切中当前 LLM 应用开发的痛点，具有较高的技术深度与实用价值。",
-      "source": "devto",
+      "id": "hn-48526633",
+      "title": "Formal methods and the future of programming",
+      "score": 82,
+      "reason": "Jane Street 出品的硬核技术文章，深度剖析形式化方法与编程未来，虽非直接针对移动端，但对提升高级软件工程思维与技术视野极具价值。",
+      "source": "hackernews",
+      "category": "career"
+    },
+    {
+      "id": "hn-48532178",
+      "title": "AI is code – and can't be prompted into being smarter",
+      "score": 75,
+      "reason": "文章探讨了大语言模型的本质与提示词工程的局限性，观点明确且引发社区热议，对 AI 开发者理解模型能力边界具有启发价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48521236",
+      "title": "Show HN: Trace – Offline Mac meeting transcripts you can flag mid-call",
+      "score": 75,
+      "reason": "一款实用的 macOS 离线会议转录工具，展示了本地 AI 语音识别在生产力场景的落地，对独立开发者有参考价值。",
+      "source": "hackernews",
+      "category": "side-hustle"
+    },
+    {
+      "id": "hn-48532116",
+      "title": "Vibe Coder vs. Software Engineer",
+      "score": 75,
+      "reason": "文章紧跟 AI 编程最新趋势，深入探讨了 Vibe Coding 与传统软件工程的差异及开发者角色转型，具有较高的时效性和启发价值。",
+      "source": "hackernews",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48523203",
-      "title": "4 things to know about the new sunscreen ingredient the FDA approved",
-      "score": 0,
-      "reason": "分数 0 < 75",
+      "id": "hn-48533756",
+      "title": "Stanford grads walk out on Google CEO Sundar Pichai speech",
+      "score": 10,
+      "reason": "分数 10 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "devto-3876565",
-      "title": "Your Vibe-Coded App Works. Is It Any Good?",
-      "score": 70,
-      "reason": "分数 70 < 75",
-      "source": "devto",
+      "id": "hn-48526793",
+      "title": "How did Atari apply side art to Arcade Cabinets?",
+      "score": 15,
+      "reason": "分数 15 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48528729",
+      "title": "Linux 7.1",
+      "score": 20,
+      "reason": "分数 20 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48533504",
+      "title": "Did Anthropic ask for this?",
+      "score": 25,
+      "reason": "标题党：标题采用典型的悬念式标题党手法，内容偏向主观评论与社区讨论，缺乏实质性技术深度，不符合高质量非标题党的收录标准。",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48527297",
+      "title": "KPMG pulls report on AI usage due to apparent hallucinations",
+      "score": 45,
+      "reason": "分数 45 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48528371",
+      "title": "Rio de Janeiro's \"homegrown\" LLM appears to be a merge of an existing model",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
       "method": "llm"
     }
   ]
