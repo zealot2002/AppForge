@@ -1,7 +1,77 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-15T02:54:12.074Z",
+  "exportedAt": "2026-06-15T17:03:25.330Z",
   "articles": [
+    {
+      "id": "hn-48539078",
+      "url": "https://stratechery.com/2026/anthropics-safety-superpower/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-safety",
+        "ai-strategy",
+        "alignment",
+        "anthropic",
+        "llm"
+      ],
+      "title": {
+        "zh": "Anthropic 的安全超能力",
+        "en": "Anthropic's Safety Superpower"
+      },
+      "summary": {
+        "zh": "本文深入分析了 Anthropic 如何将 AI 安全与对齐研究转化为其核心商业与技术竞争优势，探讨了其在 LLM 领域的独特战略定位。",
+        "en": "This article provides an in-depth analysis of how Anthropic leverages its AI safety and alignment research into a core commercial and technological advantage, exploring its unique strategic positioning in the LLM landscape."
+      },
+      "publishedAt": "2026-06-15T10:06:35.000Z",
+      "date": "2026-06-15",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "Stratechery 出品的深度战略分析，探讨 Anthropic 在 AI 安全领域的竞争优势，对理解 LLM 行业格局极具价值，非标题党。",
+      "hotScore": 745.2,
+      "metrics": {
+        "stars": 168,
+        "comments": 151,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48537641",
+      "url": "https://openrouter.ai/openrouter/fusion",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-infrastructure",
+        "api",
+        "llm",
+        "model-routing",
+        "openrouter"
+      ],
+      "title": {
+        "zh": "OpenRouter 推出 Fusion API",
+        "en": "Openrouter Fusion API"
+      },
+      "summary": {
+        "zh": "OpenRouter 推出 Fusion API，允许在单次请求中并发调用多个大模型并返回首个成功响应，以解决单模型限流或宕机问题。该特性显著提升了 AI 应用和 Agent 调用 LLM 时的高可用性与响应效率。",
+        "en": "OpenRouter launches the Fusion API, allowing concurrent calls to multiple LLMs in a single request and returning the first successful response to mitigate single-model rate limits or outages. This feature significantly enhances the high availability and response efficiency of LLM calls in AI applications and agents."
+      },
+      "publishedAt": "2026-06-15T07:10:57.000Z",
+      "date": "2026-06-15",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "官方发布的 LLM 路由与高可用 API 新特性，对构建 AI Agent 具有直接的工程实用价值，内容硬核且非标题党。",
+      "hotScore": 406.8,
+      "metrics": {
+        "stars": 156,
+        "comments": 61,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48532178",
       "url": "https://www.theregister.com/ai-and-ml/2026/06/14/ai-is-code-and-cant-be-prompted-into-being-smarter/5254141",
@@ -77,10 +147,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-adoption",
-        "product-management",
-        "tech-trends",
-        "user-behavior"
+        "hackernews"
       ],
       "title": {
         "zh": "并非所有人都在用AI做所有事",
@@ -88,7 +155,7 @@
       },
       "summary": {
         "zh": "DuckDuckGo CEO 探讨了当前 AI 技术的实际采用情况，指出并非所有用户都在将所有任务交给 AI，反思了行业对 AI 普及率的过度炒作。文章基于真实产品洞察与用户行为，为 AI 应用的产品设计提供了务实视角。",
-        "en": "DuckDuckGo CEO Gabriel Weinberg explores the actual adoption of AI, pointing out that not everyone is using it for everything and pushing back against industry hype. Based on real product insights, it offers a pragmatic perspective for AI application design."
+        "en": "DuckDuckGo CEO 探讨了当前 AI 技术的实际采用情况，指出并非所有用户都在将所有任务交给 AI，反思了行业对 AI 普及率的过度炒作。文章基于真实产品洞察与用户行为，为 AI 应用的产品设计提供了务实视角。"
       },
       "publishedAt": "2026-06-14T14:44:29.000Z",
       "date": "2026-06-14",
@@ -96,10 +163,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "DuckDuckGo CEO 对 AI 实际采用率与用户行为的冷静反思，为 AI 产品设计提供务实视角，HN 高热度讨论印证其启发性。",
-      "hotScore": 2205.6,
+      "hotScore": 2464.8,
       "metrics": {
-        "stars": 431,
-        "comments": 469,
+        "stars": 488,
+        "comments": 522,
         "favorites": 0
       },
       "archivedAt": null,
@@ -111,11 +178,7 @@
       "source": "hackernews",
       "category": "career",
       "tags": [
-        "javascript",
-        "language-design",
-        "software-architecture",
-        "tech-culture",
-        "tech-history"
+        "hackernews"
       ],
       "title": {
         "zh": "JavaScript 的诞生与死亡 (2014)",
@@ -123,7 +186,7 @@
       },
       "summary": {
         "zh": "本文是 Gary Bernhardt 的经典演讲，以幽默讽刺的方式回顾了 JavaScript 的崛起，并深刻探讨了编程语言演进、平台化趋势以及抽象泄漏等技术哲学问题。",
-        "en": "This classic talk by Gary Bernhardt humorously traces the rise of JavaScript and deeply explores technical philosophies such as language evolution, platformization, and leaky abstractions."
+        "en": "本文是 Gary Bernhardt 的经典演讲，以幽默讽刺的方式回顾了 JavaScript 的崛起，并深刻探讨了编程语言演进、平台化趋势以及抽象泄漏等技术哲学问题。"
       },
       "publishedAt": "2026-06-14T12:38:31.000Z",
       "date": "2026-06-14",
@@ -131,10 +194,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "Gary Bernhardt 的经典技术哲学演讲，以幽默方式深刻探讨语言演进与平台化趋势，虽年代久远但对拓宽技术视野极具启发意义。",
-      "hotScore": 700.8,
+      "hotScore": 747.6,
       "metrics": {
-        "stars": 215,
-        "comments": 123,
+        "stars": 233,
+        "comments": 130,
         "favorites": 0
       },
       "archivedAt": null,
@@ -146,11 +209,7 @@
       "source": "hackernews",
       "category": "career",
       "tags": [
-        "formal-methods",
-        "ocaml",
-        "programming-paradigms",
-        "software-engineering",
-        "system-reliability"
+        "hackernews"
       ],
       "title": {
         "zh": "形式化方法与编程的未来",
@@ -158,7 +217,7 @@
       },
       "summary": {
         "zh": "Jane Street 深入探讨了形式化方法在工业界的实际应用，并分析了其对构建高可靠性系统及未来编程范式的深远影响。",
-        "en": "Jane Street explores the industrial application of formal methods and analyzes their profound impact on building highly reliable systems and the future of programming paradigms."
+        "en": "Jane Street 深入探讨了形式化方法在工业界的实际应用，并分析了其对构建高可靠性系统及未来编程范式的深远影响。"
       },
       "publishedAt": "2026-06-14T12:35:27.000Z",
       "date": "2026-06-14",
@@ -166,10 +225,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "Jane Street 出品的硬核技术文章，深度剖析形式化方法与编程未来，虽非直接针对移动端，但对提升高级软件工程思维与技术视野极具价值。",
-      "hotScore": 511.2,
+      "hotScore": 760.8,
       "metrics": {
-        "stars": 204,
-        "comments": 74,
+        "stars": 325,
+        "comments": 103,
         "favorites": 0
       },
       "archivedAt": null,
@@ -247,11 +306,7 @@
       "source": "hackernews",
       "category": "side-hustle",
       "tags": [
-        "local-ai",
-        "macos",
-        "offline-transcription",
-        "productivity",
-        "speech-to-text"
+        "hackernews"
       ],
       "title": {
         "zh": "Show HN: Trace – 支持通话中实时标记的 Mac 离线会议转录工具",
@@ -259,7 +314,7 @@
       },
       "summary": {
         "zh": "Trace 是一款 macOS 离线会议转录工具，支持在通话过程中实时标记重点。该项目展示了本地语音识别技术在生产力场景中的实际应用。",
-        "en": "Trace is an offline Mac meeting transcription tool that allows users to flag key moments mid-call, demonstrating the practical application of local speech recognition in productivity scenarios."
+        "en": "Trace 是一款 macOS 离线会议转录工具，支持在通话过程中实时标记重点。该项目展示了本地语音识别技术在生产力场景中的实际应用。"
       },
       "publishedAt": "2026-06-13T20:41:58.000Z",
       "date": "2026-06-13",
@@ -267,10 +322,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "一款实用的 macOS 离线会议转录工具，展示了本地 AI 语音识别在生产力场景的落地，对独立开发者有参考价值。",
-      "hotScore": 285.6,
+      "hotScore": 505.2,
       "metrics": {
-        "stars": 106,
-        "comments": 44,
+        "stars": 193,
+        "comments": 76,
         "favorites": 0
       },
       "archivedAt": null,
@@ -301,11 +356,11 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "文章结合实战经验探讨 AI Agent 的上下文与记忆管理，切中当前 LLM 应用开发的痛点，具有较高的技术深度与实用价值。",
-      "hotScore": 122.4,
+      "hotScore": 133.2,
       "metrics": {
-        "stars": 24,
-        "comments": 10,
-        "favorites": 24
+        "stars": 25,
+        "comments": 12,
+        "favorites": 25
       },
       "archivedAt": null,
       "archivedReason": null
@@ -363,10 +418,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "探讨差分隐私技术的政策禁令及其对数据隐私的影响，虽非直接移动开发，但对AI数据安全与隐私保护领域有较高参考价值。",
-      "hotScore": 3108,
+      "hotScore": 3160.8,
       "metrics": {
-        "stars": 874,
-        "comments": 572,
+        "stars": 888,
+        "comments": 582,
         "favorites": 0
       },
       "archivedAt": null,
