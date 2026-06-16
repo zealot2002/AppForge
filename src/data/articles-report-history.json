@@ -2,6 +2,24 @@
   "version": 1,
   "runs": [
     {
+      "runAt": "2026-06-16T16:24:26.863Z",
+      "exportedAt": "2026-06-16T16:29:34.201Z",
+      "funnel": {
+        "candidates": 21,
+        "evaluated": 21,
+        "hardFiltered": null,
+        "llmJudged": 9,
+        "published": 68,
+        "publishedThisRun": 2,
+        "rejected": 7,
+        "rejectedTotal": 116,
+        "passRate": 9.5,
+        "skipped": 0,
+        "errors": 0
+      },
+      "publishedCount": 2
+    },
+    {
       "runAt": "2026-06-16T02:48:59.414Z",
       "exportedAt": "2026-06-16T02:55:06.701Z",
       "funnel": {
@@ -36,24 +54,6 @@
         "errors": 0
       },
       "publishedCount": 2
-    },
-    {
-      "runAt": "2026-06-15T02:47:01.014Z",
-      "exportedAt": "2026-06-15T02:54:12.112Z",
-      "funnel": {
-        "candidates": 18,
-        "evaluated": 18,
-        "hardFiltered": null,
-        "llmJudged": 12,
-        "published": 60,
-        "publishedThisRun": 6,
-        "rejected": 6,
-        "rejectedTotal": 98,
-        "passRate": 33.3,
-        "skipped": 0,
-        "errors": 0
-      },
-      "publishedCount": 6
     }
   ]
 }

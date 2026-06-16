@@ -1,18 +1,84 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-16T02:55:06.663Z",
+  "exportedAt": "2026-06-16T16:29:34.164Z",
   "articles": [
+    {
+      "id": "hn-48556785",
+      "url": "https://techcrunch.com/2026/06/15/the-us-governments-anthropic-models-ban-was-never-about-an-ai-jailbreak/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-policy",
+        "ai-safety",
+        "anthropic",
+        "government-regulation",
+        "llm"
+      ],
+      "title": {
+        "zh": "美国政府禁用Anthropic模型并非因为AI越狱",
+        "en": "Fable ban was never about a jailbreak"
+      },
+      "summary": {
+        "zh": "本文分析了美国政府禁用Anthropic等AI模型背后的真实原因，指出其核心并非出于对AI越狱等技术安全问题的担忧，而是涉及更深层的政策与合规考量。",
+        "en": "This article analyzes the real reasons behind the US government's ban on AI models like Anthropic, arguing that the core issue is not about AI jailbreaks, but rather deeper policy and compliance considerations."
+      },
+      "publishedAt": "2026-06-16T15:27:56.000Z",
+      "date": "2026-06-16",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章深入探讨了美国政府AI模型禁令背后的政策与合规逻辑，跳出了表面的技术安全视角，具有较高的行业洞察与参考价值。",
+      "hotScore": 189.6,
+      "metrics": {
+        "stars": 80,
+        "comments": 26,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-3881613",
+      "url": "https://dev.to/hadil/browseract-vs-playwright-where-test-automation-hits-real-world-anti-bot-friction-hands-on-432l",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "browseract",
+        "playwright",
+        "test-automation",
+        "web-scraping"
+      ],
+      "title": {
+        "zh": "BrowserAct 与 Playwright 对比：测试自动化在真实反爬虫机制中遇到的阻力（实测对比）",
+        "en": "BrowserAct vs Playwright: Where Test Automation Hits Real-World Anti-Bot Friction (Hands-On Comparison)"
+      },
+      "summary": {
+        "zh": "本文通过实测对比，探讨了传统自动化测试工具 Playwright 与 AI 驱动的 BrowserAct 在应对真实世界反爬虫机制时的表现差异与局限性。",
+        "en": "This article provides a hands-on comparison between traditional Playwright and AI-driven BrowserAct, analyzing their performance and limitations when facing real-world anti-bot friction."
+      },
+      "publishedAt": "2026-06-16T10:02:23Z",
+      "date": "2026-06-16",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 78,
+      "aiReason": "文章通过实测对比传统自动化工具与AI驱动的BrowserAct在反爬场景下的表现，对AI Agent和Web自动化开发者具有较好的实用参考价值，非标题党。",
+      "hotScore": 100.8,
+      "metrics": {
+        "stars": 25,
+        "comments": 3,
+        "favorites": 25
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48544637",
       "url": "https://www.anthropic.com/news/claude-corps",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "anthropic",
-        "claude",
-        "llm",
-        "multi-agent"
+        "hackernews"
       ],
       "title": {
         "zh": "Claude Corps",
@@ -20,7 +86,7 @@
       },
       "summary": {
         "zh": "Anthropic 官方发布 Claude Corps 功能，旨在通过多智能体协作提升复杂任务的解决能力。该公告介绍了新特性的应用场景，对 AI Agent 开发者具有直接参考价值。",
-        "en": "Anthropic officially announces Claude Corps, a new feature designed to enhance complex task resolution through multi-agent collaboration. The announcement details the use cases, offering direct reference value for AI agent developers."
+        "en": "Anthropic 官方发布 Claude Corps 功能，旨在通过多智能体协作提升复杂任务的解决能力。该公告介绍了新特性的应用场景，对 AI Agent 开发者具有直接参考价值。"
       },
       "publishedAt": "2026-06-15T17:41:24.000Z",
       "date": "2026-06-15",
@@ -28,10 +94,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "Anthropic 官方发布的 Claude 多智能体协作新功能公告，具有较高的时效性与实用价值，内容扎实非标题党。",
-      "hotScore": 336,
+      "hotScore": 580.8,
       "metrics": {
-        "stars": 97,
-        "comments": 61,
+        "stars": 151,
+        "comments": 111,
         "favorites": 0
       },
       "archivedAt": null,
@@ -43,11 +109,7 @@
       "source": "hackernews",
       "category": "side-hustle",
       "tags": [
-        "game-development",
-        "indie-hacker",
-        "javascript",
-        "physics-engine",
-        "web-game"
+        "hackernews"
       ],
       "title": {
         "zh": "TinyWind：一款具有真实风力物理引擎的像素海盗帆船游戏（已航行超38万公里）",
@@ -55,7 +117,7 @@
       },
       "summary": {
         "zh": "TinyWind 是一款带有真实风力物理引擎的像素风海盗帆船网页游戏。该项目展示了独立开发者在物理模拟和游戏机制设计上的工程实践与成果。",
-        "en": "TinyWind is a pixel-art pirate sailing web game featuring a real wind physics engine. The project showcases an indie developer's engineering practices in physics simulation and game mechanics design."
+        "en": "TinyWind 是一款带有真实风力物理引擎的像素风海盗帆船网页游戏。该项目展示了独立开发者在物理模拟和游戏机制设计上的工程实践与成果。"
       },
       "publishedAt": "2026-06-15T16:15:53.000Z",
       "date": "2026-06-15",
@@ -63,10 +125,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "虽非直接的移动开发或AI文章，但作为独立游戏项目，其物理引擎实现和工程实践具有较好的参考价值，且社区反馈良好。",
-      "hotScore": 1218,
+      "hotScore": 1752,
       "metrics": {
-        "stars": 631,
-        "comments": 128,
+        "stars": 953,
+        "comments": 169,
         "favorites": 0
       },
       "archivedAt": null,
@@ -78,11 +140,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-infrastructure",
-        "developer-tools",
-        "homelab",
-        "local-llm",
-        "self-hosted"
+        "hackernews"
       ],
       "title": {
         "zh": "我的家庭实验室 AI 开发平台",
@@ -90,7 +148,7 @@
       },
       "summary": {
         "zh": "作者分享了在家庭实验室中搭建本地 AI 开发平台的完整实践经验，涵盖硬件选择、模型部署及开发环境配置。",
-        "en": "The author shares practical experience in building a local AI development platform in a homelab, covering hardware selection, model deployment, and development environment configuration."
+        "en": "作者分享了在家庭实验室中搭建本地 AI 开发平台的完整实践经验，涵盖硬件选择、模型部署及开发环境配置。"
       },
       "publishedAt": "2026-06-15T15:09:40.000Z",
       "date": "2026-06-15",
@@ -98,10 +156,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "文章分享了在家庭实验室搭建本地 AI 开发平台的实践经验，具有较高的实用价值与原创性，契合当前 AI 本地化开发趋势。",
-      "hotScore": 477.6,
+      "hotScore": 613.2,
       "metrics": {
-        "stars": 251,
-        "comments": 49,
+        "stars": 349,
+        "comments": 54,
         "favorites": 0
       },
       "archivedAt": null,
@@ -113,10 +171,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "compute-infrastructure",
-        "distributed-computing",
-        "llm-training",
-        "open-source"
+        "hackernews"
       ],
       "title": {
         "zh": "欧洲能否利用其拥有的算力训练前沿AI模型？",
@@ -124,7 +179,7 @@
       },
       "summary": {
         "zh": "探讨欧洲如何利用现有算力资源训练前沿AI模型，并提出了名为EuroMesh的开源分布式计算与算力整合方案。",
-        "en": "Explores how Europe can leverage its existing compute resources to train frontier AI models, proposing an open-source distributed computing and integration solution named EuroMesh."
+        "en": "探讨欧洲如何利用现有算力资源训练前沿AI模型，并提出了名为EuroMesh的开源分布式计算与算力整合方案。"
       },
       "publishedAt": "2026-06-15T13:31:09.000Z",
       "date": "2026-06-15",
@@ -132,10 +187,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "结合宏观算力战略与具体的开源分布式计算项目，探讨了LLM训练的算力基础设施方案，具有较高的技术探讨价值。",
-      "hotScore": 927.6,
+      "hotScore": 1161.6,
       "metrics": {
-        "stars": 119,
-        "comments": 218,
+        "stars": 137,
+        "comments": 277,
         "favorites": 0
       },
       "archivedAt": null,
@@ -194,10 +249,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "官方发布的 LLM 路由与高可用 API 新特性，对构建 AI Agent 具有直接的工程实用价值，内容硬核且非标题党。",
-      "hotScore": 520.8,
+      "hotScore": 543.6,
       "metrics": {
-        "stars": 200,
-        "comments": 78,
+        "stars": 210,
+        "comments": 81,
         "favorites": 0
       },
       "archivedAt": null,
@@ -487,10 +542,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "文章结合实战经验探讨 AI Agent 的上下文与记忆管理，切中当前 LLM 应用开发的痛点，具有较高的技术深度与实用价值。",
-      "hotScore": 140.4,
+      "hotScore": 144,
       "metrics": {
         "stars": 25,
-        "comments": 14,
+        "comments": 15,
         "favorites": 25
       },
       "archivedAt": null,

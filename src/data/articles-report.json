@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-16T02:48:59.414Z",
-  "exportedAt": "2026-06-16T02:55:06.701Z",
+  "runAt": "2026-06-16T16:24:26.863Z",
+  "exportedAt": "2026-06-16T16:29:34.201Z",
   "sources": {
-    "devto": 2,
-    "hackernews": 18
+    "devto": 5,
+    "hackernews": 16
   },
   "sync": {
-    "inserted": 10,
+    "inserted": 9,
     "updated": 0,
-    "skipped_archived": 5,
-    "skipped_stale": 1,
+    "skipped_archived": 3,
+    "skipped_stale": 3,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 4
+    "skipped_published": 6
   },
   "funnel": {
-    "candidates": 20,
-    "evaluated": 20,
+    "candidates": 21,
+    "evaluated": 21,
     "hardFiltered": null,
-    "llmJudged": 10,
-    "published": 66,
-    "publishedThisRun": 4,
-    "rejected": 6,
-    "rejectedTotal": 109,
-    "passRate": 20,
+    "llmJudged": 9,
+    "published": 68,
+    "publishedThisRun": 2,
+    "rejected": 7,
+    "rejectedTotal": 116,
+    "passRate": 9.5,
     "skipped": 0,
     "errors": 0
   },
@@ -141,84 +141,76 @@
   },
   "published": [
     {
-      "id": "hn-48543475",
-      "title": "TinyWind: A pixel pirate sailing game with real wind physics (380k+ kms sailed)",
+      "id": "hn-48556785",
+      "title": "Fable ban was never about a jailbreak",
       "score": 75,
-      "reason": "虽非直接的移动开发或AI文章，但作为独立游戏项目，其物理引擎实现和工程实践具有较好的参考价值，且社区反馈良好。",
-      "source": "hackernews",
-      "category": "side-hustle"
-    },
-    {
-      "id": "hn-48541014",
-      "title": "Can Europe train a frontier AI model on the compute it owns?",
-      "score": 75,
-      "reason": "结合宏观算力战略与具体的开源分布式计算项目，探讨了LLM训练的算力基础设施方案，具有较高的技术探讨价值。",
+      "reason": "文章深入探讨了美国政府AI模型禁令背后的政策与合规逻辑，跳出了表面的技术安全视角，具有较高的行业洞察与参考价值。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-48542433",
-      "title": "My Homelab AI Dev Platform",
-      "score": 80,
-      "reason": "文章分享了在家庭实验室搭建本地 AI 开发平台的实践经验，具有较高的实用价值与原创性，契合当前 AI 本地化开发趋势。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48544637",
-      "title": "Claude Corps",
-      "score": 82,
-      "reason": "Anthropic 官方发布的 Claude 多智能体协作新功能公告，具有较高的时效性与实用价值，内容扎实非标题党。",
-      "source": "hackernews",
+      "id": "devto-3881613",
+      "title": "BrowserAct vs Playwright: Where Test Automation Hits Real-World Anti-Bot Friction (Hands-On Comparison)",
+      "score": 78,
+      "reason": "文章通过实测对比传统自动化工具与AI驱动的BrowserAct在反爬场景下的表现，对AI Agent和Web自动化开发者具有较好的实用参考价值，非标题党。",
+      "source": "devto",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48546306",
-      "title": "US Air Force B-52 bomber crashes after takeoff, Edwards Air Force Base says",
-      "score": 0,
-      "reason": "分数 0 < 75",
+      "id": "hn-48553224",
+      "title": "SpaceX to buy Cursor for $60B",
+      "score": 5,
+      "reason": "标题党：链接日期显示为2026年，内容为虚构的恶搞假新闻，毫无技术深度与实用价值，属于典型的标题党与虚假信息。",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48540844",
-      "title": "Hetzner Price Adjustment",
-      "score": 15,
-      "reason": "分数 15 < 75",
+      "id": "hn-48550779",
+      "title": "I admire Fabrice Bellard. He is almost certainly a better overall programmer",
+      "score": 10,
+      "reason": "分数 10 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48547566",
-      "title": "Why I email complete strangers",
-      "score": 40,
-      "reason": "分数 40 < 75",
+      "id": "devto-3914953",
+      "title": "I Asked AI to Write My Commit Messages It Was Embarrassing.",
+      "score": 20,
+      "reason": "标题党：典型的标题党与个人吐槽水文，缺乏技术深度与实用价值，未探讨 AI 生成提交信息的正确实践。",
+      "source": "devto",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48552687",
+      "title": "Feds freaked over Fable 5 after simple 'fix this code' prompt, not jailbreak",
+      "score": 35,
+      "reason": "标题党：文章为带有明显煽动性标题（freaked over）的新闻资讯，缺乏实质性的技术深度与底层原理分析，不符合高质量深度技术内容的收录标准。",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48544396",
-      "title": "Typst 0.15.0",
+      "id": "hn-48544823",
+      "title": "Show HN: Veterinarian turned founder, AI lawn diagnosis",
       "score": 50,
       "reason": "分数 50 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "devto-3703634",
-      "title": "Building a Chrome Extension to Make AI Use More Intentional",
-      "score": 60,
-      "reason": "分数 60 < 75",
+      "id": "devto-3913605",
+      "title": "I Got Flagged by Sloan. Sloan Is a Guy I Know.",
+      "score": 50,
+      "reason": "分数 50 < 75",
       "source": "devto",
       "method": "llm"
     },
     {
-      "id": "hn-48538229",
-      "title": "What happened to nerds?",
-      "score": 65,
-      "reason": "分数 65 < 75",
+      "id": "hn-48519723",
+      "title": "An interview with an Apple emoji designer",
+      "score": 60,
+      "reason": "分数 60 < 75",
       "source": "hackernews",
       "method": "llm"
     }
