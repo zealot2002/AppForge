@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-15T16:58:13.338Z",
-  "exportedAt": "2026-06-15T17:03:25.369Z",
+  "runAt": "2026-06-16T02:48:59.414Z",
+  "exportedAt": "2026-06-16T02:55:06.701Z",
   "sources": {
-    "devto": 1,
+    "devto": 2,
     "hackernews": 18
   },
   "sync": {
-    "inserted": 7,
+    "inserted": 10,
     "updated": 0,
-    "skipped_archived": 4,
-    "skipped_stale": 2,
+    "skipped_archived": 5,
+    "skipped_stale": 1,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 6
+    "skipped_published": 4
   },
   "funnel": {
-    "candidates": 19,
-    "evaluated": 19,
+    "candidates": 20,
+    "evaluated": 20,
     "hardFiltered": null,
-    "llmJudged": 7,
-    "published": 62,
-    "publishedThisRun": 2,
-    "rejected": 5,
-    "rejectedTotal": 103,
-    "passRate": 10.5,
+    "llmJudged": 10,
+    "published": 66,
+    "publishedThisRun": 4,
+    "rejected": 6,
+    "rejectedTotal": 109,
+    "passRate": 20,
     "skipped": 0,
     "errors": 0
   },
@@ -141,60 +141,84 @@
   },
   "published": [
     {
-      "id": "hn-48539078",
-      "title": "Anthropic's Safety Superpower",
-      "score": 85,
-      "reason": "Stratechery 出品的深度战略分析，探讨 Anthropic 在 AI 安全领域的竞争优势，对理解 LLM 行业格局极具价值，非标题党。",
+      "id": "hn-48543475",
+      "title": "TinyWind: A pixel pirate sailing game with real wind physics (380k+ kms sailed)",
+      "score": 75,
+      "reason": "虽非直接的移动开发或AI文章，但作为独立游戏项目，其物理引擎实现和工程实践具有较好的参考价值，且社区反馈良好。",
+      "source": "hackernews",
+      "category": "side-hustle"
+    },
+    {
+      "id": "hn-48541014",
+      "title": "Can Europe train a frontier AI model on the compute it owns?",
+      "score": 75,
+      "reason": "结合宏观算力战略与具体的开源分布式计算项目，探讨了LLM训练的算力基础设施方案，具有较高的技术探讨价值。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-48537641",
-      "title": "Openrouter Fusion API",
+      "id": "hn-48542433",
+      "title": "My Homelab AI Dev Platform",
+      "score": 80,
+      "reason": "文章分享了在家庭实验室搭建本地 AI 开发平台的实践经验，具有较高的实用价值与原创性，契合当前 AI 本地化开发趋势。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48544637",
+      "title": "Claude Corps",
       "score": 82,
-      "reason": "官方发布的 LLM 路由与高可用 API 新特性，对构建 AI Agent 具有直接的工程实用价值，内容硬核且非标题党。",
+      "reason": "Anthropic 官方发布的 Claude 多智能体协作新功能公告，具有较高的时效性与实用价值，内容扎实非标题党。",
       "source": "hackernews",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48540945",
-      "title": "Google Flight Simulator",
+      "id": "hn-48546306",
+      "title": "US Air Force B-52 bomber crashes after takeoff, Edwards Air Force Base says",
+      "score": 0,
+      "reason": "分数 0 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48540844",
+      "title": "Hetzner Price Adjustment",
       "score": 15,
       "reason": "分数 15 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48540854",
-      "title": "CrankGPT",
-      "score": 45,
-      "reason": "分数 45 < 75",
+      "id": "hn-48547566",
+      "title": "Why I email complete strangers",
+      "score": 40,
+      "reason": "分数 40 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48538833",
-      "title": "Show HN: I wrote a C++ ray tracer from scratch without AI",
+      "id": "hn-48544396",
+      "title": "Typst 0.15.0",
+      "score": 50,
+      "reason": "分数 50 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3703634",
+      "title": "Building a Chrome Extension to Make AI Use More Intentional",
       "score": 60,
       "reason": "分数 60 < 75",
-      "source": "hackernews",
+      "source": "devto",
       "method": "llm"
     },
     {
-      "id": "hn-48535886",
-      "title": "Even more batteries included with Emacs",
+      "id": "hn-48538229",
+      "title": "What happened to nerds?",
       "score": 65,
       "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48536776",
-      "title": "Apple Foundation Models",
-      "score": 70,
-      "reason": "分数 70 < 75",
       "source": "hackernews",
       "method": "llm"
     }

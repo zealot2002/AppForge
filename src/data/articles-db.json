@@ -1,18 +1,153 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-15T17:03:25.330Z",
+  "exportedAt": "2026-06-16T02:55:06.663Z",
   "articles": [
+    {
+      "id": "hn-48544637",
+      "url": "https://www.anthropic.com/news/claude-corps",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "anthropic",
+        "claude",
+        "llm",
+        "multi-agent"
+      ],
+      "title": {
+        "zh": "Claude Corps",
+        "en": "Claude Corps"
+      },
+      "summary": {
+        "zh": "Anthropic 官方发布 Claude Corps 功能，旨在通过多智能体协作提升复杂任务的解决能力。该公告介绍了新特性的应用场景，对 AI Agent 开发者具有直接参考价值。",
+        "en": "Anthropic officially announces Claude Corps, a new feature designed to enhance complex task resolution through multi-agent collaboration. The announcement details the use cases, offering direct reference value for AI agent developers."
+      },
+      "publishedAt": "2026-06-15T17:41:24.000Z",
+      "date": "2026-06-15",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "Anthropic 官方发布的 Claude 多智能体协作新功能公告，具有较高的时效性与实用价值，内容扎实非标题党。",
+      "hotScore": 336,
+      "metrics": {
+        "stars": 97,
+        "comments": 61,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48543475",
+      "url": "https://tinywind.io",
+      "source": "hackernews",
+      "category": "side-hustle",
+      "tags": [
+        "game-development",
+        "indie-hacker",
+        "javascript",
+        "physics-engine",
+        "web-game"
+      ],
+      "title": {
+        "zh": "TinyWind：一款具有真实风力物理引擎的像素海盗帆船游戏（已航行超38万公里）",
+        "en": "TinyWind: A pixel pirate sailing game with real wind physics (380k+ kms sailed)"
+      },
+      "summary": {
+        "zh": "TinyWind 是一款带有真实风力物理引擎的像素风海盗帆船网页游戏。该项目展示了独立开发者在物理模拟和游戏机制设计上的工程实践与成果。",
+        "en": "TinyWind is a pixel-art pirate sailing web game featuring a real wind physics engine. The project showcases an indie developer's engineering practices in physics simulation and game mechanics design."
+      },
+      "publishedAt": "2026-06-15T16:15:53.000Z",
+      "date": "2026-06-15",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "虽非直接的移动开发或AI文章，但作为独立游戏项目，其物理引擎实现和工程实践具有较好的参考价值，且社区反馈良好。",
+      "hotScore": 1218,
+      "metrics": {
+        "stars": 631,
+        "comments": 128,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48542433",
+      "url": "https://rsgm.dev/post/ai-dev-platform/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-infrastructure",
+        "developer-tools",
+        "homelab",
+        "local-llm",
+        "self-hosted"
+      ],
+      "title": {
+        "zh": "我的家庭实验室 AI 开发平台",
+        "en": "My Homelab AI Dev Platform"
+      },
+      "summary": {
+        "zh": "作者分享了在家庭实验室中搭建本地 AI 开发平台的完整实践经验，涵盖硬件选择、模型部署及开发环境配置。",
+        "en": "The author shares practical experience in building a local AI development platform in a homelab, covering hardware selection, model deployment, and development environment configuration."
+      },
+      "publishedAt": "2026-06-15T15:09:40.000Z",
+      "date": "2026-06-15",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "文章分享了在家庭实验室搭建本地 AI 开发平台的实践经验，具有较高的实用价值与原创性，契合当前 AI 本地化开发趋势。",
+      "hotScore": 477.6,
+      "metrics": {
+        "stars": 251,
+        "comments": 49,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48541014",
+      "url": "https://github.com/sammysltd/euromesh",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "compute-infrastructure",
+        "distributed-computing",
+        "llm-training",
+        "open-source"
+      ],
+      "title": {
+        "zh": "欧洲能否利用其拥有的算力训练前沿AI模型？",
+        "en": "Can Europe train a frontier AI model on the compute it owns?"
+      },
+      "summary": {
+        "zh": "探讨欧洲如何利用现有算力资源训练前沿AI模型，并提出了名为EuroMesh的开源分布式计算与算力整合方案。",
+        "en": "Explores how Europe can leverage its existing compute resources to train frontier AI models, proposing an open-source distributed computing and integration solution named EuroMesh."
+      },
+      "publishedAt": "2026-06-15T13:31:09.000Z",
+      "date": "2026-06-15",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "结合宏观算力战略与具体的开源分布式计算项目，探讨了LLM训练的算力基础设施方案，具有较高的技术探讨价值。",
+      "hotScore": 927.6,
+      "metrics": {
+        "stars": 119,
+        "comments": 218,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48539078",
       "url": "https://stratechery.com/2026/anthropics-safety-superpower/",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-safety",
-        "ai-strategy",
-        "alignment",
-        "anthropic",
-        "llm"
+        "hackernews"
       ],
       "title": {
         "zh": "Anthropic 的安全超能力",
@@ -20,7 +155,7 @@
       },
       "summary": {
         "zh": "本文深入分析了 Anthropic 如何将 AI 安全与对齐研究转化为其核心商业与技术竞争优势，探讨了其在 LLM 领域的独特战略定位。",
-        "en": "This article provides an in-depth analysis of how Anthropic leverages its AI safety and alignment research into a core commercial and technological advantage, exploring its unique strategic positioning in the LLM landscape."
+        "en": "本文深入分析了 Anthropic 如何将 AI 安全与对齐研究转化为其核心商业与技术竞争优势，探讨了其在 LLM 领域的独特战略定位。"
       },
       "publishedAt": "2026-06-15T10:06:35.000Z",
       "date": "2026-06-15",
@@ -28,10 +163,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "Stratechery 出品的深度战略分析，探讨 Anthropic 在 AI 安全领域的竞争优势，对理解 LLM 行业格局极具价值，非标题党。",
-      "hotScore": 745.2,
+      "hotScore": 912,
       "metrics": {
-        "stars": 168,
-        "comments": 151,
+        "stars": 205,
+        "comments": 185,
         "favorites": 0
       },
       "archivedAt": null,
@@ -43,11 +178,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-infrastructure",
-        "api",
-        "llm",
-        "model-routing",
-        "openrouter"
+        "hackernews"
       ],
       "title": {
         "zh": "OpenRouter 推出 Fusion API",
@@ -55,7 +186,7 @@
       },
       "summary": {
         "zh": "OpenRouter 推出 Fusion API，允许在单次请求中并发调用多个大模型并返回首个成功响应，以解决单模型限流或宕机问题。该特性显著提升了 AI 应用和 Agent 调用 LLM 时的高可用性与响应效率。",
-        "en": "OpenRouter launches the Fusion API, allowing concurrent calls to multiple LLMs in a single request and returning the first successful response to mitigate single-model rate limits or outages. This feature significantly enhances the high availability and response efficiency of LLM calls in AI applications and agents."
+        "en": "OpenRouter 推出 Fusion API，允许在单次请求中并发调用多个大模型并返回首个成功响应，以解决单模型限流或宕机问题。该特性显著提升了 AI 应用和 Agent 调用 LLM 时的高可用性与响应效率。"
       },
       "publishedAt": "2026-06-15T07:10:57.000Z",
       "date": "2026-06-15",
@@ -63,10 +194,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "官方发布的 LLM 路由与高可用 API 新特性，对构建 AI Agent 具有直接的工程实用价值，内容硬核且非标题党。",
-      "hotScore": 406.8,
+      "hotScore": 520.8,
       "metrics": {
-        "stars": 156,
-        "comments": 61,
+        "stars": 200,
+        "comments": 78,
         "favorites": 0
       },
       "archivedAt": null,
@@ -322,10 +453,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "一款实用的 macOS 离线会议转录工具，展示了本地 AI 语音识别在生产力场景的落地，对独立开发者有参考价值。",
-      "hotScore": 505.2,
+      "hotScore": 530.4,
       "metrics": {
-        "stars": 193,
-        "comments": 76,
+        "stars": 199,
+        "comments": 81,
         "favorites": 0
       },
       "archivedAt": null,
@@ -356,10 +487,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "文章结合实战经验探讨 AI Agent 的上下文与记忆管理，切中当前 LLM 应用开发的痛点，具有较高的技术深度与实用价值。",
-      "hotScore": 133.2,
+      "hotScore": 140.4,
       "metrics": {
         "stars": 25,
-        "comments": 12,
+        "comments": 14,
         "favorites": 25
       },
       "archivedAt": null,
