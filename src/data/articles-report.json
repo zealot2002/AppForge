@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-16T16:24:26.863Z",
-  "exportedAt": "2026-06-16T16:29:34.201Z",
+  "runAt": "2026-06-17T02:46:21.733Z",
+  "exportedAt": "2026-06-17T02:53:04.798Z",
   "sources": {
-    "devto": 5,
-    "hackernews": 16
+    "devto": 7,
+    "hackernews": 19
   },
   "sync": {
-    "inserted": 9,
+    "inserted": 13,
     "updated": 0,
-    "skipped_archived": 3,
+    "skipped_archived": 6,
     "skipped_stale": 3,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 6
+    "skipped_published": 4
   },
   "funnel": {
-    "candidates": 21,
-    "evaluated": 21,
+    "candidates": 26,
+    "evaluated": 26,
     "hardFiltered": null,
-    "llmJudged": 9,
-    "published": 68,
-    "publishedThisRun": 2,
-    "rejected": 7,
-    "rejectedTotal": 116,
-    "passRate": 9.5,
+    "llmJudged": 13,
+    "published": 75,
+    "publishedThisRun": 7,
+    "rejected": 6,
+    "rejectedTotal": 122,
+    "passRate": 26.9,
     "skipped": 0,
     "errors": 0
   },
@@ -141,76 +141,108 @@
   },
   "published": [
     {
-      "id": "hn-48556785",
-      "title": "Fable ban was never about a jailbreak",
-      "score": 75,
-      "reason": "文章深入探讨了美国政府AI模型禁令背后的政策与合规逻辑，跳出了表面的技术安全视角，具有较高的行业洞察与参考价值。",
+      "id": "hn-48558045",
+      "title": "Is Meta destroying its engineering organization?",
+      "score": 85,
+      "reason": "Pragmatic Engineer 出品的深度长文，基于详实采访剖析大厂工程组织演变，对工程师职业规划与行业认知具有极高参考价值。",
+      "source": "hackernews",
+      "category": "career"
+    },
+    {
+      "id": "hn-48559935",
+      "title": "Apple is about to make Hide My Email useless",
+      "score": 82,
+      "reason": "文章深入探讨了 iOS 隐私功能“隐藏邮件”的底层机制变化及其对开发者和用户的影响，具有较高的实用价值和技术探讨深度。",
+      "source": "hackernews",
+      "category": "ios"
+    },
+    {
+      "id": "hn-48561654",
+      "title": "GrapheneOS has been ported to Android 17",
+      "score": 82,
+      "reason": "GrapheneOS 是 Android 隐私与安全领域的标杆项目，其底层系统移植与适配工作具有较高的技术深度与实用价值，且为官方一手资讯。",
+      "source": "hackernews",
+      "category": "android"
+    },
+    {
+      "id": "hn-48556163",
+      "title": "SubQ 1.1 Small",
+      "score": 80,
+      "reason": "作为官方技术报告，内容具备较高的原创性与技术深度，小型模型对端侧部署及 Agent 开发具有实际参考价值。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "devto-3881613",
-      "title": "BrowserAct vs Playwright: Where Test Automation Hits Real-World Anti-Bot Friction (Hands-On Comparison)",
-      "score": 78,
-      "reason": "文章通过实测对比传统自动化工具与AI驱动的BrowserAct在反爬场景下的表现，对AI Agent和Web自动化开发者具有较好的实用参考价值，非标题党。",
+      "id": "hn-48554814",
+      "title": "Qwen-Robot Suite: A Foundation Model Suite for Physical World Intelligence",
+      "score": 85,
+      "reason": "通义千问官方发布的具身智能基础模型套件，技术深度高，对AI Agent和机器人领域具有前沿参考价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48563609",
+      "title": "Wolfram Language and Mathematica Version 15, AI Assistant, Symbolic Music, More",
+      "score": 80,
+      "reason": "Stephen Wolfram 亲自撰写的版本更新长文，深入探讨了内置 AI 助手与符号计算的结合，在 AI Agent 工具调用与知识增强领域具有较高的技术深度与原创性。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-3869620",
+      "title": "AI Isn't Something to Trust — It's Something to Design (Series Final)",
+      "score": 82,
+      "reason": "文章深入探讨了基于 GraphRAG 和 MCP 构建代码 Agent 的工程实践与哲学，反思了 LLM 上下文局限并提出了务实的设计原则，具有较高的技术深度与实战参考价值。",
       "source": "devto",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48553224",
-      "title": "SpaceX to buy Cursor for $60B",
-      "score": 5,
-      "reason": "标题党：链接日期显示为2026年，内容为虚构的恶搞假新闻，毫无技术深度与实用价值，属于典型的标题党与虚假信息。",
+      "id": "hn-48563394",
+      "title": "Humiliating IIS servers for fun and jail time",
+      "score": 15,
+      "reason": "标题党：文章主题属于传统 Web 安全领域，与移动开发和 AI 技术完全无关，且标题采用夸张修辞，不符合本频道的收录定位。",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48550779",
-      "title": "I admire Fabrice Bellard. He is almost certainly a better overall programmer",
-      "score": 10,
-      "reason": "分数 10 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "devto-3914953",
-      "title": "I Asked AI to Write My Commit Messages It Was Embarrassing.",
+      "id": "hn-48560913",
+      "title": "AI is potentially a Dunning-Kruger effect amplifier",
       "score": 20,
-      "reason": "标题党：典型的标题党与个人吐槽水文，缺乏技术深度与实用价值，未探讨 AI 生成提交信息的正确实践。",
-      "source": "devto",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48552687",
-      "title": "Feds freaked over Fable 5 after simple 'fix this code' prompt, not jailbreak",
-      "score": 35,
-      "reason": "标题党：文章为带有明显煽动性标题（freaked over）的新闻资讯，缺乏实质性的技术深度与底层原理分析，不符合高质量深度技术内容的收录标准。",
+      "reason": "分数 20 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48544823",
-      "title": "Show HN: Veterinarian turned founder, AI lawn diagnosis",
-      "score": 50,
-      "reason": "分数 50 < 75",
+      "id": "hn-48557530",
+      "title": "Apple's weird anti-nausea dots cured my car sickness",
+      "score": 25,
+      "reason": "分数 25 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "devto-3913605",
-      "title": "I Got Flagged by Sloan. Sloan Is a Guy I Know.",
-      "score": 50,
-      "reason": "分数 50 < 75",
+      "id": "devto-3916501",
+      "title": "A Company AI Flagged My Article As \"Low Quality.\" I Ran the Numbers. Then I Ran Again.",
+      "score": 40,
+      "reason": "标题党：文章偏向个人平台经验分享与表层数据分析，缺乏深度的 AI 技术原理探讨，且标题使用了典型的悬念式标题党句式。",
       "source": "devto",
       "method": "llm"
     },
     {
-      "id": "hn-48519723",
-      "title": "An interview with an Apple emoji designer",
-      "score": 60,
-      "reason": "分数 60 < 75",
+      "id": "hn-48558489",
+      "title": "Has AI already killed self-help nonfiction books?",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48559188",
+      "title": "GPT‑NL: a sovereign language model for the Netherlands",
+      "score": 72,
+      "reason": "分数 72 < 75",
       "source": "hackernews",
       "method": "llm"
     }
