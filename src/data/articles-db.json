@@ -1,26 +1,91 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-17T02:53:04.755Z",
+  "exportedAt": "2026-06-17T14:55:51.375Z",
   "articles": [
+    {
+      "id": "hn-48567759",
+      "url": "https://artificialanalysis.ai/articles/glm-5-2-is-the-new-leading-open-weights-model-on-the-artificial-analysis-intelligence-index",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "benchmark",
+        "glm",
+        "llm",
+        "model-evaluation",
+        "open-weights"
+      ],
+      "title": {
+        "zh": "GLM-5.2 成为 Artificial Analysis 智能指数中领先的开源权重模型",
+        "en": "GLM-5.2 is the new leading open weights model on Artificial Analysis"
+      },
+      "summary": {
+        "zh": "Artificial Analysis 发布最新评测，指出 GLM-5.2 已成为其智能指数中领先的开源权重模型。文章提供了详细的基准测试数据与性能对比，为开发者选择开源大模型提供客观参考。",
+        "en": "Artificial Analysis releases its latest evaluation, highlighting GLM-5.2 as the new leading open-weights model on its intelligence index. The article provides detailed benchmark data and performance comparisons, offering valuable insights for developers selecting open-source LLMs."
+      },
+      "publishedAt": "2026-06-17T09:12:00.000Z",
+      "date": "2026-06-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "知名评测机构发布的开源大模型基准测试报告，数据详实且对开发者选型具有较高实用价值，社区热度高。",
+      "hotScore": 1387.2,
+      "metrics": {
+        "stars": 439,
+        "comments": 239,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48566832",
+      "url": "https://claude.com/blog/the-founders-playbook",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-native",
+        "ai-startup",
+        "llm",
+        "product-management"
+      ],
+      "title": {
+        "zh": "创始人手册：构建 AI 原生初创公司",
+        "en": "The founder's playbook: Building an AI-native startup"
+      },
+      "summary": {
+        "zh": "Anthropic 官方分享的 AI 原生初创公司构建指南，探讨了在 AI 时代如何从产品定义、技术选型到商业模式打造具有竞争力的 AI 产品。",
+        "en": "An official playbook from Anthropic on building an AI-native startup, exploring how to define products, choose tech stacks, and build competitive AI businesses in the AI era."
+      },
+      "publishedAt": "2026-06-17T07:04:42.000Z",
+      "date": "2026-06-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "Anthropic 官方发布的 AI 原生创业指南，虽偏向产品与商业战略，但对理解 AI 时代产品构建逻辑及 LLM 应用落地具有较高参考价值。",
+      "hotScore": 619.2,
+      "metrics": {
+        "stars": 138,
+        "comments": 126,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48563609",
       "url": "https://writings.stephenwolfram.com/2026/06/launching-version-15-of-wolfram-language-mathematica-built-in-useful-ai-lots-of-new-core-functionality/",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-assistant",
-        "llm-integration",
-        "mathematica",
-        "symbolic-computation",
-        "wolfram-language"
+        "hackernews"
       ],
       "title": {
         "zh": "Wolfram Language 与 Mathematica 第 15 版发布：内置 AI 助手、符号音乐及更多新特性",
-        "en": "Wolfram Language and Mathematica Version 15, AI Assistant, Symbolic Music, More"
+        "en": "Wolfram Language and Mathematica version 15"
       },
       "summary": {
         "zh": "本文介绍了 Wolfram Language 和 Mathematica 第 15 版的发布，重点展示了其内置 AI 助手及符号音乐等新特性。文章深入探讨了如何将大语言模型与 Wolfram 强大的符号计算引擎结合，以提供更具实用价值的 AI 辅助。",
-        "en": "This article announces the release of Wolfram Language and Mathematica Version 15, highlighting its built-in AI assistant and symbolic music capabilities. It explores the integration of LLMs with Wolfram's symbolic computation engine to deliver highly practical AI assistance."
+        "en": "本文介绍了 Wolfram Language 和 Mathematica 第 15 版的发布，重点展示了其内置 AI 助手及符号音乐等新特性。文章深入探讨了如何将大语言模型与 Wolfram 强大的符号计算引擎结合，以提供更具实用价值的 AI 辅助。"
       },
       "publishedAt": "2026-06-16T23:15:44.000Z",
       "date": "2026-06-16",
@@ -28,10 +93,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "Stephen Wolfram 亲自撰写的版本更新长文，深入探讨了内置 AI 助手与符号计算的结合，在 AI Agent 工具调用与知识增强领域具有较高的技术深度与原创性。",
-      "hotScore": 198,
+      "hotScore": 607.2,
       "metrics": {
-        "stars": 96,
-        "comments": 23,
+        "stars": 197,
+        "comments": 103,
         "favorites": 0
       },
       "archivedAt": null,
@@ -43,12 +108,7 @@
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "android",
-        "custom-rom",
-        "grapheneos",
-        "os-porting",
-        "privacy",
-        "security"
+        "hackernews"
       ],
       "title": {
         "zh": "GrapheneOS 已成功移植至 Android 17",
@@ -56,7 +116,7 @@
       },
       "summary": {
         "zh": "GrapheneOS 官方宣布已成功将其注重隐私与安全的定制系统移植至 Android 17，并预告官方正式版即将发布。该移植工作涉及大量底层安全框架的适配与系统级更新。",
-        "en": "GrapheneOS officially announces the successful porting of its privacy and security-focused custom OS to Android 17, with official releases coming soon. The porting involves extensive adaptation of underlying security frameworks and system-level updates."
+        "en": "GrapheneOS 官方宣布已成功将其注重隐私与安全的定制系统移植至 Android 17，并预告官方正式版即将发布。该移植工作涉及大量底层安全框架的适配与系统级更新。"
       },
       "publishedAt": "2026-06-16T20:34:35.000Z",
       "date": "2026-06-16",
@@ -64,10 +124,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "GrapheneOS 是 Android 隐私与安全领域的标杆项目，其底层系统移植与适配工作具有较高的技术深度与实用价值，且为官方一手资讯。",
-      "hotScore": 1153.2,
+      "hotScore": 2790,
       "metrics": {
-        "stars": 439,
-        "comments": 174,
+        "stars": 903,
+        "comments": 474,
         "favorites": 0
       },
       "archivedAt": null,
@@ -79,11 +139,7 @@
       "source": "hackernews",
       "category": "ios",
       "tags": [
-        "apple",
-        "hide-my-email",
-        "icloud",
-        "ios",
-        "privacy"
+        "hackernews"
       ],
       "title": {
         "zh": "苹果即将让“隐藏我的电子邮件”功能失效",
@@ -91,7 +147,7 @@
       },
       "summary": {
         "zh": "本文分析了苹果即将对“隐藏我的电子邮件”功能进行的调整，探讨了该机制变化对 iOS 隐私保护策略及开发者的实际影响。",
-        "en": "This article analyzes Apple's upcoming changes to the 'Hide My Email' feature, exploring the impact of these mechanism shifts on iOS privacy strategies and developers."
+        "en": "本文分析了苹果即将对“隐藏我的电子邮件”功能进行的调整，探讨了该机制变化对 iOS 隐私保护策略及开发者的实际影响。"
       },
       "publishedAt": "2026-06-16T18:37:21.000Z",
       "date": "2026-06-16",
@@ -99,10 +155,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "文章深入探讨了 iOS 隐私功能“隐藏邮件”的底层机制变化及其对开发者和用户的影响，具有较高的实用价值和技术探讨深度。",
-      "hotScore": 1404,
+      "hotScore": 1722,
       "metrics": {
-        "stars": 408,
-        "comments": 254,
+        "stars": 502,
+        "comments": 311,
         "favorites": 0
       },
       "archivedAt": null,
@@ -114,11 +170,7 @@
       "source": "hackernews",
       "category": "career",
       "tags": [
-        "engineering-culture",
-        "meta",
-        "organizational-design",
-        "software-engineering",
-        "tech-career"
+        "hackernews"
       ],
       "title": {
         "zh": "Meta 正在摧毁其工程组织吗？",
@@ -126,7 +178,7 @@
       },
       "summary": {
         "zh": "本文探讨了 Meta 近期在组织架构和工程文化方面的转变，分析了管理层和工程实践的变化如何影响其工程团队及整体生产力。",
-        "en": "The article explores the recent organizational and cultural shifts at Meta, analyzing how changes in management and engineering practices might be impacting its engineering organization and overall productivity."
+        "en": "本文探讨了 Meta 近期在组织架构和工程文化方面的转变，分析了管理层和工程实践的变化如何影响其工程团队及整体生产力。"
       },
       "publishedAt": "2026-06-16T16:42:32.000Z",
       "date": "2026-06-16",
@@ -134,10 +186,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "Pragmatic Engineer 出品的深度长文，基于详实采访剖析大厂工程组织演变，对工程师职业规划与行业认知具有极高参考价值。",
-      "hotScore": 2001.6,
+      "hotScore": 2761.2,
       "metrics": {
-        "stars": 438,
-        "comments": 410,
+        "stars": 612,
+        "comments": 563,
         "favorites": 0
       },
       "archivedAt": null,
@@ -184,10 +236,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "llm",
-        "small-language-model",
-        "technical-report"
+        "hackernews"
       ],
       "title": {
         "zh": "SubQ 1.1 Small 技术报告",
@@ -195,7 +244,7 @@
       },
       "summary": {
         "zh": "本文发布了 SubQ 1.1 Small 模型的技术报告，详细介绍了该小型语言模型的架构设计、训练方法及性能评估。该模型旨在为资源受限环境或特定 Agent 任务提供高效的推理能力。",
-        "en": "This article presents the technical report for SubQ 1.1 Small, detailing the architecture, training methodology, and performance evaluation of the compact language model. It aims to provide efficient inference capabilities for resource-constrained environments or specific agent tasks."
+        "en": "本文发布了 SubQ 1.1 Small 模型的技术报告，详细介绍了该小型语言模型的架构设计、训练方法及性能评估。该模型旨在为资源受限环境或特定 Agent 任务提供高效的推理能力。"
       },
       "publishedAt": "2026-06-16T14:50:10.000Z",
       "date": "2026-06-16",
@@ -203,10 +252,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "作为官方技术报告，内容具备较高的原创性与技术深度，小型模型对端侧部署及 Agent 开发具有实际参考价值。",
-      "hotScore": 297.6,
+      "hotScore": 331.2,
       "metrics": {
-        "stars": 110,
-        "comments": 46,
+        "stars": 123,
+        "comments": 51,
         "favorites": 0
       },
       "archivedAt": null,
@@ -218,11 +267,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "embodied-ai",
-        "foundation-model",
-        "physical-intelligence",
-        "qwen",
-        "robotics"
+        "hackernews"
       ],
       "title": {
         "zh": "Qwen-Robot Suite：面向物理世界智能的基础模型套件",
@@ -230,7 +275,7 @@
       },
       "summary": {
         "zh": "通义千问团队推出Qwen-Robot Suite，这是一套专为物理世界智能打造的基础模型套件，旨在赋能具身智能与机器人控制。",
-        "en": "The Qwen team introduces Qwen-Robot Suite, a foundation model suite built for physical world intelligence to empower embodied AI and robotic control."
+        "en": "通义千问团队推出Qwen-Robot Suite，这是一套专为物理世界智能打造的基础模型套件，旨在赋能具身智能与机器人控制。"
       },
       "publishedAt": "2026-06-16T13:15:15.000Z",
       "date": "2026-06-16",
@@ -238,10 +283,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "通义千问官方发布的具身智能基础模型套件，技术深度高，对AI Agent和机器人领域具有前沿参考价值。",
-      "hotScore": 232.8,
+      "hotScore": 378,
       "metrics": {
-        "stars": 128,
-        "comments": 22,
+        "stars": 201,
+        "comments": 38,
         "favorites": 0
       },
       "archivedAt": null,
@@ -272,10 +317,10 @@
       "curated": "ai",
       "aiScore": 78,
       "aiReason": "文章通过实测对比传统自动化工具与AI驱动的BrowserAct在反爬场景下的表现，对AI Agent和Web自动化开发者具有较好的实用参考价值，非标题党。",
-      "hotScore": 126,
+      "hotScore": 140.4,
       "metrics": {
         "stars": 30,
-        "comments": 5,
+        "comments": 9,
         "favorites": 30
       },
       "archivedAt": null,
@@ -287,11 +332,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "graphrag",
-        "llm",
-        "mcp",
-        "software-engineering"
+        "ai",
+        "architecture",
+        "devops",
+        "engineering"
       ],
       "title": {
         "zh": "AI 不是用来信任的，而是用来设计的（系列终篇）",
@@ -299,7 +343,7 @@
       },
       "summary": {
         "zh": "本文总结了系列文章的核心观点，认为在大型代码库中应用 AI 不应盲目信任其生成能力，而应通过 GraphRAG 和 MCP 等技术精确提供上下文以限制幻觉。作者分享了从代码图谱到产品图谱的演进过程，并探讨了 Auto Review 等机制背后的工程设计哲学。",
-        "en": "This final piece argues that applying AI to large codebases requires designing precise contexts via GraphRAG and MCP rather than blindly trusting its generative capabilities. The author shares the evolution from code-graph to product-graph and explores the engineering philosophy behind mechanisms like Auto Review and Self-Healing."
+        "en": "Series Final. The four mechanisms covered across this series — knowledge graph, Auto Review, Self-Healing, Recurrence Prevention — plus the non-engineer-PR application that sits on top of them, all hang off a single conviction: AI isn't something to trust; it's something to design. The 'I don't trust AI to fill in the blanks for me' framing this lives inside isn't doubt about generation quality, but the clear-eyed acceptance that AI has no idea what context wasn't handed to it, and that 'ideal behavior with no spec given' is a fantasy. The starting point goes back to 2025, when I was trying to figure out how to make AI actually understand a large codebase — and ran into walls on both context window scaling (lost in the middle, attention dilution) and learning-based approaches (machine unlearning, destructive interference). GraphRAG + MCP became the way out: hand AI only the facts it needs, when it needs them, so it doesn't have to infer. From code-graph (which I burned two months on and threw away) to the current product-graph (cpg). This piece is the philosophy and the trial-and-error behind the whole series: harnesses confine where hallucinations are allowed to happen, design is translating principles into your own use cases, and Coverage 90% as a solo target breaks the implementation."
       },
       "publishedAt": "2026-06-16T00:02:03Z",
       "date": "2026-06-16",
@@ -307,11 +351,11 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "文章深入探讨了基于 GraphRAG 和 MCP 构建代码 Agent 的工程实践与哲学，反思了 LLM 上下文局限并提出了务实的设计原则，具有较高的技术深度与实战参考价值。",
-      "hotScore": 100.8,
+      "hotScore": 118.8,
       "metrics": {
-        "stars": 20,
-        "comments": 8,
-        "favorites": 20
+        "stars": 23,
+        "comments": 10,
+        "favorites": 23
       },
       "archivedAt": null,
       "archivedReason": null
@@ -369,10 +413,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "虽非直接的移动开发或AI文章，但作为独立游戏项目，其物理引擎实现和工程实践具有较好的参考价值，且社区反馈良好。",
-      "hotScore": 1836,
+      "hotScore": 1875.6,
       "metrics": {
-        "stars": 984,
-        "comments": 182,
+        "stars": 999,
+        "comments": 188,
         "favorites": 0
       },
       "archivedAt": null,

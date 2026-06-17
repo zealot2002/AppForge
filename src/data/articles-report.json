@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-17T02:46:21.733Z",
-  "exportedAt": "2026-06-17T02:53:04.798Z",
+  "runAt": "2026-06-17T14:51:42.780Z",
+  "exportedAt": "2026-06-17T14:55:51.417Z",
   "sources": {
     "devto": 7,
-    "hackernews": 19
+    "hackernews": 22
   },
   "sync": {
-    "inserted": 13,
+    "inserted": 8,
     "updated": 0,
-    "skipped_archived": 6,
-    "skipped_stale": 3,
+    "skipped_archived": 10,
+    "skipped_stale": 2,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 4
+    "skipped_published": 9
   },
   "funnel": {
-    "candidates": 26,
-    "evaluated": 26,
+    "candidates": 29,
+    "evaluated": 29,
     "hardFiltered": null,
-    "llmJudged": 13,
-    "published": 75,
-    "publishedThisRun": 7,
+    "llmJudged": 8,
+    "published": 77,
+    "publishedThisRun": 2,
     "rejected": 6,
-    "rejectedTotal": 122,
-    "passRate": 26.9,
+    "rejectedTotal": 128,
+    "passRate": 6.9,
     "skipped": 0,
     "errors": 0
   },
@@ -141,109 +141,69 @@
   },
   "published": [
     {
-      "id": "hn-48558045",
-      "title": "Is Meta destroying its engineering organization?",
-      "score": 85,
-      "reason": "Pragmatic Engineer 出品的深度长文，基于详实采访剖析大厂工程组织演变，对工程师职业规划与行业认知具有极高参考价值。",
-      "source": "hackernews",
-      "category": "career"
-    },
-    {
-      "id": "hn-48559935",
-      "title": "Apple is about to make Hide My Email useless",
+      "id": "hn-48567759",
+      "title": "GLM-5.2 is the new leading open weights model on Artificial Analysis",
       "score": 82,
-      "reason": "文章深入探讨了 iOS 隐私功能“隐藏邮件”的底层机制变化及其对开发者和用户的影响，具有较高的实用价值和技术探讨深度。",
+      "reason": "知名评测机构发布的开源大模型基准测试报告，数据详实且对开发者选型具有较高实用价值，社区热度高。",
       "source": "hackernews",
-      "category": "ios"
+      "category": "ai-agent"
     },
     {
-      "id": "hn-48561654",
-      "title": "GrapheneOS has been ported to Android 17",
-      "score": 82,
-      "reason": "GrapheneOS 是 Android 隐私与安全领域的标杆项目，其底层系统移植与适配工作具有较高的技术深度与实用价值，且为官方一手资讯。",
-      "source": "hackernews",
-      "category": "android"
-    },
-    {
-      "id": "hn-48556163",
-      "title": "SubQ 1.1 Small",
+      "id": "hn-48566832",
+      "title": "The founder's playbook: Building an AI-native startup",
       "score": 80,
-      "reason": "作为官方技术报告，内容具备较高的原创性与技术深度，小型模型对端侧部署及 Agent 开发具有实际参考价值。",
+      "reason": "Anthropic 官方发布的 AI 原生创业指南，虽偏向产品与商业战略，但对理解 AI 时代产品构建逻辑及 LLM 应用落地具有较高参考价值。",
       "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48554814",
-      "title": "Qwen-Robot Suite: A Foundation Model Suite for Physical World Intelligence",
-      "score": 85,
-      "reason": "通义千问官方发布的具身智能基础模型套件，技术深度高，对AI Agent和机器人领域具有前沿参考价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48563609",
-      "title": "Wolfram Language and Mathematica Version 15, AI Assistant, Symbolic Music, More",
-      "score": 80,
-      "reason": "Stephen Wolfram 亲自撰写的版本更新长文，深入探讨了内置 AI 助手与符号计算的结合，在 AI Agent 工具调用与知识增强领域具有较高的技术深度与原创性。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-3869620",
-      "title": "AI Isn't Something to Trust — It's Something to Design (Series Final)",
-      "score": 82,
-      "reason": "文章深入探讨了基于 GraphRAG 和 MCP 构建代码 Agent 的工程实践与哲学，反思了 LLM 上下文局限并提出了务实的设计原则，具有较高的技术深度与实战参考价值。",
-      "source": "devto",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48563394",
-      "title": "Humiliating IIS servers for fun and jail time",
-      "score": 15,
-      "reason": "标题党：文章主题属于传统 Web 安全领域，与移动开发和 AI 技术完全无关，且标题采用夸张修辞，不符合本频道的收录定位。",
+      "id": "hn-48531590",
+      "title": "Abandoned and Little-Known Airfields",
+      "score": 0,
+      "reason": "分数 0 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48560913",
-      "title": "AI is potentially a Dunning-Kruger effect amplifier",
+      "id": "hn-48564696",
+      "title": "Stop Killing Games fails to secure EU law despite 1.3M signatures",
+      "score": 5,
+      "reason": "分数 5 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48569278",
+      "title": "Sixty percent of US consumers say 'AI' in brand messaging is a turnoff",
       "score": 20,
       "reason": "分数 20 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48557530",
-      "title": "Apple's weird anti-nausea dots cured my car sickness",
-      "score": 25,
-      "reason": "分数 25 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "devto-3916501",
-      "title": "A Company AI Flagged My Article As \"Low Quality.\" I Ran the Numbers. Then I Ran Again.",
+      "id": "devto-3882272",
+      "title": "Has Sloan Flagged Your Article Lately?",
       "score": 40,
-      "reason": "标题党：文章偏向个人平台经验分享与表层数据分析，缺乏深度的 AI 技术原理探讨，且标题使用了典型的悬念式标题党句式。",
+      "reason": "分数 40 < 75",
       "source": "devto",
       "method": "llm"
     },
     {
-      "id": "hn-48558489",
-      "title": "Has AI already killed self-help nonfiction books?",
-      "score": 65,
-      "reason": "分数 65 < 75",
+      "id": "hn-48567004",
+      "title": "GLM 5.2 Performance Benchmarks",
+      "score": 60,
+      "reason": "分数 60 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48559188",
-      "title": "GPT‑NL: a sovereign language model for the Netherlands",
-      "score": 72,
-      "reason": "分数 72 < 75",
-      "source": "hackernews",
+      "id": "devto-3903687",
+      "title": "Turning Gemma 4 into an Old Korean Translator",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "devto",
       "method": "llm"
     }
   ]
