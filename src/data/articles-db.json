@@ -1,7 +1,147 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-18T02:49:16.018Z",
+  "exportedAt": "2026-06-18T14:55:19.746Z",
   "articles": [
+    {
+      "id": "hn-48583703",
+      "url": "https://www.elastic.co/search-labs/blog/agent-memory-elasticsearch",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "elasticsearch",
+        "memory-management",
+        "rag",
+        "vector-search"
+      ],
+      "title": {
+        "zh": "我们基于 Elasticsearch 构建了召回率达 0.89 的持久化 Agent 记忆层",
+        "en": "We built a persistent agent memory layer on Elasticsearch with 0.89 recall"
+      },
+      "summary": {
+        "zh": "本文介绍了如何利用 Elasticsearch 构建 AI Agent 的持久化记忆层，并实现了 0.89 的高召回率。文章探讨了向量搜索与全文检索结合在 Agent 记忆管理中的工程实践。",
+        "en": "This article details how to build a persistent memory layer for AI agents using Elasticsearch, achieving a 0.89 recall rate. It explores the engineering practices of combining vector and full-text search for agent memory management."
+      },
+      "publishedAt": "2026-06-18T11:20:18.000Z",
+      "date": "2026-06-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "来自 Elastic 官方博客的深度工程实践，详细探讨了基于 ES 构建 Agent 记忆层的技术细节与召回率优化，具有很高的实用价值和技术深度。",
+      "hotScore": 110.4,
+      "metrics": {
+        "stars": 53,
+        "comments": 13,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48580209",
+      "url": "https://blog.alexellis.io/local-ai-is-not-opus/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "claude-opus",
+        "edge-ai",
+        "llm-evaluation",
+        "local-llm",
+        "qwen"
+      ],
+      "title": {
+        "zh": "本地 Qwen 不是更差的 Opus，而是不同的工具",
+        "en": "Local Qwen isn't a worse Opus, it's a different tool"
+      },
+      "summary": {
+        "zh": "本文探讨了本地运行的 Qwen 模型与云端 Claude Opus 的差异，指出本地模型并非“降级版”，而是在隐私、延迟和成本等方面具有独特优势的不同工具。文章帮助开发者建立对本地 LLM 的正确预期，并指导其在实际场景中的合理选型。",
+        "en": "This article explores the differences between locally running Qwen models and cloud-based Claude Opus, arguing that local models are not inferior but distinct tools with unique advantages in privacy, latency, and cost. It helps developers set correct expectations for local LLMs and guides their practical selection."
+      },
+      "publishedAt": "2026-06-18T03:04:20.000Z",
+      "date": "2026-06-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章由知名开源作者撰写，深入对比了本地与云端大模型的定位差异，具有较高的实用价值和社区讨论热度，非标题党。",
+      "hotScore": 1057.2,
+      "metrics": {
+        "stars": 338,
+        "comments": 181,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48579913",
+      "url": "https://x86ecosystem.org/resource/ai-compute-extensions-ace-specification/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-hardware",
+        "cpu-architecture",
+        "instruction-set",
+        "specification",
+        "x86"
+      ],
+      "title": {
+        "zh": "AI 计算扩展 (ACE) 规范",
+        "en": "AI Compute Extensions (ACE) Specification"
+      },
+      "summary": {
+        "zh": "本文介绍了 AI 计算扩展（ACE）规范，旨在为 x86 架构定义标准化的 AI 计算指令集与硬件加速接口。该规范有助于统一底层生态并提升 CPU 在 AI 负载下的执行效率。",
+        "en": "This document introduces the AI Compute Extensions (ACE) Specification, defining standardized AI compute instructions and hardware acceleration interfaces for the x86 architecture. It aims to unify the underlying ecosystem and enhance CPU efficiency for AI workloads."
+      },
+      "publishedAt": "2026-06-18T02:32:01.000Z",
+      "date": "2026-06-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "作为 x86 架构下的 AI 硬件加速底层规范，具有极高的技术权威性与行业指导价值，内容硬核且非标题党。",
+      "hotScore": 128.4,
+      "metrics": {
+        "stars": 50,
+        "comments": 19,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48578894",
+      "url": "https://mindgard.ai/blog/chatgpt-spontaneously-generated-violent-images-from-a-viral-prompt",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-safety",
+        "chatgpt",
+        "jailbreak",
+        "llm-security",
+        "prompt-injection"
+      ],
+      "title": {
+        "zh": "ChatGPT 图像生成器可被操纵生成暴力与色情内容",
+        "en": "ChatGPT's image generator can be manipulated to produce violent, sexual content"
+      },
+      "summary": {
+        "zh": "本文探讨了如何通过提示词操纵绕过 ChatGPT 图像生成器的安全限制以生成违规内容，揭示了当前大模型在内容安全对齐方面的漏洞。",
+        "en": "This article explores how prompt manipulation can bypass the safety guardrails of ChatGPT's image generator to produce violent or sexual content, revealing vulnerabilities in current LLM content safety alignment."
+      },
+      "publishedAt": "2026-06-18T00:24:04.000Z",
+      "date": "2026-06-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章深入探讨了大模型图像生成器的安全漏洞与提示词操纵技术，具有较高的 AI 安全研究价值，非标题党。",
+      "hotScore": 736.8,
+      "metrics": {
+        "stars": 113,
+        "comments": 167,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48576824",
       "url": "https://openrouter.ai/blog/insights/royale-last-agent-standing/",
@@ -76,11 +216,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "cad",
-        "generative-design",
-        "open-source",
-        "yc"
+        "hackernews"
       ],
       "title": {
         "zh": "Launch HN: Adam (YC W25) – 开源 AI CAD",
@@ -88,7 +224,7 @@
       },
       "summary": {
         "zh": "YC W25 孵化项目 Adam 推出开源 AI CAD 工具，旨在通过人工智能辅助或自动化计算机辅助设计流程。该项目展示了 AI 在 3D 建模与工业设计领域的硬核应用探索，具有较高的技术门槛。",
-        "en": "Adam, a YC W25 startup, launches an open-source AI CAD tool designed to assist or automate computer-aided design workflows using artificial intelligence. The project showcases the advanced application of AI in 3D modeling and industrial design, demonstrating high technical barriers and practical value."
+        "en": "YC W25 孵化项目 Adam 推出开源 AI CAD 工具，旨在通过人工智能辅助或自动化计算机辅助设计流程。该项目展示了 AI 在 3D 建模与工业设计领域的硬核应用探索，具有较高的技术门槛。"
       },
       "publishedAt": "2026-06-17T16:14:04.000Z",
       "date": "2026-06-17",
@@ -96,10 +232,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "YC W25 孵化的开源 AI CAD 项目，结合了 AI 与硬核工业设计，具有较高技术门槛与实用价值，非标题党。",
-      "hotScore": 493.2,
+      "hotScore": 564,
       "metrics": {
-        "stars": 159,
-        "comments": 84,
+        "stars": 197,
+        "comments": 91,
         "favorites": 0
       },
       "archivedAt": null,
@@ -181,11 +317,7 @@
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "android",
-        "app-compatibility",
-        "device-attestation",
-        "privacy",
-        "security"
+        "hackernews"
       ],
       "title": {
         "zh": "大众汽车开始封禁 GrapheneOS 用户",
@@ -193,7 +325,7 @@
       },
       "summary": {
         "zh": "大众汽车官方 App 开始检测并封禁运行 GrapheneOS 的设备。GrapheneOS 社区正在深入分析其检测机制（如设备指纹或完整性 API）并探讨应对方案。",
-        "en": "Volkswagen's official app has started detecting and blocking devices running GrapheneOS. The community is actively analyzing the detection mechanisms, such as device fingerprinting, and discussing workarounds."
+        "en": "大众汽车官方 App 开始检测并封禁运行 GrapheneOS 的设备。GrapheneOS 社区正在深入分析其检测机制（如设备指纹或完整性 API）并探讨应对方案。"
       },
       "publishedAt": "2026-06-17T15:04:47.000Z",
       "date": "2026-06-17",
@@ -201,10 +333,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "反映了 Android 应用安全合规检测与隐私定制 ROM 之间的真实技术对抗，社区讨论具有较高的逆向分析与兼容性排查价值。",
-      "hotScore": 1828.8,
+      "hotScore": 2470.8,
       "metrics": {
-        "stars": 501,
-        "comments": 341,
+        "stars": 742,
+        "comments": 439,
         "favorites": 0
       },
       "archivedAt": null,
@@ -216,11 +348,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-coding",
-        "ai-tools",
-        "engineering-discipline",
-        "software-engineering",
-        "technical-debt"
+        "hackernews"
       ],
       "title": {
         "zh": "AI 需要更多的工程纪律，而不是更少",
@@ -228,7 +356,7 @@
       },
       "summary": {
         "zh": "文章指出 AI 编码工具虽然提高了代码生成速度，但反而要求开发者具备更严格的工程纪律（如测试、审查和可观测性），以避免产生难以维护的技术债务。",
-        "en": "The article argues that while AI coding tools accelerate code generation, they actually demand stricter engineering discipline—such as rigorous testing, code review, and observability—to prevent unmanageable technical debt."
+        "en": "文章指出 AI 编码工具虽然提高了代码生成速度，但反而要求开发者具备更严格的工程纪律（如测试、审查和可观测性），以避免产生难以维护的技术债务。"
       },
       "publishedAt": "2026-06-17T14:20:44.000Z",
       "date": "2026-06-17",
@@ -236,11 +364,46 @@
       "curated": "ai",
       "aiScore": 90,
       "aiReason": "Honeycomb CTO 深度探讨 AI 编码工具对软件工程纪律的实质影响，观点犀利且切中当下 AI 辅助编程的痛点，极具启发性。",
-      "hotScore": 1029.6,
+      "hotScore": 1188,
       "metrics": {
-        "stars": 348,
-        "comments": 170,
+        "stars": 396,
+        "comments": 198,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-3922930",
+      "url": "https://dev.to/pablonax/how-i-use-premortems-with-claude-and-codex-46mm",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-coding",
+        "claude",
+        "code-review",
+        "llm",
+        "workflow"
+      ],
+      "title": {
+        "zh": "我如何使用 Claude 和 Codex 进行事前验尸分析",
+        "en": "How I use premortems with Claude and Codex"
+      },
+      "summary": {
+        "zh": "作者分享了在代码审查前使用 Claude 和 Codex 进行“事前验尸”分析的工作流，以解决不信任默认审查提示词的问题，从而更早地发现潜在代码缺陷。",
+        "en": "The author shares a workflow for conducting premortems with Claude and Codex before code reviews to address distrust in default review prompts, aiming to catch potential code defects earlier."
+      },
+      "publishedAt": "2026-06-17T10:19:30Z",
+      "date": "2026-06-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章探讨了结合 LLM 进行代码审查前风险分析的实用工作流，切中 AI 辅助编程痛点，具有较好的实践指导价值。",
+      "hotScore": 158.4,
+      "metrics": {
+        "stars": 40,
+        "comments": 4,
+        "favorites": 40
       },
       "archivedAt": null,
       "archivedReason": null
@@ -267,10 +430,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "知名评测机构发布的开源大模型基准测试报告，数据详实且对开发者选型具有较高实用价值，社区热度高。",
-      "hotScore": 2355.6,
+      "hotScore": 2547.6,
       "metrics": {
-        "stars": 802,
-        "comments": 387,
+        "stars": 860,
+        "comments": 421,
         "favorites": 0
       },
       "archivedAt": null,
@@ -298,10 +461,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "Anthropic 官方发布的 AI 原生创业指南，虽偏向产品与商业战略，但对理解 AI 时代产品构建逻辑及 LLM 应用落地具有较高参考价值。",
-      "hotScore": 811.2,
+      "hotScore": 871.2,
       "metrics": {
-        "stars": 214,
-        "comments": 154,
+        "stars": 234,
+        "comments": 164,
         "favorites": 0
       },
       "archivedAt": null,
@@ -360,10 +523,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "GrapheneOS 是 Android 隐私与安全领域的标杆项目，其底层系统移植与适配工作具有较高的技术深度与实用价值，且为官方一手资讯。",
-      "hotScore": 3222,
+      "hotScore": 3298.8,
       "metrics": {
-        "stars": 978,
-        "comments": 569,
+        "stars": 997,
+        "comments": 584,
         "favorites": 0
       },
       "archivedAt": null,
@@ -587,11 +750,11 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "文章深入探讨了基于 GraphRAG 和 MCP 构建代码 Agent 的工程实践与哲学，反思了 LLM 上下文局限并提出了务实的设计原则，具有较高的技术深度与实战参考价值。",
-      "hotScore": 122.4,
+      "hotScore": 126,
       "metrics": {
-        "stars": 24,
+        "stars": 25,
         "comments": 10,
-        "favorites": 24
+        "favorites": 25
       },
       "archivedAt": null,
       "archivedReason": null

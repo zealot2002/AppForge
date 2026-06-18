@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-18T02:42:01.125Z",
-  "exportedAt": "2026-06-18T02:49:16.060Z",
+  "runAt": "2026-06-18T14:47:51.633Z",
+  "exportedAt": "2026-06-18T14:55:19.789Z",
   "sources": {
-    "devto": 7,
-    "hackernews": 21
+    "devto": 8,
+    "hackernews": 23
   },
   "sync": {
-    "inserted": 12,
+    "inserted": 14,
     "updated": 0,
-    "skipped_archived": 8,
+    "skipped_archived": 5,
     "skipped_stale": 4,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 4
+    "skipped_published": 8
   },
   "funnel": {
-    "candidates": 28,
-    "evaluated": 28,
+    "candidates": 31,
+    "evaluated": 31,
     "hardFiltered": null,
-    "llmJudged": 12,
-    "published": 84,
-    "publishedThisRun": 7,
-    "rejected": 5,
-    "rejectedTotal": 133,
-    "passRate": 25,
+    "llmJudged": 14,
+    "published": 89,
+    "publishedThisRun": 5,
+    "rejected": 9,
+    "rejectedTotal": 142,
+    "passRate": 16.1,
     "skipped": 0,
     "errors": 0
   },
@@ -141,100 +141,116 @@
   },
   "published": [
     {
-      "id": "hn-48571526",
-      "title": "Volkswagen started blocking GrapheneOS users",
+      "id": "hn-48580209",
+      "title": "Local Qwen isn't a worse Opus, it's a different tool",
       "score": 85,
-      "reason": "反映了 Android 应用安全合规检测与隐私定制 ROM 之间的真实技术对抗，社区讨论具有较高的逆向分析与兼容性排查价值。",
-      "source": "hackernews",
-      "category": "android"
-    },
-    {
-      "id": "hn-48570948",
-      "title": "AI demands more engineering discipline. Not less",
-      "score": 90,
-      "reason": "Honeycomb CTO 深度探讨 AI 编码工具对软件工程纪律的实质影响，观点犀利且切中当下 AI 辅助编程的痛点，极具启发性。",
+      "reason": "文章由知名开源作者撰写，深入对比了本地与云端大模型的定位差异，具有较高的实用价值和社区讨论热度，非标题党。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-48576824",
-      "title": "A robot is sprinting towards you. Do you want it running on Claude or Grok?",
-      "score": 78,
-      "reason": "文章通过生动的假设场景探讨大模型在实时机器人控制等 Agent 任务中的表现，具备实质性的模型评测与技术洞察，虽标题略带噱头但内容扎实。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48572553",
-      "title": "Launch HN: Adam (YC W25) – Open-Source AI CAD",
-      "score": 80,
-      "reason": "YC W25 孵化的开源 AI CAD 项目，结合了 AI 与硬核工业设计，具有较高技术门槛与实用价值，非标题党。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48571811",
-      "title": "Agentic coding deserves more than a chat box bolted onto VS Code",
+      "id": "hn-48578894",
+      "title": "ChatGPT's image generator can be manipulated to produce violent, sexual content",
       "score": 75,
-      "reason": "文章直击当前 AI 编码工具的架构痛点，提出了原生的 Agentic 开发环境理念，具有较高的行业探讨价值与时效性。",
+      "reason": "文章深入探讨了大模型图像生成器的安全漏洞与提示词操纵技术，具有较高的 AI 安全研究价值，非标题党。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-48573757",
-      "title": "Using AI to improve a challenging reaction in medicinal chemistry",
-      "score": 80,
-      "reason": "文章展示了 AI Agent 在物理世界（化学实验室）的前沿应用，技术深度与原创性高，虽非移动开发但属于高质量的 AI 探索案例。",
+      "id": "devto-3922930",
+      "title": "How I use premortems with Claude and Codex",
+      "score": 75,
+      "reason": "文章探讨了结合 LLM 进行代码审查前风险分析的实用工作流，切中 AI 辅助编程痛点，具有较好的实践指导价值。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48579913",
+      "title": "AI Compute Extensions (ACE) Specification",
+      "score": 75,
+      "reason": "作为 x86 架构下的 AI 硬件加速底层规范，具有极高的技术权威性与行业指导价值，内容硬核且非标题党。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-48571851",
-      "title": "TREX: An AI code reviewer that runs your code",
-      "score": 80,
-      "reason": "介绍了结合代码执行能力的 AI 代码审查工具 TREX，通过动态运行代码提升 LLM 审查的准确性，具有较高的工程实用价值。",
+      "id": "hn-48583703",
+      "title": "We built a persistent agent memory layer on Elasticsearch with 0.89 recall",
+      "score": 85,
+      "reason": "来自 Elastic 官方博客的深度工程实践，详细探讨了基于 ES 构建 Agent 记忆层的技术细节与召回率优化，具有很高的实用价值和技术深度。",
       "source": "hackernews",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48575462",
-      "title": "Windows 11 25H2 – I'm so happy to not be using this",
-      "score": 10,
-      "reason": "分数 10 < 75",
+      "id": "hn-48553876",
+      "title": "The 2-Year Apartment Rule",
+      "score": 15,
+      "reason": "分数 15 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48571016",
-      "title": "Pentagon boasts of using AI to write reports mandated by Congress (1.5mil users)",
-      "score": 25,
-      "reason": "分数 25 < 75",
+      "id": "hn-48580686",
+      "title": "SteamOS Linux 3.8 released as stable",
+      "score": 15,
+      "reason": "分数 15 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48577208",
-      "title": "Leaked financial docs show OpenAI is losing billions of dollars a year",
-      "score": 35,
-      "reason": "分数 35 < 75",
+      "id": "hn-48580466",
+      "title": "Apple boss Tim Cook says prices to rise due to memory chip costs",
+      "score": 20,
+      "reason": "分数 20 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "devto-3908147",
-      "title": "How to Test a Food Delivery App: 30 Test Cases from Order to Doorstep",
+      "id": "hn-48581489",
+      "title": "The Australian Government to Require SMS/MMS Sender ID Registraion",
+      "score": 45,
+      "reason": "分数 45 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48575451",
+      "title": "The hacker sent by Anthropic to calm the government's nerves about AI safety",
+      "score": 45,
+      "reason": "分数 45 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48576395",
+      "title": "Loreline – Tools for writing interactive fiction",
+      "score": 45,
+      "reason": "分数 45 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3867038",
+      "title": "Tower Before Dusk: I Built a Puzzle Game for Humans and AI",
       "score": 45,
       "reason": "分数 45 < 75",
       "source": "devto",
       "method": "llm"
     },
     {
-      "id": "hn-48573435",
-      "title": "The Competitive Moat That AI Can't Replicate",
-      "score": 65,
-      "reason": "分数 65 < 75",
+      "id": "devto-3926659",
+      "title": "Who Here Has Worked with Legacy? The Longer You Wait, the Worse It Gets",
+      "score": 55,
+      "reason": "分数 55 < 75",
+      "source": "devto",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48584135",
+      "title": "Emacs 31 Is Around the Corner: The Changes I'm Daily Driving",
+      "score": 60,
+      "reason": "分数 60 < 75",
       "source": "hackernews",
       "method": "llm"
     }
