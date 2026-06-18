@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-17T14:51:42.780Z",
-  "exportedAt": "2026-06-17T14:55:51.417Z",
+  "runAt": "2026-06-18T02:42:01.125Z",
+  "exportedAt": "2026-06-18T02:49:16.060Z",
   "sources": {
     "devto": 7,
-    "hackernews": 22
+    "hackernews": 21
   },
   "sync": {
-    "inserted": 8,
+    "inserted": 12,
     "updated": 0,
-    "skipped_archived": 10,
-    "skipped_stale": 2,
+    "skipped_archived": 8,
+    "skipped_stale": 4,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 9
+    "skipped_published": 4
   },
   "funnel": {
-    "candidates": 29,
-    "evaluated": 29,
+    "candidates": 28,
+    "evaluated": 28,
     "hardFiltered": null,
-    "llmJudged": 8,
-    "published": 77,
-    "publishedThisRun": 2,
-    "rejected": 6,
-    "rejectedTotal": 128,
-    "passRate": 6.9,
+    "llmJudged": 12,
+    "published": 84,
+    "publishedThisRun": 7,
+    "rejected": 5,
+    "rejectedTotal": 133,
+    "passRate": 25,
     "skipped": 0,
     "errors": 0
   },
@@ -141,69 +141,101 @@
   },
   "published": [
     {
-      "id": "hn-48567759",
-      "title": "GLM-5.2 is the new leading open weights model on Artificial Analysis",
-      "score": 82,
-      "reason": "知名评测机构发布的开源大模型基准测试报告，数据详实且对开发者选型具有较高实用价值，社区热度高。",
+      "id": "hn-48571526",
+      "title": "Volkswagen started blocking GrapheneOS users",
+      "score": 85,
+      "reason": "反映了 Android 应用安全合规检测与隐私定制 ROM 之间的真实技术对抗，社区讨论具有较高的逆向分析与兼容性排查价值。",
+      "source": "hackernews",
+      "category": "android"
+    },
+    {
+      "id": "hn-48570948",
+      "title": "AI demands more engineering discipline. Not less",
+      "score": 90,
+      "reason": "Honeycomb CTO 深度探讨 AI 编码工具对软件工程纪律的实质影响，观点犀利且切中当下 AI 辅助编程的痛点，极具启发性。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-48566832",
-      "title": "The founder's playbook: Building an AI-native startup",
+      "id": "hn-48576824",
+      "title": "A robot is sprinting towards you. Do you want it running on Claude or Grok?",
+      "score": 78,
+      "reason": "文章通过生动的假设场景探讨大模型在实时机器人控制等 Agent 任务中的表现，具备实质性的模型评测与技术洞察，虽标题略带噱头但内容扎实。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48572553",
+      "title": "Launch HN: Adam (YC W25) – Open-Source AI CAD",
       "score": 80,
-      "reason": "Anthropic 官方发布的 AI 原生创业指南，虽偏向产品与商业战略，但对理解 AI 时代产品构建逻辑及 LLM 应用落地具有较高参考价值。",
+      "reason": "YC W25 孵化的开源 AI CAD 项目，结合了 AI 与硬核工业设计，具有较高技术门槛与实用价值，非标题党。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48571811",
+      "title": "Agentic coding deserves more than a chat box bolted onto VS Code",
+      "score": 75,
+      "reason": "文章直击当前 AI 编码工具的架构痛点，提出了原生的 Agentic 开发环境理念，具有较高的行业探讨价值与时效性。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48573757",
+      "title": "Using AI to improve a challenging reaction in medicinal chemistry",
+      "score": 80,
+      "reason": "文章展示了 AI Agent 在物理世界（化学实验室）的前沿应用，技术深度与原创性高，虽非移动开发但属于高质量的 AI 探索案例。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48571851",
+      "title": "TREX: An AI code reviewer that runs your code",
+      "score": 80,
+      "reason": "介绍了结合代码执行能力的 AI 代码审查工具 TREX，通过动态运行代码提升 LLM 审查的准确性，具有较高的工程实用价值。",
       "source": "hackernews",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48531590",
-      "title": "Abandoned and Little-Known Airfields",
-      "score": 0,
-      "reason": "分数 0 < 75",
+      "id": "hn-48575462",
+      "title": "Windows 11 25H2 – I'm so happy to not be using this",
+      "score": 10,
+      "reason": "分数 10 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48564696",
-      "title": "Stop Killing Games fails to secure EU law despite 1.3M signatures",
-      "score": 5,
-      "reason": "分数 5 < 75",
+      "id": "hn-48571016",
+      "title": "Pentagon boasts of using AI to write reports mandated by Congress (1.5mil users)",
+      "score": 25,
+      "reason": "分数 25 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48569278",
-      "title": "Sixty percent of US consumers say 'AI' in brand messaging is a turnoff",
-      "score": 20,
-      "reason": "分数 20 < 75",
+      "id": "hn-48577208",
+      "title": "Leaked financial docs show OpenAI is losing billions of dollars a year",
+      "score": 35,
+      "reason": "分数 35 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "devto-3882272",
-      "title": "Has Sloan Flagged Your Article Lately?",
-      "score": 40,
-      "reason": "分数 40 < 75",
+      "id": "devto-3908147",
+      "title": "How to Test a Food Delivery App: 30 Test Cases from Order to Doorstep",
+      "score": 45,
+      "reason": "分数 45 < 75",
       "source": "devto",
       "method": "llm"
     },
     {
-      "id": "hn-48567004",
-      "title": "GLM 5.2 Performance Benchmarks",
-      "score": 60,
-      "reason": "分数 60 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "devto-3903687",
-      "title": "Turning Gemma 4 into an Old Korean Translator",
+      "id": "hn-48573435",
+      "title": "The Competitive Moat That AI Can't Replicate",
       "score": 65,
       "reason": "分数 65 < 75",
-      "source": "devto",
+      "source": "hackernews",
       "method": "llm"
     }
   ]

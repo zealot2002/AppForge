@@ -1,18 +1,257 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-17T14:55:51.375Z",
+  "exportedAt": "2026-06-18T02:49:16.018Z",
   "articles": [
+    {
+      "id": "hn-48576824",
+      "url": "https://openrouter.ai/blog/insights/royale-last-agent-standing/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "llm",
+        "model-evaluation",
+        "robotics"
+      ],
+      "title": {
+        "zh": "一个机器人正向你冲来。你希望它运行的是 Claude 还是 Grok？",
+        "en": "A robot is sprinting towards you. Do you want it running on Claude or Grok?"
+      },
+      "summary": {
+        "zh": "本文来自 OpenRouter，评估了不同大语言模型（如 Claude 和 Grok）在机器人控制等高风险、实时 Agent 场景下的性能、延迟和推理能力。文章基于实证测试，为自主 Agent 的模型选择提供了技术洞察。",
+        "en": "This article from OpenRouter evaluates the performance, latency, and reasoning capabilities of different LLMs (like Claude and Grok) in high-stakes, real-time agent scenarios such as robotics control. It provides insights into selecting the right model for autonomous agents based on empirical testing."
+      },
+      "publishedAt": "2026-06-17T21:00:07.000Z",
+      "date": "2026-06-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 78,
+      "aiReason": "文章通过生动的假设场景探讨大模型在实时机器人控制等 Agent 任务中的表现，具备实质性的模型评测与技术洞察，虽标题略带噱头但内容扎实。",
+      "hotScore": 745.2,
+      "metrics": {
+        "stars": 177,
+        "comments": 148,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48573757",
+      "url": "https://openai.com/index/ai-chemist-improves-reaction/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "automation",
+        "chemistry",
+        "llm"
+      ],
+      "title": {
+        "zh": "使用 AI 改进药物化学中具有挑战性的反应",
+        "en": "Using AI to improve a challenging reaction in medicinal chemistry"
+      },
+      "summary": {
+        "zh": "OpenAI 展示了如何利用 AI 代理自主设计、执行并优化药物化学中的复杂反应，结合了大型语言模型与自动化实验室机器人。",
+        "en": "OpenAI demonstrates how an AI agent can autonomously design, execute, and optimize challenging reactions in medicinal chemistry by combining LLMs with automated lab robotics."
+      },
+      "publishedAt": "2026-06-17T17:34:20.000Z",
+      "date": "2026-06-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "文章展示了 AI Agent 在物理世界（化学实验室）的前沿应用，技术深度与原创性高，虽非移动开发但属于高质量的 AI 探索案例。",
+      "hotScore": 124.8,
+      "metrics": {
+        "stars": 50,
+        "comments": 18,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48572553",
+      "url": "https://github.com/Adam-CAD/CADAM",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "cad",
+        "generative-design",
+        "open-source",
+        "yc"
+      ],
+      "title": {
+        "zh": "Launch HN: Adam (YC W25) – 开源 AI CAD",
+        "en": "Launch HN: Adam (YC W25) – Open-Source AI CAD"
+      },
+      "summary": {
+        "zh": "YC W25 孵化项目 Adam 推出开源 AI CAD 工具，旨在通过人工智能辅助或自动化计算机辅助设计流程。该项目展示了 AI 在 3D 建模与工业设计领域的硬核应用探索，具有较高的技术门槛。",
+        "en": "Adam, a YC W25 startup, launches an open-source AI CAD tool designed to assist or automate computer-aided design workflows using artificial intelligence. The project showcases the advanced application of AI in 3D modeling and industrial design, demonstrating high technical barriers and practical value."
+      },
+      "publishedAt": "2026-06-17T16:14:04.000Z",
+      "date": "2026-06-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "YC W25 孵化的开源 AI CAD 项目，结合了 AI 与硬核工业设计，具有较高技术门槛与实用价值，非标题党。",
+      "hotScore": 493.2,
+      "metrics": {
+        "stars": 159,
+        "comments": 84,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48571851",
+      "url": "https://www.greptile.com/blog/trex-code-execution",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "code-execution",
+        "code-review",
+        "developer-tools",
+        "llm"
+      ],
+      "title": {
+        "zh": "TREX：一款能够运行代码的 AI 审查工具",
+        "en": "TREX: An AI code reviewer that runs your code"
+      },
+      "summary": {
+        "zh": "本文介绍了 TREX，一款能够动态执行代码的 AI 代码审查工具。它通过结合代码执行环境与 LLM，在审查过程中验证代码逻辑和运行测试，从而提供比纯静态分析更准确的反馈。",
+        "en": "This article introduces TREX, an AI code reviewer that dynamically executes code. By combining a code execution environment with LLMs, it verifies logic and runs tests during the review process, providing more accurate feedback than pure static analysis."
+      },
+      "publishedAt": "2026-06-17T15:29:01.000Z",
+      "date": "2026-06-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "介绍了结合代码执行能力的 AI 代码审查工具 TREX，通过动态运行代码提升 LLM 审查的准确性，具有较高的工程实用价值。",
+      "hotScore": 97.2,
+      "metrics": {
+        "stars": 51,
+        "comments": 10,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48571811",
+      "url": "https://github.com/evanklem/polypore",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "coding-agent",
+        "developer-tools",
+        "ide",
+        "llm"
+      ],
+      "title": {
+        "zh": "Agentic 编码不应只是 VS Code 上拼凑的聊天框",
+        "en": "Agentic coding deserves more than a chat box bolted onto VS Code"
+      },
+      "summary": {
+        "zh": "本文反思了当前将 AI 聊天框简单拼凑到 VS Code 中的编码模式局限性，并介绍了 Polypore 项目，旨在为 Agentic 编码提供更原生、深度的开发环境。",
+        "en": "This article reflects on the limitations of simply bolting AI chat boxes onto VS Code, and introduces the Polypore project, which aims to provide a more native and deeply integrated development environment for agentic coding."
+      },
+      "publishedAt": "2026-06-17T15:26:29.000Z",
+      "date": "2026-06-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章直击当前 AI 编码工具的架构痛点，提出了原生的 Agentic 开发环境理念，具有较高的行业探讨价值与时效性。",
+      "hotScore": 184.8,
+      "metrics": {
+        "stars": 73,
+        "comments": 27,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48571526",
+      "url": "https://discuss.grapheneos.org/d/35949-volkswagen-app?page=3",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "android",
+        "app-compatibility",
+        "device-attestation",
+        "privacy",
+        "security"
+      ],
+      "title": {
+        "zh": "大众汽车开始封禁 GrapheneOS 用户",
+        "en": "Volkswagen started blocking GrapheneOS users"
+      },
+      "summary": {
+        "zh": "大众汽车官方 App 开始检测并封禁运行 GrapheneOS 的设备。GrapheneOS 社区正在深入分析其检测机制（如设备指纹或完整性 API）并探讨应对方案。",
+        "en": "Volkswagen's official app has started detecting and blocking devices running GrapheneOS. The community is actively analyzing the detection mechanisms, such as device fingerprinting, and discussing workarounds."
+      },
+      "publishedAt": "2026-06-17T15:04:47.000Z",
+      "date": "2026-06-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "反映了 Android 应用安全合规检测与隐私定制 ROM 之间的真实技术对抗，社区讨论具有较高的逆向分析与兼容性排查价值。",
+      "hotScore": 1828.8,
+      "metrics": {
+        "stars": 501,
+        "comments": 341,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48570948",
+      "url": "https://charitydotwtf.substack.com/p/ai-demands-more-engineering-discipline",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-coding",
+        "ai-tools",
+        "engineering-discipline",
+        "software-engineering",
+        "technical-debt"
+      ],
+      "title": {
+        "zh": "AI 需要更多的工程纪律，而不是更少",
+        "en": "AI demands more engineering discipline. Not less"
+      },
+      "summary": {
+        "zh": "文章指出 AI 编码工具虽然提高了代码生成速度，但反而要求开发者具备更严格的工程纪律（如测试、审查和可观测性），以避免产生难以维护的技术债务。",
+        "en": "The article argues that while AI coding tools accelerate code generation, they actually demand stricter engineering discipline—such as rigorous testing, code review, and observability—to prevent unmanageable technical debt."
+      },
+      "publishedAt": "2026-06-17T14:20:44.000Z",
+      "date": "2026-06-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 90,
+      "aiReason": "Honeycomb CTO 深度探讨 AI 编码工具对软件工程纪律的实质影响，观点犀利且切中当下 AI 辅助编程的痛点，极具启发性。",
+      "hotScore": 1029.6,
+      "metrics": {
+        "stars": 348,
+        "comments": 170,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48567759",
       "url": "https://artificialanalysis.ai/articles/glm-5-2-is-the-new-leading-open-weights-model-on-the-artificial-analysis-intelligence-index",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "benchmark",
-        "glm",
-        "llm",
-        "model-evaluation",
-        "open-weights"
+        "hackernews"
       ],
       "title": {
         "zh": "GLM-5.2 成为 Artificial Analysis 智能指数中领先的开源权重模型",
@@ -20,7 +259,7 @@
       },
       "summary": {
         "zh": "Artificial Analysis 发布最新评测，指出 GLM-5.2 已成为其智能指数中领先的开源权重模型。文章提供了详细的基准测试数据与性能对比，为开发者选择开源大模型提供客观参考。",
-        "en": "Artificial Analysis releases its latest evaluation, highlighting GLM-5.2 as the new leading open-weights model on its intelligence index. The article provides detailed benchmark data and performance comparisons, offering valuable insights for developers selecting open-source LLMs."
+        "en": "Artificial Analysis 发布最新评测，指出 GLM-5.2 已成为其智能指数中领先的开源权重模型。文章提供了详细的基准测试数据与性能对比，为开发者选择开源大模型提供客观参考。"
       },
       "publishedAt": "2026-06-17T09:12:00.000Z",
       "date": "2026-06-17",
@@ -28,10 +267,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "知名评测机构发布的开源大模型基准测试报告，数据详实且对开发者选型具有较高实用价值，社区热度高。",
-      "hotScore": 1387.2,
+      "hotScore": 2355.6,
       "metrics": {
-        "stars": 439,
-        "comments": 239,
+        "stars": 802,
+        "comments": 387,
         "favorites": 0
       },
       "archivedAt": null,
@@ -43,10 +282,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-native",
-        "ai-startup",
-        "llm",
-        "product-management"
+        "hackernews"
       ],
       "title": {
         "zh": "创始人手册：构建 AI 原生初创公司",
@@ -54,7 +290,7 @@
       },
       "summary": {
         "zh": "Anthropic 官方分享的 AI 原生初创公司构建指南，探讨了在 AI 时代如何从产品定义、技术选型到商业模式打造具有竞争力的 AI 产品。",
-        "en": "An official playbook from Anthropic on building an AI-native startup, exploring how to define products, choose tech stacks, and build competitive AI businesses in the AI era."
+        "en": "Anthropic 官方分享的 AI 原生初创公司构建指南，探讨了在 AI 时代如何从产品定义、技术选型到商业模式打造具有竞争力的 AI 产品。"
       },
       "publishedAt": "2026-06-17T07:04:42.000Z",
       "date": "2026-06-17",
@@ -62,10 +298,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "Anthropic 官方发布的 AI 原生创业指南，虽偏向产品与商业战略，但对理解 AI 时代产品构建逻辑及 LLM 应用落地具有较高参考价值。",
-      "hotScore": 619.2,
+      "hotScore": 811.2,
       "metrics": {
-        "stars": 138,
-        "comments": 126,
+        "stars": 214,
+        "comments": 154,
         "favorites": 0
       },
       "archivedAt": null,
@@ -124,10 +360,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "GrapheneOS 是 Android 隐私与安全领域的标杆项目，其底层系统移植与适配工作具有较高的技术深度与实用价值，且为官方一手资讯。",
-      "hotScore": 2790,
+      "hotScore": 3222,
       "metrics": {
-        "stars": 903,
-        "comments": 474,
+        "stars": 978,
+        "comments": 569,
         "favorites": 0
       },
       "archivedAt": null,
@@ -351,11 +587,11 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "文章深入探讨了基于 GraphRAG 和 MCP 构建代码 Agent 的工程实践与哲学，反思了 LLM 上下文局限并提出了务实的设计原则，具有较高的技术深度与实战参考价值。",
-      "hotScore": 118.8,
+      "hotScore": 122.4,
       "metrics": {
-        "stars": 23,
+        "stars": 24,
         "comments": 10,
-        "favorites": 23
+        "favorites": 24
       },
       "archivedAt": null,
       "archivedReason": null
