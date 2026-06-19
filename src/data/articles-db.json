@@ -1,18 +1,85 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-19T03:03:51.766Z",
+  "exportedAt": "2026-06-19T14:45:44.470Z",
   "articles": [
+    {
+      "id": "hn-48595511",
+      "url": "https://www.jvm-weekly.com/p/project-valhalla-explained-how-a",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "java",
+        "jdk28",
+        "jvm",
+        "performance",
+        "project-valhalla",
+        "value-types"
+      ],
+      "title": {
+        "zh": "Project Valhalla 解析：十年磨一剑，终在 JDK 28 落地",
+        "en": "Project Valhalla, Explained: How a Decade of Work Arrives in JDK 28"
+      },
+      "summary": {
+        "zh": "本文深入解析了 JVM 重大底层项目 Project Valhalla 的核心特性（如值类型和泛型特化），并探讨其历经十年演进后在 JDK 28 中落地的技术细节与性能影响。",
+        "en": "This article provides an in-depth analysis of Project Valhalla, a major JVM initiative introducing value types and generic specialization, detailing its decade-long evolution and performance impact upon landing in JDK 28."
+      },
+      "publishedAt": "2026-06-19T06:35:57.000Z",
+      "date": "2026-06-19",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "深入解析 JVM 重大底层演进 Project Valhalla，对依赖 Java/Kotlin 生态的 Android 开发者理解底层内存模型与性能优化具有重要参考价值。",
+      "hotScore": 1029.6,
+      "metrics": {
+        "stars": 333,
+        "comments": 175,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48593731",
+      "url": "https://simonwillison.net/2026/Jun/18/datasette-apps/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "datasette",
+        "html",
+        "python",
+        "sqlite",
+        "web-development"
+      ],
+      "title": {
+        "zh": "Datasette Apps：在 Datasette 内部托管自定义 HTML 应用",
+        "en": "Datasette Apps: Host custom HTML applications inside Datasette"
+      },
+      "summary": {
+        "zh": "Simon Willison 介绍了 Datasette Apps 功能，允许开发者在 Datasette 实例内部直接托管自定义 HTML 应用程序，实现数据探索与前端应用的无缝结合。",
+        "en": "Simon Willison introduces Datasette Apps, a feature allowing developers to host custom HTML applications directly within a Datasette instance, seamlessly integrating data exploration with frontend apps."
+      },
+      "publishedAt": "2026-06-19T01:06:27.000Z",
+      "date": "2026-06-19",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "出自知名开发者 Simon Willison，内容硬核实用，虽非纯移动开发，但作为 AI 数据工具生态的高质量扩展，符合 AI 类内容从宽收录标准。",
+      "hotScore": 277.2,
+      "metrics": {
+        "stars": 111,
+        "comments": 40,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48592163",
       "url": "https://blog.modelcontextprotocol.io/posts/enterprise-managed-auth/",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "authentication",
-        "enterprise-security",
-        "mcp",
-        "oauth"
+        "hackernews"
       ],
       "title": {
         "zh": "MCP 的零接触 OAuth 认证",
@@ -20,7 +87,7 @@
       },
       "summary": {
         "zh": "MCP 官方博客介绍了为企业级应用设计的零接触 OAuth 认证方案，旨在简化模型上下文协议在受管环境中的安全接入与授权流程。",
-        "en": "The official MCP blog introduces a zero-touch OAuth authentication solution designed for enterprise applications, aiming to simplify secure access and authorization flows for the Model Context Protocol in managed environments."
+        "en": "MCP 官方博客介绍了为企业级应用设计的零接触 OAuth 认证方案，旨在简化模型上下文协议在受管环境中的安全接入与授权流程。"
       },
       "publishedAt": "2026-06-18T21:54:10.000Z",
       "date": "2026-06-18",
@@ -28,10 +95,10 @@
       "curated": "ai",
       "aiScore": 88,
       "aiReason": "MCP 官方发布的企业级认证方案，直击 AI Agent 落地企业的安全授权痛点，技术扎实且极具实用价值。",
-      "hotScore": 308.4,
+      "hotScore": 549.6,
       "metrics": {
-        "stars": 113,
-        "comments": 48,
+        "stars": 221,
+        "comments": 79,
         "favorites": 0
       },
       "archivedAt": null,
@@ -94,10 +161,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "来自 Elastic 官方博客的深度工程实践，详细探讨了基于 ES 构建 Agent 记忆层的技术细节与召回率优化，具有很高的实用价值和技术深度。",
-      "hotScore": 241.2,
+      "hotScore": 267.6,
       "metrics": {
-        "stars": 96,
-        "comments": 35,
+        "stars": 109,
+        "comments": 38,
         "favorites": 0
       },
       "archivedAt": null,
@@ -125,10 +192,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章由知名开源作者撰写，深入对比了本地与云端大模型的定位差异，具有较高的实用价值和社区讨论热度，非标题党。",
-      "hotScore": 1423.2,
+      "hotScore": 1467.6,
       "metrics": {
-        "stars": 454,
-        "comments": 244,
+        "stars": 470,
+        "comments": 251,
         "favorites": 0
       },
       "archivedAt": null,
@@ -278,11 +345,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "llm",
-        "protocol",
-        "resource-discovery",
-        "specification"
+        "hackernews"
       ],
       "title": {
         "zh": "智能体资源发现规范",
@@ -290,7 +353,7 @@
       },
       "summary": {
         "zh": "本文介绍了智能体资源发现规范，旨在为 AI 智能体提供标准化的方式来发现、访问和交互外部资源与工具。该规范致力于解决当前 Agent 生态中资源接入碎片化的问题，提升多智能体系统的互操作性。",
-        "en": "This article introduces the Agentic Resource Discovery Specification, providing a standardized approach for AI agents to discover and interact with external resources. It aims to address resource integration fragmentation in the current agent ecosystem and improve interoperability."
+        "en": "本文介绍了智能体资源发现规范，旨在为 AI 智能体提供标准化的方式来发现、访问和交互外部资源与工具。该规范致力于解决当前 Agent 生态中资源接入碎片化的问题，提升多智能体系统的互操作性。"
       },
       "publishedAt": "2026-06-17T17:03:17.000Z",
       "date": "2026-06-17",
@@ -298,10 +361,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "提出了一种针对 AI Agent 资源发现的新规范，切中当前 Agent 生态工具接入碎片化的痛点，具有较高的前瞻性和实用价值。",
-      "hotScore": 117.6,
+      "hotScore": 148.8,
       "metrics": {
-        "stars": 53,
-        "comments": 15,
+        "stars": 70,
+        "comments": 18,
         "favorites": 0
       },
       "archivedAt": null,
@@ -329,9 +392,9 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "YC W25 孵化的开源 AI CAD 项目，结合了 AI 与硬核工业设计，具有较高技术门槛与实用价值，非标题党。",
-      "hotScore": 596.4,
+      "hotScore": 600,
       "metrics": {
-        "stars": 206,
+        "stars": 209,
         "comments": 97,
         "favorites": 0
       },
@@ -526,10 +589,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "知名评测机构发布的开源大模型基准测试报告，数据详实且对开发者选型具有较高实用价值，社区热度高。",
-      "hotScore": 2611.2,
+      "hotScore": 2636.4,
       "metrics": {
-        "stars": 877,
-        "comments": 433,
+        "stars": 883,
+        "comments": 438,
         "favorites": 0
       },
       "archivedAt": null,

@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-19T02:58:13.695Z",
-  "exportedAt": "2026-06-19T03:03:51.809Z",
+  "runAt": "2026-06-19T14:43:14.243Z",
+  "exportedAt": "2026-06-19T14:45:44.514Z",
   "sources": {
-    "devto": 7,
-    "hackernews": 17
+    "devto": 5,
+    "hackernews": 19
   },
   "sync": {
-    "inserted": 10,
+    "inserted": 4,
     "updated": 0,
-    "skipped_archived": 6,
-    "skipped_stale": 2,
+    "skipped_archived": 10,
+    "skipped_stale": 3,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 6
+    "skipped_published": 7
   },
   "funnel": {
     "candidates": 24,
     "evaluated": 24,
     "hardFiltered": null,
-    "llmJudged": 10,
-    "published": 92,
-    "publishedThisRun": 3,
-    "rejected": 7,
-    "rejectedTotal": 149,
-    "passRate": 12.5,
+    "llmJudged": 4,
+    "published": 94,
+    "publishedThisRun": 2,
+    "rejected": 2,
+    "rejectedTotal": 151,
+    "passRate": 8.3,
     "skipped": 0,
     "errors": 0
   },
@@ -141,85 +141,37 @@
   },
   "published": [
     {
-      "id": "hn-48586005",
-      "title": "Migrate from OpenClaw",
+      "id": "hn-48595511",
+      "title": "Project Valhalla, Explained: How a Decade of Work Arrives in JDK 28",
+      "score": 85,
+      "reason": "深入解析 JVM 重大底层演进 Project Valhalla，对依赖 Java/Kotlin 生态的 Android 开发者理解底层内存模型与性能优化具有重要参考价值。",
+      "source": "hackernews",
+      "category": "android"
+    },
+    {
+      "id": "hn-48593731",
+      "title": "Datasette Apps: Host custom HTML applications inside Datasette",
       "score": 75,
-      "reason": "作为官方迁移文档，内容聚焦且实用，对 Hermes Agent 及 AI Agent 开发者具有直接的迁移参考价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48592163",
-      "title": "Zero-Touch OAuth for MCP",
-      "score": 88,
-      "reason": "MCP 官方发布的企业级认证方案，直击 AI Agent 落地企业的安全授权痛点，技术扎实且极具实用价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48573268",
-      "title": "Agentic Resource Discovery Specification",
-      "score": 80,
-      "reason": "提出了一种针对 AI Agent 资源发现的新规范，切中当前 Agent 生态工具接入碎片化的痛点，具有较高的前瞻性和实用价值。",
+      "reason": "出自知名开发者 Simon Willison，内容硬核实用，虽非纯移动开发，但作为 AI 数据工具生态的高质量扩展，符合 AI 类内容从宽收录标准。",
       "source": "hackernews",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48588216",
-      "title": "The founder of Craigslist has given away half a billion dollars",
-      "score": 5,
-      "reason": "分数 5 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48552767",
-      "title": "Notes from tired Egyptian whose job is explaining that humans built the pyramids",
-      "score": 5,
-      "reason": "分数 5 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48592832",
-      "title": "The AirPods Effect",
+      "id": "hn-48570730",
+      "title": "How Japan's railways stayed one while splitting apart",
       "score": 15,
       "reason": "分数 15 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48578913",
-      "title": "Noam Shazeer Joins OpenAI",
-      "score": 35,
-      "reason": "分数 35 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48584484",
-      "title": "The Korean telecom giant at the center of Anthropic's Mythos controversy",
-      "score": 40,
-      "reason": "分数 40 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48585739",
-      "title": "Show HN: Gerrymandle - Daily puzzle game where you redraw electoral districts",
-      "score": 40,
-      "reason": "分数 40 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48586299",
-      "title": "Launch HN: TesterArmy (YC P26) – Agents that test web and mobile apps",
-      "score": 60,
-      "reason": "分数 60 < 75",
-      "source": "hackernews",
+      "id": "devto-3935459",
+      "title": "Congrats to the Hermes Agent Challenge Winners!",
+      "score": 45,
+      "reason": "分数 45 < 75",
+      "source": "devto",
       "method": "llm"
     }
   ]
