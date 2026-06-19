@@ -1,18 +1,84 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-18T14:55:19.746Z",
+  "exportedAt": "2026-06-19T03:03:51.766Z",
   "articles": [
+    {
+      "id": "hn-48592163",
+      "url": "https://blog.modelcontextprotocol.io/posts/enterprise-managed-auth/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "authentication",
+        "enterprise-security",
+        "mcp",
+        "oauth"
+      ],
+      "title": {
+        "zh": "MCP 的零接触 OAuth 认证",
+        "en": "Zero-Touch OAuth for MCP"
+      },
+      "summary": {
+        "zh": "MCP 官方博客介绍了为企业级应用设计的零接触 OAuth 认证方案，旨在简化模型上下文协议在受管环境中的安全接入与授权流程。",
+        "en": "The official MCP blog introduces a zero-touch OAuth authentication solution designed for enterprise applications, aiming to simplify secure access and authorization flows for the Model Context Protocol in managed environments."
+      },
+      "publishedAt": "2026-06-18T21:54:10.000Z",
+      "date": "2026-06-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 88,
+      "aiReason": "MCP 官方发布的企业级认证方案，直击 AI Agent 落地企业的安全授权痛点，技术扎实且极具实用价值。",
+      "hotScore": 308.4,
+      "metrics": {
+        "stars": 113,
+        "comments": 48,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48586005",
+      "url": "https://hermes-agent.nousresearch.com/docs/guides/migrate-from-openclaw",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "hermes-agent",
+        "migration",
+        "nous-research",
+        "openclaw"
+      ],
+      "title": {
+        "zh": "从 OpenClaw 迁移指南",
+        "en": "Migrate from OpenClaw"
+      },
+      "summary": {
+        "zh": "本文是 Nous Research Hermes Agent 的官方指南，详细介绍了如何从 OpenClaw 框架迁移到 Hermes Agent 的具体步骤与配置方法。",
+        "en": "This official guide from Nous Research details the step-by-step process and configuration for migrating from the OpenClaw framework to the Hermes Agent."
+      },
+      "publishedAt": "2026-06-18T14:32:13.000Z",
+      "date": "2026-06-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "作为官方迁移文档，内容聚焦且实用，对 Hermes Agent 及 AI Agent 开发者具有直接的迁移参考价值。",
+      "hotScore": 466.8,
+      "metrics": {
+        "stars": 113,
+        "comments": 92,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48583703",
       "url": "https://www.elastic.co/search-labs/blog/agent-memory-elasticsearch",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "elasticsearch",
-        "memory-management",
-        "rag",
-        "vector-search"
+        "hackernews"
       ],
       "title": {
         "zh": "我们基于 Elasticsearch 构建了召回率达 0.89 的持久化 Agent 记忆层",
@@ -20,7 +86,7 @@
       },
       "summary": {
         "zh": "本文介绍了如何利用 Elasticsearch 构建 AI Agent 的持久化记忆层，并实现了 0.89 的高召回率。文章探讨了向量搜索与全文检索结合在 Agent 记忆管理中的工程实践。",
-        "en": "This article details how to build a persistent memory layer for AI agents using Elasticsearch, achieving a 0.89 recall rate. It explores the engineering practices of combining vector and full-text search for agent memory management."
+        "en": "本文介绍了如何利用 Elasticsearch 构建 AI Agent 的持久化记忆层，并实现了 0.89 的高召回率。文章探讨了向量搜索与全文检索结合在 Agent 记忆管理中的工程实践。"
       },
       "publishedAt": "2026-06-18T11:20:18.000Z",
       "date": "2026-06-18",
@@ -28,10 +94,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "来自 Elastic 官方博客的深度工程实践，详细探讨了基于 ES 构建 Agent 记忆层的技术细节与召回率优化，具有很高的实用价值和技术深度。",
-      "hotScore": 110.4,
+      "hotScore": 241.2,
       "metrics": {
-        "stars": 53,
-        "comments": 13,
+        "stars": 96,
+        "comments": 35,
         "favorites": 0
       },
       "archivedAt": null,
@@ -43,11 +109,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "claude-opus",
-        "edge-ai",
-        "llm-evaluation",
-        "local-llm",
-        "qwen"
+        "hackernews"
       ],
       "title": {
         "zh": "本地 Qwen 不是更差的 Opus，而是不同的工具",
@@ -55,7 +117,7 @@
       },
       "summary": {
         "zh": "本文探讨了本地运行的 Qwen 模型与云端 Claude Opus 的差异，指出本地模型并非“降级版”，而是在隐私、延迟和成本等方面具有独特优势的不同工具。文章帮助开发者建立对本地 LLM 的正确预期，并指导其在实际场景中的合理选型。",
-        "en": "This article explores the differences between locally running Qwen models and cloud-based Claude Opus, arguing that local models are not inferior but distinct tools with unique advantages in privacy, latency, and cost. It helps developers set correct expectations for local LLMs and guides their practical selection."
+        "en": "本文探讨了本地运行的 Qwen 模型与云端 Claude Opus 的差异，指出本地模型并非“降级版”，而是在隐私、延迟和成本等方面具有独特优势的不同工具。文章帮助开发者建立对本地 LLM 的正确预期，并指导其在实际场景中的合理选型。"
       },
       "publishedAt": "2026-06-18T03:04:20.000Z",
       "date": "2026-06-18",
@@ -63,10 +125,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章由知名开源作者撰写，深入对比了本地与云端大模型的定位差异，具有较高的实用价值和社区讨论热度，非标题党。",
-      "hotScore": 1057.2,
+      "hotScore": 1423.2,
       "metrics": {
-        "stars": 338,
-        "comments": 181,
+        "stars": 454,
+        "comments": 244,
         "favorites": 0
       },
       "archivedAt": null,
@@ -211,6 +273,41 @@
       "archivedReason": null
     },
     {
+      "id": "hn-48573268",
+      "url": "https://agenticresourcediscovery.org/introduction/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "llm",
+        "protocol",
+        "resource-discovery",
+        "specification"
+      ],
+      "title": {
+        "zh": "智能体资源发现规范",
+        "en": "Agentic Resource Discovery Specification"
+      },
+      "summary": {
+        "zh": "本文介绍了智能体资源发现规范，旨在为 AI 智能体提供标准化的方式来发现、访问和交互外部资源与工具。该规范致力于解决当前 Agent 生态中资源接入碎片化的问题，提升多智能体系统的互操作性。",
+        "en": "This article introduces the Agentic Resource Discovery Specification, providing a standardized approach for AI agents to discover and interact with external resources. It aims to address resource integration fragmentation in the current agent ecosystem and improve interoperability."
+      },
+      "publishedAt": "2026-06-17T17:03:17.000Z",
+      "date": "2026-06-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "提出了一种针对 AI Agent 资源发现的新规范，切中当前 Agent 生态工具接入碎片化的痛点，具有较高的前瞻性和实用价值。",
+      "hotScore": 117.6,
+      "metrics": {
+        "stars": 53,
+        "comments": 15,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-48572553",
       "url": "https://github.com/Adam-CAD/CADAM",
       "source": "hackernews",
@@ -232,10 +329,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "YC W25 孵化的开源 AI CAD 项目，结合了 AI 与硬核工业设计，具有较高技术门槛与实用价值，非标题党。",
-      "hotScore": 564,
+      "hotScore": 596.4,
       "metrics": {
-        "stars": 197,
-        "comments": 91,
+        "stars": 206,
+        "comments": 97,
         "favorites": 0
       },
       "archivedAt": null,
@@ -379,11 +476,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-coding",
+        "ai",
         "claude",
-        "code-review",
         "llm",
-        "workflow"
+        "tooling"
       ],
       "title": {
         "zh": "我如何使用 Claude 和 Codex 进行事前验尸分析",
@@ -391,7 +487,7 @@
       },
       "summary": {
         "zh": "作者分享了在代码审查前使用 Claude 和 Codex 进行“事前验尸”分析的工作流，以解决不信任默认审查提示词的问题，从而更早地发现潜在代码缺陷。",
-        "en": "The author shares a workflow for conducting premortems with Claude and Codex before code reviews to address distrust in default review prompts, aiming to catch potential code defects earlier."
+        "en": "I started using premortems for a boring reason: I did not trust the default review question.  When I..."
       },
       "publishedAt": "2026-06-17T10:19:30Z",
       "date": "2026-06-17",
@@ -430,10 +526,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "知名评测机构发布的开源大模型基准测试报告，数据详实且对开发者选型具有较高实用价值，社区热度高。",
-      "hotScore": 2547.6,
+      "hotScore": 2611.2,
       "metrics": {
-        "stars": 860,
-        "comments": 421,
+        "stars": 877,
+        "comments": 433,
         "favorites": 0
       },
       "archivedAt": null,
