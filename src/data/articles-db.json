@@ -1,19 +1,49 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-19T14:45:44.470Z",
+  "exportedAt": "2026-06-20T02:35:57.720Z",
   "articles": [
+    {
+      "id": "hn-48602571",
+      "url": "https://www.ft.com/content/1d37cc08-e0aa-45a4-a45d-4ad282529314",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-cost",
+        "ai-trends",
+        "budget-management",
+        "enterprise-ai",
+        "llm"
+      ],
+      "title": {
+        "zh": "企业因成本压力限制 AI 使用",
+        "en": "Companies rein in AI usage as costs strain budgets"
+      },
+      "summary": {
+        "zh": "金融时报报道指出，随着 AI 部署成本不断攀升并给企业预算带来压力，许多公司开始限制或重新评估其 AI 使用情况。文章探讨了企业在 AI 落地过程中面临的成本挑战及应对策略。",
+        "en": "The Financial Times reports that companies are scaling back or reevaluating their AI usage as the high costs of deployment strain corporate budgets. The article explores the financial challenges and strategic adjustments enterprises face during AI adoption."
+      },
+      "publishedAt": "2026-06-19T19:57:18.000Z",
+      "date": "2026-06-19",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "虽为商业新闻而非纯技术文章，但深刻揭示了当前 LLM 落地过程中的核心痛点（成本问题），对 AI 从业者控制预算和评估 ROI 具有重要参考价值。",
+      "hotScore": 402,
+      "metrics": {
+        "stars": 92,
+        "comments": 81,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48595511",
       "url": "https://www.jvm-weekly.com/p/project-valhalla-explained-how-a",
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "java",
-        "jdk28",
-        "jvm",
-        "performance",
-        "project-valhalla",
-        "value-types"
+        "hackernews"
       ],
       "title": {
         "zh": "Project Valhalla 解析：十年磨一剑，终在 JDK 28 落地",
@@ -21,7 +51,7 @@
       },
       "summary": {
         "zh": "本文深入解析了 JVM 重大底层项目 Project Valhalla 的核心特性（如值类型和泛型特化），并探讨其历经十年演进后在 JDK 28 中落地的技术细节与性能影响。",
-        "en": "This article provides an in-depth analysis of Project Valhalla, a major JVM initiative introducing value types and generic specialization, detailing its decade-long evolution and performance impact upon landing in JDK 28."
+        "en": "本文深入解析了 JVM 重大底层项目 Project Valhalla 的核心特性（如值类型和泛型特化），并探讨其历经十年演进后在 JDK 28 中落地的技术细节与性能影响。"
       },
       "publishedAt": "2026-06-19T06:35:57.000Z",
       "date": "2026-06-19",
@@ -29,10 +59,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "深入解析 JVM 重大底层演进 Project Valhalla，对依赖 Java/Kotlin 生态的 Android 开发者理解底层内存模型与性能优化具有重要参考价值。",
-      "hotScore": 1029.6,
+      "hotScore": 1856.4,
       "metrics": {
-        "stars": 333,
-        "comments": 175,
+        "stars": 542,
+        "comments": 335,
         "favorites": 0
       },
       "archivedAt": null,
@@ -44,11 +74,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "datasette",
-        "html",
-        "python",
-        "sqlite",
-        "web-development"
+        "hackernews"
       ],
       "title": {
         "zh": "Datasette Apps：在 Datasette 内部托管自定义 HTML 应用",
@@ -56,7 +82,7 @@
       },
       "summary": {
         "zh": "Simon Willison 介绍了 Datasette Apps 功能，允许开发者在 Datasette 实例内部直接托管自定义 HTML 应用程序，实现数据探索与前端应用的无缝结合。",
-        "en": "Simon Willison introduces Datasette Apps, a feature allowing developers to host custom HTML applications directly within a Datasette instance, seamlessly integrating data exploration with frontend apps."
+        "en": "Simon Willison 介绍了 Datasette Apps 功能，允许开发者在 Datasette 实例内部直接托管自定义 HTML 应用程序，实现数据探索与前端应用的无缝结合。"
       },
       "publishedAt": "2026-06-19T01:06:27.000Z",
       "date": "2026-06-19",
@@ -64,10 +90,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "出自知名开发者 Simon Willison，内容硬核实用，虽非纯移动开发，但作为 AI 数据工具生态的高质量扩展，符合 AI 类内容从宽收录标准。",
-      "hotScore": 277.2,
+      "hotScore": 385.2,
       "metrics": {
-        "stars": 111,
-        "comments": 40,
+        "stars": 138,
+        "comments": 61,
         "favorites": 0
       },
       "archivedAt": null,
@@ -95,10 +121,10 @@
       "curated": "ai",
       "aiScore": 88,
       "aiReason": "MCP 官方发布的企业级认证方案，直击 AI Agent 落地企业的安全授权痛点，技术扎实且极具实用价值。",
-      "hotScore": 549.6,
+      "hotScore": 679.2,
       "metrics": {
-        "stars": 221,
-        "comments": 79,
+        "stars": 266,
+        "comments": 100,
         "favorites": 0
       },
       "archivedAt": null,
@@ -361,9 +387,9 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "提出了一种针对 AI Agent 资源发现的新规范，切中当前 Agent 生态工具接入碎片化的痛点，具有较高的前瞻性和实用价值。",
-      "hotScore": 148.8,
+      "hotScore": 152.4,
       "metrics": {
-        "stars": 70,
+        "stars": 73,
         "comments": 18,
         "favorites": 0
       },

@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-19T14:43:14.243Z",
-  "exportedAt": "2026-06-19T14:45:44.514Z",
+  "runAt": "2026-06-20T02:31:01.942Z",
+  "exportedAt": "2026-06-20T02:35:57.762Z",
   "sources": {
-    "devto": 5,
-    "hackernews": 19
+    "devto": 6,
+    "hackernews": 20
   },
   "sync": {
-    "inserted": 4,
+    "inserted": 9,
     "updated": 0,
-    "skipped_archived": 10,
+    "skipped_archived": 9,
     "skipped_stale": 3,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 7
+    "skipped_published": 5
   },
   "funnel": {
-    "candidates": 24,
-    "evaluated": 24,
+    "candidates": 26,
+    "evaluated": 26,
     "hardFiltered": null,
-    "llmJudged": 4,
-    "published": 94,
-    "publishedThisRun": 2,
-    "rejected": 2,
-    "rejectedTotal": 151,
-    "passRate": 8.3,
+    "llmJudged": 9,
+    "published": 95,
+    "publishedThisRun": 1,
+    "rejected": 8,
+    "rejectedTotal": 159,
+    "passRate": 3.8,
     "skipped": 0,
     "errors": 0
   },
@@ -141,36 +141,76 @@
   },
   "published": [
     {
-      "id": "hn-48595511",
-      "title": "Project Valhalla, Explained: How a Decade of Work Arrives in JDK 28",
-      "score": 85,
-      "reason": "深入解析 JVM 重大底层演进 Project Valhalla，对依赖 Java/Kotlin 生态的 Android 开发者理解底层内存模型与性能优化具有重要参考价值。",
-      "source": "hackernews",
-      "category": "android"
-    },
-    {
-      "id": "hn-48593731",
-      "title": "Datasette Apps: Host custom HTML applications inside Datasette",
+      "id": "hn-48602571",
+      "title": "Companies rein in AI usage as costs strain budgets",
       "score": 75,
-      "reason": "出自知名开发者 Simon Willison，内容硬核实用，虽非纯移动开发，但作为 AI 数据工具生态的高质量扩展，符合 AI 类内容从宽收录标准。",
+      "reason": "虽为商业新闻而非纯技术文章，但深刻揭示了当前 LLM 落地过程中的核心痛点（成本问题），对 AI 从业者控制预算和评估 ROI 具有重要参考价值。",
       "source": "hackernews",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48570730",
-      "title": "How Japan's railways stayed one while splitting apart",
+      "id": "hn-48604584",
+      "title": "Iran requires insurance on ships using Strait of Hormuz, fees likely to follow",
+      "score": 0,
+      "reason": "分数 0 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48602639",
+      "title": "Amazon drops Sam Altman movie after announcing OpenAI partnership",
+      "score": 10,
+      "reason": "分数 10 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48600312",
+      "title": "Hyundai buys Boston Dynamics",
       "score": 15,
       "reason": "分数 15 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "devto-3935459",
-      "title": "Congrats to the Hermes Agent Challenge Winners!",
-      "score": 45,
-      "reason": "分数 45 < 75",
+      "id": "hn-48598586",
+      "title": "How many of the 170k English words do you know?",
+      "score": 15,
+      "reason": "分数 15 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48600950",
+      "title": "A new bill takes aim at government pressure to silence lawful online speech",
+      "score": 15,
+      "reason": "分数 15 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48600093",
+      "title": "Norway imposes near ban on AI in elementary school",
+      "score": 20,
+      "reason": "分数 20 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48601162",
+      "title": "John Jumper to join Anthropic",
+      "score": 20,
+      "reason": "分数 20 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3926602",
+      "title": "Why Your Search Bar Understands You",
+      "score": 65,
+      "reason": "分数 65 < 75",
       "source": "devto",
       "method": "llm"
     }
