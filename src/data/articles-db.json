@@ -1,18 +1,49 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-20T02:35:57.720Z",
+  "exportedAt": "2026-06-20T13:30:48.672Z",
   "articles": [
+    {
+      "id": "hn-48605355",
+      "url": "https://ianbarber.blog/2026/06/19/llms-are-complicated-now/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "ai-engineering",
+        "complexity",
+        "llm",
+        "system-design"
+      ],
+      "title": {
+        "zh": "大语言模型现在变得复杂了",
+        "en": "LLMs Are Complicated Now"
+      },
+      "summary": {
+        "zh": "本文探讨了大语言模型在工程化落地和系统架构中面临的复杂性挑战，分析了从简单模型调用到构建可靠 AI 系统所需解决的技术难题。",
+        "en": "This article explores the engineering and architectural complexities involved in deploying Large Language Models, analyzing the technical challenges of transitioning from simple model inference to building reliable AI systems."
+      },
+      "publishedAt": "2026-06-20T01:25:14.000Z",
+      "date": "2026-06-20",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 78,
+      "aiReason": "文章探讨了大语言模型在工程化落地过程中的复杂性挑战，具有较高的架构视角和实用启发，符合 AI 领域深度内容标准。",
+      "hotScore": 141.6,
+      "metrics": {
+        "stars": 70,
+        "comments": 16,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48602571",
       "url": "https://www.ft.com/content/1d37cc08-e0aa-45a4-a45d-4ad282529314",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-cost",
-        "ai-trends",
-        "budget-management",
-        "enterprise-ai",
-        "llm"
+        "hackernews"
       ],
       "title": {
         "zh": "企业因成本压力限制 AI 使用",
@@ -20,7 +51,7 @@
       },
       "summary": {
         "zh": "金融时报报道指出，随着 AI 部署成本不断攀升并给企业预算带来压力，许多公司开始限制或重新评估其 AI 使用情况。文章探讨了企业在 AI 落地过程中面临的成本挑战及应对策略。",
-        "en": "The Financial Times reports that companies are scaling back or reevaluating their AI usage as the high costs of deployment strain corporate budgets. The article explores the financial challenges and strategic adjustments enterprises face during AI adoption."
+        "en": "金融时报报道指出，随着 AI 部署成本不断攀升并给企业预算带来压力，许多公司开始限制或重新评估其 AI 使用情况。文章探讨了企业在 AI 落地过程中面临的成本挑战及应对策略。"
       },
       "publishedAt": "2026-06-19T19:57:18.000Z",
       "date": "2026-06-19",
@@ -28,10 +59,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "虽为商业新闻而非纯技术文章，但深刻揭示了当前 LLM 落地过程中的核心痛点（成本问题），对 AI 从业者控制预算和评估 ROI 具有重要参考价值。",
-      "hotScore": 402,
+      "hotScore": 501.6,
       "metrics": {
-        "stars": 92,
-        "comments": 81,
+        "stars": 115,
+        "comments": 101,
         "favorites": 0
       },
       "archivedAt": null,
@@ -59,10 +90,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "深入解析 JVM 重大底层演进 Project Valhalla，对依赖 Java/Kotlin 生态的 Android 开发者理解底层内存模型与性能优化具有重要参考价值。",
-      "hotScore": 1856.4,
+      "hotScore": 2118,
       "metrics": {
-        "stars": 542,
-        "comments": 335,
+        "stars": 616,
+        "comments": 383,
         "favorites": 0
       },
       "archivedAt": null,
@@ -90,9 +121,9 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "出自知名开发者 Simon Willison，内容硬核实用，虽非纯移动开发，但作为 AI 数据工具生态的高质量扩展，符合 AI 类内容从宽收录标准。",
-      "hotScore": 385.2,
+      "hotScore": 397.2,
       "metrics": {
-        "stars": 138,
+        "stars": 148,
         "comments": 61,
         "favorites": 0
       },
@@ -121,11 +152,46 @@
       "curated": "ai",
       "aiScore": 88,
       "aiReason": "MCP 官方发布的企业级认证方案，直击 AI Agent 落地企业的安全授权痛点，技术扎实且极具实用价值。",
-      "hotScore": 679.2,
+      "hotScore": 696,
       "metrics": {
-        "stars": 266,
-        "comments": 100,
+        "stars": 274,
+        "comments": 102,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-3934088",
+      "url": "https://dev.to/drizzdev/testing-real-time-features-in-delivery-apps-maps-live-tracking-and-eta-updates-3mp",
+      "source": "devto",
+      "category": "android",
+      "tags": [
+        "delivery-app",
+        "eta-calculation",
+        "maps-api",
+        "mobile-testing",
+        "real-time-tracking"
+      ],
+      "title": {
+        "zh": "测试配送应用中的实时功能：地图、实时追踪与ETA更新",
+        "en": "Testing Real Time Features in Delivery Apps: Maps, Live Tracking, and ETA Updates"
+      },
+      "summary": {
+        "zh": "本文探讨了外卖配送应用中地图、实时追踪和预计到达时间（ETA）更新等实时功能的测试策略，旨在通过保障数据准确性与实时性来缓解用户等待焦虑。",
+        "en": "This article explores testing strategies for real-time features like maps, live tracking, and ETA updates in delivery apps, aiming to alleviate user anxiety by ensuring data accuracy and real-time synchronization."
+      },
+      "publishedAt": "2026-06-18T21:29:19Z",
+      "date": "2026-06-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 78,
+      "aiReason": "文章聚焦配送应用中地图与实时追踪等移动端核心功能的测试策略，切中移动开发中复杂业务场景的痛点，具有较高的实用价值。",
+      "hotScore": 176.4,
+      "metrics": {
+        "stars": 35,
+        "comments": 14,
+        "favorites": 35
       },
       "archivedAt": null,
       "archivedReason": null
@@ -418,9 +484,9 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "YC W25 孵化的开源 AI CAD 项目，结合了 AI 与硬核工业设计，具有较高技术门槛与实用价值，非标题党。",
-      "hotScore": 600,
+      "hotScore": 602.4,
       "metrics": {
-        "stars": 209,
+        "stars": 211,
         "comments": 97,
         "favorites": 0
       },

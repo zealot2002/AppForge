@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-20T02:31:01.942Z",
-  "exportedAt": "2026-06-20T02:35:57.762Z",
+  "runAt": "2026-06-20T13:28:17.779Z",
+  "exportedAt": "2026-06-20T13:30:48.713Z",
   "sources": {
-    "devto": 6,
-    "hackernews": 20
+    "devto": 7,
+    "hackernews": 22
   },
   "sync": {
-    "inserted": 9,
+    "inserted": 4,
     "updated": 0,
-    "skipped_archived": 9,
-    "skipped_stale": 3,
+    "skipped_archived": 15,
+    "skipped_stale": 4,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 5
+    "skipped_published": 6
   },
   "funnel": {
-    "candidates": 26,
-    "evaluated": 26,
+    "candidates": 29,
+    "evaluated": 29,
     "hardFiltered": null,
-    "llmJudged": 9,
-    "published": 95,
-    "publishedThisRun": 1,
-    "rejected": 8,
-    "rejectedTotal": 159,
-    "passRate": 3.8,
+    "llmJudged": 4,
+    "published": 97,
+    "publishedThisRun": 2,
+    "rejected": 2,
+    "rejectedTotal": 161,
+    "passRate": 6.9,
     "skipped": 0,
     "errors": 0
   },
@@ -141,76 +141,36 @@
   },
   "published": [
     {
-      "id": "hn-48602571",
-      "title": "Companies rein in AI usage as costs strain budgets",
-      "score": 75,
-      "reason": "虽为商业新闻而非纯技术文章，但深刻揭示了当前 LLM 落地过程中的核心痛点（成本问题），对 AI 从业者控制预算和评估 ROI 具有重要参考价值。",
+      "id": "devto-3934088",
+      "title": "Testing Real Time Features in Delivery Apps: Maps, Live Tracking, and ETA Updates",
+      "score": 78,
+      "reason": "文章聚焦配送应用中地图与实时追踪等移动端核心功能的测试策略，切中移动开发中复杂业务场景的痛点，具有较高的实用价值。",
+      "source": "devto",
+      "category": "android"
+    },
+    {
+      "id": "hn-48605355",
+      "title": "LLMs Are Complicated Now",
+      "score": 78,
+      "reason": "文章探讨了大语言模型在工程化落地过程中的复杂性挑战，具有较高的架构视角和实用启发，符合 AI 领域深度内容标准。",
       "source": "hackernews",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48604584",
-      "title": "Iran requires insurance on ships using Strait of Hormuz, fees likely to follow",
-      "score": 0,
-      "reason": "分数 0 < 75",
+      "id": "hn-48600167",
+      "title": "GPT-5.5 hallucinates 3x more than MIT-licensed GLM-5.2",
+      "score": 5,
+      "reason": "标题党：文章提及的 GPT-5.5 和 GLM-5.2 均为虚构或未发布的模型，属于虚假评测与恶搞内容，毫无技术深度与实用价值。",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48602639",
-      "title": "Amazon drops Sam Altman movie after announcing OpenAI partnership",
-      "score": 10,
-      "reason": "分数 10 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48600312",
-      "title": "Hyundai buys Boston Dynamics",
-      "score": 15,
-      "reason": "分数 15 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48598586",
-      "title": "How many of the 170k English words do you know?",
-      "score": 15,
-      "reason": "分数 15 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48600950",
-      "title": "A new bill takes aim at government pressure to silence lawful online speech",
-      "score": 15,
-      "reason": "分数 15 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48600093",
-      "title": "Norway imposes near ban on AI in elementary school",
-      "score": 20,
-      "reason": "分数 20 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48601162",
-      "title": "John Jumper to join Anthropic",
-      "score": 20,
-      "reason": "分数 20 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "devto-3926602",
-      "title": "Why Your Search Bar Understands You",
-      "score": 65,
-      "reason": "分数 65 < 75",
+      "id": "devto-3943510",
+      "title": "Internmaxxing vs. Old Man Shakes Fist at Cloud",
+      "score": 45,
+      "reason": "标题党：文章偏向开发者文化与行业现象的随笔吐槽，缺乏实质性技术深度，且标题使用生造网络流行语，带有明显的标题党与玩梗色彩。",
       "source": "devto",
       "method": "llm"
     }
