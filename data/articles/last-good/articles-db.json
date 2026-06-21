@@ -1,18 +1,188 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-20T13:30:48.672Z",
+  "exportedAt": "2026-06-21T02:52:09.519Z",
   "articles": [
+    {
+      "id": "hn-48612740",
+      "url": "https://brooker.co.za/blog/2026/06/19/waiting.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "concurrency",
+        "distributed-systems",
+        "retry",
+        "system-design",
+        "timeout"
+      ],
+      "title": {
+        "zh": "Alice 缺乏耐心：分布式系统中的超时与重试陷阱",
+        "en": "Alice is impatient"
+      },
+      "summary": {
+        "zh": "本文通过“Alice”这一客户端角色，深入探讨了分布式系统中客户端超时设置过短或频繁重试对服务端造成的负载压力与重试风暴问题，并提出了合理的超时与重试设计原则。",
+        "en": "This article explores the impact of impatient client behaviors, such as overly short timeouts and frequent retries, on server load and retry storms in distributed systems, offering best practices for robust timeout and retry designs."
+      },
+      "publishedAt": "2026-06-20T20:32:54.000Z",
+      "date": "2026-06-20",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "作者为知名系统专家 Marc Brooker，文章深入剖析分布式系统中的超时与重试机制，技术深度极高，对构建高可靠 AI Agent 及客户端网络层具有重要指导价值。",
+      "hotScore": 135.6,
+      "metrics": {
+        "stars": 62,
+        "comments": 17,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48610853",
+      "url": "https://www.lispm.net/apps/uhf-x11/",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "apple-vision-pro",
+        "spatial-computing",
+        "unix",
+        "visionos",
+        "x11"
+      ],
+      "title": {
+        "zh": "UHF X11：专为 visionOS 和 Apple Vision Pro 打造的 X11",
+        "en": "UHF X11: X11 Built for VisionOS and Apple Vision Pro"
+      },
+      "summary": {
+        "zh": "本文介绍了 UHF X11，一款专为 visionOS 和 Apple Vision Pro 打造的 X11 窗口系统应用，旨在让用户在空间计算设备上运行传统的 Unix/Linux 图形界面程序。",
+        "en": "This article introduces UHF X11, an X11 window system application built specifically for visionOS and Apple Vision Pro, enabling users to run traditional Unix/Linux GUI applications on spatial computing devices."
+      },
+      "publishedAt": "2026-06-20T17:04:24.000Z",
+      "date": "2026-06-20",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 78,
+      "aiReason": "将传统 X11 窗口系统移植至 visionOS 是一项硬核工程，对探索空间计算平台的底层生态与跨平台兼容具有较高的技术参考价值。",
+      "hotScore": 315.6,
+      "metrics": {
+        "stars": 173,
+        "comments": 30,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48610816",
+      "url": "https://github.com/DatanoiseTV/ember-hackernews",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "accessibility",
+        "hacker-news",
+        "ios",
+        "open-source",
+        "swift"
+      ],
+      "title": {
+        "zh": "Show HN: Ember，一款围绕无障碍体验构建的原生 iOS Hacker News 阅读器",
+        "en": "Show HN: Ember, a native iOS Hacker News reader I built around accessibility"
+      },
+      "summary": {
+        "zh": "Ember 是一款专为无障碍体验设计的原生 iOS Hacker News 阅读器开源项目。它展示了如何在 iOS 开发中深度整合 VoiceOver 等无障碍特性，为开发者提供了优秀的实践参考。",
+        "en": "Ember is an open-source native iOS Hacker News reader built with a strong focus on accessibility. It demonstrates how to deeply integrate features like VoiceOver in iOS development, offering a practical reference for developers."
+      },
+      "publishedAt": "2026-06-20T17:00:38.000Z",
+      "date": "2026-06-20",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 78,
+      "aiReason": "项目聚焦 iOS 无障碍开发，具有较高的实用价值和示范意义，且为真实的开源实践，非标题党。",
+      "hotScore": 182.4,
+      "metrics": {
+        "stars": 89,
+        "comments": 21,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48608645",
+      "url": "https://github.com/mysk-research/loupe",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "ios",
+        "open-source",
+        "privacy",
+        "security"
+      ],
+      "title": {
+        "zh": "Loupe – 一款提升用户对原生应用数据访问认知的 iOS 应用",
+        "en": "Loupe – A iOS app that raises awareness about what native apps can see"
+      },
+      "summary": {
+        "zh": "Loupe 是一款由 MySK Research 开源的 iOS 应用，旨在帮助用户和开发者直观了解原生应用能够访问和收集的设备数据与权限。该工具通过可视化展示 App 的隐私行为，提升了移动端隐私保护的意识。",
+        "en": "Loupe is an open-source iOS app by MySK Research designed to raise awareness about the data and permissions native apps can access. It visualizes app privacy behaviors, helping users and developers better understand mobile privacy and security."
+      },
+      "publishedAt": "2026-06-20T12:08:23.000Z",
+      "date": "2026-06-20",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "知名隐私研究团队开源的 iOS 隐私可视化工具，切中移动端隐私安全痛点，具有较好的实用价值与教育意义，非标题党。",
+      "hotScore": 159.6,
+      "metrics": {
+        "stars": 79,
+        "comments": 18,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48608394",
+      "url": "https://blog.cloudflare.com/temporary-accounts/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "automation",
+        "cloudflare",
+        "identity-management",
+        "infrastructure"
+      ],
+      "title": {
+        "zh": "为 AI 代理提供临时 Cloudflare 账户",
+        "en": "Temporary Cloudflare accounts for AI agents"
+      },
+      "summary": {
+        "zh": "Cloudflare 推出临时账户机制，允许 AI 代理动态创建和管理云资源，解决了 Agent 自主操作基础设施时的身份验证与权限管理痛点。",
+        "en": "Cloudflare introduces a temporary account mechanism that allows AI agents to dynamically create and manage cloud resources, solving identity and permission management challenges for agents autonomously operating infrastructure."
+      },
+      "publishedAt": "2026-06-20T11:19:05.000Z",
+      "date": "2026-06-20",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "Cloudflare 官方推出的针对 AI Agent 的临时账户机制，解决了 Agent 自主调用云资源时的身份与权限管理痛点，具有较高的实用价值和技术前瞻性。",
+      "hotScore": 562.8,
+      "metrics": {
+        "stars": 178,
+        "comments": 97,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48605355",
       "url": "https://ianbarber.blog/2026/06/19/llms-are-complicated-now/",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "ai-engineering",
-        "complexity",
-        "llm",
-        "system-design"
+        "hackernews"
       ],
       "title": {
         "zh": "大语言模型现在变得复杂了",
@@ -20,7 +190,7 @@
       },
       "summary": {
         "zh": "本文探讨了大语言模型在工程化落地和系统架构中面临的复杂性挑战，分析了从简单模型调用到构建可靠 AI 系统所需解决的技术难题。",
-        "en": "This article explores the engineering and architectural complexities involved in deploying Large Language Models, analyzing the technical challenges of transitioning from simple model inference to building reliable AI systems."
+        "en": "本文探讨了大语言模型在工程化落地和系统架构中面临的复杂性挑战，分析了从简单模型调用到构建可靠 AI 系统所需解决的技术难题。"
       },
       "publishedAt": "2026-06-20T01:25:14.000Z",
       "date": "2026-06-20",
@@ -28,10 +198,10 @@
       "curated": "ai",
       "aiScore": 78,
       "aiReason": "文章探讨了大语言模型在工程化落地过程中的复杂性挑战，具有较高的架构视角和实用启发，符合 AI 领域深度内容标准。",
-      "hotScore": 141.6,
+      "hotScore": 409.2,
       "metrics": {
-        "stars": 70,
-        "comments": 16,
+        "stars": 170,
+        "comments": 57,
         "favorites": 0
       },
       "archivedAt": null,
@@ -167,11 +337,10 @@
       "source": "devto",
       "category": "android",
       "tags": [
-        "delivery-app",
-        "eta-calculation",
-        "maps-api",
-        "mobile-testing",
-        "real-time-tracking"
+        "ai",
+        "android",
+        "ios",
+        "mobile"
       ],
       "title": {
         "zh": "测试配送应用中的实时功能：地图、实时追踪与ETA更新",
@@ -179,7 +348,7 @@
       },
       "summary": {
         "zh": "本文探讨了外卖配送应用中地图、实时追踪和预计到达时间（ETA）更新等实时功能的测试策略，旨在通过保障数据准确性与实时性来缓解用户等待焦虑。",
-        "en": "This article explores testing strategies for real-time features like maps, live tracking, and ETA updates in delivery apps, aiming to alleviate user anxiety by ensuring data accuracy and real-time synchronization."
+        "en": "The moment a customer taps \"Place Order,\" the most anxiety-driven part of the delivery experience..."
       },
       "publishedAt": "2026-06-18T21:29:19Z",
       "date": "2026-06-18",
@@ -187,10 +356,10 @@
       "curated": "ai",
       "aiScore": 78,
       "aiReason": "文章聚焦配送应用中地图与实时追踪等移动端核心功能的测试策略，切中移动开发中复杂业务场景的痛点，具有较高的实用价值。",
-      "hotScore": 176.4,
+      "hotScore": 180,
       "metrics": {
         "stars": 35,
-        "comments": 14,
+        "comments": 15,
         "favorites": 35
       },
       "archivedAt": null,

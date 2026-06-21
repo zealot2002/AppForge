@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-20T13:28:17.779Z",
-  "exportedAt": "2026-06-20T13:30:48.713Z",
+  "runAt": "2026-06-21T02:45:53.151Z",
+  "exportedAt": "2026-06-21T02:52:09.559Z",
   "sources": {
-    "devto": 7,
-    "hackernews": 22
+    "devto": 6,
+    "hackernews": 16
   },
   "sync": {
-    "inserted": 4,
+    "inserted": 12,
     "updated": 0,
-    "skipped_archived": 15,
-    "skipped_stale": 4,
+    "skipped_archived": 6,
+    "skipped_stale": 1,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 6
+    "skipped_published": 3
   },
   "funnel": {
-    "candidates": 29,
-    "evaluated": 29,
+    "candidates": 22,
+    "evaluated": 22,
     "hardFiltered": null,
-    "llmJudged": 4,
-    "published": 97,
-    "publishedThisRun": 2,
-    "rejected": 2,
-    "rejectedTotal": 161,
-    "passRate": 6.9,
+    "llmJudged": 12,
+    "published": 102,
+    "publishedThisRun": 5,
+    "rejected": 7,
+    "rejectedTotal": 168,
+    "passRate": 22.7,
     "skipped": 0,
     "errors": 0
   },
@@ -141,37 +141,101 @@
   },
   "published": [
     {
-      "id": "devto-3934088",
-      "title": "Testing Real Time Features in Delivery Apps: Maps, Live Tracking, and ETA Updates",
-      "score": 78,
-      "reason": "文章聚焦配送应用中地图与实时追踪等移动端核心功能的测试策略，切中移动开发中复杂业务场景的痛点，具有较高的实用价值。",
-      "source": "devto",
-      "category": "android"
+      "id": "hn-48608394",
+      "title": "Temporary Cloudflare accounts for AI agents",
+      "score": 85,
+      "reason": "Cloudflare 官方推出的针对 AI Agent 的临时账户机制，解决了 Agent 自主调用云资源时的身份与权限管理痛点，具有较高的实用价值和技术前瞻性。",
+      "source": "hackernews",
+      "category": "ai-agent"
     },
     {
-      "id": "hn-48605355",
-      "title": "LLMs Are Complicated Now",
+      "id": "hn-48610853",
+      "title": "UHF X11: X11 Built for VisionOS and Apple Vision Pro",
       "score": 78,
-      "reason": "文章探讨了大语言模型在工程化落地过程中的复杂性挑战，具有较高的架构视角和实用启发，符合 AI 领域深度内容标准。",
+      "reason": "将传统 X11 窗口系统移植至 visionOS 是一项硬核工程，对探索空间计算平台的底层生态与跨平台兼容具有较高的技术参考价值。",
+      "source": "hackernews",
+      "category": "ios"
+    },
+    {
+      "id": "hn-48610816",
+      "title": "Show HN: Ember, a native iOS Hacker News reader I built around accessibility",
+      "score": 78,
+      "reason": "项目聚焦 iOS 无障碍开发，具有较高的实用价值和示范意义，且为真实的开源实践，非标题党。",
+      "source": "hackernews",
+      "category": "ios"
+    },
+    {
+      "id": "hn-48608645",
+      "title": "Loupe – A iOS app that raises awareness about what native apps can see",
+      "score": 80,
+      "reason": "知名隐私研究团队开源的 iOS 隐私可视化工具，切中移动端隐私安全痛点，具有较好的实用价值与教育意义，非标题党。",
+      "source": "hackernews",
+      "category": "ios"
+    },
+    {
+      "id": "hn-48612740",
+      "title": "Alice is impatient",
+      "score": 85,
+      "reason": "作者为知名系统专家 Marc Brooker，文章深入剖析分布式系统中的超时与重试机制，技术深度极高，对构建高可靠 AI Agent 及客户端网络层具有重要指导价值。",
       "source": "hackernews",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48600167",
-      "title": "GPT-5.5 hallucinates 3x more than MIT-licensed GLM-5.2",
-      "score": 5,
-      "reason": "标题党：文章提及的 GPT-5.5 和 GLM-5.2 均为虚构或未发布的模型，属于虚假评测与恶搞内容，毫无技术深度与实用价值。",
+      "id": "hn-48609373",
+      "title": "Ubisoft co-founder Claude Guillemot has died in a plane crash",
+      "score": 0,
+      "reason": "分数 0 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "devto-3943510",
-      "title": "Internmaxxing vs. Old Man Shakes Fist at Cloud",
-      "score": 45,
-      "reason": "标题党：文章偏向开发者文化与行业现象的随笔吐槽，缺乏实质性技术深度，且标题使用生造网络流行语，带有明显的标题党与玩梗色彩。",
-      "source": "devto",
+      "id": "hn-48611083",
+      "title": "The ability to regrow body parts is dormant in mammals, not lost",
+      "score": 0,
+      "reason": "分数 0 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48609553",
+      "title": "Vacation With An Artist – Mini-Apprenticeships with Artists in Their Studios",
+      "score": 0,
+      "reason": "分数 0 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48613008",
+      "title": "Supermarket giant Tesco sues VMware for breach of contract (2025)",
+      "score": 10,
+      "reason": "分数 10 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48612098",
+      "title": "AMD will reinstate memory encryption on Ryzen 9000 CPUs via BIOS update in July",
+      "score": 15,
+      "reason": "分数 15 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48608255",
+      "title": "Bootimus – A Self-Contained PXE and HTTP Boot Server",
+      "score": 40,
+      "reason": "分数 40 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48609231",
+      "title": "Show HN: We post-trained a model that pen tests instead of refusing",
+      "score": 70,
+      "reason": "分数 70 < 75",
+      "source": "hackernews",
       "method": "llm"
     }
   ]
