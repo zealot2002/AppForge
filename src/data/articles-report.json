@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-21T02:45:53.151Z",
-  "exportedAt": "2026-06-21T02:52:09.559Z",
+  "runAt": "2026-06-21T13:48:51.166Z",
+  "exportedAt": "2026-06-21T13:55:37.247Z",
   "sources": {
-    "devto": 6,
-    "hackernews": 16
+    "devto": 4,
+    "hackernews": 22
   },
   "sync": {
-    "inserted": 12,
+    "inserted": 9,
     "updated": 0,
-    "skipped_archived": 6,
+    "skipped_archived": 9,
     "skipped_stale": 1,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 3
+    "skipped_published": 7
   },
   "funnel": {
-    "candidates": 22,
-    "evaluated": 22,
+    "candidates": 26,
+    "evaluated": 26,
     "hardFiltered": null,
-    "llmJudged": 12,
-    "published": 102,
-    "publishedThisRun": 5,
-    "rejected": 7,
-    "rejectedTotal": 168,
-    "passRate": 22.7,
+    "llmJudged": 9,
+    "published": 106,
+    "publishedThisRun": 4,
+    "rejected": 5,
+    "rejectedTotal": 173,
+    "passRate": 15.4,
     "skipped": 0,
     "errors": 0
   },
@@ -141,100 +141,76 @@
   },
   "published": [
     {
-      "id": "hn-48608394",
-      "title": "Temporary Cloudflare accounts for AI agents",
-      "score": 85,
-      "reason": "Cloudflare 官方推出的针对 AI Agent 的临时账户机制，解决了 Agent 自主调用云资源时的身份与权限管理痛点，具有较高的实用价值和技术前瞻性。",
+      "id": "hn-48614631",
+      "title": "When I reject AI code even if it works",
+      "score": 82,
+      "reason": "文章深入探讨了 AI 辅助编程中代码质量与可维护性的权衡，具有较高的工程实践与反思价值，非标题党。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-48610853",
-      "title": "UHF X11: X11 Built for VisionOS and Apple Vision Pro",
-      "score": 78,
-      "reason": "将传统 X11 窗口系统移植至 visionOS 是一项硬核工程，对探索空间计算平台的底层生态与跨平台兼容具有较高的技术参考价值。",
+      "id": "hn-48616017",
+      "title": "The 100k Whys of AI",
+      "score": 82,
+      "reason": "知名技术专家 lcamtuf 对 AI 本质与局限性的深度反思，内容扎实且具启发性，对理解 AI 工程实践与认知边界具有较高价值。",
       "source": "hackernews",
-      "category": "ios"
+      "category": "ai-agent"
     },
     {
-      "id": "hn-48610816",
-      "title": "Show HN: Ember, a native iOS Hacker News reader I built around accessibility",
-      "score": 78,
-      "reason": "项目聚焦 iOS 无障碍开发，具有较高的实用价值和示范意义，且为真实的开源实践，非标题党。",
+      "id": "hn-48615680",
+      "title": "Building reliable agentic AI systems",
+      "score": 92,
+      "reason": "Martin Fowler 团队关于构建可靠 Agentic AI 系统的深度架构与工程实践探讨，极具指导价值。",
       "source": "hackernews",
-      "category": "ios"
+      "category": "ai-agent"
     },
     {
-      "id": "hn-48608645",
-      "title": "Loupe – A iOS app that raises awareness about what native apps can see",
-      "score": 80,
-      "reason": "知名隐私研究团队开源的 iOS 隐私可视化工具，切中移动端隐私安全痛点，具有较好的实用价值与教育意义，非标题党。",
-      "source": "hackernews",
-      "category": "ios"
-    },
-    {
-      "id": "hn-48612740",
-      "title": "Alice is impatient",
-      "score": 85,
-      "reason": "作者为知名系统专家 Marc Brooker，文章深入剖析分布式系统中的超时与重试机制，技术深度极高，对构建高可靠 AI Agent 及客户端网络层具有重要指导价值。",
+      "id": "hn-48614311",
+      "title": "Project Fetch: Phase Two",
+      "score": 82,
+      "reason": "Anthropic 官方关于 AI Agent 自主检索与任务执行能力的深度研究更新，具有较高的技术深度与前沿参考价值。",
       "source": "hackernews",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48609373",
-      "title": "Ubisoft co-founder Claude Guillemot has died in a plane crash",
+      "id": "hn-48613555",
+      "title": "Slow breathing modulates brain function and risk behavior",
       "score": 0,
       "reason": "分数 0 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48611083",
-      "title": "The ability to regrow body parts is dormant in mammals, not lost",
-      "score": 0,
-      "reason": "分数 0 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48609553",
-      "title": "Vacation With An Artist – Mini-Apprenticeships with Artists in Their Studios",
-      "score": 0,
-      "reason": "分数 0 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48613008",
-      "title": "Supermarket giant Tesco sues VMware for breach of contract (2025)",
+      "id": "hn-48615569",
+      "title": "Your brain was never designed for this much bad news",
       "score": 10,
       "reason": "分数 10 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48612098",
-      "title": "AMD will reinstate memory encryption on Ryzen 9000 CPUs via BIOS update in July",
-      "score": 15,
-      "reason": "分数 15 < 75",
+      "id": "hn-48617782",
+      "title": "The case against geometric algebra (2024)",
+      "score": 30,
+      "reason": "分数 30 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48608255",
-      "title": "Bootimus – A Self-Contained PXE and HTTP Boot Server",
+      "id": "hn-48618455",
+      "title": "Anthropic to Require ID Verification for Certain Capabilities Starting July 8",
       "score": 40,
       "reason": "分数 40 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48609231",
-      "title": "Show HN: We post-trained a model that pen tests instead of refusing",
-      "score": 70,
-      "reason": "分数 70 < 75",
+      "id": "hn-48614844",
+      "title": "Developers don't understand CORS (2019)",
+      "score": 60,
+      "reason": "分数 60 < 75",
       "source": "hackernews",
       "method": "llm"
     }

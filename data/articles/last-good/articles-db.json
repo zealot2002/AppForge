@@ -1,18 +1,153 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-21T02:52:09.519Z",
+  "exportedAt": "2026-06-21T13:55:37.206Z",
   "articles": [
+    {
+      "id": "hn-48616017",
+      "url": "https://lcamtuf.substack.com/p/the-100000-whys-of-ai",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "ai-limitations",
+        "llm",
+        "tech-philosophy"
+      ],
+      "title": {
+        "zh": "AI 的十万个为什么",
+        "en": "The 100k Whys of AI"
+      },
+      "summary": {
+        "zh": "本文深入探讨了人工智能（尤其是大语言模型）的本质、局限性以及在实际应用中面临的诸多未解之谜，反思了当前 AI 热潮背后的技术现实与工程挑战。",
+        "en": "This article delves into the nature, limitations, and numerous unresolved questions surrounding artificial intelligence (especially LLMs), reflecting on the technical realities and engineering challenges behind the current AI hype."
+      },
+      "publishedAt": "2026-06-21T05:45:21.000Z",
+      "date": "2026-06-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "知名技术专家 lcamtuf 对 AI 本质与局限性的深度反思，内容扎实且具启发性，对理解 AI 工程实践与认知边界具有较高价值。",
+      "hotScore": 396,
+      "metrics": {
+        "stars": 123,
+        "comments": 69,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48615680",
+      "url": "https://martinfowler.com/articles/reliable-llm-bayer.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "llm",
+        "reliability",
+        "software-engineering",
+        "system-design"
+      ],
+      "title": {
+        "zh": "构建可靠的智能体 AI 系统",
+        "en": "Building reliable agentic AI systems"
+      },
+      "summary": {
+        "zh": "本文探讨了如何构建可靠的智能体（Agentic）AI 系统，从软件工程与架构设计的角度分析了提升 LLM 代理可靠性的关键策略与工程实践。",
+        "en": "This article explores how to build reliable agentic AI systems, analyzing key strategies and engineering practices to improve the reliability of LLM agents from the perspective of software engineering and architecture design."
+      },
+      "publishedAt": "2026-06-21T04:28:39.000Z",
+      "date": "2026-06-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 92,
+      "aiReason": "Martin Fowler 团队关于构建可靠 Agentic AI 系统的深度架构与工程实践探讨，极具指导价值。",
+      "hotScore": 252,
+      "metrics": {
+        "stars": 120,
+        "comments": 30,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48614631",
+      "url": "https://vinibrasil.com/when-i-reject-ai-code-even-if-it-works/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-coding",
+        "best-practices",
+        "code-review",
+        "llm",
+        "software-engineering"
+      ],
+      "title": {
+        "zh": "即使 AI 代码能运行，我为何依然拒绝使用",
+        "en": "When I reject AI code even if it works"
+      },
+      "summary": {
+        "zh": "作者分享了拒绝使用 AI 生成代码的经验，指出即使代码能运行，也可能在可维护性和长期技术债务上存在隐患。文章为开发者在 AI 辅助编程时代把控代码质量提供了实践参考。",
+        "en": "The author shares experiences on rejecting AI-generated code, pointing out that even if it works, it may pose risks to maintainability and long-term technical debt. The article provides practical references for developers to ensure code quality in the era of AI-assisted programming."
+      },
+      "publishedAt": "2026-06-21T00:58:13.000Z",
+      "date": "2026-06-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "文章深入探讨了 AI 辅助编程中代码质量与可维护性的权衡，具有较高的工程实践与反思价值，非标题党。",
+      "hotScore": 723.6,
+      "metrics": {
+        "stars": 204,
+        "comments": 133,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48614311",
+      "url": "https://www.anthropic.com/research/project-fetch-phase-two",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "anthropic",
+        "autonomous-retrieval",
+        "llm",
+        "research"
+      ],
+      "title": {
+        "zh": "Project Fetch：第二阶段",
+        "en": "Project Fetch: Phase Two"
+      },
+      "summary": {
+        "zh": "本文介绍了 Anthropic “Project Fetch” 研究的第二阶段，重点探讨大语言模型作为智能体在开放网络环境中自主检索信息、执行多步任务的能力及其面临的安全与对齐挑战。",
+        "en": "This article presents Phase Two of Anthropic's 'Project Fetch' research, focusing on the capabilities and safety/alignment challenges of LLM agents autonomously retrieving information and executing multi-step tasks in open web environments."
+      },
+      "publishedAt": "2026-06-21T00:00:25.000Z",
+      "date": "2026-06-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "Anthropic 官方关于 AI Agent 自主检索与任务执行能力的深度研究更新，具有较高的技术深度与前沿参考价值。",
+      "hotScore": 160.8,
+      "metrics": {
+        "stars": 68,
+        "comments": 22,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48612740",
       "url": "https://brooker.co.za/blog/2026/06/19/waiting.html",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "concurrency",
-        "distributed-systems",
-        "retry",
-        "system-design",
-        "timeout"
+        "hackernews"
       ],
       "title": {
         "zh": "Alice 缺乏耐心：分布式系统中的超时与重试陷阱",
@@ -20,7 +155,7 @@
       },
       "summary": {
         "zh": "本文通过“Alice”这一客户端角色，深入探讨了分布式系统中客户端超时设置过短或频繁重试对服务端造成的负载压力与重试风暴问题，并提出了合理的超时与重试设计原则。",
-        "en": "This article explores the impact of impatient client behaviors, such as overly short timeouts and frequent retries, on server load and retry storms in distributed systems, offering best practices for robust timeout and retry designs."
+        "en": "本文通过“Alice”这一客户端角色，深入探讨了分布式系统中客户端超时设置过短或频繁重试对服务端造成的负载压力与重试风暴问题，并提出了合理的超时与重试设计原则。"
       },
       "publishedAt": "2026-06-20T20:32:54.000Z",
       "date": "2026-06-20",
@@ -28,10 +163,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "作者为知名系统专家 Marc Brooker，文章深入剖析分布式系统中的超时与重试机制，技术深度极高，对构建高可靠 AI Agent 及客户端网络层具有重要指导价值。",
-      "hotScore": 135.6,
+      "hotScore": 264,
       "metrics": {
-        "stars": 62,
-        "comments": 17,
+        "stars": 115,
+        "comments": 35,
         "favorites": 0
       },
       "archivedAt": null,
@@ -43,11 +178,7 @@
       "source": "hackernews",
       "category": "ios",
       "tags": [
-        "apple-vision-pro",
-        "spatial-computing",
-        "unix",
-        "visionos",
-        "x11"
+        "hackernews"
       ],
       "title": {
         "zh": "UHF X11：专为 visionOS 和 Apple Vision Pro 打造的 X11",
@@ -55,7 +186,7 @@
       },
       "summary": {
         "zh": "本文介绍了 UHF X11，一款专为 visionOS 和 Apple Vision Pro 打造的 X11 窗口系统应用，旨在让用户在空间计算设备上运行传统的 Unix/Linux 图形界面程序。",
-        "en": "This article introduces UHF X11, an X11 window system application built specifically for visionOS and Apple Vision Pro, enabling users to run traditional Unix/Linux GUI applications on spatial computing devices."
+        "en": "本文介绍了 UHF X11，一款专为 visionOS 和 Apple Vision Pro 打造的 X11 窗口系统应用，旨在让用户在空间计算设备上运行传统的 Unix/Linux 图形界面程序。"
       },
       "publishedAt": "2026-06-20T17:04:24.000Z",
       "date": "2026-06-20",
@@ -63,10 +194,10 @@
       "curated": "ai",
       "aiScore": 78,
       "aiReason": "将传统 X11 窗口系统移植至 visionOS 是一项硬核工程，对探索空间计算平台的底层生态与跨平台兼容具有较高的技术参考价值。",
-      "hotScore": 315.6,
+      "hotScore": 427.2,
       "metrics": {
-        "stars": 173,
-        "comments": 30,
+        "stars": 212,
+        "comments": 48,
         "favorites": 0
       },
       "archivedAt": null,
@@ -113,10 +244,7 @@
       "source": "hackernews",
       "category": "ios",
       "tags": [
-        "ios",
-        "open-source",
-        "privacy",
-        "security"
+        "hackernews"
       ],
       "title": {
         "zh": "Loupe – 一款提升用户对原生应用数据访问认知的 iOS 应用",
@@ -124,7 +252,7 @@
       },
       "summary": {
         "zh": "Loupe 是一款由 MySK Research 开源的 iOS 应用，旨在帮助用户和开发者直观了解原生应用能够访问和收集的设备数据与权限。该工具通过可视化展示 App 的隐私行为，提升了移动端隐私保护的意识。",
-        "en": "Loupe is an open-source iOS app by MySK Research designed to raise awareness about the data and permissions native apps can access. It visualizes app privacy behaviors, helping users and developers better understand mobile privacy and security."
+        "en": "Loupe 是一款由 MySK Research 开源的 iOS 应用，旨在帮助用户和开发者直观了解原生应用能够访问和收集的设备数据与权限。该工具通过可视化展示 App 的隐私行为，提升了移动端隐私保护的意识。"
       },
       "publishedAt": "2026-06-20T12:08:23.000Z",
       "date": "2026-06-20",
@@ -132,10 +260,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "知名隐私研究团队开源的 iOS 隐私可视化工具，切中移动端隐私安全痛点，具有较好的实用价值与教育意义，非标题党。",
-      "hotScore": 159.6,
+      "hotScore": 992.4,
       "metrics": {
-        "stars": 79,
-        "comments": 18,
+        "stars": 368,
+        "comments": 153,
         "favorites": 0
       },
       "archivedAt": null,
@@ -147,11 +275,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "automation",
-        "cloudflare",
-        "identity-management",
-        "infrastructure"
+        "hackernews"
       ],
       "title": {
         "zh": "为 AI 代理提供临时 Cloudflare 账户",
@@ -159,7 +283,7 @@
       },
       "summary": {
         "zh": "Cloudflare 推出临时账户机制，允许 AI 代理动态创建和管理云资源，解决了 Agent 自主操作基础设施时的身份验证与权限管理痛点。",
-        "en": "Cloudflare introduces a temporary account mechanism that allows AI agents to dynamically create and manage cloud resources, solving identity and permission management challenges for agents autonomously operating infrastructure."
+        "en": "Cloudflare 推出临时账户机制，允许 AI 代理动态创建和管理云资源，解决了 Agent 自主操作基础设施时的身份验证与权限管理痛点。"
       },
       "publishedAt": "2026-06-20T11:19:05.000Z",
       "date": "2026-06-20",
@@ -167,10 +291,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "Cloudflare 官方推出的针对 AI Agent 的临时账户机制，解决了 Agent 自主调用云资源时的身份与权限管理痛点，具有较高的实用价值和技术前瞻性。",
-      "hotScore": 562.8,
+      "hotScore": 703.2,
       "metrics": {
-        "stars": 178,
-        "comments": 97,
+        "stars": 226,
+        "comments": 120,
         "favorites": 0
       },
       "archivedAt": null,
@@ -198,10 +322,10 @@
       "curated": "ai",
       "aiScore": 78,
       "aiReason": "文章探讨了大语言模型在工程化落地过程中的复杂性挑战，具有较高的架构视角和实用启发，符合 AI 领域深度内容标准。",
-      "hotScore": 409.2,
+      "hotScore": 471.6,
       "metrics": {
-        "stars": 170,
-        "comments": 57,
+        "stars": 195,
+        "comments": 66,
         "favorites": 0
       },
       "archivedAt": null,
@@ -356,11 +480,11 @@
       "curated": "ai",
       "aiScore": 78,
       "aiReason": "文章聚焦配送应用中地图与实时追踪等移动端核心功能的测试策略，切中移动开发中复杂业务场景的痛点，具有较高的实用价值。",
-      "hotScore": 180,
+      "hotScore": 201.6,
       "metrics": {
-        "stars": 35,
-        "comments": 15,
-        "favorites": 35
+        "stars": 38,
+        "comments": 18,
+        "favorites": 38
       },
       "archivedAt": null,
       "archivedReason": null
