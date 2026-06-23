@@ -1,25 +1,126 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-23T02:25:08.238Z",
+  "exportedAt": "2026-06-23T14:33:06.409Z",
   "articles": [
+    {
+      "id": "hn-48643426",
+      "url": "https://github.com/baidu/Unlimited-OCR",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "computer-vision",
+        "deep-learning",
+        "document-parsing",
+        "ocr",
+        "open-source"
+      ],
+      "title": {
+        "zh": "无限 OCR：一次性长程解析",
+        "en": "Unlimited OCR: One-Shot Long-Horizon Parsing"
+      },
+      "summary": {
+        "zh": "百度开源的长文档 OCR 解析项目，支持一次性处理长程文本，提升复杂文档的识别与理解能力。",
+        "en": "An open-source long-document OCR parsing project by Baidu, supporting one-shot long-horizon text processing to enhance complex document recognition and understanding."
+      },
+      "publishedAt": "2026-06-23T11:35:05.000Z",
+      "date": "2026-06-23",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "百度开源的长文档 OCR 项目，具备较高的技术深度与实用价值，虽标题略带夸张但技术描述准确，符合 AI 领域高质量开源项目标准。",
+      "hotScore": 385.2,
+      "metrics": {
+        "stars": 171,
+        "comments": 50,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48640974",
+      "url": "https://kreya.app/blog/new-http-query-method-explained/",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "api-design",
+        "http",
+        "network",
+        "web-protocol"
+      ],
+      "title": {
+        "zh": "详解新的 HTTP QUERY 方法",
+        "en": "The new HTTP QUERY method explained"
+      },
+      "summary": {
+        "zh": "本文详细解析了新的 HTTP QUERY 方法提案，该方法允许在请求体中传递查询参数，旨在解决传统 GET 请求中 URL 长度受限的问题，同时保持方法的幂等与安全性。",
+        "en": "This article explains the new HTTP QUERY method proposal, which allows passing query parameters in the request body to solve the URL length limitation of traditional GET requests while maintaining idempotency and safety."
+      },
+      "publishedAt": "2026-06-23T06:05:37.000Z",
+      "date": "2026-06-23",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "深入解析 HTTP 新协议提案，直击移动端及前端开发中 GET 请求 URL 长度受限的痛点，具有较高的底层网络架构参考价值。",
+      "hotScore": 704.4,
+      "metrics": {
+        "stars": 188,
+        "comments": 133,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48638886",
+      "url": "https://jchri.st/blog/in-praise-of-memcached/",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "backend",
+        "caching",
+        "memcached",
+        "performance",
+        "system-design"
+      ],
+      "title": {
+        "zh": "赞美 Memcached",
+        "en": "In praise of memcached"
+      },
+      "summary": {
+        "zh": "本文回顾了 Memcached 的设计哲学，探讨了在 Redis 等竞品普及的当下，Memcached 凭借其简单的协议、多线程架构和极致的内存管理，依然在特定高并发场景中具备不可替代的价值。",
+        "en": "This article reviews the design philosophy of Memcached, discussing how its simple protocol, multi-threaded architecture, and extreme memory management make it irreplaceable in specific high-concurrency scenarios despite the popularity of Redis."
+      },
+      "publishedAt": "2026-06-23T01:15:05.000Z",
+      "date": "2026-06-23",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章具备扎实的技术深度与原创思考，虽为纯后端架构探讨，但可作为技术人员拓宽架构视野与选型思考的参考，故归入 career 类。",
+      "hotScore": 558,
+      "metrics": {
+        "stars": 216,
+        "comments": 83,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48636377",
       "url": "https://unsloth.ai/docs/models/glm-5.2",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "llm",
-        "local-deployment",
-        "model-optimization",
-        "unsloth"
+        "hackernews"
       ],
       "title": {
         "zh": "在本地硬件上运行 GLM-5.2",
-        "en": "Runing GLM-5.2 on local hardware"
+        "en": "GLM-5.2 – How to Run Locally"
       },
       "summary": {
         "zh": "本文介绍了如何使用 Unsloth 在本地硬件上高效运行与微调 GLM-5.2 模型，涵盖了内存优化与推理加速等实用技术。",
-        "en": "This article details how to efficiently run and fine-tune the GLM-5.2 model on local hardware using Unsloth, covering practical techniques like memory optimization and inference acceleration."
+        "en": "本文介绍了如何使用 Unsloth 在本地硬件上高效运行与微调 GLM-5.2 模型，涵盖了内存优化与推理加速等实用技术。"
       },
       "publishedAt": "2026-06-22T21:21:01.000Z",
       "date": "2026-06-22",
@@ -27,10 +128,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "文章提供了在本地硬件使用 Unsloth 部署和优化大模型的实用指南，技术干货足且社区互动良好，符合 AI/LLM 领域的收录标准。",
-      "hotScore": 525.6,
+      "hotScore": 1392,
       "metrics": {
-        "stars": 183,
-        "comments": 85,
+        "stars": 485,
+        "comments": 225,
         "favorites": 0
       },
       "archivedAt": null,
@@ -72,15 +173,47 @@
       "archivedReason": null
     },
     {
+      "id": "devto-3947027",
+      "url": "https://dev.to/drizzdev/how-to-test-payment-flows-in-mobile-apps-without-test-cards-failing-every-sprint-287k",
+      "source": "devto",
+      "category": "android",
+      "tags": [
+        "android",
+        "mobile-testing",
+        "payment-integration",
+        "sdk-compatibility",
+        "upi"
+      ],
+      "title": {
+        "zh": "如何在移动应用中测试支付流程，避免第三方SDK更新导致测试频繁失败",
+        "en": "How to Test Payment Flows in Mobile Apps Without Test Cards Failing Every Sprint"
+      },
+      "summary": {
+        "zh": "本文探讨了在移动端应用中测试支付流程时，如何应对第三方应用（如PhonePe）SDK更新导致UPI Intent测试失败的问题，并提供了相应的测试策略与解决方案。",
+        "en": "This article discusses how to handle test failures in mobile payment flows caused by third-party app SDK updates affecting UPI intents, providing practical testing strategies and solutions."
+      },
+      "publishedAt": "2026-06-22T17:19:43Z",
+      "date": "2026-06-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 78,
+      "aiReason": "文章切中移动端支付集成与测试的真实痛点（特别是印度UPI生态），提供了针对第三方SDK更新导致Intent失败的实用解决方案，具有较高的工程实用价值。",
+      "hotScore": 205.2,
+      "metrics": {
+        "stars": 34,
+        "comments": 23,
+        "favorites": 34
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-48631726",
       "url": "https://oak.space/oak/oak",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "developer-tools",
-        "git",
-        "version-control"
+        "hackernews"
       ],
       "title": {
         "zh": "Show HN: Oak – 专为 AI 智能体设计的 Git 替代品",
@@ -88,7 +221,7 @@
       },
       "summary": {
         "zh": "Oak 是一款专为 AI 智能体设计的版本控制系统，旨在作为 Git 的替代方案，以更好地适应 Agent 的并发操作与状态管理需求。",
-        "en": "Oak is a version control system designed specifically for AI agents, aiming to serve as a Git alternative that better accommodates the concurrent operations and state management needs of agents."
+        "en": "Oak 是一款专为 AI 智能体设计的版本控制系统，旨在作为 Git 的替代方案，以更好地适应 Agent 的并发操作与状态管理需求。"
       },
       "publishedAt": "2026-06-22T15:37:48.000Z",
       "date": "2026-06-22",
@@ -96,10 +229,10 @@
       "curated": "ai",
       "aiScore": 78,
       "aiReason": "该项目切中 AI Agent 开发中状态管理与并发控制的痛点，提出专为 Agent 设计的版本控制方案，具有较高的前瞻性与实用探讨价值。",
-      "hotScore": 700.8,
+      "hotScore": 861.6,
       "metrics": {
-        "stars": 149,
-        "comments": 145,
+        "stars": 202,
+        "comments": 172,
         "favorites": 0
       },
       "archivedAt": null,
@@ -111,11 +244,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-behavior",
-        "ai-coding",
-        "claude",
-        "llm",
-        "prompt-engineering"
+        "hackernews"
       ],
       "title": {
         "zh": "Claude Code“扩展思考”输出文本的真实性探讨",
@@ -123,7 +252,7 @@
       },
       "summary": {
         "zh": "本文探讨了 Claude Code 在“扩展思考”模式下输出的文本并非模型真实的内部推理过程，而是经过提示词工程生成的模拟思考。文章揭示了当前大语言模型在展示“思考过程”时的机制本质，有助于开发者更理性地看待和调试 AI 编程工具。",
-        "en": "This article explores how the text output in Claude Code's 'Extended Thinking' mode is not the model's authentic internal reasoning, but rather simulated thinking generated via prompt engineering. It reveals the underlying mechanism of how LLMs display their 'thought processes', helping developers better understand and debug AI coding tools."
+        "en": "本文探讨了 Claude Code 在“扩展思考”模式下输出的文本并非模型真实的内部推理过程，而是经过提示词工程生成的模拟思考。文章揭示了当前大语言模型在展示“思考过程”时的机制本质，有助于开发者更理性地看待和调试 AI 编程工具。"
       },
       "publishedAt": "2026-06-22T14:22:46.000Z",
       "date": "2026-06-22",
@@ -131,10 +260,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "文章深入剖析了 AI 编程工具中“扩展思考”机制的本质，揭示了 LLM 思考过程展示的底层逻辑，对理解和调试 AI Agent 具有实际参考价值。",
-      "hotScore": 1047.6,
+      "hotScore": 1149.6,
       "metrics": {
-        "stars": 282,
-        "comments": 197,
+        "stars": 313,
+        "comments": 215,
         "favorites": 0
       },
       "archivedAt": null,
@@ -146,11 +275,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "computer-vision",
-        "edge-ai",
-        "generative-ai",
-        "image-inpainting",
-        "lightweight-model"
+        "hackernews"
       ],
       "title": {
         "zh": "Moebius：具备10B级性能的0.2B图像修复模型",
@@ -158,7 +283,7 @@
       },
       "summary": {
         "zh": "华中科技大学团队提出Moebius，一个仅0.2B参数的图像修复模型，通过架构优化实现了媲美10B参数模型的性能。该研究为端侧AI和移动设备上的高质量图像修复提供了极具潜力的轻量化方案。",
-        "en": "The HUST-VL team introduces Moebius, a 0.2B parameter image inpainting model achieving 10B-level performance via architectural optimizations. It provides a highly promising lightweight solution for high-quality image inpainting on edge and mobile devices."
+        "en": "华中科技大学团队提出Moebius，一个仅0.2B参数的图像修复模型，通过架构优化实现了媲美10B参数模型的性能。该研究为端侧AI和移动设备上的高质量图像修复提供了极具潜力的轻量化方案。"
       },
       "publishedAt": "2026-06-22T13:53:02.000Z",
       "date": "2026-06-22",
@@ -166,10 +291,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "提出0.2B参数图像修复模型并达到10B级性能，对端侧AI部署和移动开发具有较高的实用参考价值，非标题党。",
-      "hotScore": 518.4,
+      "hotScore": 643.2,
       "metrics": {
-        "stars": 237,
-        "comments": 65,
+        "stars": 305,
+        "comments": 77,
         "favorites": 0
       },
       "archivedAt": null,
@@ -181,10 +306,9 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-engineering",
-        "best-practices",
-        "llm",
-        "software-architecture"
+        "ai",
+        "productivity",
+        "watercooler"
       ],
       "title": {
         "zh": "最小AI原则",
@@ -192,7 +316,7 @@
       },
       "summary": {
         "zh": "本文探讨了“最小AI原则”，分析了AI容易产生幻觉等局限性，并强调了在软件开发中评估传统替代方案的重要性。文章呼吁开发者在引入AI前审慎考量其适用边界，避免过度依赖。",
-        "en": "This article explores the 'Principle of Least AI', analyzing limitations like hallucinations and emphasizing the importance of evaluating traditional alternatives. It urges developers to carefully consider AI's applicable boundaries before adoption to avoid over-reliance."
+        "en": "Why AI Alternatives Matter   AI is prone to problems affecting its output: hallucinations,..."
       },
       "publishedAt": "2026-06-22T09:47:15Z",
       "date": "2026-06-22",
@@ -200,11 +324,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章借鉴经典软件工程原则探讨AI的局限性与适用边界，具有较好的工程反思价值，但缺乏具体代码实现且互动数据一般。",
-      "hotScore": 144,
+      "hotScore": 216,
       "metrics": {
-        "stars": 34,
-        "comments": 6,
-        "favorites": 34
+        "stars": 46,
+        "comments": 14,
+        "favorites": 46
       },
       "archivedAt": null,
       "archivedReason": null
@@ -215,11 +339,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "bug",
-        "codex",
-        "logging",
-        "openai"
+        "hackernews"
       ],
       "title": {
         "zh": "Codex 日志缺陷可能导致向本地 SSD 写入 TB 级数据",
@@ -227,7 +347,7 @@
       },
       "summary": {
         "zh": "OpenAI Codex 存在一个日志记录缺陷，可能导致向本地 SSD 写入 TB 级别的数据，引发开发者对磁盘空间和工具底层行为的关注与讨论。",
-        "en": "A logging bug in OpenAI's Codex may write terabytes of data to local SSDs, sparking discussions among developers about disk space and the tool's underlying behavior."
+        "en": "OpenAI Codex 存在一个日志记录缺陷，可能导致向本地 SSD 写入 TB 级别的数据，引发开发者对磁盘空间和工具底层行为的关注与讨论。"
       },
       "publishedAt": "2026-06-22T07:30:17.000Z",
       "date": "2026-06-22",
@@ -235,10 +355,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "该文章为 OpenAI Codex 真实 issue 讨论，揭示了 AI 编程工具潜在的严重 I/O 缺陷，对开发者避坑具有较高实用价值，非标题党。",
-      "hotScore": 1477.2,
+      "hotScore": 1549.2,
       "metrics": {
-        "stars": 469,
-        "comments": 254,
+        "stars": 490,
+        "comments": 267,
         "favorites": 0
       },
       "archivedAt": null,
@@ -250,11 +370,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "llm",
-        "machine-learning",
-        "research",
-        "sakana-ai"
+        "hackernews"
       ],
       "title": {
         "zh": "Sakana Fugu",
@@ -262,7 +378,7 @@
       },
       "summary": {
         "zh": "Sakana AI 推出 Fugu 项目，聚焦于 AI 模型与智能体的架构创新或推理优化，展示了其在人工智能领域的前沿研究成果。",
-        "en": "Sakana AI introduces the Fugu project, focusing on architectural innovations or inference optimization for AI models and agents, showcasing cutting-edge research in artificial intelligence."
+        "en": "Sakana AI 推出 Fugu 项目，聚焦于 AI 模型与智能体的架构创新或推理优化，展示了其在人工智能领域的前沿研究成果。"
       },
       "publishedAt": "2026-06-22T02:08:18.000Z",
       "date": "2026-06-22",
@@ -270,10 +386,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "Sakana AI 官方发布的前沿 AI 研究项目，技术原创性高，社区讨论热烈，具有较高的技术深度与参考价值。",
-      "hotScore": 676.8,
+      "hotScore": 706.8,
       "metrics": {
-        "stars": 213,
-        "comments": 117,
+        "stars": 229,
+        "comments": 120,
         "favorites": 0
       },
       "archivedAt": null,
