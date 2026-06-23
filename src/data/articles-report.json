@@ -1,30 +1,29 @@
 {
   "version": 1,
-  "runAt": "2026-06-21T13:48:51.166Z",
-  "exportedAt": "2026-06-21T13:55:37.247Z",
+  "runAt": "2026-06-23T02:14:06.484Z",
+  "exportedAt": "2026-06-23T02:25:08.265Z",
   "sources": {
     "devto": 4,
-    "hackernews": 22
+    "hackernews": 20
   },
   "sync": {
-    "inserted": 9,
+    "inserted": 22,
     "updated": 0,
-    "skipped_archived": 9,
-    "skipped_stale": 1,
+    "skipped_archived": 0,
+    "skipped_stale": 2,
     "would_insert": 0,
-    "would_update": 0,
-    "skipped_published": 7
+    "would_update": 0
   },
   "funnel": {
-    "candidates": 26,
-    "evaluated": 26,
+    "candidates": 24,
+    "evaluated": 24,
     "hardFiltered": null,
-    "llmJudged": 9,
-    "published": 106,
-    "publishedThisRun": 4,
-    "rejected": 5,
-    "rejectedTotal": 173,
-    "passRate": 15.4,
+    "llmJudged": 22,
+    "published": 117,
+    "publishedThisRun": 11,
+    "rejected": 11,
+    "rejectedTotal": 184,
+    "passRate": 45.8,
     "skipped": 0,
     "errors": 0
   },
@@ -141,77 +140,181 @@
   },
   "published": [
     {
-      "id": "hn-48614631",
-      "title": "When I reject AI code even if it works",
-      "score": 82,
-      "reason": "文章深入探讨了 AI 辅助编程中代码质量与可维护性的权衡，具有较高的工程实践与反思价值，非标题党。",
+      "id": "hn-48622518",
+      "title": "There is minimal downside to switching to open models",
+      "score": 80,
+      "reason": "文章探讨了从闭源大模型转向开源模型的工程实践与成本收益，具有较高的技术选型参考价值，且引发了 HN 社区的热烈讨论。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-48616017",
-      "title": "The 100k Whys of AI",
-      "score": 82,
-      "reason": "知名技术专家 lcamtuf 对 AI 本质与局限性的深度反思，内容扎实且具启发性，对理解 AI 工程实践与认知边界具有较高价值。",
+      "id": "hn-48626930",
+      "title": "Codex logging bug may write TBs to local SSDs",
+      "score": 80,
+      "reason": "该文章为 OpenAI Codex 真实 issue 讨论，揭示了 AI 编程工具潜在的严重 I/O 缺陷，对开发者避坑具有较高实用价值，非标题党。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-48615680",
-      "title": "Building reliable agentic AI systems",
-      "score": 92,
-      "reason": "Martin Fowler 团队关于构建可靠 Agentic AI 系统的深度架构与工程实践探讨，极具指导价值。",
+      "id": "hn-48622778",
+      "title": "Apertus – Open Foundation Model for Sovereign AI",
+      "score": 82,
+      "reason": "介绍了一款旨在支持主权AI的开源基础模型，属于LLM领域的高质量开源项目发布，具有较高技术探讨价值。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-48614311",
-      "title": "Project Fetch: Phase Two",
-      "score": 82,
-      "reason": "Anthropic 官方关于 AI Agent 自主检索与任务执行能力的深度研究更新，具有较高的技术深度与前沿参考价值。",
+      "id": "hn-48630535",
+      "title": "The text in Claude Code’s “Extended Thinking” output",
+      "score": 80,
+      "reason": "文章深入剖析了 AI 编程工具中“扩展思考”机制的本质，揭示了 LLM 思考过程展示的底层逻辑，对理解和调试 AI Agent 具有实际参考价值。",
       "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48635954",
+      "title": "Nearly half of LG smart TV apps contain residential proxy SDKs",
+      "score": 82,
+      "reason": "文章基于实际逆向分析揭露了智能电视应用中第三方 SDK 的隐私安全问题，具有较高的技术深度和对泛移动端开发者的警示价值。",
+      "source": "hackernews",
+      "category": "android"
+    },
+    {
+      "id": "hn-48631726",
+      "title": "Show HN: Oak – Git alternative designed for agents",
+      "score": 78,
+      "reason": "该项目切中 AI Agent 开发中状态管理与并发控制的痛点，提出专为 Agent 设计的版本控制方案，具有较高的前瞻性与实用探讨价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48624782",
+      "title": "Sakana Fugu",
+      "score": 85,
+      "reason": "Sakana AI 官方发布的前沿 AI 研究项目，技术原创性高，社区讨论热烈，具有较高的技术深度与参考价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48636377",
+      "title": "Runing GLM-5.2 on local hardware",
+      "score": 82,
+      "reason": "文章提供了在本地硬件使用 Unsloth 部署和优化大模型的实用指南，技术干货足且社区互动良好，符合 AI/LLM 领域的收录标准。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48630171",
+      "title": "Moebius: 0.2B image inpainting model with 10B-level performance",
+      "score": 82,
+      "reason": "提出0.2B参数图像修复模型并达到10B级性能，对端侧AI部署和移动开发具有较高的实用参考价值，非标题党。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48620342",
+      "title": "The minimum viable unit of saleable software",
+      "score": 85,
+      "reason": "知名工程师 Brandur 的深度思考，切中独立开发与软件产品化的核心痛点，兼具工程与商业视角，极具启发性。",
+      "source": "hackernews",
+      "category": "side-hustle"
+    },
+    {
+      "id": "devto-3960748",
+      "title": "The Principle of Least AI",
+      "score": 75,
+      "reason": "文章借鉴经典软件工程原则探讨AI的局限性与适用边界，具有较好的工程反思价值，但缺乏具体代码实现且互动数据一般。",
+      "source": "devto",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48613555",
-      "title": "Slow breathing modulates brain function and risk behavior",
+      "id": "hn-48625823",
+      "title": "Danish privacy activist Lars Andersen raided by police",
       "score": 0,
       "reason": "分数 0 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48615569",
-      "title": "Your brain was never designed for this much bad news",
-      "score": 10,
-      "reason": "分数 10 < 75",
+      "id": "hn-48634585",
+      "title": "Canada plans 'nuclear renaissance' with up to 10 reactors built by 2040",
+      "score": 0,
+      "reason": "分数 0 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48617782",
-      "title": "The case against geometric algebra (2024)",
+      "id": "hn-48631058",
+      "title": "DHL Set to Transport Goods on New Wind-Powered Cargo Ships",
+      "score": 0,
+      "reason": "分数 0 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48632859",
+      "title": "Blogger defeats photographer's copyright claim",
       "score": 30,
       "reason": "分数 30 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48618455",
-      "title": "Anthropic to Require ID Verification for Certain Capabilities Starting July 8",
+      "id": "hn-48630020",
+      "title": "Pledging another $400k to the Zig software foundation",
       "score": 40,
       "reason": "分数 40 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48614844",
-      "title": "Developers don't understand CORS (2019)",
+      "id": "devto-3953786",
+      "title": "Turing's Mirror - A Game About the Question We Still Haven't Answered",
+      "score": 40,
+      "reason": "分数 40 < 75",
+      "source": "devto",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48609054",
+      "title": "Show HN: Criterion Closet as a website – pull any of 1,247 films off the shelf",
+      "score": 50,
+      "reason": "分数 50 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3963551",
+      "title": "Do localhost para o mundo",
       "score": 60,
       "reason": "分数 60 < 75",
+      "source": "devto",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48636062",
+      "title": "Job application asked for my SAT scores",
+      "score": 65,
+      "reason": "分数 65 < 75",
       "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48629213",
+      "title": "Show HN: Got sick of ads, so I made my own logic puzzle site",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3955460",
+      "title": "15 AI Stories Later, Some Honest Words",
+      "score": 68,
+      "reason": "分数 68 < 75",
+      "source": "devto",
       "method": "llm"
     }
   ]

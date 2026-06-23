@@ -1,7 +1,388 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-21T13:55:37.206Z",
+  "exportedAt": "2026-06-23T02:25:08.238Z",
   "articles": [
+    {
+      "id": "hn-48636377",
+      "url": "https://unsloth.ai/docs/models/glm-5.2",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "llm",
+        "local-deployment",
+        "model-optimization",
+        "unsloth"
+      ],
+      "title": {
+        "zh": "在本地硬件上运行 GLM-5.2",
+        "en": "Runing GLM-5.2 on local hardware"
+      },
+      "summary": {
+        "zh": "本文介绍了如何使用 Unsloth 在本地硬件上高效运行与微调 GLM-5.2 模型，涵盖了内存优化与推理加速等实用技术。",
+        "en": "This article details how to efficiently run and fine-tune the GLM-5.2 model on local hardware using Unsloth, covering practical techniques like memory optimization and inference acceleration."
+      },
+      "publishedAt": "2026-06-22T21:21:01.000Z",
+      "date": "2026-06-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "文章提供了在本地硬件使用 Unsloth 部署和优化大模型的实用指南，技术干货足且社区互动良好，符合 AI/LLM 领域的收录标准。",
+      "hotScore": 525.6,
+      "metrics": {
+        "stars": 183,
+        "comments": 85,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48635954",
+      "url": "https://spur.us/blog/smart-tv-apps-residential-proxy-sdks",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "privacy",
+        "reverse-engineering",
+        "sdk",
+        "security",
+        "smart-tv"
+      ],
+      "title": {
+        "zh": "近半数 LG 智能电视应用包含住宅代理 SDK",
+        "en": "Nearly half of LG smart TV apps contain residential proxy SDKs"
+      },
+      "summary": {
+        "zh": "安全研究机构 Spur 发布报告称，近一半的 LG 智能电视应用中集成了住宅代理 SDK，揭示了智能设备中第三方 SDK 的隐私与安全隐患。",
+        "en": "Security research firm Spur reports that nearly half of LG smart TV apps integrate residential proxy SDKs, revealing privacy and security risks of third-party SDKs in smart devices."
+      },
+      "publishedAt": "2026-06-22T20:48:30.000Z",
+      "date": "2026-06-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "文章基于实际逆向分析揭露了智能电视应用中第三方 SDK 的隐私安全问题，具有较高的技术深度和对泛移动端开发者的警示价值。",
+      "hotScore": 735.6,
+      "metrics": {
+        "stars": 199,
+        "comments": 138,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48631726",
+      "url": "https://oak.space/oak/oak",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "developer-tools",
+        "git",
+        "version-control"
+      ],
+      "title": {
+        "zh": "Show HN: Oak – 专为 AI 智能体设计的 Git 替代品",
+        "en": "Show HN: Oak – Git alternative designed for agents"
+      },
+      "summary": {
+        "zh": "Oak 是一款专为 AI 智能体设计的版本控制系统，旨在作为 Git 的替代方案，以更好地适应 Agent 的并发操作与状态管理需求。",
+        "en": "Oak is a version control system designed specifically for AI agents, aiming to serve as a Git alternative that better accommodates the concurrent operations and state management needs of agents."
+      },
+      "publishedAt": "2026-06-22T15:37:48.000Z",
+      "date": "2026-06-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 78,
+      "aiReason": "该项目切中 AI Agent 开发中状态管理与并发控制的痛点，提出专为 Agent 设计的版本控制方案，具有较高的前瞻性与实用探讨价值。",
+      "hotScore": 700.8,
+      "metrics": {
+        "stars": 149,
+        "comments": 145,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48630535",
+      "url": "https://patrickmccanna.net/the-text-in-claude-codes-extended-thinking-output-is-not-authentic/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-behavior",
+        "ai-coding",
+        "claude",
+        "llm",
+        "prompt-engineering"
+      ],
+      "title": {
+        "zh": "Claude Code“扩展思考”输出文本的真实性探讨",
+        "en": "The text in Claude Code’s “Extended Thinking” output"
+      },
+      "summary": {
+        "zh": "本文探讨了 Claude Code 在“扩展思考”模式下输出的文本并非模型真实的内部推理过程，而是经过提示词工程生成的模拟思考。文章揭示了当前大语言模型在展示“思考过程”时的机制本质，有助于开发者更理性地看待和调试 AI 编程工具。",
+        "en": "This article explores how the text output in Claude Code's 'Extended Thinking' mode is not the model's authentic internal reasoning, but rather simulated thinking generated via prompt engineering. It reveals the underlying mechanism of how LLMs display their 'thought processes', helping developers better understand and debug AI coding tools."
+      },
+      "publishedAt": "2026-06-22T14:22:46.000Z",
+      "date": "2026-06-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "文章深入剖析了 AI 编程工具中“扩展思考”机制的本质，揭示了 LLM 思考过程展示的底层逻辑，对理解和调试 AI Agent 具有实际参考价值。",
+      "hotScore": 1047.6,
+      "metrics": {
+        "stars": 282,
+        "comments": 197,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48630171",
+      "url": "https://hustvl.github.io/Moebius/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "computer-vision",
+        "edge-ai",
+        "generative-ai",
+        "image-inpainting",
+        "lightweight-model"
+      ],
+      "title": {
+        "zh": "Moebius：具备10B级性能的0.2B图像修复模型",
+        "en": "Moebius: 0.2B image inpainting model with 10B-level performance"
+      },
+      "summary": {
+        "zh": "华中科技大学团队提出Moebius，一个仅0.2B参数的图像修复模型，通过架构优化实现了媲美10B参数模型的性能。该研究为端侧AI和移动设备上的高质量图像修复提供了极具潜力的轻量化方案。",
+        "en": "The HUST-VL team introduces Moebius, a 0.2B parameter image inpainting model achieving 10B-level performance via architectural optimizations. It provides a highly promising lightweight solution for high-quality image inpainting on edge and mobile devices."
+      },
+      "publishedAt": "2026-06-22T13:53:02.000Z",
+      "date": "2026-06-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "提出0.2B参数图像修复模型并达到10B级性能，对端侧AI部署和移动开发具有较高的实用参考价值，非标题党。",
+      "hotScore": 518.4,
+      "metrics": {
+        "stars": 237,
+        "comments": 65,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-3960748",
+      "url": "https://dev.to/ingosteinke/the-principle-of-least-ai-4jc0",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-engineering",
+        "best-practices",
+        "llm",
+        "software-architecture"
+      ],
+      "title": {
+        "zh": "最小AI原则",
+        "en": "The Principle of Least AI"
+      },
+      "summary": {
+        "zh": "本文探讨了“最小AI原则”，分析了AI容易产生幻觉等局限性，并强调了在软件开发中评估传统替代方案的重要性。文章呼吁开发者在引入AI前审慎考量其适用边界，避免过度依赖。",
+        "en": "This article explores the 'Principle of Least AI', analyzing limitations like hallucinations and emphasizing the importance of evaluating traditional alternatives. It urges developers to carefully consider AI's applicable boundaries before adoption to avoid over-reliance."
+      },
+      "publishedAt": "2026-06-22T09:47:15Z",
+      "date": "2026-06-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章借鉴经典软件工程原则探讨AI的局限性与适用边界，具有较好的工程反思价值，但缺乏具体代码实现且互动数据一般。",
+      "hotScore": 144,
+      "metrics": {
+        "stars": 34,
+        "comments": 6,
+        "favorites": 34
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48626930",
+      "url": "https://github.com/openai/codex/issues/28224",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "bug",
+        "codex",
+        "logging",
+        "openai"
+      ],
+      "title": {
+        "zh": "Codex 日志缺陷可能导致向本地 SSD 写入 TB 级数据",
+        "en": "Codex logging bug may write TBs to local SSDs"
+      },
+      "summary": {
+        "zh": "OpenAI Codex 存在一个日志记录缺陷，可能导致向本地 SSD 写入 TB 级别的数据，引发开发者对磁盘空间和工具底层行为的关注与讨论。",
+        "en": "A logging bug in OpenAI's Codex may write terabytes of data to local SSDs, sparking discussions among developers about disk space and the tool's underlying behavior."
+      },
+      "publishedAt": "2026-06-22T07:30:17.000Z",
+      "date": "2026-06-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "该文章为 OpenAI Codex 真实 issue 讨论，揭示了 AI 编程工具潜在的严重 I/O 缺陷，对开发者避坑具有较高实用价值，非标题党。",
+      "hotScore": 1477.2,
+      "metrics": {
+        "stars": 469,
+        "comments": 254,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48624782",
+      "url": "https://sakana.ai/fugu/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "llm",
+        "machine-learning",
+        "research",
+        "sakana-ai"
+      ],
+      "title": {
+        "zh": "Sakana Fugu",
+        "en": "Sakana Fugu"
+      },
+      "summary": {
+        "zh": "Sakana AI 推出 Fugu 项目，聚焦于 AI 模型与智能体的架构创新或推理优化，展示了其在人工智能领域的前沿研究成果。",
+        "en": "Sakana AI introduces the Fugu project, focusing on architectural innovations or inference optimization for AI models and agents, showcasing cutting-edge research in artificial intelligence."
+      },
+      "publishedAt": "2026-06-22T02:08:18.000Z",
+      "date": "2026-06-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "Sakana AI 官方发布的前沿 AI 研究项目，技术原创性高，社区讨论热烈，具有较高的技术深度与参考价值。",
+      "hotScore": 676.8,
+      "metrics": {
+        "stars": 213,
+        "comments": 117,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48622778",
+      "url": "https://apertvs.ai/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "foundation-model",
+        "llm",
+        "machine-learning",
+        "open-source",
+        "sovereign-ai"
+      ],
+      "title": {
+        "zh": "Apertus – 面向主权AI的开源基础模型",
+        "en": "Apertus – Open Foundation Model for Sovereign AI"
+      },
+      "summary": {
+        "zh": "本文介绍了Apertus，一个旨在支持主权AI的开源基础模型。该项目为构建自主可控的AI基础设施提供了新的开源选择。",
+        "en": "This article introduces Apertus, an open foundation model designed for Sovereign AI. It provides a new open-source option for building autonomous and controllable AI infrastructure."
+      },
+      "publishedAt": "2026-06-21T21:29:43.000Z",
+      "date": "2026-06-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "介绍了一款旨在支持主权AI的开源基础模型，属于LLM领域的高质量开源项目发布，具有较高技术探讨价值。",
+      "hotScore": 1264.8,
+      "metrics": {
+        "stars": 520,
+        "comments": 178,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48622518",
+      "url": "https://www.marble.onl/posts/cancel_claude.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "cost-optimization",
+        "llm",
+        "model-selection",
+        "open-source"
+      ],
+      "title": {
+        "zh": "切换到开源模型几乎没有缺点",
+        "en": "There is minimal downside to switching to open models"
+      },
+      "summary": {
+        "zh": "本文作者分享了从闭源大模型切换到开源模型的实际经验，论证了在当前技术节点下转向开源模型在成本、隐私和定制化方面优势显著，且几乎没有明显的劣势。",
+        "en": "The author shares practical experiences of switching from closed-source LLMs to open-source models, arguing that at the current technological stage, the benefits in cost, privacy, and customization significantly outweigh any minimal downsides."
+      },
+      "publishedAt": "2026-06-21T20:56:01.000Z",
+      "date": "2026-06-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "文章探讨了从闭源大模型转向开源模型的工程实践与成本收益，具有较高的技术选型参考价值，且引发了 HN 社区的热烈讨论。",
+      "hotScore": 1544.4,
+      "metrics": {
+        "stars": 381,
+        "comments": 302,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48620342",
+      "url": "https://brandur.org/minimum-viable-unit",
+      "source": "hackernews",
+      "category": "side-hustle",
+      "tags": [
+        "business",
+        "entrepreneurship",
+        "indie-hacker",
+        "product-management",
+        "software-engineering"
+      ],
+      "title": {
+        "zh": "可销售软件的最小可行单元",
+        "en": "The minimum viable unit of saleable software"
+      },
+      "summary": {
+        "zh": "本文探讨了可销售软件的最小可行单元这一概念，结合工程与产品视角，分析了开发者如何定义、构建并验证一个具备商业价值的最小软件产品。",
+        "en": "This article explores the concept of the minimum viable unit of saleable software, analyzing how developers can define, build, and validate a minimal software product with commercial value from both engineering and product perspectives."
+      },
+      "publishedAt": "2026-06-21T16:41:21.000Z",
+      "date": "2026-06-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "知名工程师 Brandur 的深度思考，切中独立开发与软件产品化的核心痛点，兼具工程与商业视角，极具启发性。",
+      "hotScore": 500.4,
+      "metrics": {
+        "stars": 201,
+        "comments": 72,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48616017",
       "url": "https://lcamtuf.substack.com/p/the-100000-whys-of-ai",
