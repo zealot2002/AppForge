@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-24T02:15:19.811Z",
-  "exportedAt": "2026-06-24T02:22:11.183Z",
+  "runAt": "2026-06-24T14:07:00.657Z",
+  "exportedAt": "2026-06-24T14:13:19.522Z",
   "sources": {
-    "devto": 7,
-    "hackernews": 16
+    "devto": 9,
+    "hackernews": 19
   },
   "sync": {
-    "inserted": 12,
+    "inserted": 11,
     "updated": 0,
-    "skipped_archived": 6,
+    "skipped_archived": 7,
     "skipped_stale": 2,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 3
+    "skipped_published": 8
   },
   "funnel": {
-    "candidates": 23,
-    "evaluated": 23,
+    "candidates": 28,
+    "evaluated": 28,
     "hardFiltered": null,
-    "llmJudged": 12,
-    "published": 127,
-    "publishedThisRun": 6,
-    "rejected": 6,
-    "rejectedTotal": 195,
-    "passRate": 26.1,
+    "llmJudged": 11,
+    "published": 129,
+    "publishedThisRun": 2,
+    "rejected": 9,
+    "rejectedTotal": 204,
+    "passRate": 7.1,
     "skipped": 0,
     "errors": 0
   },
@@ -141,98 +141,90 @@
   },
   "published": [
     {
-      "id": "hn-48646276",
-      "title": "AI's Affordability Crisis",
-      "score": 85,
-      "reason": "文章深入探讨了AI大模型训练与推理的成本困境及商业模式的可持续性，引发了HN社区的激烈讨论，具有极高的行业洞察与技术经济学深度。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48645152",
-      "title": "Mistral OCR 4",
-      "score": 78,
-      "reason": "Mistral 官方发布的多模态 OCR 能力更新，为 AI Agent 处理复杂文档提供了高实用价值的底层支持，具有较高的时效性与技术关注度。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48648039",
-      "title": "Claude Tag",
-      "score": 78,
-      "reason": "Anthropic 官方发布的一手产品更新，虽偏向功能介绍而非深度技术剖析，但对追踪 LLM 工具链演进具有较高实用与时效价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48649673",
-      "title": "Algorithmic Monocultures in Hiring",
-      "score": 82,
-      "reason": "斯坦福HAI深度探讨AI招聘工具引发的算法单一化与偏见问题，对AI伦理与系统设计具有重要警示价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48648779",
-      "title": "Swift Package Index joins Apple",
-      "score": 82,
-      "reason": "Swift 生态重大事件，SPI 正式被 Apple 收编，对 iOS 开发者具有重要的时效性和生态影响。",
+      "id": "hn-48654465",
+      "title": "\"Fix\" MacBook Neo Cursor Lag: Record 1 Pixel of the Screen Every 10 Seconds",
+      "score": 80,
+      "reason": "针对 macOS 光标延迟痛点提供了一种极具创意的系统级 Hack 方案，揭示了底层渲染与进程调度的有趣机制，具有较高的实用与参考价值。",
       "source": "hackernews",
       "category": "ios"
     },
     {
-      "id": "hn-48650837",
-      "title": "Don't verify email addresses by sending spam to them",
-      "score": 75,
-      "reason": "文章深入探讨了邮箱验证机制的痛点与反模式，对独立开发者构建产品时的邮件基础设施设计具有实用指导价值。",
+      "id": "hn-48654351",
+      "title": "Qwen-AgentWorld: Language World Models for General Agents",
+      "score": 82,
+      "reason": "探讨LLM作为世界模型驱动通用Agent的前沿学术研究，技术深度高，契合AI Agent领域发展趋势，无标题党嫌疑。",
       "source": "hackernews",
-      "category": "side-hustle"
+      "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48651613",
-      "title": "Trains halted across Germany because of communication system problem",
-      "score": 5,
-      "reason": "分数 5 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48645386",
-      "title": "Elevated error rate across multiple models",
+      "id": "hn-48658361",
+      "title": "Minimus container images are now free",
       "score": 10,
       "reason": "分数 10 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48644781",
-      "title": "Madison Square Garden compiled a list of activists against facial recognition",
-      "score": 10,
-      "reason": "分数 10 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48634966",
-      "title": "AI has already killed academia as we know it?",
+      "id": "hn-48654676",
+      "title": "Raspberry Pi Pico W as USB Wi-Fi Adapter",
       "score": 15,
-      "reason": "标题党：标题使用夸张词汇博取眼球，内容偏向缺乏技术深度的宏观观点探讨，且与移动开发及具体AI技术实现无关。",
+      "reason": "分数 15 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "devto-3969660",
-      "title": "The 80/20 Rule of AI Code — Why the Last 20% Takes 80% of Your Time",
-      "score": 65,
-      "reason": "分数 65 < 75",
+      "id": "hn-48658647",
+      "title": "Reid Hoffman says SpaceX 'not an AI company', xAI 'complete train wreck'",
+      "score": 15,
+      "reason": "分数 15 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3963124",
+      "title": "AI found 300 WordPress plugin zero-days in 72 hours. I build plugins. Here's what changed for me.",
+      "score": 20,
+      "reason": "标题党：标题将普通安全扫描问题严重夸大为“300个零日漏洞”，属于典型标题党，且内容偏向 Web 插件开发，与移动开发无关，缺乏技术深度。",
       "source": "devto",
       "method": "llm"
     },
     {
-      "id": "hn-48643489",
-      "title": "The Low-Tech AI of Elden Ring",
+      "id": "hn-48630318",
+      "title": "Show HN: Monolisa v3 – a typeface for developers and creatives",
+      "score": 40,
+      "reason": "分数 40 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3971891",
+      "title": "Series Teaser — 6 People, 36 Stratagems, and an AI Rabbit Hole That Keeps Getting Deeper",
+      "score": 60,
+      "reason": "分数 60 < 75",
+      "source": "devto",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3977715",
+      "title": "How I Automated DigitalOcean Infrastructure with SuperPlane",
+      "score": 60,
+      "reason": "分数 60 < 75",
+      "source": "devto",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3972958",
+      "title": "Too cheap to be good? Think again.",
+      "score": 72,
+      "reason": "标题党：标题与摘要使用了典型的悬念式标题党话术，但内容包含真实的架构重构与AI编码模型基准测试，具备一定的实践参考价值。",
+      "source": "devto",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48637868",
+      "title": "Why eval startups fail (2025)",
       "score": 72,
       "reason": "分数 72 < 75",
       "source": "hackernews",

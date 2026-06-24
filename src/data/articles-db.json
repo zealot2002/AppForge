@@ -1,18 +1,84 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-24T02:22:11.143Z",
+  "exportedAt": "2026-06-24T14:13:19.485Z",
   "articles": [
+    {
+      "id": "hn-48654465",
+      "url": "https://gist.github.com/retroplasma/ec21767d0a8380c7ea9c2fbee1c7d6bf",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "apple-silicon",
+        "cursor-lag",
+        "macos",
+        "screen-recording",
+        "workaround"
+      ],
+      "title": {
+        "zh": "“修复” MacBook 光标延迟：每 10 秒录制屏幕 1 个像素",
+        "en": "\"Fix\" MacBook Neo Cursor Lag: Record 1 Pixel of the Screen Every 10 Seconds"
+      },
+      "summary": {
+        "zh": "本文分享了一种通过每10秒录制屏幕1个像素来强制系统保持活跃，从而解决 MacBook 光标延迟问题的巧妙 Hack 方案。该方法虽非官方修复，但为受此问题困扰的用户提供了实用的临时解决思路。",
+        "en": "This article shares a clever hack to resolve MacBook cursor lag by recording 1 pixel of the screen every 10 seconds to keep the system active. Although not an official fix, it provides a practical temporary workaround for affected users."
+      },
+      "publishedAt": "2026-06-24T02:38:47.000Z",
+      "date": "2026-06-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "针对 macOS 光标延迟痛点提供了一种极具创意的系统级 Hack 方案，揭示了底层渲染与进程调度的有趣机制，具有较高的实用与参考价值。",
+      "hotScore": 414,
+      "metrics": {
+        "stars": 153,
+        "comments": 64,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48654351",
+      "url": "https://arxiv.org/abs/2606.24597",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "language-models",
+        "llm",
+        "qwen",
+        "world-models"
+      ],
+      "title": {
+        "zh": "Qwen-AgentWorld：面向通用智能体的语言世界模型",
+        "en": "Qwen-AgentWorld: Language World Models for General Agents"
+      },
+      "summary": {
+        "zh": "本文探讨了将大语言模型作为世界模型来驱动通用智能体的方法，提出了 Qwen-AgentWorld 框架。该研究为构建具备环境感知与推理能力的自主智能体提供了新的理论视角与技术路径。",
+        "en": "This paper explores using Large Language Models as world models to drive general agents, proposing the Qwen-AgentWorld framework. It provides a novel theoretical perspective and technical pathway for building autonomous agents with environmental perception and reasoning capabilities."
+      },
+      "publishedAt": "2026-06-24T02:21:47.000Z",
+      "date": "2026-06-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "探讨LLM作为世界模型驱动通用Agent的前沿学术研究，技术深度高，契合AI Agent领域发展趋势，无标题党嫌疑。",
+      "hotScore": 336,
+      "metrics": {
+        "stars": 148,
+        "comments": 44,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48650837",
       "url": "https://milek7.pl/mailverifyspam/",
       "source": "hackernews",
       "category": "side-hustle",
       "tags": [
-        "backend",
-        "best-practices",
-        "email-verification",
-        "smtp",
-        "spam"
+        "hackernews"
       ],
       "title": {
         "zh": "不要通过发送垃圾邮件来验证电子邮件地址",
@@ -20,7 +86,7 @@
       },
       "summary": {
         "zh": "文章探讨了邮箱验证机制的缺陷，指出通过发送探测邮件来验证邮箱地址会导致垃圾邮件问题，并分享了相关的最佳实践与替代方案。",
-        "en": "The article discusses the flaws in email verification mechanisms, pointing out that verifying email addresses by sending probe emails leads to spam issues, and shares best practices and alternatives."
+        "en": "文章探讨了邮箱验证机制的缺陷，指出通过发送探测邮件来验证邮箱地址会导致垃圾邮件问题，并分享了相关的最佳实践与替代方案。"
       },
       "publishedAt": "2026-06-23T20:23:49.000Z",
       "date": "2026-06-23",
@@ -28,10 +94,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章深入探讨了邮箱验证机制的痛点与反模式，对独立开发者构建产品时的邮件基础设施设计具有实用指导价值。",
-      "hotScore": 339.6,
+      "hotScore": 408,
       "metrics": {
-        "stars": 145,
-        "comments": 46,
+        "stars": 181,
+        "comments": 53,
         "favorites": 0
       },
       "archivedAt": null,
@@ -43,11 +109,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-ethics",
-        "ai-hiring",
-        "algorithmic-bias",
-        "machine-learning",
-        "monoculture"
+        "hackernews"
       ],
       "title": {
         "zh": "招聘中的算法单一化：AI工具引发的偏见与系统性拒绝",
@@ -55,7 +117,7 @@
       },
       "summary": {
         "zh": "本文探讨了AI招聘工具如何导致算法单一化，并深入分析了其在招聘过程中可能引发的种族偏见和系统性拒绝问题。",
-        "en": "This article explores how AI hiring tools can lead to algorithmic monocultures and analyzes the racial biases and systemic rejections they may cause in the hiring process."
+        "en": "本文探讨了AI招聘工具如何导致算法单一化，并深入分析了其在招聘过程中可能引发的种族偏见和系统性拒绝问题。"
       },
       "publishedAt": "2026-06-23T18:56:19.000Z",
       "date": "2026-06-23",
@@ -63,10 +125,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "斯坦福HAI深度探讨AI招聘工具引发的算法单一化与偏见问题，对AI伦理与系统设计具有重要警示价值。",
-      "hotScore": 661.2,
+      "hotScore": 718.8,
       "metrics": {
-        "stars": 131,
-        "comments": 140,
+        "stars": 146,
+        "comments": 151,
         "favorites": 0
       },
       "archivedAt": null,
@@ -78,11 +140,7 @@
       "source": "hackernews",
       "category": "ios",
       "tags": [
-        "apple",
-        "ecosystem",
-        "ios",
-        "swift",
-        "swift-package-manager"
+        "hackernews"
       ],
       "title": {
         "zh": "Swift Package Index 加入 Apple",
@@ -90,7 +148,7 @@
       },
       "summary": {
         "zh": "Swift Package Index 宣布正式加入 Apple，成为苹果官方生态的一部分。此举将进一步提升 Swift 包管理器的官方支持与维护力度。",
-        "en": "Swift Package Index announces its official integration into Apple, becoming part of the official ecosystem. This move will further enhance the official support and maintenance of the Swift Package Manager."
+        "en": "Swift Package Index 宣布正式加入 Apple，成为苹果官方生态的一部分。此举将进一步提升 Swift 包管理器的官方支持与维护力度。"
       },
       "publishedAt": "2026-06-23T18:00:58.000Z",
       "date": "2026-06-23",
@@ -98,10 +156,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "Swift 生态重大事件，SPI 正式被 Apple 收编，对 iOS 开发者具有重要的时效性和生态影响。",
-      "hotScore": 398.4,
+      "hotScore": 531.6,
       "metrics": {
-        "stars": 173,
-        "comments": 53,
+        "stars": 218,
+        "comments": 75,
         "favorites": 0
       },
       "archivedAt": null,
@@ -148,11 +206,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-economics",
-        "business-model",
-        "llm-cost",
-        "machine-learning",
-        "tech-industry"
+        "hackernews"
       ],
       "title": {
         "zh": "AI的可负担性危机",
@@ -160,7 +214,7 @@
       },
       "summary": {
         "zh": "本文深入分析了当前AI大模型在训练和推理方面面临的巨大成本压力，探讨了AI行业商业模式的可持续性及潜在的“可负担性危机”。",
-        "en": "This article provides an in-depth analysis of the massive cost pressures facing current AI large models in training and inference, exploring the sustainability of AI business models and the potential 'affordability crisis.'"
+        "en": "本文深入分析了当前AI大模型在训练和推理方面面临的巨大成本压力，探讨了AI行业商业模式的可持续性及潜在的“可负担性危机”。"
       },
       "publishedAt": "2026-06-23T15:11:17.000Z",
       "date": "2026-06-23",
@@ -168,10 +222,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章深入探讨了AI大模型训练与推理的成本困境及商业模式的可持续性，引发了HN社区的激烈讨论，具有极高的行业洞察与技术经济学深度。",
-      "hotScore": 1546.8,
+      "hotScore": 1789.2,
       "metrics": {
-        "stars": 257,
-        "comments": 344,
+        "stars": 303,
+        "comments": 396,
         "favorites": 0
       },
       "archivedAt": null,
@@ -183,11 +237,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-api",
-        "document-parsing",
-        "mistral",
-        "multimodal",
-        "ocr"
+        "hackernews"
       ],
       "title": {
         "zh": "Mistral OCR 4",
@@ -195,7 +245,7 @@
       },
       "summary": {
         "zh": "Mistral AI 发布了全新的 OCR 模型与 API，旨在提升复杂文档和多模态内容的文本提取与解析能力。该工具为构建 AI Agent 和处理非结构化数据提供了强大的底层支持。",
-        "en": "Mistral AI has released a new OCR model and API designed to enhance text extraction and parsing from complex documents and multimodal content. It provides robust underlying support for building AI agents and processing unstructured data."
+        "en": "Mistral AI 发布了全新的 OCR 模型与 API，旨在提升复杂文档和多模态内容的文本提取与解析能力。该工具为构建 AI Agent 和处理非结构化数据提供了强大的底层支持。"
       },
       "publishedAt": "2026-06-23T14:03:19.000Z",
       "date": "2026-06-23",
@@ -203,10 +253,10 @@
       "curated": "ai",
       "aiScore": 78,
       "aiReason": "Mistral 官方发布的多模态 OCR 能力更新，为 AI Agent 处理复杂文档提供了高实用价值的底层支持，具有较高的时效性与技术关注度。",
-      "hotScore": 926.4,
+      "hotScore": 1028.4,
       "metrics": {
-        "stars": 433,
-        "comments": 113,
+        "stars": 473,
+        "comments": 128,
         "favorites": 0
       },
       "archivedAt": null,
@@ -234,10 +284,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "百度开源的长文档 OCR 项目，具备较高的技术深度与实用价值，虽标题略带夸张但技术描述准确，符合 AI 领域高质量开源项目标准。",
-      "hotScore": 892.8,
+      "hotScore": 961.2,
       "metrics": {
-        "stars": 441,
-        "comments": 101,
+        "stars": 477,
+        "comments": 108,
         "favorites": 0
       },
       "archivedAt": null,
@@ -403,11 +453,11 @@
       "curated": "ai",
       "aiScore": 78,
       "aiReason": "文章切中移动端支付集成与测试的真实痛点（特别是印度UPI生态），提供了针对第三方SDK更新导致Intent失败的实用解决方案，具有较高的工程实用价值。",
-      "hotScore": 255.6,
+      "hotScore": 277.2,
       "metrics": {
-        "stars": 42,
-        "comments": 29,
-        "favorites": 42
+        "stars": 45,
+        "comments": 32,
+        "favorites": 45
       },
       "archivedAt": null,
       "archivedReason": null
@@ -529,11 +579,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章借鉴经典软件工程原则探讨AI的局限性与适用边界，具有较好的工程反思价值，但缺乏具体代码实现且互动数据一般。",
-      "hotScore": 223.2,
+      "hotScore": 266.4,
       "metrics": {
-        "stars": 47,
-        "comments": 15,
-        "favorites": 47
+        "stars": 57,
+        "comments": 17,
+        "favorites": 57
       },
       "archivedAt": null,
       "archivedReason": null
