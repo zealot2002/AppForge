@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-23T14:28:08.347Z",
-  "exportedAt": "2026-06-23T14:33:06.449Z",
+  "runAt": "2026-06-24T02:15:19.811Z",
+  "exportedAt": "2026-06-24T02:22:11.183Z",
   "sources": {
-    "devto": 6,
-    "hackernews": 18
+    "devto": 7,
+    "hackernews": 16
   },
   "sync": {
-    "inserted": 9,
+    "inserted": 12,
     "updated": 0,
-    "skipped_archived": 7,
-    "skipped_stale": 1,
+    "skipped_archived": 6,
+    "skipped_stale": 2,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 7
+    "skipped_published": 3
   },
   "funnel": {
-    "candidates": 24,
-    "evaluated": 24,
+    "candidates": 23,
+    "evaluated": 23,
     "hardFiltered": null,
-    "llmJudged": 9,
-    "published": 121,
-    "publishedThisRun": 4,
-    "rejected": 5,
-    "rejectedTotal": 189,
-    "passRate": 16.7,
+    "llmJudged": 12,
+    "published": 127,
+    "publishedThisRun": 6,
+    "rejected": 6,
+    "rejectedTotal": 195,
+    "passRate": 26.1,
     "skipped": 0,
     "errors": 0
   },
@@ -141,77 +141,101 @@
   },
   "published": [
     {
-      "id": "hn-48640974",
-      "title": "The new HTTP QUERY method explained",
-      "score": 82,
-      "reason": "深入解析 HTTP 新协议提案，直击移动端及前端开发中 GET 请求 URL 长度受限的痛点，具有较高的底层网络架构参考价值。",
-      "source": "hackernews",
-      "category": "android"
-    },
-    {
-      "id": "hn-48638886",
-      "title": "In praise of memcached",
-      "score": 75,
-      "reason": "文章具备扎实的技术深度与原创思考，虽为纯后端架构探讨，但可作为技术人员拓宽架构视野与选型思考的参考，故归入 career 类。",
-      "source": "hackernews",
-      "category": "career"
-    },
-    {
-      "id": "hn-48643426",
-      "title": "Unlimited OCR: One-Shot Long-Horizon Parsing",
-      "score": 80,
-      "reason": "百度开源的长文档 OCR 项目，具备较高的技术深度与实用价值，虽标题略带夸张但技术描述准确，符合 AI 领域高质量开源项目标准。",
+      "id": "hn-48646276",
+      "title": "AI's Affordability Crisis",
+      "score": 85,
+      "reason": "文章深入探讨了AI大模型训练与推理的成本困境及商业模式的可持续性，引发了HN社区的激烈讨论，具有极高的行业洞察与技术经济学深度。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "devto-3947027",
-      "title": "How to Test Payment Flows in Mobile Apps Without Test Cards Failing Every Sprint",
+      "id": "hn-48645152",
+      "title": "Mistral OCR 4",
       "score": 78,
-      "reason": "文章切中移动端支付集成与测试的真实痛点（特别是印度UPI生态），提供了针对第三方SDK更新导致Intent失败的实用解决方案，具有较高的工程实用价值。",
-      "source": "devto",
-      "category": "android"
+      "reason": "Mistral 官方发布的多模态 OCR 能力更新，为 AI Agent 处理复杂文档提供了高实用价值的底层支持，具有较高的时效性与技术关注度。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48648039",
+      "title": "Claude Tag",
+      "score": 78,
+      "reason": "Anthropic 官方发布的一手产品更新，虽偏向功能介绍而非深度技术剖析，但对追踪 LLM 工具链演进具有较高实用与时效价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48649673",
+      "title": "Algorithmic Monocultures in Hiring",
+      "score": 82,
+      "reason": "斯坦福HAI深度探讨AI招聘工具引发的算法单一化与偏见问题，对AI伦理与系统设计具有重要警示价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48648779",
+      "title": "Swift Package Index joins Apple",
+      "score": 82,
+      "reason": "Swift 生态重大事件，SPI 正式被 Apple 收编，对 iOS 开发者具有重要的时效性和生态影响。",
+      "source": "hackernews",
+      "category": "ios"
+    },
+    {
+      "id": "hn-48650837",
+      "title": "Don't verify email addresses by sending spam to them",
+      "score": 75,
+      "reason": "文章深入探讨了邮箱验证机制的痛点与反模式，对独立开发者构建产品时的邮件基础设施设计具有实用指导价值。",
+      "source": "hackernews",
+      "category": "side-hustle"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48614715",
-      "title": "Polymarket has flooded social media with deceptive videos by paid creators",
-      "score": 0,
-      "reason": "分数 0 < 75",
+      "id": "hn-48651613",
+      "title": "Trains halted across Germany because of communication system problem",
+      "score": 5,
+      "reason": "分数 5 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48614097",
-      "title": "Giant Banana Pulled Over: Driver Says Cops Have Stopped Him 100s of Times",
-      "score": 0,
-      "reason": "标题党：这是一则与移动开发、AI 及技术完全无关的社会奇闻新闻，属于无关水文，不符合收录标准。",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48639063",
-      "title": "OpenAI DayBreak – GPT-5.5-Cyber",
+      "id": "hn-48645386",
+      "title": "Elevated error rate across multiple models",
       "score": 10,
-      "reason": "标题党：标题宣称的 GPT-5.5-Cyber 为虚构恶搞或假新闻，无实质技术深度与实用价值。",
+      "reason": "分数 10 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48643079",
-      "title": "Apple is going to raise device prices, but when?",
-      "score": 60,
-      "reason": "分数 60 < 75",
+      "id": "hn-48644781",
+      "title": "Madison Square Garden compiled a list of activists against facial recognition",
+      "score": 10,
+      "reason": "分数 10 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "devto-3964775",
-      "title": ". .. . ... . .... . .... . ... .",
-      "score": 60,
-      "reason": "分数 60 < 75",
+      "id": "hn-48634966",
+      "title": "AI has already killed academia as we know it?",
+      "score": 15,
+      "reason": "标题党：标题使用夸张词汇博取眼球，内容偏向缺乏技术深度的宏观观点探讨，且与移动开发及具体AI技术实现无关。",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3969660",
+      "title": "The 80/20 Rule of AI Code — Why the Last 20% Takes 80% of Your Time",
+      "score": 65,
+      "reason": "分数 65 < 75",
       "source": "devto",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48643489",
+      "title": "The Low-Tech AI of Elden Ring",
+      "score": 72,
+      "reason": "分数 72 < 75",
+      "source": "hackernews",
       "method": "llm"
     }
   ]
