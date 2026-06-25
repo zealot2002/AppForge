@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-25T02:27:26.898Z",
-  "exportedAt": "2026-06-25T02:37:57.882Z",
+  "runAt": "2026-06-25T14:04:37.749Z",
+  "exportedAt": "2026-06-25T14:09:13.747Z",
   "sources": {
-    "devto": 10,
-    "hackernews": 22
+    "devto": 11,
+    "hackernews": 26
   },
   "sync": {
-    "inserted": 18,
+    "inserted": 8,
     "updated": 0,
-    "skipped_archived": 8,
-    "skipped_stale": 2,
+    "skipped_archived": 14,
+    "skipped_stale": 4,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 4
+    "skipped_published": 11
   },
   "funnel": {
-    "candidates": 32,
-    "evaluated": 32,
+    "candidates": 37,
+    "evaluated": 37,
     "hardFiltered": null,
-    "llmJudged": 18,
-    "published": 138,
-    "publishedThisRun": 9,
-    "rejected": 9,
-    "rejectedTotal": 213,
-    "passRate": 28.1,
+    "llmJudged": 8,
+    "published": 141,
+    "publishedThisRun": 3,
+    "rejected": 5,
+    "rejectedTotal": 218,
+    "passRate": 8.1,
     "skipped": 0,
     "errors": 0
   },
@@ -141,148 +141,68 @@
   },
   "published": [
     {
-      "id": "hn-48660178",
-      "title": "45°C cooling design cuts data center water use to near zero",
-      "score": 78,
-      "reason": "文章探讨了AI算力基础设施中的关键液冷技术，虽非直接的AI Agent或移动开发，但作为AI底层基础设施的高质量工程实践，符合AI内容从宽收录的原则。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48660711",
-      "title": "RubyLLM: A Ruby framework for all major AI providers",
-      "score": 75,
-      "reason": "该文章介绍了一个实用的 Ruby LLM 框架，统一了主流 AI 提供商的接口，具有较高的工程实用价值，但技术深度偏向常规 API 封装。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48662999",
-      "title": "Computer use in Gemini 3.5 Flash",
-      "score": 85,
-      "reason": "Google 官方发布的一手资讯，介绍 Gemini 模型的 Computer Use 能力，对 AI Agent 开发者具有极高的时效性与实用价值，无标题党嫌疑。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48660579",
-      "title": "PR spam today looks like email spam in the early 2000s",
+      "id": "hn-48668255",
+      "title": "The Unbearable Cheapness of Open Weight Models",
       "score": 80,
-      "reason": "文章深入探讨了 LLM 时代开源社区面临的 PR 垃圾邮件泛滥问题及其应对策略，对 AI 代码生成与审查具有现实指导意义。",
+      "reason": "文章深入探讨了开放权重大模型的成本优势及其对AI生态的深远影响，具有较高的行业洞察与讨论价值。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-48662452",
-      "title": "Big AI labs are hiring philosophers",
+      "id": "hn-48646077",
+      "title": "Markdy: Like Mermaid Diagrams, but for Motion",
       "score": 75,
-      "reason": "经济学人深度探讨大型AI实验室引入哲学家以解决AI对齐与伦理问题的行业趋势，思想性强但缺乏具体代码与技术实现细节。",
+      "reason": "将 Mermaid 的文本绘图理念引入动画生成，为开发者提供了一种通过代码快速创建动画的新思路，具有较高的实用性和创新性。",
       "source": "hackernews",
-      "category": "ai-agent"
+      "category": "side-hustle"
     },
     {
-      "id": "hn-48646659",
-      "title": "Krea 2: SOTA open-weights 12B image model",
-      "score": 85,
-      "reason": "作为 12B 参数开源图像模型的技术报告，具有较高的技术深度与实用价值，符合 AI 领域从宽收录标准。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48639840",
-      "title": "GLM-5.2 is a step change for open agents",
+      "id": "devto-3968104",
+      "title": "Agents write code, but they don't remember",
       "score": 82,
-      "reason": "知名 AI 博主对开源智能体模型进展的深度分析，探讨其在 Agent 领域的实际应用与突破，具有较高的技术参考价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-48658095",
-      "title": "Haystack: Open-Source AI Framework for Production Ready Agents, RAG",
-      "score": 82,
-      "reason": "Haystack 是业界知名的成熟开源框架，专注于生产级 RAG 与 Agent 构建，技术扎实且实用价值高，非标题党。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-3965516",
-      "title": "Building One Knowledge Graph Across 46 Repositories With Static Analysis (Part 1)",
-      "score": 85,
-      "reason": "文章基于真实大型遗留项目经验，深入探讨了利用静态分析构建跨仓库知识图谱以弥补AI直接阅读代码的局限性，技术深度与实用价值极高。",
+      "reason": "文章深入探讨了AI Agent的记忆局限及其对软件工程生命周期的深远影响，观点新颖且引发了高互动讨论，具有较高的工程启发价值。",
       "source": "devto",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48664384",
-      "title": "Thomann takes legal action against Fender",
-      "score": 0,
-      "reason": "分数 0 < 75",
+      "id": "hn-48669932",
+      "title": "Wikipedia Workers in Britain set global first by seeking union recognition",
+      "score": 15,
+      "reason": "分数 15 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "devto-3976173",
-      "title": "Something Changed After the Sloan Articles. I Can't Prove It.",
-      "score": 25,
-      "reason": "标题党：文章偏向行业观察与主观感悟，缺乏实质技术深度，且标题采用悬念式写法，属于典型的标题党。",
+      "id": "hn-48636753",
+      "title": "Bohemia Interactive: Cold War Assault Remastered Source Code on GitHub",
+      "score": 15,
+      "reason": "分数 15 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48672732",
+      "title": "Apple announces significant price increases for MacBooks, iPads, more",
+      "score": 20,
+      "reason": "分数 20 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3980327",
+      "title": "Stratagems #1: Mark Johnson Walked Into an AI Audit. The Benchmark Had Everything Figured Out — Except the Truth.",
+      "score": 45,
+      "reason": "分数 45 < 75",
       "source": "devto",
       "method": "llm"
     },
     {
-      "id": "hn-48658300",
-      "title": "NSA lost access to Mythos amid Anthropic dispute",
-      "score": 30,
-      "reason": "分数 30 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48664814",
-      "title": "Anthropic says Alibaba illicitly extracted Claude AI model capabilities",
-      "score": 30,
-      "reason": "分数 30 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48661535",
-      "title": "Boffin claims Microsoft’s “quantum leap” is invalid due to “basic Python errors”",
-      "score": 30,
-      "reason": "分数 30 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48663324",
-      "title": "OpenAI unveils its first custom chip, built by Broadcom",
-      "score": 45,
-      "reason": "分数 45 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48646165",
-      "title": "Show HN: peerd – AI agent harness that runs entirely in your browser",
-      "score": 60,
-      "reason": "分数 60 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48660839",
-      "title": "For most of the world, open-source AI is the only way forward",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48659798",
-      "title": "Qualcomm to Acquire Modular",
-      "score": 65,
-      "reason": "分数 65 < 75",
+      "id": "hn-48672694",
+      "title": "Why Does Everyone Hate AI?",
+      "score": 55,
+      "reason": "分数 55 < 75",
       "source": "hackernews",
       "method": "llm"
     }
