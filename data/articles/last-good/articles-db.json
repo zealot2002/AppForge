@@ -1,18 +1,223 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-24T14:13:19.485Z",
+  "exportedAt": "2026-06-25T02:37:57.839Z",
   "articles": [
+    {
+      "id": "hn-48662999",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-computer-use-gemini-3-5-flash/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "computer-use",
+        "gemini",
+        "google-ai",
+        "llm"
+      ],
+      "title": {
+        "zh": "Gemini Flash 模型引入 Computer Use 功能",
+        "en": "Computer use in Gemini 3.5 Flash"
+      },
+      "summary": {
+        "zh": "Google 官方博客宣布 Gemini Flash 模型正式支持 Computer Use 功能，使 AI 能够直接操作计算机图形界面。该发布为开发者构建自动化 AI Agent 提供了重要的原生能力支持。",
+        "en": "Google's official blog announces that Gemini Flash models now support Computer Use, enabling AI to directly operate graphical user interfaces. This release provides developers with crucial native capabilities for building automated AI agents."
+      },
+      "publishedAt": "2026-06-24T17:21:34.000Z",
+      "date": "2026-06-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "Google 官方发布的一手资讯，介绍 Gemini 模型的 Computer Use 能力，对 AI Agent 开发者具有极高的时效性与实用价值，无标题党嫌疑。",
+      "hotScore": 597.6,
+      "metrics": {
+        "stars": 177,
+        "comments": 107,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48662452",
+      "url": "https://www.economist.com/science-and-technology/2026/06/24/why-big-ai-labs-are-hiring-so-many-philosophers",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-alignment",
+        "ai-ethics",
+        "ai-labs",
+        "llm",
+        "philosophy"
+      ],
+      "title": {
+        "zh": "大型AI实验室正在招募哲学家",
+        "en": "Big AI labs are hiring philosophers"
+      },
+      "summary": {
+        "zh": "本文探讨了大型人工智能实验室为何越来越多地雇佣哲学家，以应对AI对齐、伦理和逻辑推理等深层次挑战。文章分析了跨学科人才在推动AI安全与可控发展中的关键作用。",
+        "en": "This article explores why major AI labs are increasingly hiring philosophers to tackle deep challenges in AI alignment, ethics, and logical reasoning. It analyzes the critical role of interdisciplinary talent in advancing AI safety and controllability."
+      },
+      "publishedAt": "2026-06-24T16:40:13.000Z",
+      "date": "2026-06-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "经济学人深度探讨大型AI实验室引入哲学家以解决AI对齐与伦理问题的行业趋势，思想性强但缺乏具体代码与技术实现细节。",
+      "hotScore": 562.8,
+      "metrics": {
+        "stars": 127,
+        "comments": 114,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48660711",
+      "url": "https://rubyllm.com/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-framework",
+        "api-integration",
+        "llm",
+        "ruby",
+        "sdk"
+      ],
+      "title": {
+        "zh": "RubyLLM：支持所有主流 AI 提供商的 Ruby 框架",
+        "en": "RubyLLM: A Ruby framework for all major AI providers"
+      },
+      "summary": {
+        "zh": "RubyLLM 是一个专为 Ruby 开发者设计的框架，旨在统一接入各大主流 AI 提供商。它简化了 LLM API 的集成过程，提升了 AI 应用开发的效率。",
+        "en": "RubyLLM is a framework designed for Ruby developers to unify access to all major AI providers. It simplifies the integration of LLM APIs and enhances the efficiency of AI application development."
+      },
+      "publishedAt": "2026-06-24T14:41:41.000Z",
+      "date": "2026-06-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "该文章介绍了一个实用的 Ruby LLM 框架，统一了主流 AI 提供商的接口，具有较高的工程实用价值，但技术深度偏向常规 API 封装。",
+      "hotScore": 612,
+      "metrics": {
+        "stars": 348,
+        "comments": 54,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48660579",
+      "url": "https://www.greptile.com/blog/prs-on-openclaw",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "code-review",
+        "llm",
+        "open-source",
+        "spam"
+      ],
+      "title": {
+        "zh": "如今的 PR 垃圾邮件就像 21 世纪初的电子邮件垃圾邮件",
+        "en": "PR spam today looks like email spam in the early 2000s"
+      },
+      "summary": {
+        "zh": "本文探讨了当前开源社区中 Pull Request 垃圾邮件泛滥的现象，指出其演变类似于21世纪初的电子邮件垃圾邮件，并分析了 LLM 在其中的推波助澜作用及潜在的 AI 审查解决方案。",
+        "en": "This article explores the proliferation of Pull Request spam in the open-source community, comparing its evolution to early 2000s email spam, and analyzes the role of LLMs in this trend along with potential AI-driven code review solutions."
+      },
+      "publishedAt": "2026-06-24T14:32:12.000Z",
+      "date": "2026-06-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 80,
+      "aiReason": "文章深入探讨了 LLM 时代开源社区面临的 PR 垃圾邮件泛滥问题及其应对策略，对 AI 代码生成与审查具有现实指导意义。",
+      "hotScore": 586.8,
+      "metrics": {
+        "stars": 183,
+        "comments": 102,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48660178",
+      "url": "https://blogs.nvidia.com/blog/liquid-cooling-ai-factories/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-infrastructure",
+        "datacenter",
+        "liquid-cooling",
+        "nvidia",
+        "thermal-management"
+      ],
+      "title": {
+        "zh": "45°C冷却设计将数据中心用水量降至接近零",
+        "en": "45°C cooling design cuts data center water use to near zero"
+      },
+      "summary": {
+        "zh": "本文介绍了NVIDIA在AI数据中心中采用的45°C温水液冷设计，该方案通过优化热管理大幅降低了数据中心的用水量，实现接近零水耗。",
+        "en": "This article introduces NVIDIA's 45°C warm water liquid cooling design for AI data centers, which significantly reduces water consumption to near zero by optimizing thermal management."
+      },
+      "publishedAt": "2026-06-24T14:10:11.000Z",
+      "date": "2026-06-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 78,
+      "aiReason": "文章探讨了AI算力基础设施中的关键液冷技术，虽非直接的AI Agent或移动开发，但作为AI底层基础设施的高质量工程实践，符合AI内容从宽收录的原则。",
+      "hotScore": 804,
+      "metrics": {
+        "stars": 202,
+        "comments": 156,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-48658095",
+      "url": "https://haystack.deepset.ai/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "haystack",
+        "llm",
+        "open-source",
+        "rag"
+      ],
+      "title": {
+        "zh": "Haystack：面向生产级 Agent 和 RAG 的开源 AI 框架",
+        "en": "Haystack: Open-Source AI Framework for Production Ready Agents, RAG"
+      },
+      "summary": {
+        "zh": "Haystack 是一个开源 AI 框架，专为构建生产级别的 RAG 管道和 AI Agent 而设计，提供模块化的组件和灵活的编排能力。",
+        "en": "Haystack is an open-source AI framework designed for building production-ready RAG pipelines and AI agents, offering modular components and flexible orchestration."
+      },
+      "publishedAt": "2026-06-24T11:21:32.000Z",
+      "date": "2026-06-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "Haystack 是业界知名的成熟开源框架，专注于生产级 RAG 与 Agent 构建，技术扎实且实用价值高，非标题党。",
+      "hotScore": 178.8,
+      "metrics": {
+        "stars": 86,
+        "comments": 21,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48654465",
       "url": "https://gist.github.com/retroplasma/ec21767d0a8380c7ea9c2fbee1c7d6bf",
       "source": "hackernews",
       "category": "ios",
       "tags": [
-        "apple-silicon",
-        "cursor-lag",
-        "macos",
-        "screen-recording",
-        "workaround"
+        "hackernews"
       ],
       "title": {
         "zh": "“修复” MacBook 光标延迟：每 10 秒录制屏幕 1 个像素",
@@ -20,7 +225,7 @@
       },
       "summary": {
         "zh": "本文分享了一种通过每10秒录制屏幕1个像素来强制系统保持活跃，从而解决 MacBook 光标延迟问题的巧妙 Hack 方案。该方法虽非官方修复，但为受此问题困扰的用户提供了实用的临时解决思路。",
-        "en": "This article shares a clever hack to resolve MacBook cursor lag by recording 1 pixel of the screen every 10 seconds to keep the system active. Although not an official fix, it provides a practical temporary workaround for affected users."
+        "en": "本文分享了一种通过每10秒录制屏幕1个像素来强制系统保持活跃，从而解决 MacBook 光标延迟问题的巧妙 Hack 方案。该方法虽非官方修复，但为受此问题困扰的用户提供了实用的临时解决思路。"
       },
       "publishedAt": "2026-06-24T02:38:47.000Z",
       "date": "2026-06-24",
@@ -28,10 +233,10 @@
       "curated": "ai",
       "aiScore": 80,
       "aiReason": "针对 macOS 光标延迟痛点提供了一种极具创意的系统级 Hack 方案，揭示了底层渲染与进程调度的有趣机制，具有较高的实用与参考价值。",
-      "hotScore": 414,
+      "hotScore": 576,
       "metrics": {
-        "stars": 153,
-        "comments": 64,
+        "stars": 213,
+        "comments": 89,
         "favorites": 0
       },
       "archivedAt": null,
@@ -43,11 +248,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "language-models",
-        "llm",
-        "qwen",
-        "world-models"
+        "hackernews"
       ],
       "title": {
         "zh": "Qwen-AgentWorld：面向通用智能体的语言世界模型",
@@ -55,7 +256,7 @@
       },
       "summary": {
         "zh": "本文探讨了将大语言模型作为世界模型来驱动通用智能体的方法，提出了 Qwen-AgentWorld 框架。该研究为构建具备环境感知与推理能力的自主智能体提供了新的理论视角与技术路径。",
-        "en": "This paper explores using Large Language Models as world models to drive general agents, proposing the Qwen-AgentWorld framework. It provides a novel theoretical perspective and technical pathway for building autonomous agents with environmental perception and reasoning capabilities."
+        "en": "本文探讨了将大语言模型作为世界模型来驱动通用智能体的方法，提出了 Qwen-AgentWorld 框架。该研究为构建具备环境感知与推理能力的自主智能体提供了新的理论视角与技术路径。"
       },
       "publishedAt": "2026-06-24T02:21:47.000Z",
       "date": "2026-06-24",
@@ -63,10 +264,10 @@
       "curated": "ai",
       "aiScore": 82,
       "aiReason": "探讨LLM作为世界模型驱动通用Agent的前沿学术研究，技术深度高，契合AI Agent领域发展趋势，无标题党嫌疑。",
-      "hotScore": 336,
+      "hotScore": 429.6,
       "metrics": {
-        "stars": 148,
-        "comments": 44,
+        "stars": 196,
+        "comments": 54,
         "favorites": 0
       },
       "archivedAt": null,
@@ -201,6 +402,40 @@
       "archivedReason": null
     },
     {
+      "id": "hn-48646659",
+      "url": "https://www.krea.ai/blog/krea-2-technical-report",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "computer-vision",
+        "deep-learning",
+        "image-generation",
+        "open-weights"
+      ],
+      "title": {
+        "zh": "Krea 2：SOTA 开源 12B 图像模型",
+        "en": "Krea 2: SOTA open-weights 12B image model"
+      },
+      "summary": {
+        "zh": "Krea 2 是一款拥有 120 亿参数的开源图像生成模型，达到了当前开源领域的 SOTA 水平。本文是其技术报告，详细解析了模型架构与训练细节。",
+        "en": "Krea 2 is a 12B parameter open-weights image generation model achieving state-of-the-art performance. This technical report details its model architecture and training methodologies."
+      },
+      "publishedAt": "2026-06-23T15:31:21.000Z",
+      "date": "2026-06-23",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "作为 12B 参数开源图像模型的技术报告，具有较高的技术深度与实用价值，符合 AI 领域从宽收录标准。",
+      "hotScore": 546,
+      "metrics": {
+        "stars": 344,
+        "comments": 37,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-48646276",
       "url": "https://blog.dshr.org/2026/06/ais-affordability-crisis.html",
       "source": "hackernews",
@@ -328,6 +563,40 @@
       "archivedReason": null
     },
     {
+      "id": "hn-48639840",
+      "url": "https://www.interconnects.ai/p/glm-52-is-the-step-change-for-open",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "glm",
+        "llm",
+        "open-source"
+      ],
+      "title": {
+        "zh": "GLM-5.2 是开源智能体的阶跃式进步",
+        "en": "GLM-5.2 is a step change for open agents"
+      },
+      "summary": {
+        "zh": "本文深入分析了 GLM-5.2 模型在开源智能体领域带来的显著进步，探讨了其在复杂任务处理与工具调用方面的技术突破与范式转变。",
+        "en": "This article provides an in-depth analysis of the significant advancements brought by GLM-5.2 in the field of open agents, exploring its technical breakthroughs and paradigm shifts in complex task handling and tool usage."
+      },
+      "publishedAt": "2026-06-23T03:23:28.000Z",
+      "date": "2026-06-23",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 82,
+      "aiReason": "知名 AI 博主对开源智能体模型进展的深度分析，探讨其在 Agent 领域的实际应用与突破，具有较高的技术参考价值。",
+      "hotScore": 412.8,
+      "metrics": {
+        "stars": 131,
+        "comments": 71,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-48638886",
       "url": "https://jchri.st/blog/in-praise-of-memcached/",
       "source": "hackernews",
@@ -358,6 +627,41 @@
         "stars": 216,
         "comments": 83,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-3965516",
+      "url": "https://dev.to/ryantsuji/building-one-knowledge-graph-across-46-repositories-with-static-analysis-part-1-egm",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "code-understanding",
+        "knowledge-graph",
+        "legacy-code",
+        "static-analysis"
+      ],
+      "title": {
+        "zh": "使用静态分析在46个代码仓库上构建统一知识图谱（第一部分）",
+        "en": "Building One Knowledge Graph Across 46 Repositories With Static Analysis (Part 1)"
+      },
+      "summary": {
+        "zh": "本文分享了作者耗时三个月，通过静态分析技术将46个遗留代码仓库统一为单一知识图谱的实战经验。文章深入探讨了为何单纯让AI阅读代码不够，以及如何解决边界节点追踪和框架多样性等工程难题。",
+        "en": "This article shares the author's hands-on experience of spending three months using static analysis to unify 46 legacy code repositories into a single knowledge graph. It delves into why simply letting AI read the code is insufficient and how to tackle engineering challenges like boundary node tracking and framework diversity."
+      },
+      "publishedAt": "2026-06-22T23:54:01Z",
+      "date": "2026-06-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章基于真实大型遗留项目经验，深入探讨了利用静态分析构建跨仓库知识图谱以弥补AI直接阅读代码的局限性，技术深度与实用价值极高。",
+      "hotScore": 104.4,
+      "metrics": {
+        "stars": 20,
+        "comments": 9,
+        "favorites": 20
       },
       "archivedAt": null,
       "archivedReason": null
@@ -453,10 +757,10 @@
       "curated": "ai",
       "aiScore": 78,
       "aiReason": "文章切中移动端支付集成与测试的真实痛点（特别是印度UPI生态），提供了针对第三方SDK更新导致Intent失败的实用解决方案，具有较高的工程实用价值。",
-      "hotScore": 277.2,
+      "hotScore": 273.6,
       "metrics": {
         "stars": 45,
-        "comments": 32,
+        "comments": 31,
         "favorites": 45
       },
       "archivedAt": null,
@@ -579,11 +883,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章借鉴经典软件工程原则探讨AI的局限性与适用边界，具有较好的工程反思价值，但缺乏具体代码实现且互动数据一般。",
-      "hotScore": 266.4,
+      "hotScore": 295.2,
       "metrics": {
-        "stars": 57,
+        "stars": 65,
         "comments": 17,
-        "favorites": 57
+        "favorites": 65
       },
       "archivedAt": null,
       "archivedReason": null

@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-06-24T14:07:00.657Z",
-  "exportedAt": "2026-06-24T14:13:19.522Z",
+  "runAt": "2026-06-25T02:27:26.898Z",
+  "exportedAt": "2026-06-25T02:37:57.882Z",
   "sources": {
-    "devto": 9,
-    "hackernews": 19
+    "devto": 10,
+    "hackernews": 22
   },
   "sync": {
-    "inserted": 11,
+    "inserted": 18,
     "updated": 0,
-    "skipped_archived": 7,
+    "skipped_archived": 8,
     "skipped_stale": 2,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 8
+    "skipped_published": 4
   },
   "funnel": {
-    "candidates": 28,
-    "evaluated": 28,
+    "candidates": 32,
+    "evaluated": 32,
     "hardFiltered": null,
-    "llmJudged": 11,
-    "published": 129,
-    "publishedThisRun": 2,
+    "llmJudged": 18,
+    "published": 138,
+    "publishedThisRun": 9,
     "rejected": 9,
-    "rejectedTotal": 204,
-    "passRate": 7.1,
+    "rejectedTotal": 213,
+    "passRate": 28.1,
     "skipped": 0,
     "errors": 0
   },
@@ -141,92 +141,148 @@
   },
   "published": [
     {
-      "id": "hn-48654465",
-      "title": "\"Fix\" MacBook Neo Cursor Lag: Record 1 Pixel of the Screen Every 10 Seconds",
-      "score": 80,
-      "reason": "针对 macOS 光标延迟痛点提供了一种极具创意的系统级 Hack 方案，揭示了底层渲染与进程调度的有趣机制，具有较高的实用与参考价值。",
+      "id": "hn-48660178",
+      "title": "45°C cooling design cuts data center water use to near zero",
+      "score": 78,
+      "reason": "文章探讨了AI算力基础设施中的关键液冷技术，虽非直接的AI Agent或移动开发，但作为AI底层基础设施的高质量工程实践，符合AI内容从宽收录的原则。",
       "source": "hackernews",
-      "category": "ios"
+      "category": "ai-agent"
     },
     {
-      "id": "hn-48654351",
-      "title": "Qwen-AgentWorld: Language World Models for General Agents",
-      "score": 82,
-      "reason": "探讨LLM作为世界模型驱动通用Agent的前沿学术研究，技术深度高，契合AI Agent领域发展趋势，无标题党嫌疑。",
+      "id": "hn-48660711",
+      "title": "RubyLLM: A Ruby framework for all major AI providers",
+      "score": 75,
+      "reason": "该文章介绍了一个实用的 Ruby LLM 框架，统一了主流 AI 提供商的接口，具有较高的工程实用价值，但技术深度偏向常规 API 封装。",
       "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48662999",
+      "title": "Computer use in Gemini 3.5 Flash",
+      "score": 85,
+      "reason": "Google 官方发布的一手资讯，介绍 Gemini 模型的 Computer Use 能力，对 AI Agent 开发者具有极高的时效性与实用价值，无标题党嫌疑。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48660579",
+      "title": "PR spam today looks like email spam in the early 2000s",
+      "score": 80,
+      "reason": "文章深入探讨了 LLM 时代开源社区面临的 PR 垃圾邮件泛滥问题及其应对策略，对 AI 代码生成与审查具有现实指导意义。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48662452",
+      "title": "Big AI labs are hiring philosophers",
+      "score": 75,
+      "reason": "经济学人深度探讨大型AI实验室引入哲学家以解决AI对齐与伦理问题的行业趋势，思想性强但缺乏具体代码与技术实现细节。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48646659",
+      "title": "Krea 2: SOTA open-weights 12B image model",
+      "score": 85,
+      "reason": "作为 12B 参数开源图像模型的技术报告，具有较高的技术深度与实用价值，符合 AI 领域从宽收录标准。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48639840",
+      "title": "GLM-5.2 is a step change for open agents",
+      "score": 82,
+      "reason": "知名 AI 博主对开源智能体模型进展的深度分析，探讨其在 Agent 领域的实际应用与突破，具有较高的技术参考价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-48658095",
+      "title": "Haystack: Open-Source AI Framework for Production Ready Agents, RAG",
+      "score": 82,
+      "reason": "Haystack 是业界知名的成熟开源框架，专注于生产级 RAG 与 Agent 构建，技术扎实且实用价值高，非标题党。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-3965516",
+      "title": "Building One Knowledge Graph Across 46 Repositories With Static Analysis (Part 1)",
+      "score": 85,
+      "reason": "文章基于真实大型遗留项目经验，深入探讨了利用静态分析构建跨仓库知识图谱以弥补AI直接阅读代码的局限性，技术深度与实用价值极高。",
+      "source": "devto",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48658361",
-      "title": "Minimus container images are now free",
-      "score": 10,
-      "reason": "分数 10 < 75",
+      "id": "hn-48664384",
+      "title": "Thomann takes legal action against Fender",
+      "score": 0,
+      "reason": "分数 0 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-48654676",
-      "title": "Raspberry Pi Pico W as USB Wi-Fi Adapter",
-      "score": 15,
-      "reason": "分数 15 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48658647",
-      "title": "Reid Hoffman says SpaceX 'not an AI company', xAI 'complete train wreck'",
-      "score": 15,
-      "reason": "分数 15 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "devto-3963124",
-      "title": "AI found 300 WordPress plugin zero-days in 72 hours. I build plugins. Here's what changed for me.",
-      "score": 20,
-      "reason": "标题党：标题将普通安全扫描问题严重夸大为“300个零日漏洞”，属于典型标题党，且内容偏向 Web 插件开发，与移动开发无关，缺乏技术深度。",
+      "id": "devto-3976173",
+      "title": "Something Changed After the Sloan Articles. I Can't Prove It.",
+      "score": 25,
+      "reason": "标题党：文章偏向行业观察与主观感悟，缺乏实质技术深度，且标题采用悬念式写法，属于典型的标题党。",
       "source": "devto",
       "method": "llm"
     },
     {
-      "id": "hn-48630318",
-      "title": "Show HN: Monolisa v3 – a typeface for developers and creatives",
-      "score": 40,
-      "reason": "分数 40 < 75",
+      "id": "hn-48658300",
+      "title": "NSA lost access to Mythos amid Anthropic dispute",
+      "score": 30,
+      "reason": "分数 30 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "devto-3971891",
-      "title": "Series Teaser — 6 People, 36 Stratagems, and an AI Rabbit Hole That Keeps Getting Deeper",
+      "id": "hn-48664814",
+      "title": "Anthropic says Alibaba illicitly extracted Claude AI model capabilities",
+      "score": 30,
+      "reason": "分数 30 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48661535",
+      "title": "Boffin claims Microsoft’s “quantum leap” is invalid due to “basic Python errors”",
+      "score": 30,
+      "reason": "分数 30 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48663324",
+      "title": "OpenAI unveils its first custom chip, built by Broadcom",
+      "score": 45,
+      "reason": "分数 45 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48646165",
+      "title": "Show HN: peerd – AI agent harness that runs entirely in your browser",
       "score": 60,
       "reason": "分数 60 < 75",
-      "source": "devto",
+      "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "devto-3977715",
-      "title": "How I Automated DigitalOcean Infrastructure with SuperPlane",
-      "score": 60,
-      "reason": "分数 60 < 75",
-      "source": "devto",
+      "id": "hn-48660839",
+      "title": "For most of the world, open-source AI is the only way forward",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "devto-3972958",
-      "title": "Too cheap to be good? Think again.",
-      "score": 72,
-      "reason": "标题党：标题与摘要使用了典型的悬念式标题党话术，但内容包含真实的架构重构与AI编码模型基准测试，具备一定的实践参考价值。",
-      "source": "devto",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48637868",
-      "title": "Why eval startups fail (2025)",
-      "score": 72,
-      "reason": "分数 72 < 75",
+      "id": "hn-48659798",
+      "title": "Qualcomm to Acquire Modular",
+      "score": 65,
+      "reason": "分数 65 < 75",
       "source": "hackernews",
       "method": "llm"
     }
