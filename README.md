@@ -20,14 +20,8 @@ Android / iOS 开发工作站：**7 大模块**，资源预览、格式转换、
 
 ## 截图
 
-![首页](./screenshots/home.png)
-![技术文章](./screenshots/articles.png)
-![资源预览](./screenshots/assets.png)
-![格式转换](./screenshots/convert.png)
-![APK解析](./screenshots/apk.png)
-![OCR识别](./screenshots/ocr.png)
-![小工具](./screenshots/format.png)
-![开放API](./screenshots/apis.png)
+![资源预览](./screenshots/preview1.png)
+![格式转换](./screenshots/preview2.png)
 
 ## 本地开发
 
