@@ -1,7 +1,1097 @@
 {
   "version": 1,
-  "exportedAt": "2026-06-25T14:09:13.704Z",
+  "exportedAt": "2026-12-07T05:54:17.697Z",
   "articles": [
+    {
+      "id": "hn-50790598",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "bounty",
+        "coding-challenge",
+        "lesswrong",
+        "natural-language",
+        "pangram"
+      ],
+      "title": {
+        "zh": "我花费715美元尝试通过LessWrong语料库赢得字母串全拼赏金",
+        "en": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus"
+      },
+      "summary": {
+        "zh": "作者花费715美元尝试通过LessWrong语料库赢得字母串全拼赏金。",
+        "en": "The author spent $715 trying to claim the pangram bounty using the LessWrong corpus."
+      },
+      "publishedAt": "2026-12-07T03:19:31.000Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度，与AI和编程挑战相关，非标题党。",
+      "hotScore": 276,
+      "metrics": {
+        "stars": 89,
+        "comments": 47,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50790538",
+      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agents",
+        "autonomy",
+        "control",
+        "risk-management",
+        "sovereignty"
+      ],
+      "title": {
+        "zh": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+        "en": "Sovereign Agents: The Pathway to Irreversible Loss of Control"
+      },
+      "summary": {
+        "zh": "探讨自主代理可能导致不可逆转的失去控制权的问题。",
+        "en": "Discusses the potential for autonomous agents to lead to an irreversible loss of control."
+      },
+      "publishedAt": "2026-12-07T03:10:45.000Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章深入探讨了AI代理的潜在风险，具有高技术深度和实用价值。",
+      "hotScore": 232.8,
+      "metrics": {
+        "stars": 65,
+        "comments": 43,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50788769",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-technology",
+        "anthropic",
+        "bug-reports",
+        "claude",
+        "token-burning"
+      ],
+      "title": {
+        "zh": "Claude now burns your own tokens preparing bug reports for Anthropic",
+        "en": "Claude now burns your own tokens preparing bug reports for Anthropic"
+      },
+      "summary": {
+        "zh": "Claude 现在在为 Anthropic 准备错误报告时消耗自己的 token。",
+        "en": "Claude now burns its own tokens preparing bug reports for Anthropic."
+      },
+      "publishedAt": "2026-12-06T22:53:09.000Z",
+      "date": "2026-12-06",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章涉及 AI 技术的深度内容，有价值且非标题党。",
+      "hotScore": 596.4,
+      "metrics": {
+        "stars": 275,
+        "comments": 74,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50788570",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-updates",
+        "business",
+        "enterprise",
+        "llm",
+        "opus"
+      ],
+      "title": {
+        "zh": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+        "en": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts"
+      },
+      "summary": {
+        "zh": "Opus 5.5 版本在未引起广泛关注的情况下，改变了 42.8% 的企业级 AI 提示指令。",
+        "en": "Opus 5.5 version quietly changed business instructions in 42.8% of enterprise prompts without significant public attention."
+      },
+      "publishedAt": "2026-12-06T22:32:45.000Z",
+      "date": "2026-12-06",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容具有深度，探讨了 AI 技术在企业应用中的实际影响，非标题党。",
+      "hotScore": 456,
+      "metrics": {
+        "stars": 197,
+        "comments": 61,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50787943",
+      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "google-medgemma",
+        "health-tech",
+        "local-ai",
+        "mac",
+        "medical"
+      ],
+      "title": {
+        "zh": "在Mac上构建100%本地的家庭医疗助手",
+        "en": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2"
+      },
+      "summary": {
+        "zh": "本文介绍了如何在Mac上使用Google MedGemma 2构建一个完全本地的家庭医疗助手。",
+        "en": "This article guides on building a 100% local family medical companion on Mac using Google MedGemma 2."
+      },
+      "publishedAt": "2026-12-06T21:26:22.000Z",
+      "date": "2026-12-06",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，实用性强，与AI技术相关，非标题党。",
+      "hotScore": 240,
+      "metrics": {
+        "stars": 113,
+        "comments": 29,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50787563",
+      "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "climate",
+        "energy",
+        "environmental-policy",
+        "public-health",
+        "regulatory-changes",
+        "trump-administration"
+      ],
+      "title": {
+        "zh": "特朗普在德克萨斯州的一家工厂放弃了污染规则。它正在喷出致癌物",
+        "en": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens"
+      },
+      "summary": {
+        "zh": "特朗普在德克萨斯州的一家工厂放弃了污染规则，导致致癌物质大量排放。",
+        "en": "Trump waived pollution rules at a Texas plant, leading to significant carcinogen emissions."
+      },
+      "publishedAt": "2026-12-06T20:48:15.000Z",
+      "date": "2026-12-06",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，关注环境政策和公共卫生，非标题党，有价值。",
+      "hotScore": 783.6,
+      "metrics": {
+        "stars": 233,
+        "comments": 140,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50787397",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "cryptography",
+        "nsa",
+        "policy",
+        "security"
+      ],
+      "title": {
+        "zh": "NSA weighing restrictions on AI-powered cryptography work",
+        "en": "NSA weighing restrictions on AI-powered cryptography work"
+      },
+      "summary": {
+        "zh": "美国国家安全局正在考虑对人工智能驱动的密码学研究施加限制。",
+        "en": "The NSA is considering restrictions on AI-powered cryptography research."
+      },
+      "publishedAt": "2026-12-06T20:29:13.000Z",
+      "date": "2026-12-06",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章涉及AI和密码学的重要政策讨论，具有深度和时效性。",
+      "hotScore": 1160.4,
+      "metrics": {
+        "stars": 247,
+        "comments": 240,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50787125",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "honeypot",
+        "llm",
+        "network",
+        "security",
+        "threat-intelligence"
+      ],
+      "title": {
+        "zh": "运行LLM蜜罐网络的实践与学习",
+        "en": "Learnings from running an LLM honeypot network"
+      },
+      "summary": {
+        "zh": "文章分享了运行LLM蜜罐网络的实践经验，包括遇到的问题和学到的知识。",
+        "en": "The article shares practical experiences of running an LLM honeypot network, including challenges faced and lessons learned."
+      },
+      "publishedAt": "2026-12-06T20:02:17.000Z",
+      "date": "2026-12-06",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，实用性强，与AI安全领域紧密相关。",
+      "hotScore": 174,
+      "metrics": {
+        "stars": 91,
+        "comments": 18,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5199518",
+      "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "future-of-law",
+        "legal",
+        "simulation",
+        "technology"
+      ],
+      "title": {
+        "zh": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
+        "en": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts."
+      },
+      "summary": {
+        "zh": "文章探讨了AI是否应该参与小额索赔案件，并通过BULX平台进行了一次免费模拟实验。",
+        "en": "The article discusses whether AI should participate in small claims cases and conducts a free simulation experiment on the BULX platform."
+      },
+      "publishedAt": "2026-12-06T18:28:42Z",
+      "date": "2026-12-06",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章具有技术深度和实用价值，探讨了AI在法律领域的应用，但与移动开发无关。",
+      "hotScore": 158.4,
+      "metrics": {
+        "stars": 34,
+        "comments": 10,
+        "favorites": 34
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50785466",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-updates",
+        "conversational-ai",
+        "gemini-api",
+        "google-ai",
+        "system-instructions"
+      ],
+      "title": {
+        "zh": "Mid-conversation system instructions in the Gemini API",
+        "en": "Mid-conversation system instructions in the Gemini API"
+      },
+      "summary": {
+        "zh": "谷歌发布Gemini API的会话中系统指令更新，提升AI交互能力。",
+        "en": "Google releases updates to the Gemini API with mid-conversation system instructions to enhance AI interaction capabilities."
+      },
+      "publishedAt": "2026-12-06T17:08:35.000Z",
+      "date": "2026-12-06",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且具有技术深度，与AI领域高度相关，适合收录。",
+      "hotScore": 216,
+      "metrics": {
+        "stars": 93,
+        "comments": 29,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50785139",
+      "url": "https://cactuscompute.com/blog/mirage",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "detection",
+        "ocr",
+        "on-device",
+        "segmentation",
+        "vision-language-model"
+      ],
+      "title": {
+        "zh": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+        "en": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB"
+      },
+      "summary": {
+        "zh": "Mirage 是一个轻量级的视觉语言模型，集成了多种功能，如OCR、检测、分割和决策，仅占用22MB的内存。",
+        "en": "Mirage is a lightweight vision-language model that integrates multiple functionalities like OCR, detection, segmentation, and decision-making, occupying only 22MB of memory."
+      },
+      "publishedAt": "2026-12-06T16:35:19.000Z",
+      "date": "2026-12-06",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章标题清晰，内容与AI技术相关，具有较高的技术深度和实用价值。",
+      "hotScore": 135.6,
+      "metrics": {
+        "stars": 71,
+        "comments": 14,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50784883",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-assistants",
+        "ai-models",
+        "mathematics",
+        "open-source",
+        "research"
+      ],
+      "title": {
+        "zh": "Making open-source models reliable research assistants for mathematicians",
+        "en": "Making open-source models reliable research assistants for mathematicians"
+      },
+      "summary": {
+        "zh": "本文探讨了如何使开源模型成为数学家的可靠研究助手，强调了其在数学研究中的应用。",
+        "en": "This article explores how to make open-source models reliable research assistants for mathematicians, highlighting their application in mathematical research."
+      },
+      "publishedAt": "2026-12-06T16:04:41.000Z",
+      "date": "2026-12-06",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI技术相关，且具有实用价值。",
+      "hotScore": 2103.6,
+      "metrics": {
+        "stars": 838,
+        "comments": 305,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50783703",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-optimization",
+        "design",
+        "llm",
+        "ui",
+        "user-experience"
+      ],
+      "title": {
+        "zh": "LLM UI smells and how to avoid them",
+        "en": "LLM UI smells and how to avoid them"
+      },
+      "summary": {
+        "zh": "文章探讨了如何避免在LLM UI设计中常见的陷阱，提供了实用的设计建议。",
+        "en": "The article discusses how to avoid common pitfalls in LLM UI design and offers practical design suggestions."
+      },
+      "publishedAt": "2026-12-06T13:36:11.000Z",
+      "date": "2026-12-06",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，实用性强，与AI技术相关，符合收录标准。",
+      "hotScore": 2119.2,
+      "metrics": {
+        "stars": 875,
+        "comments": 297,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50781892",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "cpu-flaw",
+        "hardware",
+        "hyper-threading",
+        "intel",
+        "technology"
+      ],
+      "title": {
+        "zh": "Intel confirms Hyper-Threading flaw in several CPUs",
+        "en": "Intel confirms Hyper-Threading flaw in several CPUs"
+      },
+      "summary": {
+        "zh": "英特尔确认多款CPU的Hyper-Threading存在无法修复的缺陷。",
+        "en": "Intel confirms an unfixable Hyper-Threading flaw in several CPUs."
+      },
+      "publishedAt": "2026-12-06T07:53:47.000Z",
+      "date": "2026-12-06",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与AI/硬件技术相关，具有深度和时效性。",
+      "hotScore": 912,
+      "metrics": {
+        "stars": 313,
+        "comments": 149,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50780836",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "ai-agent",
+        "microsoft",
+        "speech-recognition",
+        "technology"
+      ],
+      "title": {
+        "zh": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "en": "MAI Transcribe 2.5: The new frontier of speech recognition"
+      },
+      "summary": {
+        "zh": "MAI Transcribe 2.5 是微软推出的一款新的语音识别技术，代表了语音识别领域的新前沿。",
+        "en": "MAI Transcribe 2.5 is a new speech recognition technology introduced by Microsoft, representing the new frontier in the field of speech recognition."
+      },
+      "publishedAt": "2026-12-06T04:03:56.000Z",
+      "date": "2026-12-06",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与AI技术相关，具有深度和实用价值，且来源可靠。",
+      "hotScore": 951.6,
+      "metrics": {
+        "stars": 412,
+        "comments": 127,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50780294",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-research",
+        "deep-learning",
+        "llm",
+        "representation",
+        "rotation",
+        "scaling"
+      ],
+      "title": {
+        "zh": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "en": "Plato's Key-a rotation and a global scale let an LLM use other's representations"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了如何通过旋转和全局缩放使大型语言模型（LLM）能够使用其他模型的表示，展示了AI研究的前沿进展。",
+        "en": "This article explores how rotation and global scaling enable large language models (LLM) to use representations from other models, showcasing cutting-edge advancements in AI research."
+      },
+      "publishedAt": "2026-12-06T02:30:00.000Z",
+      "date": "2026-12-06",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI领域紧密相关，具有较高技术价值。",
+      "hotScore": 258,
+      "metrics": {
+        "stars": 110,
+        "comments": 35,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50780204",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "astronomy",
+        "data-science",
+        "esa",
+        "galaxy-mapping",
+        "space-exploration"
+      ],
+      "title": {
+        "zh": "Gaia发布包含两亿颗恒星的银河系地图",
+        "en": "Gaia unveils two-billion-star map of our galaxy and beyond"
+      },
+      "summary": {
+        "zh": "欧洲航天局（ESA）的Gaia项目发布了包含两亿颗恒星的银河系地图，展示了其在天文学和数据科学领域的重大突破。",
+        "en": "The European Space Agency's Gaia project has released a two-billion-star map of the Milky Way, showcasing significant breakthroughs in astronomy and data science."
+      },
+      "publishedAt": "2026-12-06T02:14:12.000Z",
+      "date": "2026-12-06",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 95,
+      "aiReason": "文章内容具有深度且与AI技术相关，提供了重要的科学和技术信息。",
+      "hotScore": 858,
+      "metrics": {
+        "stars": 337,
+        "comments": 126,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50779419",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "agent-memory",
+        "ai",
+        "ai-optimization",
+        "conversational-agents",
+        "memory-management"
+      ],
+      "title": {
+        "zh": "智能体记忆的苦涩教训",
+        "en": "The bitter lesson for agent memory"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了智能体记忆管理中的挑战和教训，对于AI领域的研究者和开发者具有较高参考价值。",
+        "en": "This article explores the challenges and lessons in agent memory management, offering valuable insights for AI researchers and developers."
+      },
+      "publishedAt": "2026-12-06T00:06:28.000Z",
+      "date": "2026-12-06",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI领域紧密相关，具有实用价值。",
+      "hotScore": 1360.8,
+      "metrics": {
+        "stars": 594,
+        "comments": 180,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5182140",
+      "url": "https://dev.to/thethirdcup/illusionist-reveal-their-cards-the-mysterry-of-the-3-words-cv-3mm0",
+      "source": "devto",
+      "category": "career",
+      "tags": [
+        "career-advice",
+        "cv",
+        "interview",
+        "job-hunting",
+        "resume"
+      ],
+      "title": {
+        "zh": "Illusionist reveal their cards! The mystery of the 3 words CV",
+        "en": "Illusionist reveal their cards! The mysterry of the 3 words CV!"
+      },
+      "summary": {
+        "zh": "文章探讨了如何用简洁的三句话来描述自己的简历，提供了一些职业建议和技巧。",
+        "en": "The article explores how to describe one's resume in three concise sentences, offering career advice and tips."
+      },
+      "publishedAt": "2026-12-05T22:25:24Z",
+      "date": "2026-12-05",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容有价值，提供实用的职业建议，非标题党。",
+      "hotScore": 154.8,
+      "metrics": {
+        "stars": 33,
+        "comments": 10,
+        "favorites": 33
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50776982",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "android",
+        "competition",
+        "innovation",
+        "ios",
+        "mobile-os"
+      ],
+      "title": {
+        "zh": "至少需要一个第三方移动操作系统",
+        "en": "The need for at least a third mobile OS option"
+      },
+      "summary": {
+        "zh": "文章探讨了移动操作系统生态中至少需要一个第三方操作系统的必要性，分析了现有系统的局限性和潜在的创新空间。",
+        "en": "The article discusses the necessity of at least a third mobile OS option in the mobile operating system ecosystem, analyzing the limitations of existing systems and potential areas for innovation."
+      },
+      "publishedAt": "2026-12-05T19:30:07.000Z",
+      "date": "2026-12-05",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，探讨了移动操作系统的竞争和创新，符合高质量、有深度的要求。",
+      "hotScore": 2101.2,
+      "metrics": {
+        "stars": 452,
+        "comments": 433,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5192639",
+      "url": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "agent guardrails",
+        "agents.md",
+        "context compaction",
+        "d-n-c law",
+        "garbage collection",
+        "reflex ceiling"
+      ],
+      "title": {
+        "zh": "为什么你的 AGENTS.md 会腐烂：9.87% 反射上限、D < N * C 定律和保持智能体约束新鲜度",
+        "en": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction"
+      },
+      "summary": {
+        "zh": "本文探讨了智能体系统中的性能问题，包括反射上限、D < N * C定律以及如何保持智能体约束在压缩后的新鲜度。",
+        "en": "This article explores performance issues in agent systems, including the reflex ceiling, the D < N * C law, and how to keep agent guardrails fresh after compaction."
+      },
+      "publishedAt": "2026-12-05T18:13:52Z",
+      "date": "2026-12-05",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 92,
+      "aiReason": "文章内容深度高，实用性强，与AI智能体技术紧密相关，非标题党。",
+      "hotScore": 172.8,
+      "metrics": {
+        "stars": 21,
+        "comments": 27,
+        "favorites": 21
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50775641",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "advancements",
+        "ai",
+        "anthropic",
+        "cryptography",
+        "openai",
+        "technology"
+      ],
+      "title": {
+        "zh": "Anthropic 和 OpenAI 近期密码学进展联合声明",
+        "en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+      },
+      "summary": {
+        "zh": "Anthropic 和 OpenAI 联合声明了近期在密码学方面的最新进展。",
+        "en": "A joint statement from Anthropic and OpenAI on recent advances in cryptography."
+      },
+      "publishedAt": "2026-12-05T17:22:31.000Z",
+      "date": "2026-12-05",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与 AI 技术相关，且来源可靠。",
+      "hotScore": 4425.6,
+      "metrics": {
+        "stars": 1225,
+        "comments": 821,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5190773",
+      "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "game-development",
+        "interactive",
+        "machine-learning",
+        "ninja-game"
+      ],
+      "title": {
+        "zh": "我想用AI做点什么...于是我做了一个能从你身上学习的忍者游戏",
+        "en": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You"
+      },
+      "summary": {
+        "zh": "作者开发了一个学习用户操作的忍者游戏，展示AI在游戏开发中的应用。",
+        "en": "The author developed a ninja game that learns from user interactions, demonstrating the application of AI in game development."
+      },
+      "publishedAt": "2026-12-05T12:22:36Z",
+      "date": "2026-12-05",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，展示AI实际应用，非标题党。",
+      "hotScore": 511.2,
+      "metrics": {
+        "stars": 78,
+        "comments": 64,
+        "favorites": 78
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5187337",
+      "url": "https://dev.to/thomasbnt/ai-and-post-quantum-cryptography-dont-panic-but-take-inventory-2k8h",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "future-tech",
+        "post-quantum-cryptography",
+        "security",
+        "technology-trends"
+      ],
+      "title": {
+        "zh": "AI and post-quantum cryptography: don't panic, but take inventory",
+        "en": "AI and post-quantum cryptography: don't panic, but take inventory"
+      },
+      "summary": {
+        "zh": "文章探讨了AI与后量子密码学的结合，建议在技术变革中保持冷静并做好准备工作。",
+        "en": "The article explores the integration of AI and post-quantum cryptography, suggesting a calm and prepared approach to technological change."
+      },
+      "publishedAt": "2026-12-05T01:54:09Z",
+      "date": "2026-12-05",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，提供实用见解，与AI技术相关，非标题党。",
+      "hotScore": 158.4,
+      "metrics": {
+        "stars": 28,
+        "comments": 16,
+        "favorites": 28
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5153374",
+      "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "constrained-deployments",
+        "e2b",
+        "gemma-4",
+        "gtx-1650-ti",
+        "nlp"
+      ],
+      "title": {
+        "zh": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
+        "en": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti"
+      },
+      "summary": {
+        "zh": "文章探讨了在4GB GTX 1650 Ti显卡上部署Gemma 4 E2B模型的性能，发现其表现与8GB RTX 3050相当，并分析了在大型文档中检测隐藏代码的效果。",
+        "en": "The article explores deploying Gemma 4 E2B on a 4GB GTX 1650 Ti, finding it performs as well as an 8GB RTX 3050 and analyzes its effectiveness in detecting hidden code in large documents."
+      },
+      "publishedAt": "2026-12-04T17:57:43Z",
+      "date": "2026-12-04",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，实用性强，与AI技术相关，非标题党。",
+      "hotScore": 100.8,
+      "metrics": {
+        "stars": 22,
+        "comments": 6,
+        "favorites": 22
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5176526",
+      "url": "https://dev.to/dannwaneri/do-i-need-a-laptop-with-a-lot-of-ram-in-2026-2nc3",
+      "source": "devto",
+      "category": "career",
+      "tags": [
+        "computing",
+        "future",
+        "laptop",
+        "ram",
+        "technology"
+      ],
+      "title": {
+        "zh": "Do I need a laptop with a lot of RAM in 2026?",
+        "en": "Do I need a laptop with a lot of RAM in 2026?"
+      },
+      "summary": {
+        "zh": "文章探讨了2026年是否需要大量RAM的笔记本电脑，适合职业发展和技术爱好者。",
+        "en": "The article discusses whether a laptop with a lot of RAM will be needed in 2026, suitable for career development and tech enthusiasts."
+      },
+      "publishedAt": "2026-12-04T15:17:26Z",
+      "date": "2026-12-04",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度，实用性强，与职业发展相关。",
+      "hotScore": 158.4,
+      "metrics": {
+        "stars": 30,
+        "comments": 14,
+        "favorites": 30
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5184591",
+      "url": "https://dev.to/necoz/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-580b",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-editing",
+        "claude.ai",
+        "local-codebase",
+        "programming",
+        "zero-knowledge"
+      ],
+      "title": {
+        "zh": "Show DEV: 我构建了一个零知识MCP桥接，让Claude.ai安全地编辑我的本地代码库",
+        "en": "Show DEV: I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely"
+      },
+      "summary": {
+        "zh": "作者开发了一个零知识MCP桥接，允许Claude.ai安全地编辑本地代码库。",
+        "en": "The author developed a Zero-Knowledge MCP bridge to allow Claude.ai to edit local codebases securely."
+      },
+      "publishedAt": "2026-12-04T15:01:10Z",
+      "date": "2026-12-04",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度和实用价值，与AI/Agent领域紧密相关。",
+      "hotScore": 406.8,
+      "metrics": {
+        "stars": 60,
+        "comments": 53,
+        "favorites": 60
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5160772",
+      "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-chatbots",
+        "coding",
+        "extension",
+        "free-tools",
+        "vscode"
+      ],
+      "title": {
+        "zh": "我开发了一个VS Code扩展来替代付费AI编程代理，利用免费聊天机器人 😈",
+        "en": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈"
+      },
+      "summary": {
+        "zh": "作者开发了一个VS Code扩展，利用免费聊天机器人替代付费AI编程代理，文章探讨了其背后的工作原理。",
+        "en": "The author developed a VS Code extension to replace paid AI coding agents using free chatbots, exploring the underlying mechanisms."
+      },
+      "publishedAt": "2026-12-04T11:36:26Z",
+      "date": "2026-12-04",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，提供实用工具开发经验，与AI技术相关，非标题党。",
+      "hotScore": 885.6,
+      "metrics": {
+        "stars": 118,
+        "comments": 128,
+        "favorites": 118
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50759372",
+      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-industry",
+        "business",
+        "funding",
+        "openai",
+        "revenue"
+      ],
+      "title": {
+        "zh": "OpenAI trails internal targets in year-end push to increase revenue",
+        "en": "OpenAI trails internal targets in year-end push to increase revenue"
+      },
+      "summary": {
+        "zh": "OpenAI 在年底加大收入增长力度，但似乎未能达到内部目标。",
+        "en": "OpenAI is intensifying its year-end push to increase revenue but seems to be trailing internal targets."
+      },
+      "publishedAt": "2026-12-04T11:26:34.000Z",
+      "date": "2026-12-04",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容与 AI 行业动态相关，具有深度和时效性，非标题党。",
+      "hotScore": 310.8,
+      "metrics": {
+        "stars": 61,
+        "comments": 66,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5181773",
+      "url": "https://dev.to/necoz/make-claude-code-lean-spend-less-move-faster-get-more-done-e1h",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "claude",
+        "coding",
+        "productivity",
+        "token"
+      ],
+      "title": {
+        "zh": "Make Claude Code Lean: Spend Less, Move Faster, Get More Done",
+        "en": "Make Claude Code Lean: Spend Less, Move Faster, Get More Done"
+      },
+      "summary": {
+        "zh": "本文介绍了四个简单习惯，帮助开发者减少在Claude代码生成上浪费的token，并提供了实用示例。",
+        "en": "The article introduces four simple habits to stop wasting tokens on cluttered Claude code, with ready-to-use examples for each."
+      },
+      "publishedAt": "2026-12-04T07:35:33Z",
+      "date": "2026-12-04",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容实用，提供具体方法，非标题党，与AI技术相关。",
+      "hotScore": 194.4,
+      "metrics": {
+        "stars": 40,
+        "comments": 14,
+        "favorites": 40
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50757517",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-ethics",
+        "creativity",
+        "generative-ai",
+        "innovation",
+        "intellectual-property"
+      ],
+      "title": {
+        "zh": "生成式AI后的知识产权债务",
+        "en": "Intellectual Debt After Generative AI"
+      },
+      "summary": {
+        "zh": "探讨生成式AI带来的知识产权和创造性挑战，分析其对社会和行业的影响。",
+        "en": "Explores the intellectual property and creative challenges brought by generative AI, analyzing its impact on society and industries."
+      },
+      "publishedAt": "2026-12-04T07:24:44.000Z",
+      "date": "2026-12-04",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章深入探讨生成式AI的知识产权问题，具有高技术深度和实用价值。",
+      "hotScore": 2612.4,
+      "metrics": {
+        "stars": 719,
+        "comments": 486,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-48668255",
       "url": "https://jamesoclaire.com/2026/06/25/the-unbearable-cheapness-of-open-weight-models/",

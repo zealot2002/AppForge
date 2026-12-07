@@ -1,30 +1,29 @@
 {
   "version": 1,
-  "runAt": "2026-06-25T14:04:37.749Z",
-  "exportedAt": "2026-06-25T14:09:13.747Z",
+  "runAt": "2026-12-07T05:49:56.537Z",
+  "exportedAt": "2026-12-07T05:54:17.740Z",
   "sources": {
-    "devto": 11,
-    "hackernews": 26
+    "devto": 12,
+    "hackernews": 23
   },
   "sync": {
-    "inserted": 8,
+    "inserted": 33,
     "updated": 0,
-    "skipped_archived": 14,
-    "skipped_stale": 4,
+    "skipped_archived": 0,
+    "skipped_stale": 2,
     "would_insert": 0,
-    "would_update": 0,
-    "skipped_published": 11
+    "would_update": 0
   },
   "funnel": {
-    "candidates": 37,
-    "evaluated": 37,
+    "candidates": 35,
+    "evaluated": 35,
     "hardFiltered": null,
-    "llmJudged": 8,
-    "published": 141,
-    "publishedThisRun": 3,
-    "rejected": 5,
-    "rejectedTotal": 218,
-    "passRate": 8.1,
+    "llmJudged": 33,
+    "published": 172,
+    "publishedThisRun": 31,
+    "rejected": 2,
+    "rejectedTotal": 220,
+    "passRate": 88.6,
     "skipped": 0,
     "errors": 0
   },
@@ -98,7 +97,7 @@
       }
     ],
     "llm": {
-      "model": "qwen3.7-plus",
+      "model": "glm-4-flash-250414",
       "temperature": 0.2
     },
     "prompts": {
@@ -141,69 +140,269 @@
   },
   "published": [
     {
-      "id": "hn-48668255",
-      "title": "The Unbearable Cheapness of Open Weight Models",
-      "score": 80,
-      "reason": "文章深入探讨了开放权重大模型的成本优势及其对AI生态的深远影响，具有较高的行业洞察与讨论价值。",
+      "id": "hn-50775641",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "score": 85,
+      "reason": "文章内容有深度，与 AI 技术相关，且来源可靠。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-48646077",
-      "title": "Markdy: Like Mermaid Diagrams, but for Motion",
-      "score": 75,
-      "reason": "将 Mermaid 的文本绘图理念引入动画生成，为开发者提供了一种通过代码快速创建动画的新思路，具有较高的实用性和创新性。",
+      "id": "hn-50757517",
+      "title": "Intellectual Debt After Generative AI",
+      "score": 85,
+      "reason": "文章深入探讨生成式AI的知识产权问题，具有高技术深度和实用价值。",
       "source": "hackernews",
-      "category": "side-hustle"
+      "category": "ai-agent"
     },
     {
-      "id": "devto-3968104",
-      "title": "Agents write code, but they don't remember",
-      "score": 82,
-      "reason": "文章深入探讨了AI Agent的记忆局限及其对软件工程生命周期的深远影响，观点新颖且引发了高互动讨论，具有较高的工程启发价值。",
+      "id": "hn-50783703",
+      "title": "LLM UI smells and how to avoid them",
+      "score": 85,
+      "reason": "文章内容深度高，实用性强，与AI技术相关，符合收录标准。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50784883",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "score": 85,
+      "reason": "文章内容深度高，与AI技术相关，且具有实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50776982",
+      "title": "The need for at least a third mobile OS option",
+      "score": 85,
+      "reason": "文章具有深度，探讨了移动操作系统的竞争和创新，符合高质量、有深度的要求。",
+      "source": "hackernews",
+      "category": "android"
+    },
+    {
+      "id": "hn-50779419",
+      "title": "The bitter lesson for agent memory",
+      "score": 85,
+      "reason": "文章内容深度高，与AI领域紧密相关，具有实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50787397",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "score": 85,
+      "reason": "文章涉及AI和密码学的重要政策讨论，具有深度和时效性。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50780836",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "score": 85,
+      "reason": "文章内容与AI技术相关，具有深度和实用价值，且来源可靠。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50781892",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "score": 85,
+      "reason": "文章内容与AI/硬件技术相关，具有深度和时效性。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5160772",
+      "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+      "score": 85,
+      "reason": "文章内容有深度，提供实用工具开发经验，与AI技术相关，非标题党。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50780204",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "score": 95,
+      "reason": "文章内容具有深度且与AI技术相关，提供了重要的科学和技术信息。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50787563",
+      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+      "score": 85,
+      "reason": "文章具有深度，关注环境政策和公共卫生，非标题党，有价值。",
+      "source": "hackernews",
+      "category": "career"
+    },
+    {
+      "id": "hn-50788769",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "score": 75,
+      "reason": "文章涉及 AI 技术的深度内容，有价值且非标题党。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5190773",
+      "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+      "score": 85,
+      "reason": "文章内容有深度，展示AI实际应用，非标题党。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50788570",
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "score": 85,
+      "reason": "文章内容具有深度，探讨了 AI 技术在企业应用中的实际影响，非标题党。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5184591",
+      "title": "Show DEV: I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
+      "score": 85,
+      "reason": "文章具有技术深度和实用价值，与AI/Agent领域紧密相关。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50759372",
+      "title": "OpenAI trails internal targets in year-end push to increase revenue",
+      "score": 75,
+      "reason": "文章内容与 AI 行业动态相关，具有深度和时效性，非标题党。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50790598",
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "score": 85,
+      "reason": "文章具有技术深度，与AI和编程挑战相关，非标题党。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50780294",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "score": 85,
+      "reason": "文章内容有深度，与AI领域紧密相关，具有较高技术价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50787943",
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "score": 85,
+      "reason": "文章内容深度高，实用性强，与AI技术相关，非标题党。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50790538",
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "score": 85,
+      "reason": "文章深入探讨了AI代理的潜在风险，具有高技术深度和实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50785466",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "score": 85,
+      "reason": "文章内容专业且具有技术深度，与AI领域高度相关，适合收录。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5181773",
+      "title": "Make Claude Code Lean: Spend Less, Move Faster, Get More Done",
+      "score": 85,
+      "reason": "文章内容实用，提供具体方法，非标题党，与AI技术相关。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50787125",
+      "title": "Learnings from running an LLM honeypot network",
+      "score": 85,
+      "reason": "文章内容深度高，实用性强，与AI安全领域紧密相关。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5192639",
+      "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction",
+      "score": 92,
+      "reason": "文章内容深度高，实用性强，与AI智能体技术紧密相关，非标题党。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5199518",
+      "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
+      "score": 75,
+      "reason": "文章具有技术深度和实用价值，探讨了AI在法律领域的应用，但与移动开发无关。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5187337",
+      "title": "AI and post-quantum cryptography: don't panic, but take inventory",
+      "score": 85,
+      "reason": "文章内容有深度，提供实用见解，与AI技术相关，非标题党。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5176526",
+      "title": "Do I need a laptop with a lot of RAM in 2026?",
+      "score": 85,
+      "reason": "文章内容深度，实用性强，与职业发展相关。",
+      "source": "devto",
+      "category": "career"
+    },
+    {
+      "id": "devto-5182140",
+      "title": "Illusionist reveal their cards! The mysterry of the 3 words CV!",
+      "score": 75,
+      "reason": "文章内容有价值，提供实用的职业建议，非标题党。",
+      "source": "devto",
+      "category": "career"
+    },
+    {
+      "id": "hn-50785139",
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "score": 85,
+      "reason": "文章标题清晰，内容与AI技术相关，具有较高的技术深度和实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5153374",
+      "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
+      "score": 85,
+      "reason": "文章内容深度高，实用性强，与AI技术相关，非标题党。",
       "source": "devto",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-48669932",
-      "title": "Wikipedia Workers in Britain set global first by seeking union recognition",
-      "score": 15,
-      "reason": "分数 15 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48636753",
-      "title": "Bohemia Interactive: Cold War Assault Remastered Source Code on GitHub",
-      "score": 15,
-      "reason": "分数 15 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48672732",
-      "title": "Apple announces significant price increases for MacBooks, iPads, more",
-      "score": 20,
-      "reason": "分数 20 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "devto-3980327",
-      "title": "Stratagems #1: Mark Johnson Walked Into an AI Audit. The Benchmark Had Everything Figured Out — Except the Truth.",
-      "score": 45,
-      "reason": "分数 45 < 75",
+      "id": "devto-5185286",
+      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+      "score": 40,
+      "reason": "分数 40 < 75",
       "source": "devto",
       "method": "llm"
     },
     {
-      "id": "hn-48672694",
-      "title": "Why Does Everyone Hate AI?",
-      "score": 55,
-      "reason": "分数 55 < 75",
-      "source": "hackernews",
+      "id": "devto-5183219",
+      "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "devto",
       "method": "llm"
     }
   ]
