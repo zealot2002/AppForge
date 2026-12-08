@@ -1,18 +1,505 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-08T01:32:59.067Z",
+  "exportedAt": "2026-12-08T23:23:52.212Z",
   "articles": [
+    {
+      "id": "hn-50813672",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-ethics",
+        "cryptography",
+        "llm",
+        "research",
+        "umich"
+      ],
+      "title": {
+        "zh": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+        "en": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad"
+      },
+      "summary": {
+        "zh": "文章讨论了限制大型语言模型在密码学研究中的应用可能带来的负面影响，强调了开放研究的重要性。",
+        "en": "The article discusses the potential negative impacts of restricting LLM usage in cryptography research, emphasizing the importance of open research."
+      },
+      "publishedAt": "2026-12-08T19:57:30.000Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度和原创性，与AI技术相关，且内容有价值。",
+      "hotScore": 240,
+      "metrics": {
+        "stars": 113,
+        "comments": 29,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50811663",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-assistants",
+        "coding-agents",
+        "copilot",
+        "github",
+        "ml"
+      ],
+      "title": {
+        "zh": "Copilot Fusion",
+        "en": "Copilot Fusion"
+      },
+      "summary": {
+        "zh": "介绍 GitHub 的 Copilot Fusion，一款成本更低、功能强大的代码辅助工具。",
+        "en": "Introduces Copilot Fusion, a powerful coding assistance tool from GitHub with lower costs."
+      },
+      "publishedAt": "2026-12-08T17:50:55.000Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与 AI 辅助编程相关，适合收录。",
+      "hotScore": 489.6,
+      "metrics": {
+        "stars": 135,
+        "comments": 91,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50811208",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-safety",
+        "cryptanalysis",
+        "cybersecurity",
+        "policy-updates"
+      ],
+      "title": {
+        "zh": "Claude 的使用政策和密码分析网络安全更新",
+        "en": "Updates to our Usage Policy and cyber safeguards for cryptanalysis"
+      },
+      "summary": {
+        "zh": "Claude 更新了其使用政策和网络防护措施，以加强密码分析的网络安全。",
+        "en": "Claude has updated its usage policy and cyber safeguards to enhance security for cryptanalysis."
+      },
+      "publishedAt": "2026-12-08T17:19:39.000Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章涉及 AI 安全和密码分析，具有技术深度和实用价值。",
+      "hotScore": 264,
+      "metrics": {
+        "stars": 85,
+        "comments": 45,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50810966",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-technology",
+        "gemini-models",
+        "google-ai",
+        "innovation",
+        "model-research"
+      ],
+      "title": {
+        "zh": "Nano Banana 3",
+        "en": "Nano Banana 3"
+      },
+      "summary": {
+        "zh": "谷歌发布 Nano Banana 3 模型，专注于移动设备上的高效 AI 应用。",
+        "en": "Google releases Nano Banana 3 model, focusing on efficient AI applications on mobile devices."
+      },
+      "publishedAt": "2026-12-08T17:03:55.000Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与 AI 技术相关，具有深度和原创性，适合收录。",
+      "hotScore": 2212.8,
+      "metrics": {
+        "stars": 743,
+        "comments": 367,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50810899",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "future-tech",
+        "innovation",
+        "technology",
+        "trends"
+      ],
+      "title": {
+        "zh": "State of AI, 2026",
+        "en": "State of AI, 2026"
+      },
+      "summary": {
+        "zh": "文章概述了2026年人工智能的发展趋势和现状，适合对AI领域感兴趣的开发者和研究者。",
+        "en": "The article outlines the trends and current state of AI development in 2026, suitable for developers and researchers interested in the AI field."
+      },
+      "publishedAt": "2026-12-08T17:00:16.000Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "内容深度高，与AI技术相关，具有时效性和实用价值。",
+      "hotScore": 636,
+      "metrics": {
+        "stars": 251,
+        "comments": 93,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50809692",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-settlement",
+        "anthropic",
+        "funding",
+        "legal",
+        "technology"
+      ],
+      "title": {
+        "zh": "Anthropic makes first payment in record £1.1B settlement",
+        "en": "Anthropic makes first payment in record £1.1B settlement"
+      },
+      "summary": {
+        "zh": "Anthropic 公司在创纪录的 11 亿英镑和解中做出了首次付款。",
+        "en": "Anthropic makes its first payment in a record £1.1B settlement."
+      },
+      "publishedAt": "2026-12-08T15:34:23.000Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章涉及 AI 公司的重要法律和解，具有时效性和技术深度。",
+      "hotScore": 508.8,
+      "metrics": {
+        "stars": 142,
+        "comments": 94,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50809372",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "aws",
+        "cloud-storage",
+        "cloudflare",
+        "devops",
+        "pricing",
+        "r2"
+      ],
+      "title": {
+        "zh": "2027年 R2 定价更新",
+        "en": "Updates to R2 Pricing in 2027"
+      },
+      "summary": {
+        "zh": "Cloudflare 更新了 R2 存储服务的定价策略，文章详细介绍了2027年的价格调整。",
+        "en": "Cloudflare has updated the pricing strategy for its R2 storage service, detailing the price adjustments for 2027."
+      },
+      "publishedAt": "2026-12-08T15:11:58.000Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且实用，对开发者有实际参考价值。",
+      "hotScore": 571.2,
+      "metrics": {
+        "stars": 188,
+        "comments": 96,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50809071",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "ai",
+        "computer-science",
+        "donald-knuth",
+        "education",
+        "programming"
+      ],
+      "title": {
+        "zh": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "en": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”"
+      },
+      "summary": {
+        "zh": "本文回顾了 Donald Knuth 的讲座，探讨了计算机编程的艺术和哲学。",
+        "en": "This article reviews Donald Knuth's lecture, exploring the art and philosophy of computer programming."
+      },
+      "publishedAt": "2026-12-08T14:48:53.000Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与职业发展相关，适合收录。",
+      "hotScore": 2268,
+      "metrics": {
+        "stars": 576,
+        "comments": 438,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5214784",
+      "url": "https://dev.to/aws-builders/amazon-ergo-review-fast-open-and-cheap-for-coding-agents-462p",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-review",
+        "amazon-ergo",
+        "coding-agents",
+        "open-source",
+        "productivity"
+      ],
+      "title": {
+        "zh": "Amazon Ergo Review: Fast, Open and Cheap for Coding Agents",
+        "en": "Amazon Ergo Review: Fast, Open and Cheap for Coding Agents"
+      },
+      "summary": {
+        "zh": "本文详细评测了 Amazon Ergo 的性能、开源权重和成本效益，适合对 AI 编码代理感兴趣的开发者。",
+        "en": "This article provides a detailed review of Amazon Ergo's performance, open weights, and cost-effectiveness, suitable for developers interested in AI coding agents."
+      },
+      "publishedAt": "2026-12-08T13:32:16Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，提供实用信息，与 AI 代理主题紧密相关。",
+      "hotScore": 136.8,
+      "metrics": {
+        "stars": 27,
+        "comments": 11,
+        "favorites": 27
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5214375",
+      "url": "https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "ai-assistance",
+        "codebase",
+        "coding",
+        "programming"
+      ],
+      "title": {
+        "zh": "你代码库中绝不能让AI触碰的一件事",
+        "en": "What's the One Thing You Never Let AI Touch in Your Codebase?"
+      },
+      "summary": {
+        "zh": "探讨在代码库中哪些部分不应该让AI接触，强调AI辅助编程的边界和风险。",
+        "en": "Discusses which parts of a codebase should never be touched by AI, emphasizing the boundaries and risks of AI-assisted programming."
+      },
+      "publishedAt": "2026-12-08T12:07:35Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，探讨AI在编程中的应用边界，符合高质量标准。",
+      "hotScore": 259.2,
+      "metrics": {
+        "stars": 36,
+        "comments": 36,
+        "favorites": 36
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50806994",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "android",
+        "development",
+        "ios",
+        "local-llm",
+        "mobile"
+      ],
+      "title": {
+        "zh": "本地LLM开发已到来？",
+        "en": "Local LLM development is here?"
+      },
+      "summary": {
+        "zh": "文章探讨了在本地设备上进行大型语言模型（LLM）开发的最新进展和可能性。",
+        "en": "The article explores the latest advancements and possibilities of local Large Language Model (LLM) development on devices."
+      },
+      "publishedAt": "2026-12-08T11:43:29.000Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI技术相关，适合收录。",
+      "hotScore": 1058.4,
+      "metrics": {
+        "stars": 198,
+        "comments": 228,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5214128",
+      "url": "https://dev.to/startupcafe/i-built-a-pixel-art-village-for-founders-meet-the-startup-cafe-3j9l",
+      "source": "devto",
+      "category": "side-hustle",
+      "tags": [
+        "community",
+        "devto",
+        "founders",
+        "pixel-art",
+        "startup"
+      ],
+      "title": {
+        "zh": "为创业者建造的像素艺术村庄：认识Startup Cafe ☕",
+        "en": "I Built a Pixel-Art Village for Founders: Meet The Startup Cafe ☕"
+      },
+      "summary": {
+        "zh": "作者为创业者建造了一个像素艺术村庄，介绍了The Startup Café的创建过程和理念。",
+        "en": "The author built a pixel-art village for founders, introducing the creation process and philosophy of The Startup Café."
+      },
+      "publishedAt": "2026-12-08T11:25:11Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容原创，有深度，与移动开发无关但属于副业创业范畴，符合收录标准。",
+      "hotScore": 255.6,
+      "metrics": {
+        "stars": 60,
+        "comments": 11,
+        "favorites": 60
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5213376",
+      "url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
+      "source": "devto",
+      "category": "android",
+      "tags": [
+        "debugging",
+        "developer",
+        "efficiency",
+        "mobile",
+        "programming"
+      ],
+      "title": {
+        "zh": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
+        "en": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了编程中常见的效率问题，特别是编写代码后调试所需的时间。",
+        "en": "This article explores common efficiency issues in programming, particularly the time spent debugging after writing code."
+      },
+      "publishedAt": "2026-12-08T10:07:41Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与移动开发相关，且具有实用价值。",
+      "hotScore": 374.4,
+      "metrics": {
+        "stars": 61,
+        "comments": 43,
+        "favorites": 61
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5211477",
+      "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "coding",
+        "developer",
+        "future-tech",
+        "tech-meetup"
+      ],
+      "title": {
+        "zh": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+        "en": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)"
+      },
+      "summary": {
+        "zh": "作者在伦敦科技会议上询问开发者们到2026年有多少代码是由AI编写的，文章探讨了AI在编程中的未来影响。",
+        "en": "The author asked developers at a tech meetup in London how much of their code will be AI-written by 2026, exploring the future impact of AI in programming."
+      },
+      "publishedAt": "2026-12-08T06:24:53Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度，探讨AI在编程中的未来影响，与AI技术相关，非标题党。",
+      "hotScore": 543.6,
+      "metrics": {
+        "stars": 97,
+        "comments": 54,
+        "favorites": 97
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-50802204",
       "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "algorithms",
-        "conjectures",
-        "mathematics",
-        "number theory",
-        "proofs"
+        "hackernews"
       ],
       "title": {
         "zh": "Alpöge 声称证明 ABC、Vojta 等重要数论猜想",
@@ -20,7 +507,7 @@
       },
       "summary": {
         "zh": "Alpöge 声称证明了 ABC、Vojta 等重要数论猜想。",
-        "en": "Alpöge claims proofs for major number theory conjectures like ABC and Vojta."
+        "en": "Alpöge 声称证明了 ABC、Vojta 等重要数论猜想。"
       },
       "publishedAt": "2026-12-07T23:34:06.000Z",
       "date": "2026-12-07",
@@ -28,11 +515,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章涉及重要的数学理论突破，具有高技术深度和原创性。",
-      "hotScore": 152.4,
+      "hotScore": 3357.6,
       "metrics": {
-        "stars": 64,
-        "comments": 21,
+        "stars": 725,
+        "comments": 691,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5208629",
+      "url": "https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-assessment",
+        "devtools",
+        "open-source",
+        "software-engineering",
+        "test-quality"
+      ],
+      "title": {
+        "zh": "Who Tests the Tests? Building an Open Source Test Quality Analyzer",
+        "en": "Who Tests the Tests? Building an Open Source Test Quality Analyzer"
+      },
+      "summary": {
+        "zh": "本文探讨了如何构建一个开源的测试质量分析器，以评估现有测试的有效性。",
+        "en": "This article explores how to build an open-source test quality analyzer to assess the effectiveness of existing tests."
+      },
+      "publishedAt": "2026-12-07T20:52:40Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI技术相关，具有实用价值。",
+      "hotScore": 198,
+      "metrics": {
+        "stars": 45,
+        "comments": 10,
+        "favorites": 45
       },
       "archivedAt": null,
       "archivedReason": null
@@ -77,11 +599,7 @@
       "source": "hackernews",
       "category": "side-hustle",
       "tags": [
-        "coding",
-        "fieldwork",
-        "productivity",
-        "remote",
-        "technology"
+        "hackernews"
       ],
       "title": {
         "zh": "他们在现场编程",
@@ -89,7 +607,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了在户外环境中进行编程工作的挑战和技巧，适合需要远程或现场工作的开发者。",
-        "en": "This article explores the challenges and techniques of coding in fieldwork environments, suitable for developers who need remote or on-site work."
+        "en": "这篇文章探讨了在户外环境中进行编程工作的挑战和技巧，适合需要远程或现场工作的开发者。"
       },
       "publishedAt": "2026-12-07T17:00:54.000Z",
       "date": "2026-12-07",
@@ -97,10 +615,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容有价值，与移动开发相关，但摘要缺失，互动数据一般。",
-      "hotScore": 1458,
+      "hotScore": 2130,
       "metrics": {
-        "stars": 435,
-        "comments": 260,
+        "stars": 677,
+        "comments": 366,
         "favorites": 0
       },
       "archivedAt": null,
@@ -142,6 +660,75 @@
       "archivedReason": null
     },
     {
+      "id": "devto-5096683",
+      "url": "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-tasks",
+        "browser-ai",
+        "session-management",
+        "task-optimization"
+      ],
+      "title": {
+        "zh": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
+        "en": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session"
+      },
+      "summary": {
+        "zh": "文章探讨了如何为浏览器中的AI任务分配正确的会话，通过重用、重建或克隆会话来优化性能。",
+        "en": "The article discusses how to assign the right session to AI tasks in browsers by reusing, recreating, or cloning sessions to optimize performance."
+      },
+      "publishedAt": "2026-12-07T14:55:00Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI任务管理相关，实用性强。",
+      "hotScore": 208.8,
+      "metrics": {
+        "stars": 27,
+        "comments": 31,
+        "favorites": 27
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5206351",
+      "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "agenticoding",
+        "coding-optimization",
+        "developer-tools",
+        "productivity",
+        "tech-stack"
+      ],
+      "title": {
+        "zh": "开发者工具的潜热",
+        "en": "The latent heat of developer tools"
+      },
+      "summary": {
+        "zh": "文章探讨了开发者工具堆栈更换的成本和效率问题，并讨论了代理编程如何加速开发过程。",
+        "en": "The article explores the costs and efficiency of switching developer tool stacks and discusses how agentic coding can accelerate the development process."
+      },
+      "publishedAt": "2026-12-07T14:11:25Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，实用性强，与AI/Agent技术相关，非标题党。",
+      "hotScore": 129.6,
+      "metrics": {
+        "stars": 31,
+        "comments": 5,
+        "favorites": 31
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-50795092",
       "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
       "source": "hackernews",
@@ -177,16 +764,50 @@
       "archivedReason": null
     },
     {
+      "id": "devto-5206114",
+      "url": "https://dev.to/pjdeveloper896/why-does-every-programmer-keep-saying-hello-world-1jm3",
+      "source": "devto",
+      "category": "career",
+      "tags": [
+        "hello-world",
+        "history",
+        "programming",
+        "programming-language",
+        "rust"
+      ],
+      "title": {
+        "zh": "为什么每个程序员都说不'Hello, World!'？",
+        "en": "Why Does Every Programmer Keep Saying \"Hello, World!\"?"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了编程中经典的'Hello, World!'现象，追溯其历史渊源。",
+        "en": "This article explores the classic 'Hello, World!' phenomenon in programming, tracing its historical origins."
+      },
+      "publishedAt": "2026-12-07T13:10:47Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章有深度，探讨了编程历史，适合职业发展类读者。",
+      "hotScore": 104.4,
+      "metrics": {
+        "stars": 26,
+        "comments": 3,
+        "favorites": 26
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "devto-5206085",
       "url": "https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3",
       "source": "devto",
       "category": "ai-agent",
       "tags": [
         "ai",
-        "experiment",
-        "game-development",
-        "mobile-ai",
-        "ninjaduel"
+        "buildinpublic",
+        "javascript",
+        "opensource"
       ],
       "title": {
         "zh": "我想只是想实验AI...但不知怎么发布了NinjaDuel V2💀（第2部分）",
@@ -194,7 +815,7 @@
       },
       "summary": {
         "zh": "作者分享了自己如何通过实验AI技术，意外开发并发布了NinjaDuel V2游戏的过程。",
-        "en": "The author shares how they developed and released NinjaDuel V2 by experimenting with AI technology."
+        "en": "So... remember that little ninja game I made as an experiment?  Yeah, THAT one.  If you haven't read..."
       },
       "publishedAt": "2026-12-07T13:05:47Z",
       "date": "2026-12-07",
@@ -202,11 +823,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容具有技术深度，分享了AI在游戏开发中的应用，非标题党。",
-      "hotScore": 144,
+      "hotScore": 187.2,
       "metrics": {
-        "stars": 37,
-        "comments": 3,
-        "favorites": 37
+        "stars": 44,
+        "comments": 8,
+        "favorites": 44
       },
       "archivedAt": null,
       "archivedReason": null
@@ -322,11 +943,7 @@
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "android",
-        "browser",
-        "linux",
-        "performance",
-        "webassembly"
+        "hackernews"
       ],
       "title": {
         "zh": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
@@ -334,7 +951,7 @@
       },
       "summary": {
         "zh": "在Linux浏览器标签页中运行编译为WebAssembly的Android 17，展示了WebAssembly在移动开发中的应用潜力。",
-        "en": "Running Android 17 compiled to WebAssembly in a Linux browser tab demonstrates the potential of WebAssembly in mobile development."
+        "en": "在Linux浏览器标签页中运行编译为WebAssembly的Android 17，展示了WebAssembly在移动开发中的应用潜力。"
       },
       "publishedAt": "2026-12-07T09:06:27.000Z",
       "date": "2026-12-07",
@@ -342,10 +959,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度和实用价值，与移动开发紧密相关，非标题党内容。",
-      "hotScore": 588,
+      "hotScore": 657.6,
       "metrics": {
-        "stars": 301,
-        "comments": 63,
+        "stars": 338,
+        "comments": 70,
         "favorites": 0
       },
       "archivedAt": null,
@@ -357,11 +974,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "free-software",
-        "monetization",
-        "software-economics",
-        "technology-trends"
+        "hackernews"
       ],
       "title": {
         "zh": "So all software is free as in money now?",
@@ -369,7 +982,7 @@
       },
       "summary": {
         "zh": "文章探讨了软件经济中免费与付费模式的演变，特别是在AI时代。",
-        "en": "The article explores the evolution of free vs. paid software models in the context of AI."
+        "en": "文章探讨了软件经济中免费与付费模式的演变，特别是在AI时代。"
       },
       "publishedAt": "2026-12-07T08:43:46.000Z",
       "date": "2026-12-07",
@@ -377,10 +990,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章具有深度，探讨了软件经济的重要趋势，与AI技术相关。",
-      "hotScore": 2064,
+      "hotScore": 2547.6,
       "metrics": {
-        "stars": 496,
-        "comments": 408,
+        "stars": 647,
+        "comments": 492,
         "favorites": 0
       },
       "archivedAt": null,
@@ -422,6 +1035,41 @@
       "archivedReason": null
     },
     {
+      "id": "devto-5203692",
+      "url": "https://dev.to/cyclopt_dimitrisk/be-careful-is-not-a-permission-model-your-coding-agents-sandbox-is-3587",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-security",
+        "coding-agents",
+        "permissions",
+        "sandboxes",
+        "system-prompts"
+      ],
+      "title": {
+        "zh": "小心不是权限模型。你的编程代理沙盒是。",
+        "en": "\"Be careful\" is not a permission model. Your coding agent's sandbox is."
+      },
+      "summary": {
+        "zh": "本文探讨了编程代理的沙盒机制，指出简单的'小心'提示并非有效的权限模型。",
+        "en": "This article discusses the sandbox mechanism for coding agents, pointing out that a simple 'be careful' prompt is not an effective permission model."
+      },
+      "publishedAt": "2026-12-07T08:16:46Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，与AI代理技术相关，非标题党。",
+      "hotScore": 176.4,
+      "metrics": {
+        "stars": 23,
+        "comments": 26,
+        "favorites": 23
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-50792109",
       "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
       "source": "hackernews",
@@ -452,6 +1100,42 @@
         "stars": 237,
         "comments": 97,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5129851",
+      "url": "https://dev.to/debashish_ghosal/the-rubber-duck-never-answered-that-was-the-point-am7",
+      "source": "devto",
+      "category": "career",
+      "tags": [
+        "debugging",
+        "developer",
+        "metaphor",
+        "productivity",
+        "programming",
+        "soft-skills"
+      ],
+      "title": {
+        "zh": "The Rubber Duck Never Answered. That Was the Point.",
+        "en": "The Rubber Duck Never Answered. That Was the Point."
+      },
+      "summary": {
+        "zh": "这篇文章探讨了程序员使用橡皮鸭进行调试的方法，强调了解决问题的过程比得到答案更重要。",
+        "en": "This article explores the method of using a rubber duck for debugging, emphasizing that the process of solving problems is more important than getting answers."
+      },
+      "publishedAt": "2026-12-07T06:00:00Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与职业发展相关，且标题不具误导性。",
+      "hotScore": 86.4,
+      "metrics": {
+        "stars": 21,
+        "comments": 3,
+        "favorites": 21
       },
       "archivedAt": null,
       "archivedReason": null
@@ -528,11 +1212,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-agents",
-        "deepmind",
-        "future-tech",
-        "microsoft-ai",
-        "software-architecture"
+        "ai",
+        "discuss",
+        "productivity",
+        "webdev"
       ],
       "title": {
         "zh": "从自我维持代理到“暴饮式构建”：我们是否进入软件的Avatar时代？",
@@ -540,7 +1223,7 @@
       },
       "summary": {
         "zh": "本文探讨了AI代理和软件未来趋势，分析了从自我维持代理到“暴饮式构建”的转变。",
-        "en": "This article explores AI agents and future software trends, analyzing the shift from self-sustaining agents to 'binge building'."
+        "en": "Two of the sharpest minds in AI, one from Microsoft AI (MAI) and one from Google DeepMind, recently..."
       },
       "publishedAt": "2026-12-07T02:16:13Z",
       "date": "2026-12-07",
@@ -548,11 +1231,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI技术发展方向紧密相关，非标题党。",
-      "hotScore": 115.2,
+      "hotScore": 140.4,
       "metrics": {
-        "stars": 23,
-        "comments": 9,
-        "favorites": 23
+        "stars": 26,
+        "comments": 13,
+        "favorites": 26
       },
       "archivedAt": null,
       "archivedReason": null
@@ -793,11 +1476,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章具有技术深度和实用价值，探讨了AI在法律领域的应用，但与移动开发无关。",
-      "hotScore": 291.6,
+      "hotScore": 457.2,
       "metrics": {
-        "stars": 63,
-        "comments": 18,
-        "favorites": 63
+        "stars": 84,
+        "comments": 43,
+        "favorites": 84
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1082,11 +1765,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-models",
-        "api",
-        "gpt-4",
-        "openrouter",
-        "technology"
+        "hackernews"
       ],
       "title": {
         "zh": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
@@ -1094,7 +1773,7 @@
       },
       "summary": {
         "zh": "文章讨论了OpenRouter提供的GPT-4和GPT-3.5端点实际指向GPT-4.1 mini/4o的情况。",
-        "en": "The article discusses how OpenRouter's GPT-4 and GPT-3.5 endpoints actually point to GPT-4.1 mini/4o."
+        "en": "文章讨论了OpenRouter提供的GPT-4和GPT-3.5端点实际指向GPT-4.1 mini/4o的情况。"
       },
       "publishedAt": "2026-12-06T00:55:53.000Z",
       "date": "2026-12-06",
@@ -1102,10 +1781,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度，与AI技术相关，且提供了具体的技术信息。",
-      "hotScore": 266.4,
+      "hotScore": 450,
       "metrics": {
-        "stars": 93,
-        "comments": 43,
+        "stars": 153,
+        "comments": 74,
         "favorites": 0
       },
       "archivedAt": null,

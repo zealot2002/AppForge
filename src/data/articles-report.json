@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "runAt": "2026-12-08T01:27:02.357Z",
-  "exportedAt": "2026-12-08T01:32:59.103Z",
+  "runAt": "2026-12-08T23:13:16.500Z",
+  "exportedAt": "2026-12-08T23:23:52.248Z",
   "sources": {
-    "devto": 8,
-    "hackernews": 21
+    "devto": 14,
+    "hackernews": 17
   },
   "sync": {
-    "inserted": 18,
+    "inserted": 21,
     "updated": 0,
     "skipped_archived": 0,
     "skipped_stale": 2,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 9
+    "skipped_published": 8
   },
   "funnel": {
-    "candidates": 29,
-    "evaluated": 29,
+    "candidates": 31,
+    "evaluated": 31,
     "hardFiltered": null,
-    "llmJudged": 18,
-    "published": 189,
-    "publishedThisRun": 17,
+    "llmJudged": 21,
+    "published": 209,
+    "publishedThisRun": 20,
     "rejected": 1,
-    "rejectedTotal": 221,
-    "passRate": 58.6,
+    "rejectedTotal": 222,
+    "passRate": 64.5,
     "skipped": 0,
-    "errors": 0
+    "errors": 1
   },
   "strategy": {
     "schedule": "每 12 小时自动运行（GitHub Actions）",
@@ -141,148 +141,172 @@
   },
   "published": [
     {
-      "id": "hn-50792816",
-      "title": "So all software is free as in money now?",
-      "score": 75,
-      "reason": "文章具有深度，探讨了软件经济的重要趋势，与AI技术相关。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50797510",
-      "title": "They are vibecoding in the field",
-      "score": 75,
-      "reason": "文章内容有价值，与移动开发相关，但摘要缺失，互动数据一般。",
-      "source": "hackernews",
-      "category": "side-hustle"
-    },
-    {
-      "id": "hn-50793627",
-      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "id": "hn-50809071",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
       "score": 85,
-      "reason": "文章内容具有技术深度和实用价值，适合对物联网和偏远地区技术解决方案感兴趣的读者。",
-      "source": "hackernews",
-      "category": "side-hustle"
-    },
-    {
-      "id": "hn-50793983",
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "score": 95,
-      "reason": "深度技术内容，与移动开发直接相关，具有高实用价值。",
-      "source": "hackernews",
-      "category": "android"
-    },
-    {
-      "id": "hn-50792109",
-      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "score": 85,
-      "reason": "文章内容有深度，与AI技术相关，适合收录。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50795092",
-      "title": "The Flattening of Culture Enters the A.I. Era",
-      "score": 85,
-      "reason": "文章具有深度，探讨了AI对文化的影响，非标题党，内容有价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50792971",
-      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-      "score": 85,
-      "reason": "文章具有技术深度和实用价值，与移动开发紧密相关，非标题党内容。",
-      "source": "hackernews",
-      "category": "android"
-    },
-    {
-      "id": "hn-50794140",
-      "title": "The smooth 4D Poincaré conjecture is false",
-      "score": 85,
-      "reason": "文章具有高原创性和技术深度，与AI领域相关，但与移动开发无关，适合AI/Agent策展。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50796407",
-      "title": "Bento: Take Software Apart",
-      "score": 85,
-      "reason": "文章内容深度高，与移动开发直接相关，具有实用价值。",
-      "source": "hackernews",
-      "category": "android"
-    },
-    {
-      "id": "hn-50798894",
-      "title": "Show HN: A map of where your savings would last a lifetime",
-      "score": 75,
-      "reason": "文章内容实用且有深度，与职业发展和财务规划相关，非标题党。",
+      "reason": "文章内容深度高，与职业发展相关，适合收录。",
       "source": "hackernews",
       "category": "career"
     },
     {
-      "id": "hn-50779738",
-      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "id": "hn-50810966",
+      "title": "Nano Banana 3",
       "score": 85,
-      "reason": "文章内容具有技术深度，与AI技术相关，且提供了具体的技术信息。",
+      "reason": "文章内容与 AI 技术相关，具有深度和原创性，适合收录。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50792703",
-      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "id": "hn-50806994",
+      "title": "Local LLM development is here?",
       "score": 85,
-      "reason": "文章内容专业且有深度，与AI技术相关，适合收录。",
+      "reason": "文章内容深度高，与AI技术相关，适合收录。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50802204",
-      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "id": "hn-50809372",
+      "title": "Updates to R2 Pricing in 2027",
       "score": 85,
-      "reason": "文章涉及重要的数学理论突破，具有高技术深度和原创性。",
+      "reason": "文章内容专业且实用，对开发者有实际参考价值。",
       "source": "hackernews",
+      "category": "career"
+    },
+    {
+      "id": "devto-5211477",
+      "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+      "score": 85,
+      "reason": "文章内容深度，探讨AI在编程中的未来影响，与AI技术相关，非标题党。",
+      "source": "devto",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5206085",
-      "title": "I Just Wanted to Experiment With AI... But Somehow Ended Up Releasing NinjaDuel V2💀 (Part 2)",
+      "id": "hn-50809692",
+      "title": "Anthropic makes first payment in record £1.1B settlement",
       "score": 75,
-      "reason": "文章内容具有技术深度，分享了AI在游戏开发中的应用，非标题党。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5096677",
-      "title": "Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage",
-      "score": 85,
-      "reason": "文章内容专业且有深度，实用性强，适合 AI 和 Node.js 开发者。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50774390",
-      "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
-      "score": 85,
-      "reason": "文章内容具有技术深度，与移动开发相关，且来源可靠。",
+      "reason": "文章涉及 AI 公司的重要法律和解，具有时效性和技术深度。",
       "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50811663",
+      "title": "Copilot Fusion",
+      "score": 85,
+      "reason": "文章内容深度高，与 AI 辅助编程相关，适合收录。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5213376",
+      "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
+      "score": 85,
+      "reason": "文章内容有深度，与移动开发相关，且具有实用价值。",
+      "source": "devto",
       "category": "android"
     },
     {
-      "id": "devto-5201380",
-      "title": "From Self-Sustaining Agents to \"Binge Building\": Are We Entering Software’s Avatar Era?",
+      "id": "hn-50811208",
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "score": 75,
+      "reason": "文章涉及 AI 安全和密码分析，具有技术深度和实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5214375",
+      "title": "What's the One Thing You Never Let AI Touch in Your Codebase?",
       "score": 85,
-      "reason": "文章内容深度高，与AI技术发展方向紧密相关，非标题党。",
+      "reason": "文章内容有深度，探讨AI在编程中的应用边界，符合高质量标准。",
       "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5214128",
+      "title": "I Built a Pixel-Art Village for Founders: Meet The Startup Cafe ☕",
+      "score": 85,
+      "reason": "文章内容原创，有深度，与移动开发无关但属于副业创业范畴，符合收录标准。",
+      "source": "devto",
+      "category": "side-hustle"
+    },
+    {
+      "id": "hn-50813672",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "score": 85,
+      "reason": "文章具有深度和原创性，与AI技术相关，且内容有价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5096683",
+      "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
+      "score": 85,
+      "reason": "文章内容有深度，与AI任务管理相关，实用性强。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5208629",
+      "title": "Who Tests the Tests? Building an Open Source Test Quality Analyzer",
+      "score": 85,
+      "reason": "文章内容深度高，与AI技术相关，具有实用价值。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5203692",
+      "title": "\"Be careful\" is not a permission model. Your coding agent's sandbox is.",
+      "score": 85,
+      "reason": "文章内容专业且有深度，与AI代理技术相关，非标题党。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5214784",
+      "title": "Amazon Ergo Review: Fast, Open and Cheap for Coding Agents",
+      "score": 85,
+      "reason": "文章内容深度高，提供实用信息，与 AI 代理主题紧密相关。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5206351",
+      "title": "The latent heat of developer tools",
+      "score": 85,
+      "reason": "文章内容深度高，实用性强，与AI/Agent技术相关，非标题党。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5206114",
+      "title": "Why Does Every Programmer Keep Saying \"Hello, World!\"?",
+      "score": 75,
+      "reason": "文章有深度，探讨了编程历史，适合职业发展类读者。",
+      "source": "devto",
+      "category": "career"
+    },
+    {
+      "id": "devto-5129851",
+      "title": "The Rubber Duck Never Answered. That Was the Point.",
+      "score": 85,
+      "reason": "文章内容有深度，与职业发展相关，且标题不具误导性。",
+      "source": "devto",
+      "category": "career"
+    },
+    {
+      "id": "hn-50810899",
+      "title": "State of AI, 2026",
+      "score": 85,
+      "reason": "内容深度高，与AI技术相关，具有时效性和实用价值。",
+      "source": "hackernews",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-50797207",
-      "title": "Little Snitch 7 is available",
-      "score": 70,
-      "reason": "分数 70 < 75",
+      "id": "hn-50812001",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "score": 65,
+      "reason": "分数 65 < 75",
       "source": "hackernews",
       "method": "llm"
     }
