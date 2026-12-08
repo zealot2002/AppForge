@@ -1,18 +1,468 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-07T05:54:17.697Z",
+  "exportedAt": "2026-12-08T01:32:59.067Z",
   "articles": [
+    {
+      "id": "hn-50802204",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "algorithms",
+        "conjectures",
+        "mathematics",
+        "number theory",
+        "proofs"
+      ],
+      "title": {
+        "zh": "Alpöge 声称证明 ABC、Vojta 等重要数论猜想",
+        "en": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures"
+      },
+      "summary": {
+        "zh": "Alpöge 声称证明了 ABC、Vojta 等重要数论猜想。",
+        "en": "Alpöge claims proofs for major number theory conjectures like ABC and Vojta."
+      },
+      "publishedAt": "2026-12-07T23:34:06.000Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章涉及重要的数学理论突破，具有高技术深度和原创性。",
+      "hotScore": 152.4,
+      "metrics": {
+        "stars": 64,
+        "comments": 21,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50798894",
+      "url": "https://wheretoretire.app",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "career-advice",
+        "financial-planning",
+        "retirement",
+        "savings"
+      ],
+      "title": {
+        "zh": "Show HN: A map of where your savings would last a lifetime",
+        "en": "Show HN: A map of where your savings would last a lifetime"
+      },
+      "summary": {
+        "zh": "这篇文章提供了一个工具，帮助用户了解他们的储蓄在不同地区的寿命，对职业发展和财务规划有实用价值。",
+        "en": "This article introduces a tool that helps users understand how long their savings would last in different regions, offering practical value for career development and financial planning."
+      },
+      "publishedAt": "2026-12-07T18:50:29.000Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容实用且有深度，与职业发展和财务规划相关，非标题党。",
+      "hotScore": 298.8,
+      "metrics": {
+        "stars": 81,
+        "comments": 56,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50797510",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "source": "hackernews",
+      "category": "side-hustle",
+      "tags": [
+        "coding",
+        "fieldwork",
+        "productivity",
+        "remote",
+        "technology"
+      ],
+      "title": {
+        "zh": "他们在现场编程",
+        "en": "They are vibecoding in the field"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了在户外环境中进行编程工作的挑战和技巧，适合需要远程或现场工作的开发者。",
+        "en": "This article explores the challenges and techniques of coding in fieldwork environments, suitable for developers who need remote or on-site work."
+      },
+      "publishedAt": "2026-12-07T17:00:54.000Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容有价值，与移动开发相关，但摘要缺失，互动数据一般。",
+      "hotScore": 1458,
+      "metrics": {
+        "stars": 435,
+        "comments": 260,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50796407",
+      "url": "https://takeitapart.app/",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "android-development",
+        "app-architecture",
+        "code-exploration",
+        "debugging",
+        "software-analysis"
+      ],
+      "title": {
+        "zh": "Bento: Take Software Apart",
+        "en": "Bento: Take Software Apart"
+      },
+      "summary": {
+        "zh": "Bento 是一个用于分解和探索 Android 应用的工具，帮助开发者深入理解应用结构和代码。",
+        "en": "Bento is a tool for dissecting and exploring Android applications, helping developers gain deep insights into app structure and code."
+      },
+      "publishedAt": "2026-12-07T15:30:00.000Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与移动开发直接相关，具有实用价值。",
+      "hotScore": 402,
+      "metrics": {
+        "stars": 158,
+        "comments": 59,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50795092",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "culture",
+        "influence",
+        "media",
+        "technology"
+      ],
+      "title": {
+        "zh": "文化趋同进入人工智能时代",
+        "en": "The Flattening of Culture Enters the A.I. Era"
+      },
+      "summary": {
+        "zh": "文章探讨了人工智能时代文化趋同的现象及其影响。",
+        "en": "The article discusses the phenomenon of cultural flattening in the age of artificial intelligence and its impacts."
+      },
+      "publishedAt": "2026-12-07T13:37:15.000Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，探讨了AI对文化的影响，非标题党，内容有价值。",
+      "hotScore": 632.4,
+      "metrics": {
+        "stars": 152,
+        "comments": 125,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5206085",
+      "url": "https://dev.to/necoz/i-just-wanted-to-experiment-with-ai-but-somehow-ended-up-releasing-ninjaduel-v2-part-2-mn3",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "experiment",
+        "game-development",
+        "mobile-ai",
+        "ninjaduel"
+      ],
+      "title": {
+        "zh": "我想只是想实验AI...但不知怎么发布了NinjaDuel V2💀（第2部分）",
+        "en": "I Just Wanted to Experiment With AI... But Somehow Ended Up Releasing NinjaDuel V2💀 (Part 2)"
+      },
+      "summary": {
+        "zh": "作者分享了自己如何通过实验AI技术，意外开发并发布了NinjaDuel V2游戏的过程。",
+        "en": "The author shares how they developed and released NinjaDuel V2 by experimenting with AI technology."
+      },
+      "publishedAt": "2026-12-07T13:05:47Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容具有技术深度，分享了AI在游戏开发中的应用，非标题党。",
+      "hotScore": 144,
+      "metrics": {
+        "stars": 37,
+        "comments": 3,
+        "favorites": 37
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50794140",
+      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "geometry",
+        "mathematics",
+        "research",
+        "science",
+        "topology"
+      ],
+      "title": {
+        "zh": "光滑四维庞加莱猜想是错误的",
+        "en": "The smooth 4D Poincaré conjecture is false"
+      },
+      "summary": {
+        "zh": "文章探讨了光滑四维庞加莱猜想是否为真的问题，涉及数学和理论物理的深度内容。",
+        "en": "The article discusses the question of whether the smooth 4D Poincaré conjecture is true, involving deep content in mathematics and theoretical physics."
+      },
+      "publishedAt": "2026-12-07T11:53:21.000Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有高原创性和技术深度，与AI领域相关，但与移动开发无关，适合AI/Agent策展。",
+      "hotScore": 578.4,
+      "metrics": {
+        "stars": 146,
+        "comments": 112,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50793983",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "bug",
+        "remote-access",
+        "security",
+        "teamviewer",
+        "vulnerability"
+      ],
+      "title": {
+        "zh": "Critical Vulnerability Chain in TeamViewer Clients",
+        "en": "Critical Vulnerability Chain in TeamViewer Clients"
+      },
+      "summary": {
+        "zh": "本文详细介绍了TeamViewer客户端中存在的一个严重漏洞链，对移动开发人员有重要参考价值。",
+        "en": "This article details a critical vulnerability chain in TeamViewer clients, offering significant value to mobile developers."
+      },
+      "publishedAt": "2026-12-07T11:35:17.000Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 95,
+      "aiReason": "深度技术内容，与移动开发直接相关，具有高实用价值。",
+      "hotScore": 1140,
+      "metrics": {
+        "stars": 521,
+        "comments": 143,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50793627",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "source": "hackernews",
+      "category": "side-hustle",
+      "tags": [
+        "alpine",
+        "iot",
+        "lorawan",
+        "offgrid",
+        "wireless"
+      ],
+      "title": {
+        "zh": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+        "en": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut"
+      },
+      "summary": {
+        "zh": "文章探讨了如何使用LoRa技术为偏远地区的山间小屋建立无互联网连接的通信系统。",
+        "en": "The article explores how to establish an internet-free communication system for an off-grid alpine hut using LoRa technology."
+      },
+      "publishedAt": "2026-12-07T10:46:20.000Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容具有技术深度和实用价值，适合对物联网和偏远地区技术解决方案感兴趣的读者。",
+      "hotScore": 1197.6,
+      "metrics": {
+        "stars": 500,
+        "comments": 166,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50792971",
+      "url": "https://wasmdroid.dev/",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "android",
+        "browser",
+        "linux",
+        "performance",
+        "webassembly"
+      ],
+      "title": {
+        "zh": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+        "en": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)"
+      },
+      "summary": {
+        "zh": "在Linux浏览器标签页中运行编译为WebAssembly的Android 17，展示了WebAssembly在移动开发中的应用潜力。",
+        "en": "Running Android 17 compiled to WebAssembly in a Linux browser tab demonstrates the potential of WebAssembly in mobile development."
+      },
+      "publishedAt": "2026-12-07T09:06:27.000Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度和实用价值，与移动开发紧密相关，非标题党内容。",
+      "hotScore": 588,
+      "metrics": {
+        "stars": 301,
+        "comments": 63,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50792816",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "free-software",
+        "monetization",
+        "software-economics",
+        "technology-trends"
+      ],
+      "title": {
+        "zh": "So all software is free as in money now?",
+        "en": "So all software is free as in money now?"
+      },
+      "summary": {
+        "zh": "文章探讨了软件经济中免费与付费模式的演变，特别是在AI时代。",
+        "en": "The article explores the evolution of free vs. paid software models in the context of AI."
+      },
+      "publishedAt": "2026-12-07T08:43:46.000Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章具有深度，探讨了软件经济的重要趋势，与AI技术相关。",
+      "hotScore": 2064,
+      "metrics": {
+        "stars": 496,
+        "comments": 408,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50792703",
+      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "deep-learning",
+        "hardware",
+        "nvidia",
+        "performance"
+      ],
+      "title": {
+        "zh": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+        "en": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s"
+      },
+      "summary": {
+        "zh": "文章探讨了Maxwell架构如何使DeepSeek-v4.1-Flash在B200 GPU上比GB300更快，涉及硬件性能优化。",
+        "en": "The article explores how Maxwell architecture makes DeepSeek-v4.1-Flash faster on B200 GPUs compared to GB300, focusing on hardware performance optimization."
+      },
+      "publishedAt": "2026-12-07T08:28:33.000Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，与AI技术相关，适合收录。",
+      "hotScore": 249.6,
+      "metrics": {
+        "stars": 106,
+        "comments": 34,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50792109",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-math",
+        "algorithm",
+        "computational-complexity",
+        "multiplication",
+        "sub-n-log-n"
+      ],
+      "title": {
+        "zh": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+        "en": "What AI math is like: a look into the sub-n-log-n multiplication algorithm"
+      },
+      "summary": {
+        "zh": "本文深入探讨了AI数学中的sub-n-log-n乘法算法，适合对AI算法感兴趣的读者。",
+        "en": "This article delves into the sub-n-log-n multiplication algorithm in AI mathematics, suitable for readers interested in AI algorithms."
+      },
+      "publishedAt": "2026-12-07T07:08:03.000Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI技术相关，适合收录。",
+      "hotScore": 633.6,
+      "metrics": {
+        "stars": 237,
+        "comments": 97,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-50790598",
       "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "bounty",
-        "coding-challenge",
-        "lesswrong",
-        "natural-language",
-        "pangram"
+        "hackernews"
       ],
       "title": {
         "zh": "我花费715美元尝试通过LessWrong语料库赢得字母串全拼赏金",
@@ -20,7 +470,7 @@
       },
       "summary": {
         "zh": "作者花费715美元尝试通过LessWrong语料库赢得字母串全拼赏金。",
-        "en": "The author spent $715 trying to claim the pangram bounty using the LessWrong corpus."
+        "en": "作者花费715美元尝试通过LessWrong语料库赢得字母串全拼赏金。"
       },
       "publishedAt": "2026-12-07T03:19:31.000Z",
       "date": "2026-12-07",
@@ -28,10 +478,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度，与AI和编程挑战相关，非标题党。",
-      "hotScore": 276,
+      "hotScore": 998.4,
       "metrics": {
-        "stars": 89,
-        "comments": 47,
+        "stars": 238,
+        "comments": 198,
         "favorites": 0
       },
       "archivedAt": null,
@@ -68,6 +518,41 @@
         "stars": 65,
         "comments": 43,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5201380",
+      "url": "https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agents",
+        "deepmind",
+        "future-tech",
+        "microsoft-ai",
+        "software-architecture"
+      ],
+      "title": {
+        "zh": "从自我维持代理到“暴饮式构建”：我们是否进入软件的Avatar时代？",
+        "en": "From Self-Sustaining Agents to \"Binge Building\": Are We Entering Software’s Avatar Era?"
+      },
+      "summary": {
+        "zh": "本文探讨了AI代理和软件未来趋势，分析了从自我维持代理到“暴饮式构建”的转变。",
+        "en": "This article explores AI agents and future software trends, analyzing the shift from self-sustaining agents to 'binge building'."
+      },
+      "publishedAt": "2026-12-07T02:16:13Z",
+      "date": "2026-12-07",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI技术发展方向紧密相关，非标题党。",
+      "hotScore": 115.2,
+      "metrics": {
+        "stars": 23,
+        "comments": 9,
+        "favorites": 23
       },
       "archivedAt": null,
       "archivedReason": null
@@ -289,11 +774,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
+        "agents",
         "ai",
-        "future-of-law",
-        "legal",
-        "simulation",
-        "technology"
+        "civictech",
+        "discuss"
       ],
       "title": {
         "zh": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
@@ -301,7 +785,7 @@
       },
       "summary": {
         "zh": "文章探讨了AI是否应该参与小额索赔案件，并通过BULX平台进行了一次免费模拟实验。",
-        "en": "The article discusses whether AI should participate in small claims cases and conducts a free simulation experiment on the BULX platform."
+        "en": "Nobody wanted to ban it. Nobody trusted it as written.   TL;DR: I ran a free simulation on BULX, a..."
       },
       "publishedAt": "2026-12-06T18:28:42Z",
       "date": "2026-12-06",
@@ -309,11 +793,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章具有技术深度和实用价值，探讨了AI在法律领域的应用，但与移动开发无关。",
-      "hotScore": 158.4,
+      "hotScore": 291.6,
       "metrics": {
-        "stars": 34,
-        "comments": 10,
-        "favorites": 34
+        "stars": 63,
+        "comments": 18,
+        "favorites": 63
       },
       "archivedAt": null,
       "archivedReason": null
@@ -394,11 +878,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-assistants",
-        "ai-models",
-        "mathematics",
-        "open-source",
-        "research"
+        "hackernews"
       ],
       "title": {
         "zh": "Making open-source models reliable research assistants for mathematicians",
@@ -406,7 +886,7 @@
       },
       "summary": {
         "zh": "本文探讨了如何使开源模型成为数学家的可靠研究助手，强调了其在数学研究中的应用。",
-        "en": "This article explores how to make open-source models reliable research assistants for mathematicians, highlighting their application in mathematical research."
+        "en": "本文探讨了如何使开源模型成为数学家的可靠研究助手，强调了其在数学研究中的应用。"
       },
       "publishedAt": "2026-12-06T16:04:41.000Z",
       "date": "2026-12-06",
@@ -414,10 +894,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI技术相关，且具有实用价值。",
-      "hotScore": 2103.6,
+      "hotScore": 2389.2,
       "metrics": {
-        "stars": 838,
-        "comments": 305,
+        "stars": 971,
+        "comments": 340,
         "favorites": 0
       },
       "archivedAt": null,
@@ -429,11 +909,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-optimization",
-        "design",
-        "llm",
-        "ui",
-        "user-experience"
+        "hackernews"
       ],
       "title": {
         "zh": "LLM UI smells and how to avoid them",
@@ -441,7 +917,7 @@
       },
       "summary": {
         "zh": "文章探讨了如何避免在LLM UI设计中常见的陷阱，提供了实用的设计建议。",
-        "en": "The article discusses how to avoid common pitfalls in LLM UI design and offers practical design suggestions."
+        "en": "文章探讨了如何避免在LLM UI设计中常见的陷阱，提供了实用的设计建议。"
       },
       "publishedAt": "2026-12-06T13:36:11.000Z",
       "date": "2026-12-06",
@@ -449,10 +925,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI技术相关，符合收录标准。",
-      "hotScore": 2119.2,
+      "hotScore": 2570.4,
       "metrics": {
-        "stars": 875,
-        "comments": 297,
+        "stars": 1095,
+        "comments": 349,
         "favorites": 0
       },
       "archivedAt": null,
@@ -601,16 +1077,47 @@
       "archivedReason": null
     },
     {
+      "id": "hn-50779738",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-models",
+        "api",
+        "gpt-4",
+        "openrouter",
+        "technology"
+      ],
+      "title": {
+        "zh": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+        "en": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o"
+      },
+      "summary": {
+        "zh": "文章讨论了OpenRouter提供的GPT-4和GPT-3.5端点实际指向GPT-4.1 mini/4o的情况。",
+        "en": "The article discusses how OpenRouter's GPT-4 and GPT-3.5 endpoints actually point to GPT-4.1 mini/4o."
+      },
+      "publishedAt": "2026-12-06T00:55:53.000Z",
+      "date": "2026-12-06",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容具有技术深度，与AI技术相关，且提供了具体的技术信息。",
+      "hotScore": 266.4,
+      "metrics": {
+        "stars": 93,
+        "comments": 43,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-50779419",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "agent-memory",
-        "ai",
-        "ai-optimization",
-        "conversational-agents",
-        "memory-management"
+        "hackernews"
       ],
       "title": {
         "zh": "智能体记忆的苦涩教训",
@@ -618,7 +1125,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了智能体记忆管理中的挑战和教训，对于AI领域的研究者和开发者具有较高参考价值。",
-        "en": "This article explores the challenges and lessons in agent memory management, offering valuable insights for AI researchers and developers."
+        "en": "这篇文章探讨了智能体记忆管理中的挑战和教训，对于AI领域的研究者和开发者具有较高参考价值。"
       },
       "publishedAt": "2026-12-06T00:06:28.000Z",
       "date": "2026-12-06",
@@ -626,10 +1133,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI领域紧密相关，具有实用价值。",
-      "hotScore": 1360.8,
+      "hotScore": 1573.2,
       "metrics": {
-        "stars": 594,
-        "comments": 180,
+        "stars": 696,
+        "comments": 205,
         "favorites": 0
       },
       "archivedAt": null,
@@ -641,11 +1148,10 @@
       "source": "devto",
       "category": "career",
       "tags": [
-        "career-advice",
-        "cv",
-        "interview",
-        "job-hunting",
-        "resume"
+        "architecture",
+        "beginners",
+        "discuss",
+        "programming"
       ],
       "title": {
         "zh": "Illusionist reveal their cards! The mystery of the 3 words CV",
@@ -653,7 +1159,7 @@
       },
       "summary": {
         "zh": "文章探讨了如何用简洁的三句话来描述自己的简历，提供了一些职业建议和技巧。",
-        "en": "The article explores how to describe one's resume in three concise sentences, offering career advice and tips."
+        "en": "I'm afraid I like to phrase things far too cryptically, and of course nobody takes the time to dig..."
       },
       "publishedAt": "2026-12-05T22:25:24Z",
       "date": "2026-12-05",
@@ -661,11 +1167,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容有价值，提供实用的职业建议，非标题党。",
-      "hotScore": 154.8,
+      "hotScore": 162,
       "metrics": {
-        "stars": 33,
+        "stars": 35,
         "comments": 10,
-        "favorites": 33
+        "favorites": 35
       },
       "archivedAt": null,
       "archivedReason": null
@@ -711,12 +1217,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "agent guardrails",
-        "agents.md",
-        "context compaction",
-        "d-n-c law",
-        "garbage collection",
-        "reflex ceiling"
+        "ai",
+        "architecture",
+        "programming",
+        "softwareengineering"
       ],
       "title": {
         "zh": "为什么你的 AGENTS.md 会腐烂：9.87% 反射上限、D < N * C 定律和保持智能体约束新鲜度",
@@ -724,7 +1228,7 @@
       },
       "summary": {
         "zh": "本文探讨了智能体系统中的性能问题，包括反射上限、D < N * C定律以及如何保持智能体约束在压缩后的新鲜度。",
-        "en": "This article explores performance issues in agent systems, including the reflex ceiling, the D < N * C law, and how to keep agent guardrails fresh after compaction."
+        "en": "Answering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D < N * C crossover law for deterministic locks, garbage-collecting stale scars with Turn-2 probes, and surviving context compaction and anchoring."
       },
       "publishedAt": "2026-12-05T18:13:52Z",
       "date": "2026-12-05",
@@ -732,11 +1236,11 @@
       "curated": "ai",
       "aiScore": 92,
       "aiReason": "文章内容深度高，实用性强，与AI智能体技术紧密相关，非标题党。",
-      "hotScore": 172.8,
+      "hotScore": 226.8,
       "metrics": {
-        "stars": 21,
-        "comments": 27,
-        "favorites": 21
+        "stars": 30,
+        "comments": 33,
+        "favorites": 30
       },
       "archivedAt": null,
       "archivedReason": null
@@ -778,16 +1282,85 @@
       "archivedReason": null
     },
     {
+      "id": "hn-50774390",
+      "url": "https://github.com/gfire-sigs/gvx",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "containers",
+        "gvisor",
+        "linux",
+        "security",
+        "unprivileged"
+      ],
+      "title": {
+        "zh": "Show HN:GVX - 通过 gVisor 的无特权 Linux 容器 (macOS, Windows, Android)",
+        "en": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)"
+      },
+      "summary": {
+        "zh": "GVX 是一个通过 gVisor 实现的特权 Linux 容器技术，支持 macOS、Windows 和 Android 平台。",
+        "en": "GVX is a technology for unprivileged Linux containers implemented via gVisor, supporting macOS, Windows, and Android platforms."
+      },
+      "publishedAt": "2026-12-05T15:20:15.000Z",
+      "date": "2026-12-05",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容具有技术深度，与移动开发相关，且来源可靠。",
+      "hotScore": 116.4,
+      "metrics": {
+        "stars": 55,
+        "comments": 14,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5096677",
+      "url": "https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-requests",
+        "asynclocalstorage",
+        "concurrency",
+        "javascript",
+        "nestjs"
+      ],
+      "title": {
+        "zh": "在 NestJS 中使用 AsyncLocalStorage 隔离并发 AI 请求",
+        "en": "Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage"
+      },
+      "summary": {
+        "zh": "本文探讨了如何在 NestJS 中使用 AsyncLocalStorage 来处理并发 AI 请求，确保不同用户请求的隔离。",
+        "en": "This article explores how to handle concurrent AI requests in NestJS using AsyncLocalStorage to ensure isolation between different user requests."
+      },
+      "publishedAt": "2026-12-05T14:54:00Z",
+      "date": "2026-12-05",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，实用性强，适合 AI 和 Node.js 开发者。",
+      "hotScore": 118.8,
+      "metrics": {
+        "stars": 21,
+        "comments": 12,
+        "favorites": 21
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "devto-5190773",
       "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
       "source": "devto",
       "category": "ai-agent",
       "tags": [
         "ai",
-        "game-development",
-        "interactive",
-        "machine-learning",
-        "ninja-game"
+        "buildinpublic",
+        "javascript",
+        "opensource"
       ],
       "title": {
         "zh": "我想用AI做点什么...于是我做了一个能从你身上学习的忍者游戏",
@@ -795,7 +1368,7 @@
       },
       "summary": {
         "zh": "作者开发了一个学习用户操作的忍者游戏，展示AI在游戏开发中的应用。",
-        "en": "The author developed a ninja game that learns from user interactions, demonstrating the application of AI in game development."
+        "en": "Yo Developers!!  So, a few days ago, I was thinking about building something using AI.  I didn't want..."
       },
       "publishedAt": "2026-12-05T12:22:36Z",
       "date": "2026-12-05",
@@ -803,11 +1376,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，展示AI实际应用，非标题党。",
-      "hotScore": 511.2,
+      "hotScore": 658.8,
       "metrics": {
-        "stars": 78,
-        "comments": 64,
-        "favorites": 78
+        "stars": 91,
+        "comments": 92,
+        "favorites": 91
       },
       "archivedAt": null,
       "archivedReason": null
@@ -819,10 +1392,9 @@
       "category": "ai-agent",
       "tags": [
         "ai",
-        "future-tech",
-        "post-quantum-cryptography",
-        "security",
-        "technology-trends"
+        "discuss",
+        "news",
+        "security"
       ],
       "title": {
         "zh": "AI and post-quantum cryptography: don't panic, but take inventory",
@@ -830,7 +1402,7 @@
       },
       "summary": {
         "zh": "文章探讨了AI与后量子密码学的结合，建议在技术变革中保持冷静并做好准备工作。",
-        "en": "The article explores the integration of AI and post-quantum cryptography, suggesting a calm and prepared approach to technological change."
+        "en": "Introduction   Early December 2026, an announcement was enough to raise an eyebrow: an AI..."
       },
       "publishedAt": "2026-12-05T01:54:09Z",
       "date": "2026-12-05",
@@ -838,11 +1410,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，提供实用见解，与AI技术相关，非标题党。",
-      "hotScore": 158.4,
+      "hotScore": 180,
       "metrics": {
-        "stars": 28,
-        "comments": 16,
-        "favorites": 28
+        "stars": 31,
+        "comments": 19,
+        "favorites": 31
       },
       "archivedAt": null,
       "archivedReason": null
