@@ -1,18 +1,84 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-08T23:23:52.212Z",
+  "exportedAt": "2026-12-09T10:02:38.492Z",
   "articles": [
+    {
+      "id": "devto-5218446",
+      "url": "https://dev.to/thethirdcup/the-third-cup-our-stories-so-far-4nfi",
+      "source": "devto",
+      "category": "career",
+      "tags": [
+        "community",
+        "developer",
+        "inspiration",
+        "reflection",
+        "storytelling"
+      ],
+      "title": {
+        "zh": "The Third Cup: Our Stories, So Far",
+        "en": "The Third Cup: Our Stories, So Far"
+      },
+      "summary": {
+        "zh": "回顾了The Third Cup社区中开发者们分享的故事和经历，展现了社区的活力和影响力。",
+        "en": "A look back at the stories shared by developers in the The Third Cup community, showcasing its vibrancy and impact."
+      },
+      "publishedAt": "2026-12-09T03:01:29Z",
+      "date": "2026-12-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容有价值，与开发者社区建设相关，但与移动开发直接关联性不强。",
+      "hotScore": 349.2,
+      "metrics": {
+        "stars": 63,
+        "comments": 34,
+        "favorites": 63
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50814250",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "cli",
+        "cloudflare",
+        "devtools",
+        "networking",
+        "programming"
+      ],
+      "title": {
+        "zh": "Cloudflare CLI (cf) 1.0 is now generally available",
+        "en": "Cloudflare CLI (cf) 1.0 is now generally available"
+      },
+      "summary": {
+        "zh": "Cloudflare CLI (cf) 1.0 版本正式发布，为开发者提供更便捷的 Cloudflare 管理工具。",
+        "en": "Cloudflare CLI (cf) 1.0 version is now generally available, offering developers a more convenient tool for managing Cloudflare."
+      },
+      "publishedAt": "2026-12-08T20:39:37.000Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且实用，适合开发者了解 Cloudflare CLI 的最新进展。",
+      "hotScore": 416.4,
+      "metrics": {
+        "stars": 188,
+        "comments": 53,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-50813672",
       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-ethics",
-        "cryptography",
-        "llm",
-        "research",
-        "umich"
+        "hackernews"
       ],
       "title": {
         "zh": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
@@ -20,7 +86,7 @@
       },
       "summary": {
         "zh": "文章讨论了限制大型语言模型在密码学研究中的应用可能带来的负面影响，强调了开放研究的重要性。",
-        "en": "The article discusses the potential negative impacts of restricting LLM usage in cryptography research, emphasizing the importance of open research."
+        "en": "文章讨论了限制大型语言模型在密码学研究中的应用可能带来的负面影响，强调了开放研究的重要性。"
       },
       "publishedAt": "2026-12-08T19:57:30.000Z",
       "date": "2026-12-08",
@@ -28,10 +94,45 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度和原创性，与AI技术相关，且内容有价值。",
-      "hotScore": 240,
+      "hotScore": 919.2,
       "metrics": {
-        "stars": 113,
-        "comments": 29,
+        "stars": 346,
+        "comments": 140,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50812260",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "debate",
+        "motivation",
+        "opinion",
+        "technology"
+      ],
+      "title": {
+        "zh": "I am curious about the anti-AI motivations",
+        "en": "I am curious about the anti-AI motivations"
+      },
+      "summary": {
+        "zh": "作者探讨了人们反对人工智能的动机，并分享了个人观点。",
+        "en": "The author explores the motivations behind anti-AI sentiments and shares personal opinions."
+      },
+      "publishedAt": "2026-12-08T18:25:27.000Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章具有深度，探讨了AI的争议性话题，但缺乏具体技术细节。",
+      "hotScore": 1384.8,
+      "metrics": {
+        "stars": 155,
+        "comments": 333,
         "favorites": 0
       },
       "archivedAt": null,
@@ -43,11 +144,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-assistants",
-        "coding-agents",
-        "copilot",
-        "github",
-        "ml"
+        "hackernews"
       ],
       "title": {
         "zh": "Copilot Fusion",
@@ -55,7 +152,7 @@
       },
       "summary": {
         "zh": "介绍 GitHub 的 Copilot Fusion，一款成本更低、功能强大的代码辅助工具。",
-        "en": "Introduces Copilot Fusion, a powerful coding assistance tool from GitHub with lower costs."
+        "en": "介绍 GitHub 的 Copilot Fusion，一款成本更低、功能强大的代码辅助工具。"
       },
       "publishedAt": "2026-12-08T17:50:55.000Z",
       "date": "2026-12-08",
@@ -63,10 +160,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与 AI 辅助编程相关，适合收录。",
-      "hotScore": 489.6,
+      "hotScore": 680.4,
       "metrics": {
-        "stars": 135,
-        "comments": 91,
+        "stars": 201,
+        "comments": 122,
         "favorites": 0
       },
       "archivedAt": null,
@@ -78,10 +175,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-safety",
-        "cryptanalysis",
-        "cybersecurity",
-        "policy-updates"
+        "hackernews"
       ],
       "title": {
         "zh": "Claude 的使用政策和密码分析网络安全更新",
@@ -89,7 +183,7 @@
       },
       "summary": {
         "zh": "Claude 更新了其使用政策和网络防护措施，以加强密码分析的网络安全。",
-        "en": "Claude has updated its usage policy and cyber safeguards to enhance security for cryptanalysis."
+        "en": "Claude 更新了其使用政策和网络防护措施，以加强密码分析的网络安全。"
       },
       "publishedAt": "2026-12-08T17:19:39.000Z",
       "date": "2026-12-08",
@@ -97,10 +191,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章涉及 AI 安全和密码分析，具有技术深度和实用价值。",
-      "hotScore": 264,
+      "hotScore": 808.8,
       "metrics": {
-        "stars": 85,
-        "comments": 45,
+        "stars": 173,
+        "comments": 167,
         "favorites": 0
       },
       "archivedAt": null,
@@ -112,11 +206,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-technology",
-        "gemini-models",
-        "google-ai",
-        "innovation",
-        "model-research"
+        "hackernews"
       ],
       "title": {
         "zh": "Nano Banana 3",
@@ -124,7 +214,7 @@
       },
       "summary": {
         "zh": "谷歌发布 Nano Banana 3 模型，专注于移动设备上的高效 AI 应用。",
-        "en": "Google releases Nano Banana 3 model, focusing on efficient AI applications on mobile devices."
+        "en": "谷歌发布 Nano Banana 3 模型，专注于移动设备上的高效 AI 应用。"
       },
       "publishedAt": "2026-12-08T17:03:55.000Z",
       "date": "2026-12-08",
@@ -132,10 +222,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容与 AI 技术相关，具有深度和原创性，适合收录。",
-      "hotScore": 2212.8,
+      "hotScore": 3106.8,
       "metrics": {
-        "stars": 743,
-        "comments": 367,
+        "stars": 1071,
+        "comments": 506,
         "favorites": 0
       },
       "archivedAt": null,
@@ -147,11 +237,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "future-tech",
-        "innovation",
-        "technology",
-        "trends"
+        "hackernews"
       ],
       "title": {
         "zh": "State of AI, 2026",
@@ -159,7 +245,7 @@
       },
       "summary": {
         "zh": "文章概述了2026年人工智能的发展趋势和现状，适合对AI领域感兴趣的开发者和研究者。",
-        "en": "The article outlines the trends and current state of AI development in 2026, suitable for developers and researchers interested in the AI field."
+        "en": "文章概述了2026年人工智能的发展趋势和现状，适合对AI领域感兴趣的开发者和研究者。"
       },
       "publishedAt": "2026-12-08T17:00:16.000Z",
       "date": "2026-12-08",
@@ -167,11 +253,45 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "内容深度高，与AI技术相关，具有时效性和实用价值。",
-      "hotScore": 636,
+      "hotScore": 1134,
       "metrics": {
-        "stars": 251,
-        "comments": 93,
+        "stars": 468,
+        "comments": 159,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-4978324",
+      "url": "https://dev.to/debashish_ghosal/agent-infrastructure-is-relearning-workflow-engines-the-hard-way-1hge",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "agent-infrastructure",
+        "ai-technology",
+        "devtools",
+        "workflow-engines"
+      ],
+      "title": {
+        "zh": "Agent Infrastructure Is Relearning Workflow Engines. The Hard Way.",
+        "en": "Agent Infrastructure Is Relearning Workflow Engines. The Hard Way."
+      },
+      "summary": {
+        "zh": "本文探讨了今年三个基础设施公告的发布，分析了它们如何重新学习工作流引擎。",
+        "en": "This article explores three infrastructure announcements released this year and analyzes how they are relearning workflow engines."
+      },
+      "publishedAt": "2026-12-08T16:00:00Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI技术相关，非标题党，有价值。",
+      "hotScore": 93.6,
+      "metrics": {
+        "stars": 22,
+        "comments": 4,
+        "favorites": 22
       },
       "archivedAt": null,
       "archivedReason": null
@@ -217,12 +337,7 @@
       "source": "hackernews",
       "category": "career",
       "tags": [
-        "aws",
-        "cloud-storage",
-        "cloudflare",
-        "devops",
-        "pricing",
-        "r2"
+        "hackernews"
       ],
       "title": {
         "zh": "2027年 R2 定价更新",
@@ -230,7 +345,7 @@
       },
       "summary": {
         "zh": "Cloudflare 更新了 R2 存储服务的定价策略，文章详细介绍了2027年的价格调整。",
-        "en": "Cloudflare has updated the pricing strategy for its R2 storage service, detailing the price adjustments for 2027."
+        "en": "Cloudflare 更新了 R2 存储服务的定价策略，文章详细介绍了2027年的价格调整。"
       },
       "publishedAt": "2026-12-08T15:11:58.000Z",
       "date": "2026-12-08",
@@ -238,10 +353,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且实用，对开发者有实际参考价值。",
-      "hotScore": 571.2,
+      "hotScore": 620.4,
       "metrics": {
-        "stars": 188,
-        "comments": 96,
+        "stars": 205,
+        "comments": 104,
         "favorites": 0
       },
       "archivedAt": null,
@@ -253,11 +368,7 @@
       "source": "hackernews",
       "category": "career",
       "tags": [
-        "ai",
-        "computer-science",
-        "donald-knuth",
-        "education",
-        "programming"
+        "hackernews"
       ],
       "title": {
         "zh": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
@@ -265,7 +376,7 @@
       },
       "summary": {
         "zh": "本文回顾了 Donald Knuth 的讲座，探讨了计算机编程的艺术和哲学。",
-        "en": "This article reviews Donald Knuth's lecture, exploring the art and philosophy of computer programming."
+        "en": "本文回顾了 Donald Knuth 的讲座，探讨了计算机编程的艺术和哲学。"
       },
       "publishedAt": "2026-12-08T14:48:53.000Z",
       "date": "2026-12-08",
@@ -273,10 +384,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与职业发展相关，适合收录。",
-      "hotScore": 2268,
+      "hotScore": 3118.8,
       "metrics": {
-        "stars": 576,
-        "comments": 438,
+        "stars": 880,
+        "comments": 573,
         "favorites": 0
       },
       "archivedAt": null,
@@ -324,9 +435,8 @@
       "category": "ai-agent",
       "tags": [
         "ai",
-        "ai-assistance",
-        "codebase",
-        "coding",
+        "career",
+        "discuss",
         "programming"
       ],
       "title": {
@@ -335,7 +445,7 @@
       },
       "summary": {
         "zh": "探讨在代码库中哪些部分不应该让AI接触，强调AI辅助编程的边界和风险。",
-        "en": "Discusses which parts of a codebase should never be touched by AI, emphasizing the boundaries and risks of AI-assisted programming."
+        "en": "Let's play a game. 🎮 Imagine your AI assistant has full access to your repo. It's fast, it's..."
       },
       "publishedAt": "2026-12-08T12:07:35Z",
       "date": "2026-12-08",
@@ -343,11 +453,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，探讨AI在编程中的应用边界，符合高质量标准。",
-      "hotScore": 259.2,
+      "hotScore": 356.4,
       "metrics": {
-        "stars": 36,
-        "comments": 36,
-        "favorites": 36
+        "stars": 38,
+        "comments": 61,
+        "favorites": 38
       },
       "archivedAt": null,
       "archivedReason": null
@@ -358,12 +468,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "android",
-        "development",
-        "ios",
-        "local-llm",
-        "mobile"
+        "hackernews"
       ],
       "title": {
         "zh": "本地LLM开发已到来？",
@@ -371,7 +476,7 @@
       },
       "summary": {
         "zh": "文章探讨了在本地设备上进行大型语言模型（LLM）开发的最新进展和可能性。",
-        "en": "The article explores the latest advancements and possibilities of local Large Language Model (LLM) development on devices."
+        "en": "文章探讨了在本地设备上进行大型语言模型（LLM）开发的最新进展和可能性。"
       },
       "publishedAt": "2026-12-08T11:43:29.000Z",
       "date": "2026-12-08",
@@ -379,10 +484,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI技术相关，适合收录。",
-      "hotScore": 1058.4,
+      "hotScore": 1641.6,
       "metrics": {
-        "stars": 198,
-        "comments": 228,
+        "stars": 369,
+        "comments": 333,
         "favorites": 0
       },
       "archivedAt": null,
@@ -394,10 +499,9 @@
       "source": "devto",
       "category": "side-hustle",
       "tags": [
-        "community",
-        "devto",
-        "founders",
-        "pixel-art",
+        "discuss",
+        "frontend",
+        "programming",
         "startup"
       ],
       "title": {
@@ -406,7 +510,7 @@
       },
       "summary": {
         "zh": "作者为创业者建造了一个像素艺术村庄，介绍了The Startup Café的创建过程和理念。",
-        "en": "The author built a pixel-art village for founders, introducing the creation process and philosophy of The Startup Café."
+        "en": "A few months ago I started The Startup Café as an organization here on DEV. I wanted a friendly..."
       },
       "publishedAt": "2026-12-08T11:25:11Z",
       "date": "2026-12-08",
@@ -414,11 +518,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容原创，有深度，与移动开发无关但属于副业创业范畴，符合收录标准。",
-      "hotScore": 255.6,
+      "hotScore": 280.8,
       "metrics": {
-        "stars": 60,
-        "comments": 11,
-        "favorites": 60
+        "stars": 66,
+        "comments": 12,
+        "favorites": 66
       },
       "archivedAt": null,
       "archivedReason": null
@@ -429,11 +533,10 @@
       "source": "devto",
       "category": "android",
       "tags": [
-        "debugging",
-        "developer",
-        "efficiency",
-        "mobile",
-        "programming"
+        "ai",
+        "beginners",
+        "discuss",
+        "productivity"
       ],
       "title": {
         "zh": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
@@ -441,7 +544,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了编程中常见的效率问题，特别是编写代码后调试所需的时间。",
-        "en": "This article explores common efficiency issues in programming, particularly the time spent debugging after writing code."
+        "en": "Everyone says anyone can code now. Nobody talks about what happens 20 minutes later, when the app..."
       },
       "publishedAt": "2026-12-08T10:07:41Z",
       "date": "2026-12-08",
@@ -449,11 +552,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与移动开发相关，且具有实用价值。",
-      "hotScore": 374.4,
+      "hotScore": 414,
       "metrics": {
-        "stars": 61,
-        "comments": 43,
-        "favorites": 61
+        "stars": 62,
+        "comments": 53,
+        "favorites": 62
       },
       "archivedAt": null,
       "archivedReason": null
@@ -465,10 +568,9 @@
       "category": "ai-agent",
       "tags": [
         "ai",
-        "coding",
-        "developer",
-        "future-tech",
-        "tech-meetup"
+        "career",
+        "discuss",
+        "watercooler"
       ],
       "title": {
         "zh": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
@@ -476,7 +578,7 @@
       },
       "summary": {
         "zh": "作者在伦敦科技会议上询问开发者们到2026年有多少代码是由AI编写的，文章探讨了AI在编程中的未来影响。",
-        "en": "The author asked developers at a tech meetup in London how much of their code will be AI-written by 2026, exploring the future impact of AI in programming."
+        "en": "Last week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half..."
       },
       "publishedAt": "2026-12-08T06:24:53Z",
       "date": "2026-12-08",
@@ -484,11 +586,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度，探讨AI在编程中的未来影响，与AI技术相关，非标题党。",
-      "hotScore": 543.6,
+      "hotScore": 756,
       "metrics": {
-        "stars": 97,
-        "comments": 54,
-        "favorites": 97
+        "stars": 122,
+        "comments": 88,
+        "favorites": 122
       },
       "archivedAt": null,
       "archivedReason": null
@@ -515,10 +617,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章涉及重要的数学理论突破，具有高技术深度和原创性。",
-      "hotScore": 3357.6,
+      "hotScore": 3517.2,
       "metrics": {
-        "stars": 725,
-        "comments": 691,
+        "stars": 759,
+        "comments": 724,
         "favorites": 0
       },
       "archivedAt": null,
@@ -530,11 +632,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-assessment",
-        "devtools",
-        "open-source",
-        "software-engineering",
-        "test-quality"
+        "ai",
+        "devops",
+        "opensource",
+        "testing"
       ],
       "title": {
         "zh": "Who Tests the Tests? Building an Open Source Test Quality Analyzer",
@@ -542,7 +643,7 @@
       },
       "summary": {
         "zh": "本文探讨了如何构建一个开源的测试质量分析器，以评估现有测试的有效性。",
-        "en": "This article explores how to build an open-source test quality analyzer to assess the effectiveness of existing tests."
+        "en": "Nowadays there are a lot of tools to help teams check the quality of the code they are building, and..."
       },
       "publishedAt": "2026-12-07T20:52:40Z",
       "date": "2026-12-07",
@@ -550,11 +651,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI技术相关，具有实用价值。",
-      "hotScore": 198,
+      "hotScore": 212.4,
       "metrics": {
-        "stars": 45,
-        "comments": 10,
-        "favorites": 45
+        "stars": 46,
+        "comments": 13,
+        "favorites": 46
       },
       "archivedAt": null,
       "archivedReason": null
@@ -665,10 +766,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-tasks",
-        "browser-ai",
-        "session-management",
-        "task-optimization"
+        "ai",
+        "performance",
+        "typescript",
+        "webdev"
       ],
       "title": {
         "zh": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
@@ -676,7 +777,7 @@
       },
       "summary": {
         "zh": "文章探讨了如何为浏览器中的AI任务分配正确的会话，通过重用、重建或克隆会话来优化性能。",
-        "en": "The article discusses how to assign the right session to AI tasks in browsers by reusing, recreating, or cloning sessions to optimize performance."
+        "en": "Two event briefs pass through the same browser AI feature. The first mentions a venue and date. The..."
       },
       "publishedAt": "2026-12-07T14:55:00Z",
       "date": "2026-12-07",
@@ -684,11 +785,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI任务管理相关，实用性强。",
-      "hotScore": 208.8,
+      "hotScore": 216,
       "metrics": {
-        "stars": 27,
-        "comments": 31,
-        "favorites": 27
+        "stars": 28,
+        "comments": 32,
+        "favorites": 28
       },
       "archivedAt": null,
       "archivedReason": null
@@ -699,11 +800,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "agenticoding",
-        "coding-optimization",
-        "developer-tools",
+        "devrel",
+        "devtools",
         "productivity",
-        "tech-stack"
+        "programming"
       ],
       "title": {
         "zh": "开发者工具的潜热",
@@ -711,7 +811,7 @@
       },
       "summary": {
         "zh": "文章探讨了开发者工具堆栈更换的成本和效率问题，并讨论了代理编程如何加速开发过程。",
-        "en": "The article explores the costs and efficiency of switching developer tool stacks and discusses how agentic coding can accelerate the development process."
+        "en": "Switching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster..."
       },
       "publishedAt": "2026-12-07T14:11:25Z",
       "date": "2026-12-07",
@@ -719,11 +819,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI/Agent技术相关，非标题党。",
-      "hotScore": 129.6,
+      "hotScore": 136.8,
       "metrics": {
-        "stars": 31,
-        "comments": 5,
-        "favorites": 31
+        "stars": 32,
+        "comments": 6,
+        "favorites": 32
       },
       "archivedAt": null,
       "archivedReason": null
@@ -769,11 +869,10 @@
       "source": "devto",
       "category": "career",
       "tags": [
-        "hello-world",
-        "history",
-        "programming",
-        "programming-language",
-        "rust"
+        "discuss",
+        "facts",
+        "learning",
+        "programming"
       ],
       "title": {
         "zh": "为什么每个程序员都说不'Hello, World!'？",
@@ -781,7 +880,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了编程中经典的'Hello, World!'现象，追溯其历史渊源。",
-        "en": "This article explores the classic 'Hello, World!' phenomenon in programming, tracing its historical origins."
+        "en": "Yesterday, I was learning Rust when a question suddenly hit me: Where did \"Hello, World!\" come..."
       },
       "publishedAt": "2026-12-07T13:10:47Z",
       "date": "2026-12-07",
@@ -823,11 +922,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容具有技术深度，分享了AI在游戏开发中的应用，非标题党。",
-      "hotScore": 187.2,
+      "hotScore": 208.8,
       "metrics": {
-        "stars": 44,
-        "comments": 8,
-        "favorites": 44
+        "stars": 46,
+        "comments": 12,
+        "favorites": 46
       },
       "archivedAt": null,
       "archivedReason": null
@@ -959,10 +1058,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度和实用价值，与移动开发紧密相关，非标题党内容。",
-      "hotScore": 657.6,
+      "hotScore": 664.8,
       "metrics": {
-        "stars": 338,
-        "comments": 70,
+        "stars": 341,
+        "comments": 71,
         "favorites": 0
       },
       "archivedAt": null,
@@ -990,10 +1089,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章具有深度，探讨了软件经济的重要趋势，与AI技术相关。",
-      "hotScore": 2547.6,
+      "hotScore": 2638.8,
       "metrics": {
-        "stars": 647,
-        "comments": 492,
+        "stars": 666,
+        "comments": 511,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1040,11 +1139,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-security",
-        "coding-agents",
-        "permissions",
-        "sandboxes",
-        "system-prompts"
+        "ai",
+        "devops",
+        "discuss",
+        "security"
       ],
       "title": {
         "zh": "小心不是权限模型。你的编程代理沙盒是。",
@@ -1052,7 +1150,7 @@
       },
       "summary": {
         "zh": "本文探讨了编程代理的沙盒机制，指出简单的'小心'提示并非有效的权限模型。",
-        "en": "This article discusses the sandbox mechanism for coding agents, pointing out that a simple 'be careful' prompt is not an effective permission model."
+        "en": "Every system prompt for a coding agent I've seen has some version of the same line: \"Do not modify..."
       },
       "publishedAt": "2026-12-07T08:16:46Z",
       "date": "2026-12-07",
@@ -1060,10 +1158,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，与AI代理技术相关，非标题党。",
-      "hotScore": 176.4,
+      "hotScore": 198,
       "metrics": {
         "stars": 23,
-        "comments": 26,
+        "comments": 32,
         "favorites": 23
       },
       "archivedAt": null,
@@ -1110,12 +1208,10 @@
       "source": "devto",
       "category": "career",
       "tags": [
-        "debugging",
-        "developer",
-        "metaphor",
+        "ai",
+        "discuss",
         "productivity",
-        "programming",
-        "soft-skills"
+        "softwareengineering"
       ],
       "title": {
         "zh": "The Rubber Duck Never Answered. That Was the Point.",
@@ -1123,7 +1219,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了程序员使用橡皮鸭进行调试的方法，强调了解决问题的过程比得到答案更重要。",
-        "en": "This article explores the method of using a rubber duck for debugging, emphasizing that the process of solving problems is more important than getting answers."
+        "en": "Every developer of a certain age has owned a rubber duck. A cheap yellow toy that sat beside the..."
       },
       "publishedAt": "2026-12-07T06:00:00Z",
       "date": "2026-12-07",
@@ -1476,11 +1572,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章具有技术深度和实用价值，探讨了AI在法律领域的应用，但与移动开发无关。",
-      "hotScore": 457.2,
+      "hotScore": 496.8,
       "metrics": {
-        "stars": 84,
-        "comments": 43,
-        "favorites": 84
+        "stars": 86,
+        "comments": 52,
+        "favorites": 86
       },
       "archivedAt": null,
       "archivedReason": null

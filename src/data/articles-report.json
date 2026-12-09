@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "runAt": "2026-12-08T23:13:16.500Z",
-  "exportedAt": "2026-12-08T23:23:52.248Z",
+  "runAt": "2026-12-09T10:01:12.232Z",
+  "exportedAt": "2026-12-09T10:02:38.532Z",
   "sources": {
-    "devto": 14,
-    "hackernews": 17
+    "devto": 15,
+    "hackernews": 15
   },
   "sync": {
-    "inserted": 21,
+    "inserted": 4,
     "updated": 0,
     "skipped_archived": 0,
     "skipped_stale": 2,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 8
+    "skipped_published": 24
   },
   "funnel": {
-    "candidates": 31,
-    "evaluated": 31,
+    "candidates": 30,
+    "evaluated": 30,
     "hardFiltered": null,
-    "llmJudged": 21,
-    "published": 209,
-    "publishedThisRun": 20,
-    "rejected": 1,
+    "llmJudged": 4,
+    "published": 213,
+    "publishedThisRun": 4,
+    "rejected": 0,
     "rejectedTotal": 222,
-    "passRate": 64.5,
+    "passRate": 13.3,
     "skipped": 0,
-    "errors": 1
+    "errors": 0
   },
   "strategy": {
     "schedule": "每 12 小时自动运行（GitHub Actions）",
@@ -141,163 +141,35 @@
   },
   "published": [
     {
-      "id": "hn-50809071",
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "score": 85,
-      "reason": "文章内容深度高，与职业发展相关，适合收录。",
-      "source": "hackernews",
-      "category": "career"
-    },
-    {
-      "id": "hn-50810966",
-      "title": "Nano Banana 3",
-      "score": 85,
-      "reason": "文章内容与 AI 技术相关，具有深度和原创性，适合收录。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50806994",
-      "title": "Local LLM development is here?",
-      "score": 85,
-      "reason": "文章内容深度高，与AI技术相关，适合收录。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50809372",
-      "title": "Updates to R2 Pricing in 2027",
-      "score": 85,
-      "reason": "文章内容专业且实用，对开发者有实际参考价值。",
-      "source": "hackernews",
-      "category": "career"
-    },
-    {
-      "id": "devto-5211477",
-      "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
-      "score": 85,
-      "reason": "文章内容深度，探讨AI在编程中的未来影响，与AI技术相关，非标题党。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50809692",
-      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "id": "hn-50812260",
+      "title": "I am curious about the anti-AI motivations",
       "score": 75,
-      "reason": "文章涉及 AI 公司的重要法律和解，具有时效性和技术深度。",
+      "reason": "文章具有深度，探讨了AI的争议性话题，但缺乏具体技术细节。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50811663",
-      "title": "Copilot Fusion",
+      "id": "hn-50814250",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
       "score": 85,
-      "reason": "文章内容深度高，与 AI 辅助编程相关，适合收录。",
+      "reason": "文章内容专业且实用，适合开发者了解 Cloudflare CLI 的最新进展。",
       "source": "hackernews",
-      "category": "ai-agent"
+      "category": "career"
     },
     {
-      "id": "devto-5213376",
-      "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
-      "score": 85,
-      "reason": "文章内容有深度，与移动开发相关，且具有实用价值。",
-      "source": "devto",
-      "category": "android"
-    },
-    {
-      "id": "hn-50811208",
-      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "id": "devto-5218446",
+      "title": "The Third Cup: Our Stories, So Far",
       "score": 75,
-      "reason": "文章涉及 AI 安全和密码分析，具有技术深度和实用价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5214375",
-      "title": "What's the One Thing You Never Let AI Touch in Your Codebase?",
-      "score": 85,
-      "reason": "文章内容有深度，探讨AI在编程中的应用边界，符合高质量标准。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5214128",
-      "title": "I Built a Pixel-Art Village for Founders: Meet The Startup Cafe ☕",
-      "score": 85,
-      "reason": "文章内容原创，有深度，与移动开发无关但属于副业创业范畴，符合收录标准。",
-      "source": "devto",
-      "category": "side-hustle"
-    },
-    {
-      "id": "hn-50813672",
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "score": 85,
-      "reason": "文章具有深度和原创性，与AI技术相关，且内容有价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5096683",
-      "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
-      "score": 85,
-      "reason": "文章内容有深度，与AI任务管理相关，实用性强。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5208629",
-      "title": "Who Tests the Tests? Building an Open Source Test Quality Analyzer",
-      "score": 85,
-      "reason": "文章内容深度高，与AI技术相关，具有实用价值。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5203692",
-      "title": "\"Be careful\" is not a permission model. Your coding agent's sandbox is.",
-      "score": 85,
-      "reason": "文章内容专业且有深度，与AI代理技术相关，非标题党。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5214784",
-      "title": "Amazon Ergo Review: Fast, Open and Cheap for Coding Agents",
-      "score": 85,
-      "reason": "文章内容深度高，提供实用信息，与 AI 代理主题紧密相关。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5206351",
-      "title": "The latent heat of developer tools",
-      "score": 85,
-      "reason": "文章内容深度高，实用性强，与AI/Agent技术相关，非标题党。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5206114",
-      "title": "Why Does Every Programmer Keep Saying \"Hello, World!\"?",
-      "score": 75,
-      "reason": "文章有深度，探讨了编程历史，适合职业发展类读者。",
+      "reason": "文章内容有价值，与开发者社区建设相关，但与移动开发直接关联性不强。",
       "source": "devto",
       "category": "career"
     },
     {
-      "id": "devto-5129851",
-      "title": "The Rubber Duck Never Answered. That Was the Point.",
+      "id": "devto-4978324",
+      "title": "Agent Infrastructure Is Relearning Workflow Engines. The Hard Way.",
       "score": 85,
-      "reason": "文章内容有深度，与职业发展相关，且标题不具误导性。",
+      "reason": "文章内容有深度，与AI技术相关，非标题党，有价值。",
       "source": "devto",
-      "category": "career"
-    },
-    {
-      "id": "hn-50810899",
-      "title": "State of AI, 2026",
-      "score": 85,
-      "reason": "内容深度高，与AI技术相关，具有时效性和实用价值。",
-      "source": "hackernews",
       "category": "ai-agent"
     }
   ],
@@ -308,6 +180,106 @@
       "score": 65,
       "reason": "分数 65 < 75",
       "source": "hackernews",
+      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50797207",
+      "title": "Little Snitch 7 is available",
+      "score": 70,
+      "reason": "分数 70 < 75",
+      "source": "hackernews",
+      "url": "https://www.obdev.at/products/littlesnitch/index.html",
+      "method": "llm"
+    },
+    {
+      "id": "devto-5183219",
+      "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "devto",
+      "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
+      "method": "llm"
+    },
+    {
+      "id": "devto-5185286",
+      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+      "score": 40,
+      "reason": "分数 40 < 75",
+      "source": "devto",
+      "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3980327",
+      "title": "Stratagems #1: Mark Johnson Walked Into an AI Audit. The Benchmark Had Everything Figured Out — Except the Truth.",
+      "score": 45,
+      "reason": "分数 45 < 75",
+      "source": "devto",
+      "url": "https://dev.to/xulingfeng/stratagems-1-mark-johnson-walked-into-an-ai-audit-the-benchmark-had-everything-figured-out--adh",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48636753",
+      "title": "Bohemia Interactive: Cold War Assault Remastered Source Code on GitHub",
+      "score": 15,
+      "reason": "分数 15 < 75",
+      "source": "hackernews",
+      "url": "https://github.com/BohemiaInteractive/CWR",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48672694",
+      "title": "Why Does Everyone Hate AI?",
+      "score": 55,
+      "reason": "分数 55 < 75",
+      "source": "hackernews",
+      "url": "https://paulkrugman.substack.com/p/why-does-everyone-hate-ai",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48672732",
+      "title": "Apple announces significant price increases for MacBooks, iPads, more",
+      "score": 20,
+      "reason": "分数 20 < 75",
+      "source": "hackernews",
+      "url": "https://9to5mac.com/2026/06/25/apple-price-increases-mac-ipad-more/",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48669932",
+      "title": "Wikipedia Workers in Britain set global first by seeking union recognition",
+      "score": 15,
+      "reason": "分数 15 < 75",
+      "source": "hackernews",
+      "url": "https://utaw.tech/news/wikipedia-recognition",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48646165",
+      "title": "Show HN: peerd – AI agent harness that runs entirely in your browser",
+      "score": 60,
+      "reason": "分数 60 < 75",
+      "source": "hackernews",
+      "url": "https://github.com/NotASithLord/peerd",
+      "method": "llm"
+    },
+    {
+      "id": "devto-3976173",
+      "title": "Something Changed After the Sloan Articles. I Can't Prove It.",
+      "score": 25,
+      "reason": "标题党：文章偏向行业观察与主观感悟，缺乏实质技术深度，且标题采用悬念式写法，属于典型的标题党。",
+      "source": "devto",
+      "url": "https://dev.to/dannwaneri/something-changed-after-the-sloan-articles-i-cant-prove-it-5009",
+      "method": "llm"
+    },
+    {
+      "id": "hn-48659798",
+      "title": "Qualcomm to Acquire Modular",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://www.reuters.com/business/qualcomm-buy-ai-startup-modular-2026-06-24/",
       "method": "llm"
     }
   ]
