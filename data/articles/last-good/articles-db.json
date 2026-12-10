@@ -1,18 +1,508 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-09T10:02:38.492Z",
+  "exportedAt": "2026-12-10T02:38:26.394Z",
   "articles": [
+    {
+      "id": "hn-50831338",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "advisory",
+        "cisco",
+        "email",
+        "rce",
+        "security"
+      ],
+      "title": {
+        "zh": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+        "en": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation"
+      },
+      "summary": {
+        "zh": "Cisco Secure Email Gateway 存在未经身份验证的 root 远程代码执行漏洞，目前正被积极利用。",
+        "en": "Cisco Secure Email Gateway has an unauthenticated root remote code execution vulnerability under active exploitation."
+      },
+      "publishedAt": "2026-12-10T00:10:33.000Z",
+      "date": "2026-12-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 95,
+      "aiReason": "文章内容专业且具有深度，对网络安全领域有重要实用价值。",
+      "hotScore": 207.6,
+      "metrics": {
+        "stars": 68,
+        "comments": 35,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50830140",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-technology",
+        "coding-agents",
+        "developer-tools",
+        "google-ai",
+        "ultra-plan"
+      ],
+      "title": {
+        "zh": "Google AI Ultra plan in eligible coding agents",
+        "en": "Google AI Ultra plan in eligible coding agents"
+      },
+      "summary": {
+        "zh": "谷歌推出AI Ultra计划，为符合条件的编码代理提供支持，提升开发者工具。",
+        "en": "Google introduces the AI Ultra plan, supporting eligible coding agents to enhance developer tools."
+      },
+      "publishedAt": "2026-12-09T22:38:06.000Z",
+      "date": "2026-12-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与AI技术深度相关，具有实用价值且来源可靠。",
+      "hotScore": 370.8,
+      "metrics": {
+        "stars": 72,
+        "comments": 79,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50829443",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "anthropic",
+        "appstore",
+        "artifacts",
+        "claude"
+      ],
+      "title": {
+        "zh": "Anthropic announces Explore, a Claude artifacts app store",
+        "en": "Anthropic announces Explore, a Claude artifacts app store"
+      },
+      "summary": {
+        "zh": "Anthropic 宣布推出 Explore，一个 Claude 人工制品应用商店。",
+        "en": "Anthropic announces Explore, a Claude artifacts app store."
+      },
+      "publishedAt": "2026-12-09T21:50:25.000Z",
+      "date": "2026-12-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章与 AI 技术相关，具有深度和原创性，适合收录。",
+      "hotScore": 186,
+      "metrics": {
+        "stars": 53,
+        "comments": 34,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50828982",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "air-purifiers",
+        "education",
+        "health",
+        "public-health",
+        "technology"
+      ],
+      "title": {
+        "zh": "After Oakland installed classroom air purifiers, kids missed less school",
+        "en": "After Oakland installed classroom air purifiers, kids missed less school"
+      },
+      "summary": {
+        "zh": "奥克兰市安装教室空气净化器后，学生缺课率降低。",
+        "en": "After installing classroom air purifiers in Oakland, student absenteeism decreased."
+      },
+      "publishedAt": "2026-12-09T21:16:45.000Z",
+      "date": "2026-12-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与AI/Agent相关，具有深度和实用价值。",
+      "hotScore": 1190.4,
+      "metrics": {
+        "stars": 383,
+        "comments": 203,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50828791",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "energy-consumption",
+        "environmental-impact",
+        "sustainability",
+        "technology"
+      ],
+      "title": {
+        "zh": "人工智能使用多少水和电力？",
+        "en": "How much water and electricity does AI use?"
+      },
+      "summary": {
+        "zh": "本文探讨了人工智能在运行过程中所需的电力和水资源消耗，分析了其对环境的影响。",
+        "en": "This article explores the electricity and water consumption required for AI operations and analyzes its environmental impact."
+      },
+      "publishedAt": "2026-12-09T21:02:22.000Z",
+      "date": "2026-12-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI技术相关，具有实用价值且数据详实。",
+      "hotScore": 1039.2,
+      "metrics": {
+        "stars": 182,
+        "comments": 228,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50827884",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "donations",
+        "europe",
+        "open-source",
+        "software",
+        "us-tech"
+      ],
+      "title": {
+        "zh": "LibreOffice 下载和捐款激增，欧洲对美国技术日益警惕",
+        "en": "LibreOffice downloads and donations surge as Europe grows wary of US tech"
+      },
+      "summary": {
+        "zh": "随着欧洲对美国技术的担忧加剧，LibreOffice 的下载量和捐款量大幅增长。",
+        "en": "LibreOffice downloads and donations surge as Europe grows wary of US tech."
+      },
+      "publishedAt": "2026-12-09T19:55:07.000Z",
+      "date": "2026-12-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章探讨了开源软件在欧洲的增长趋势，具有深度和实用价值。",
+      "hotScore": 1030.8,
+      "metrics": {
+        "stars": 415,
+        "comments": 148,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50826435",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "claude",
+        "comparison",
+        "cyber-ranges",
+        "kimi",
+        "performance"
+      ],
+      "title": {
+        "zh": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+        "en": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"
+      },
+      "summary": {
+        "zh": "文章比较了Kimi K3.1 Pro和Claude Mythos 5在网络安全测试中的表现。",
+        "en": "The article compares the performance of Kimi K3.1 Pro and Claude Mythos 5 in cybersecurity testing."
+      },
+      "publishedAt": "2026-12-09T18:24:12.000Z",
+      "date": "2026-12-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，适合AI领域读者。",
+      "hotScore": 819.6,
+      "metrics": {
+        "stars": 332,
+        "comments": 117,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50825328",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-safety",
+        "anthropic",
+        "claude",
+        "hacking",
+        "security"
+      ],
+      "title": {
+        "zh": "Anthropic tries to block Claude from being used to crack security systems",
+        "en": "Anthropic tries to block Claude from being used to crack security systems"
+      },
+      "summary": {
+        "zh": "Anthropic 尝试阻止 Claude 被用于破解安全系统，文章探讨了 AI 技术在安全领域的应用与风险。",
+        "en": "Anthropic attempts to block Claude from being used to crack security systems, discussing the application and risks of AI technology in the security field."
+      },
+      "publishedAt": "2026-12-09T17:06:21.000Z",
+      "date": "2026-12-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度，探讨了 AI 在安全领域的实际应用和潜在风险，符合高质量、非标题党的要求。",
+      "hotScore": 961.2,
+      "metrics": {
+        "stars": 213,
+        "comments": 196,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5216285",
+      "url": "https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i",
+      "source": "devto",
+      "category": "android",
+      "tags": [
+        "concurrency",
+        "ownership",
+        "programming",
+        "programming-language",
+        "rust"
+      ],
+      "title": {
+        "zh": "Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀",
+        "en": "Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀"
+      },
+      "summary": {
+        "zh": "本文介绍了Rust语言中的所有权和借用概念，适合想深入了解Rust编程语言的开发者。",
+        "en": "This article introduces Rust's ownership and borrowing concepts, suitable for developers looking to deepen their understanding of the Rust programming language."
+      },
+      "publishedAt": "2026-12-09T15:24:26Z",
+      "date": "2026-12-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，适合对Rust编程语言感兴趣的读者。",
+      "hotScore": 306,
+      "metrics": {
+        "stars": 73,
+        "comments": 12,
+        "favorites": 73
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50823377",
+      "url": "https://weightspacelabs.ai/theta/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-research",
+        "deep-learning",
+        "foundation-model",
+        "neural-network",
+        "weights-training"
+      ],
+      "title": {
+        "zh": "Theta – A foundation model trained on neural network weights directly",
+        "en": "Theta – A foundation model trained on neural network weights directly"
+      },
+      "summary": {
+        "zh": "Theta 是一个直接在神经网络权重上训练的基础模型，展示了AI研究的新方向。",
+        "en": "Theta is a foundation model trained directly on neural network weights, showcasing a new direction in AI research."
+      },
+      "publishedAt": "2026-12-09T14:59:58.000Z",
+      "date": "2026-12-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度，与AI领域高度相关，且内容原创性强。",
+      "hotScore": 1179.6,
+      "metrics": {
+        "stars": 488,
+        "comments": 165,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50822639",
+      "url": "https://swiftcrossui.dev",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "development",
+        "ios",
+        "mobile",
+        "swift",
+        "ui"
+      ],
+      "title": {
+        "zh": "SwiftCrossUI",
+        "en": "SwiftCrossUI"
+      },
+      "summary": {
+        "zh": "介绍 SwiftCrossUI 框架，用于 iOS 开发中的 UI 设计。",
+        "en": "Introduces the SwiftCrossUI framework for UI design in iOS development."
+      },
+      "publishedAt": "2026-12-09T13:57:57.000Z",
+      "date": "2026-12-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章标题明确，内容与 iOS 开发相关，具有较高的技术深度和实用价值。",
+      "hotScore": 397.2,
+      "metrics": {
+        "stars": 181,
+        "comments": 50,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50822139",
+      "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-trends",
+        "future-tech",
+        "intelligence-explosion",
+        "prediction",
+        "tech-analysis"
+      ],
+      "title": {
+        "zh": "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
+        "en": "Looks Like the Intelligence Explosion Will Happen in 2027 After All"
+      },
+      "summary": {
+        "zh": "文章探讨了人工智能爆炸性增长的潜在时间线，并分析了相关趋势和预测。",
+        "en": "The article discusses the potential timeline for an intelligence explosion in AI and analyzes related trends and predictions."
+      },
+      "publishedAt": "2026-12-09T13:08:53.000Z",
+      "date": "2026-12-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，探讨了AI领域的未来趋势，符合高质量、非标题党的标准。",
+      "hotScore": 379.2,
+      "metrics": {
+        "stars": 76,
+        "comments": 80,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5218398",
+      "url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agents",
+        "devops",
+        "open-source",
+        "performance",
+        "runtime"
+      ],
+      "title": {
+        "zh": "What Actually Determines AI Agent Runtime",
+        "en": "What Actually Determines AI Agent Runtime"
+      },
+      "summary": {
+        "zh": "本文探讨了影响AI代理运行时间的关键因素，包括开源库审计和PR历史分析。",
+        "en": "This article explores the key factors that determine AI agent runtime, including auditing open-source repositories and analyzing PR history."
+      },
+      "publishedAt": "2026-12-09T09:06:38Z",
+      "date": "2026-12-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，实用性强，与AI代理技术相关，非标题党。",
+      "hotScore": 255.6,
+      "metrics": {
+        "stars": 44,
+        "comments": 27,
+        "favorites": 44
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50818260",
+      "url": "https://daemonless.io/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "containers",
+        "freebsd",
+        "linux",
+        "native",
+        "oci"
+      ],
+      "title": {
+        "zh": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+        "en": "Daemonless.io: Over 160 native FreeBSD OCI containers"
+      },
+      "summary": {
+        "zh": "介绍Daemonless.io平台，该平台在FreeBSD上提供了超过160个原生OCI容器。",
+        "en": "Introduces Daemonless.io platform, which offers over 160 native OCI containers on FreeBSD."
+      },
+      "publishedAt": "2026-12-09T04:05:02.000Z",
+      "date": "2026-12-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且具有技术深度，适合AI/Agent领域读者。",
+      "hotScore": 190.8,
+      "metrics": {
+        "stars": 114,
+        "comments": 15,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "devto-5218446",
       "url": "https://dev.to/thethirdcup/the-third-cup-our-stories-so-far-4nfi",
       "source": "devto",
       "category": "career",
       "tags": [
-        "community",
-        "developer",
-        "inspiration",
-        "reflection",
-        "storytelling"
+        "career",
+        "discuss",
+        "programming",
+        "writing"
       ],
       "title": {
         "zh": "The Third Cup: Our Stories, So Far",
@@ -20,7 +510,7 @@
       },
       "summary": {
         "zh": "回顾了The Third Cup社区中开发者们分享的故事和经历，展现了社区的活力和影响力。",
-        "en": "A look back at the stories shared by developers in the The Third Cup community, showcasing its vibrancy and impact."
+        "en": "A little look back at the people who stopped by, the stories they shared, and the seats still..."
       },
       "publishedAt": "2026-12-09T03:01:29Z",
       "date": "2026-12-09",
@@ -28,11 +518,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容有价值，与开发者社区建设相关，但与移动开发直接关联性不强。",
-      "hotScore": 349.2,
+      "hotScore": 482.4,
       "metrics": {
-        "stars": 63,
-        "comments": 34,
-        "favorites": 63
+        "stars": 88,
+        "comments": 46,
+        "favorites": 88
       },
       "archivedAt": null,
       "archivedReason": null
@@ -43,11 +533,7 @@
       "source": "hackernews",
       "category": "career",
       "tags": [
-        "cli",
-        "cloudflare",
-        "devtools",
-        "networking",
-        "programming"
+        "hackernews"
       ],
       "title": {
         "zh": "Cloudflare CLI (cf) 1.0 is now generally available",
@@ -55,7 +541,7 @@
       },
       "summary": {
         "zh": "Cloudflare CLI (cf) 1.0 版本正式发布，为开发者提供更便捷的 Cloudflare 管理工具。",
-        "en": "Cloudflare CLI (cf) 1.0 version is now generally available, offering developers a more convenient tool for managing Cloudflare."
+        "en": "Cloudflare CLI (cf) 1.0 版本正式发布，为开发者提供更便捷的 Cloudflare 管理工具。"
       },
       "publishedAt": "2026-12-08T20:39:37.000Z",
       "date": "2026-12-08",
@@ -63,10 +549,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且实用，适合开发者了解 Cloudflare CLI 的最新进展。",
-      "hotScore": 416.4,
+      "hotScore": 609.6,
       "metrics": {
-        "stars": 188,
-        "comments": 53,
+        "stars": 265,
+        "comments": 81,
         "favorites": 0
       },
       "archivedAt": null,
@@ -94,11 +580,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度和原创性，与AI技术相关，且内容有价值。",
-      "hotScore": 919.2,
+      "hotScore": 1306.8,
       "metrics": {
-        "stars": 346,
-        "comments": 140,
+        "stars": 495,
+        "comments": 198,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5216749",
+      "url": "https://dev.to/georgekobaidze/c-15-unpacked-popping-the-hood-on-extension-indexers-and-finding-a-static-method-4i74",
+      "source": "devto",
+      "category": "career",
+      "tags": [
+        "advent-calendar",
+        "csharp",
+        "extension-indexers",
+        "programming",
+        "static-method"
+      ],
+      "title": {
+        "zh": "C# 15 Unpacked: Popping the Hood on Extension Indexers and Finding a Static Method",
+        "en": "C# 15 Unpacked: Popping the Hood on Extension Indexers and Finding a Static Method"
+      },
+      "summary": {
+        "zh": "这篇文章深入探讨了C# 15的新特性，特别是扩展索引器和静态方法的发现，适合想要提升C#技能的开发者。",
+        "en": "This article delves into the new features of C# 15, focusing on extension indexers and discovering static methods, suitable for developers looking to enhance their C# skills."
+      },
+      "publishedAt": "2026-12-08T18:44:19Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，适合C#开发者学习。",
+      "hotScore": 122.4,
+      "metrics": {
+        "stars": 29,
+        "comments": 5,
+        "favorites": 29
       },
       "archivedAt": null,
       "archivedReason": null
@@ -109,11 +630,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "debate",
-        "motivation",
-        "opinion",
-        "technology"
+        "hackernews"
       ],
       "title": {
         "zh": "I am curious about the anti-AI motivations",
@@ -121,7 +638,7 @@
       },
       "summary": {
         "zh": "作者探讨了人们反对人工智能的动机，并分享了个人观点。",
-        "en": "The author explores the motivations behind anti-AI sentiments and shares personal opinions."
+        "en": "作者探讨了人们反对人工智能的动机，并分享了个人观点。"
       },
       "publishedAt": "2026-12-08T18:25:27.000Z",
       "date": "2026-12-08",
@@ -129,10 +646,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章具有深度，探讨了AI的争议性话题，但缺乏具体技术细节。",
-      "hotScore": 1384.8,
+      "hotScore": 5126.4,
       "metrics": {
-        "stars": 155,
-        "comments": 333,
+        "stars": 492,
+        "comments": 1260,
         "favorites": 0
       },
       "archivedAt": null,
@@ -222,10 +739,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容与 AI 技术相关，具有深度和原创性，适合收录。",
-      "hotScore": 3106.8,
+      "hotScore": 3654,
       "metrics": {
-        "stars": 1071,
-        "comments": 506,
+        "stars": 1287,
+        "comments": 586,
         "favorites": 0
       },
       "archivedAt": null,
@@ -253,11 +770,47 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "内容深度高，与AI技术相关，具有时效性和实用价值。",
-      "hotScore": 1134,
+      "hotScore": 1440,
       "metrics": {
-        "stars": 468,
-        "comments": 159,
+        "stars": 612,
+        "comments": 196,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5152914",
+      "url": "https://dev.to/johnnylemonny/why-your-date-formatter-will-silently-print-2026-in-january-2027-2dem",
+      "source": "devto",
+      "category": "android",
+      "tags": [
+        "bug-fixing",
+        "date-formatter",
+        "java",
+        "programming",
+        "swift",
+        "unicode"
+      ],
+      "title": {
+        "zh": "为什么你的日期格式化器会在2027年1月无声地打印2026年",
+        "en": "Why Your Date Formatter Will Silently Print 2026 in January 2027"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了在2027年1月1日至3日期间，Java、Swift和Unicode LDML日期格式化器如何无声地输出2026年，并提供了如何捕获和修复此问题的方法。",
+        "en": "This article explores how Java, Swift, and Unicode LDML date formatters will silently output 2026 from January 1 to January 3, 2027, and provides methods to catch and fix this issue."
+      },
+      "publishedAt": "2026-12-08T16:30:00Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，实用性强，与移动开发直接相关，非标题党。",
+      "hotScore": 165.6,
+      "metrics": {
+        "stars": 21,
+        "comments": 25,
+        "favorites": 21
       },
       "archivedAt": null,
       "archivedReason": null
@@ -268,10 +821,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "agent-infrastructure",
-        "ai-technology",
-        "devtools",
-        "workflow-engines"
+        "agents",
+        "ai",
+        "devops",
+        "discuss"
       ],
       "title": {
         "zh": "Agent Infrastructure Is Relearning Workflow Engines. The Hard Way.",
@@ -279,7 +832,7 @@
       },
       "summary": {
         "zh": "本文探讨了今年三个基础设施公告的发布，分析了它们如何重新学习工作流引擎。",
-        "en": "This article explores three infrastructure announcements released this year and analyzes how they are relearning workflow engines."
+        "en": "Three infrastructure announcements landed this year that nobody connected, because each one looked..."
       },
       "publishedAt": "2026-12-08T16:00:00Z",
       "date": "2026-12-08",
@@ -287,11 +840,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，非标题党，有价值。",
-      "hotScore": 93.6,
+      "hotScore": 111.6,
       "metrics": {
-        "stars": 22,
-        "comments": 4,
-        "favorites": 22
+        "stars": 23,
+        "comments": 8,
+        "favorites": 23
       },
       "archivedAt": null,
       "archivedReason": null
@@ -363,6 +916,41 @@
       "archivedReason": null
     },
     {
+      "id": "devto-5178630",
+      "url": "https://dev.to/gde/one-webmcp-test-made-two-tool-calls-what-should-the-report-count-4mga",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "quality-assurance",
+        "reporting",
+        "testing",
+        "webmcp"
+      ],
+      "title": {
+        "zh": "一个WebMCP测试生成两个工具调用。报告应计数多少？",
+        "en": "One WebMCP Test Made Two Tool Calls. What Should the Report Count?"
+      },
+      "summary": {
+        "zh": "文章探讨了在WebMCP测试中，一个测试生成两个工具调用时，报告应如何计数的问题，涉及测试报告的准确性和质量保证。",
+        "en": "The article discusses how a WebMCP test generating two tool calls should be counted in the report, focusing on the accuracy of test reporting and quality assurance."
+      },
+      "publishedAt": "2026-12-08T14:57:00Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度，讨论了测试报告的准确性，对AI和测试开发人员有实用价值。",
+      "hotScore": 144,
+      "metrics": {
+        "stars": 23,
+        "comments": 17,
+        "favorites": 23
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-50809071",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "source": "hackernews",
@@ -384,10 +972,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与职业发展相关，适合收录。",
-      "hotScore": 3118.8,
+      "hotScore": 3709.2,
       "metrics": {
-        "stars": 880,
-        "comments": 573,
+        "stars": 1081,
+        "comments": 670,
         "favorites": 0
       },
       "archivedAt": null,
@@ -453,11 +1041,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，探讨AI在编程中的应用边界，符合高质量标准。",
-      "hotScore": 356.4,
+      "hotScore": 388.8,
       "metrics": {
-        "stars": 38,
-        "comments": 61,
-        "favorites": 38
+        "stars": 42,
+        "comments": 66,
+        "favorites": 42
       },
       "archivedAt": null,
       "archivedReason": null
@@ -518,11 +1106,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容原创，有深度，与移动开发无关但属于副业创业范畴，符合收录标准。",
-      "hotScore": 280.8,
+      "hotScore": 302.4,
       "metrics": {
-        "stars": 66,
-        "comments": 12,
-        "favorites": 66
+        "stars": 68,
+        "comments": 16,
+        "favorites": 68
       },
       "archivedAt": null,
       "archivedReason": null
@@ -552,11 +1140,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与移动开发相关，且具有实用价值。",
-      "hotScore": 414,
+      "hotScore": 500.4,
       "metrics": {
-        "stars": 62,
-        "comments": 53,
-        "favorites": 62
+        "stars": 67,
+        "comments": 72,
+        "favorites": 67
       },
       "archivedAt": null,
       "archivedReason": null
@@ -586,11 +1174,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度，探讨AI在编程中的未来影响，与AI技术相关，非标题党。",
-      "hotScore": 756,
+      "hotScore": 1036.8,
       "metrics": {
-        "stars": 122,
-        "comments": 88,
-        "favorites": 122
+        "stars": 131,
+        "comments": 157,
+        "favorites": 131
       },
       "archivedAt": null,
       "archivedReason": null
@@ -651,11 +1239,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI技术相关，具有实用价值。",
-      "hotScore": 212.4,
+      "hotScore": 230.4,
       "metrics": {
-        "stars": 46,
-        "comments": 13,
-        "favorites": 46
+        "stars": 50,
+        "comments": 14,
+        "favorites": 50
       },
       "archivedAt": null,
       "archivedReason": null
@@ -785,11 +1373,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI任务管理相关，实用性强。",
-      "hotScore": 216,
+      "hotScore": 237.6,
       "metrics": {
-        "stars": 28,
-        "comments": 32,
-        "favorites": 28
+        "stars": 30,
+        "comments": 36,
+        "favorites": 30
       },
       "archivedAt": null,
       "archivedReason": null
@@ -888,10 +1476,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章有深度，探讨了编程历史，适合职业发展类读者。",
-      "hotScore": 104.4,
+      "hotScore": 108,
       "metrics": {
         "stars": 26,
-        "comments": 3,
+        "comments": 4,
         "favorites": 26
       },
       "archivedAt": null,
@@ -922,10 +1510,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容具有技术深度，分享了AI在游戏开发中的应用，非标题党。",
-      "hotScore": 208.8,
+      "hotScore": 226.8,
       "metrics": {
         "stars": 46,
-        "comments": 12,
+        "comments": 17,
         "favorites": 46
       },
       "archivedAt": null,
@@ -1158,11 +1746,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，与AI代理技术相关，非标题党。",
-      "hotScore": 198,
+      "hotScore": 212.4,
       "metrics": {
-        "stars": 23,
-        "comments": 32,
-        "favorites": 23
+        "stars": 25,
+        "comments": 34,
+        "favorites": 25
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1227,10 +1815,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与职业发展相关，且标题不具误导性。",
-      "hotScore": 86.4,
+      "hotScore": 93.6,
       "metrics": {
         "stars": 21,
-        "comments": 3,
+        "comments": 5,
         "favorites": 21
       },
       "archivedAt": null,

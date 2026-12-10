@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-12-09T10:01:12.232Z",
-  "exportedAt": "2026-12-09T10:02:38.532Z",
+  "runAt": "2026-12-10T02:33:14.150Z",
+  "exportedAt": "2026-12-10T02:38:26.429Z",
   "sources": {
-    "devto": 15,
-    "hackernews": 15
+    "devto": 18,
+    "hackernews": 22
   },
   "sync": {
-    "inserted": 4,
+    "inserted": 20,
     "updated": 0,
     "skipped_archived": 0,
-    "skipped_stale": 2,
+    "skipped_stale": 1,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 24
+    "skipped_published": 19
   },
   "funnel": {
-    "candidates": 30,
-    "evaluated": 30,
+    "candidates": 40,
+    "evaluated": 40,
     "hardFiltered": null,
-    "llmJudged": 4,
-    "published": 213,
-    "publishedThisRun": 4,
-    "rejected": 0,
-    "rejectedTotal": 222,
-    "passRate": 13.3,
+    "llmJudged": 20,
+    "published": 230,
+    "publishedThisRun": 17,
+    "rejected": 3,
+    "rejectedTotal": 225,
+    "passRate": 42.5,
     "skipped": 0,
     "errors": 0
   },
@@ -141,145 +141,165 @@
   },
   "published": [
     {
-      "id": "hn-50812260",
-      "title": "I am curious about the anti-AI motivations",
-      "score": 75,
-      "reason": "文章具有深度，探讨了AI的争议性话题，但缺乏具体技术细节。",
+      "id": "hn-50828982",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "score": 85,
+      "reason": "文章内容与AI/Agent相关，具有深度和实用价值。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50814250",
-      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "id": "hn-50823377",
+      "title": "Theta – A foundation model trained on neural network weights directly",
       "score": 85,
-      "reason": "文章内容专业且实用，适合开发者了解 Cloudflare CLI 的最新进展。",
+      "reason": "文章具有技术深度，与AI领域高度相关，且内容原创性强。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50828791",
+      "title": "How much water and electricity does AI use?",
+      "score": 85,
+      "reason": "文章内容深度高，与AI技术相关，具有实用价值且数据详实。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50827884",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "score": 85,
+      "reason": "文章探讨了开源软件在欧洲的增长趋势，具有深度和实用价值。",
       "source": "hackernews",
       "category": "career"
     },
     {
-      "id": "devto-5218446",
-      "title": "The Third Cup: Our Stories, So Far",
-      "score": 75,
-      "reason": "文章内容有价值，与开发者社区建设相关，但与移动开发直接关联性不强。",
-      "source": "devto",
-      "category": "career"
+      "id": "hn-50825328",
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "score": 85,
+      "reason": "文章具有技术深度，探讨了 AI 在安全领域的实际应用和潜在风险，符合高质量、非标题党的要求。",
+      "source": "hackernews",
+      "category": "ai-agent"
     },
     {
-      "id": "devto-4978324",
-      "title": "Agent Infrastructure Is Relearning Workflow Engines. The Hard Way.",
+      "id": "hn-50826435",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
       "score": 85,
-      "reason": "文章内容有深度，与AI技术相关，非标题党，有价值。",
+      "reason": "文章内容专业且有深度，适合AI领域读者。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50822639",
+      "title": "SwiftCrossUI",
+      "score": 85,
+      "reason": "文章标题明确，内容与 iOS 开发相关，具有较高的技术深度和实用价值。",
+      "source": "hackernews",
+      "category": "ios"
+    },
+    {
+      "id": "hn-50822139",
+      "title": "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
+      "score": 85,
+      "reason": "文章具有深度，探讨了AI领域的未来趋势，符合高质量、非标题党的标准。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50830140",
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "score": 85,
+      "reason": "文章内容与AI技术深度相关，具有实用价值且来源可靠。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5216285",
+      "title": "Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀",
+      "score": 85,
+      "reason": "文章内容有深度，适合对Rust编程语言感兴趣的读者。",
+      "source": "devto",
+      "category": "android"
+    },
+    {
+      "id": "devto-5218398",
+      "title": "What Actually Determines AI Agent Runtime",
+      "score": 85,
+      "reason": "文章内容深度高，实用性强，与AI代理技术相关，非标题党。",
       "source": "devto",
       "category": "ai-agent"
+    },
+    {
+      "id": "hn-50831338",
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "score": 95,
+      "reason": "文章内容专业且具有深度，对网络安全领域有重要实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50818260",
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "score": 85,
+      "reason": "文章内容专业且具有技术深度，适合AI/Agent领域读者。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50829443",
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "score": 85,
+      "reason": "文章与 AI 技术相关，具有深度和原创性，适合收录。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5152914",
+      "title": "Why Your Date Formatter Will Silently Print 2026 in January 2027",
+      "score": 85,
+      "reason": "文章内容有深度，实用性强，与移动开发直接相关，非标题党。",
+      "source": "devto",
+      "category": "android"
+    },
+    {
+      "id": "devto-5178630",
+      "title": "One WebMCP Test Made Two Tool Calls. What Should the Report Count?",
+      "score": 85,
+      "reason": "文章具有技术深度，讨论了测试报告的准确性，对AI和测试开发人员有实用价值。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5216749",
+      "title": "C# 15 Unpacked: Popping the Hood on Extension Indexers and Finding a Static Method",
+      "score": 85,
+      "reason": "文章内容专业且有深度，适合C#开发者学习。",
+      "source": "devto",
+      "category": "career"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-50812001",
-      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50797207",
-      "title": "Little Snitch 7 is available",
-      "score": 70,
-      "reason": "分数 70 < 75",
-      "source": "hackernews",
-      "url": "https://www.obdev.at/products/littlesnitch/index.html",
-      "method": "llm"
-    },
-    {
-      "id": "devto-5183219",
-      "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "devto",
-      "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
-      "method": "llm"
-    },
-    {
-      "id": "devto-5185286",
-      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
-      "score": 40,
-      "reason": "分数 40 < 75",
-      "source": "devto",
-      "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
-      "method": "llm"
-    },
-    {
-      "id": "devto-3980327",
-      "title": "Stratagems #1: Mark Johnson Walked Into an AI Audit. The Benchmark Had Everything Figured Out — Except the Truth.",
-      "score": 45,
-      "reason": "分数 45 < 75",
-      "source": "devto",
-      "url": "https://dev.to/xulingfeng/stratagems-1-mark-johnson-walked-into-an-ai-audit-the-benchmark-had-everything-figured-out--adh",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48636753",
-      "title": "Bohemia Interactive: Cold War Assault Remastered Source Code on GitHub",
-      "score": 15,
-      "reason": "分数 15 < 75",
-      "source": "hackernews",
-      "url": "https://github.com/BohemiaInteractive/CWR",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48672694",
-      "title": "Why Does Everyone Hate AI?",
-      "score": 55,
-      "reason": "分数 55 < 75",
-      "source": "hackernews",
-      "url": "https://paulkrugman.substack.com/p/why-does-everyone-hate-ai",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48672732",
-      "title": "Apple announces significant price increases for MacBooks, iPads, more",
+      "id": "hn-50826766",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
       "score": 20,
-      "reason": "分数 20 < 75",
+      "reason": "标题党：标题具有误导性，内容与移动开发无关，深度不足。",
       "source": "hackernews",
-      "url": "https://9to5mac.com/2026/06/25/apple-price-increases-mac-ipad-more/",
       "method": "llm"
     },
     {
-      "id": "hn-48669932",
-      "title": "Wikipedia Workers in Britain set global first by seeking union recognition",
-      "score": 15,
-      "reason": "分数 15 < 75",
-      "source": "hackernews",
-      "url": "https://utaw.tech/news/wikipedia-recognition",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48646165",
-      "title": "Show HN: peerd – AI agent harness that runs entirely in your browser",
-      "score": 60,
-      "reason": "分数 60 < 75",
-      "source": "hackernews",
-      "url": "https://github.com/NotASithLord/peerd",
-      "method": "llm"
-    },
-    {
-      "id": "devto-3976173",
-      "title": "Something Changed After the Sloan Articles. I Can't Prove It.",
-      "score": 25,
-      "reason": "标题党：文章偏向行业观察与主观感悟，缺乏实质技术深度，且标题采用悬念式写法，属于典型的标题党。",
-      "source": "devto",
-      "url": "https://dev.to/dannwaneri/something-changed-after-the-sloan-articles-i-cant-prove-it-5009",
-      "method": "llm"
-    },
-    {
-      "id": "hn-48659798",
-      "title": "Qualcomm to Acquire Modular",
+      "id": "hn-50825765",
+      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
       "score": 65,
       "reason": "分数 65 < 75",
       "source": "hackernews",
-      "url": "https://www.reuters.com/business/qualcomm-buy-ai-startup-modular-2026-06-24/",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50829626",
+      "title": "The Last Boring Slide",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
       "method": "llm"
     }
   ]
