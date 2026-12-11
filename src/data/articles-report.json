@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-12-10T02:33:14.150Z",
-  "exportedAt": "2026-12-10T02:38:26.429Z",
+  "runAt": "2026-12-11T05:26:36.435Z",
+  "exportedAt": "2026-12-11T05:29:49.833Z",
   "sources": {
-    "devto": 18,
-    "hackernews": 22
+    "devto": 21,
+    "hackernews": 19
   },
   "sync": {
-    "inserted": 20,
+    "inserted": 26,
     "updated": 0,
     "skipped_archived": 0,
     "skipped_stale": 1,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 19
+    "skipped_published": 13
   },
   "funnel": {
     "candidates": 40,
     "evaluated": 40,
     "hardFiltered": null,
-    "llmJudged": 20,
-    "published": 230,
-    "publishedThisRun": 17,
+    "llmJudged": 26,
+    "published": 253,
+    "publishedThisRun": 23,
     "rejected": 3,
-    "rejectedTotal": 225,
-    "passRate": 42.5,
+    "rejectedTotal": 228,
+    "passRate": 57.5,
     "skipped": 0,
     "errors": 0
   },
@@ -141,165 +141,213 @@
   },
   "published": [
     {
-      "id": "hn-50828982",
-      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "id": "hn-50841026",
+      "title": "Gemini Transcribe 1",
       "score": 85,
-      "reason": "文章内容与AI/Agent相关，具有深度和实用价值。",
+      "reason": "文章内容专业且具有技术深度，与AI领域高度相关。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50823377",
-      "title": "Theta – A foundation model trained on neural network weights directly",
+      "id": "hn-50833569",
+      "title": "Run iOS 27 as an App on Android",
       "score": 85,
-      "reason": "文章具有技术深度，与AI领域高度相关，且内容原创性强。",
+      "reason": "文章内容具有技术深度和实用价值，适合移动开发者参考。",
       "source": "hackernews",
-      "category": "ai-agent"
+      "category": "android"
     },
     {
-      "id": "hn-50828791",
-      "title": "How much water and electricity does AI use?",
+      "id": "hn-50835942",
+      "title": "Apple tests locking iPhone apps over missed device payments",
       "score": 85,
-      "reason": "文章内容深度高，与AI技术相关，具有实用价值且数据详实。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50827884",
-      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-      "score": 85,
-      "reason": "文章探讨了开源软件在欧洲的增长趋势，具有深度和实用价值。",
-      "source": "hackernews",
-      "category": "career"
-    },
-    {
-      "id": "hn-50825328",
-      "title": "Anthropic tries to block Claude from being used to crack security systems",
-      "score": 85,
-      "reason": "文章具有技术深度，探讨了 AI 在安全领域的实际应用和潜在风险，符合高质量、非标题党的要求。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50826435",
-      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "score": 85,
-      "reason": "文章内容专业且有深度，适合AI领域读者。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50822639",
-      "title": "SwiftCrossUI",
-      "score": 85,
-      "reason": "文章标题明确，内容与 iOS 开发相关，具有较高的技术深度和实用价值。",
+      "reason": "文章涉及苹果公司的重要测试，具有技术深度和时效性。",
       "source": "hackernews",
       "category": "ios"
     },
     {
-      "id": "hn-50822139",
-      "title": "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
-      "score": 85,
-      "reason": "文章具有深度，探讨了AI领域的未来趋势，符合高质量、非标题党的标准。",
+      "id": "hn-50842707",
+      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "score": 75,
+      "reason": "文章涉及 AI 行业的重要动态，具有深度和时效性，但缺乏具体技术细节。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50830140",
-      "title": "Google AI Ultra plan in eligible coding agents",
+      "id": "hn-50835309",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
       "score": 85,
-      "reason": "文章内容与AI技术深度相关，具有实用价值且来源可靠。",
+      "reason": "文章内容有深度，提供实用技术解决方案，非标题党。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5216285",
-      "title": "Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀",
-      "score": 85,
-      "reason": "文章内容有深度，适合对Rust编程语言感兴趣的读者。",
+      "id": "hn-50838361",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "score": 95,
+      "reason": "深度学习与生物技术的交叉研究，具有高技术深度和实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5230058",
+      "title": "The 36 Stratagems: Beyond the Final Page",
+      "score": 75,
+      "reason": "文章内容有深度，与职业发展相关，但与移动开发无关，适合收录在职业发展类别中。",
       "source": "devto",
-      "category": "android"
+      "category": "career"
     },
     {
-      "id": "devto-5218398",
-      "title": "What Actually Determines AI Agent Runtime",
+      "id": "devto-5218418",
+      "title": "Why my developer agent never runs tests, and the rules that keep it on task",
       "score": 85,
       "reason": "文章内容深度高，实用性强，与AI代理技术相关，非标题党。",
       "source": "devto",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50831338",
-      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-      "score": 95,
-      "reason": "文章内容专业且具有深度，对网络安全领域有重要实用价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50818260",
-      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "id": "devto-5207716",
+      "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
       "score": 85,
-      "reason": "文章内容专业且具有技术深度，适合AI/Agent领域读者。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50829443",
-      "title": "Anthropic announces Explore, a Claude artifacts app store",
-      "score": 85,
-      "reason": "文章与 AI 技术相关，具有深度和原创性，适合收录。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5152914",
-      "title": "Why Your Date Formatter Will Silently Print 2026 in January 2027",
-      "score": 85,
-      "reason": "文章内容有深度，实用性强，与移动开发直接相关，非标题党。",
+      "reason": "文章内容深度高，实用性强，与AI技术相关，符合收录标准。",
       "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50837317",
+      "title": "Unpatched Critical Vulnerabilities in Orjson",
+      "score": 85,
+      "reason": "文章内容专业且实用，对移动开发者有直接帮助，非标题党。",
+      "source": "hackernews",
       "category": "android"
     },
     {
-      "id": "devto-5178630",
-      "title": "One WebMCP Test Made Two Tool Calls. What Should the Report Count?",
+      "id": "hn-50837498",
+      "title": "Programming Vehicles in Games",
       "score": 85,
-      "reason": "文章具有技术深度，讨论了测试报告的准确性，对AI和测试开发人员有实用价值。",
+      "reason": "文章内容专业且有深度，适合目标读者群体。",
+      "source": "hackernews",
+      "category": "android"
+    },
+    {
+      "id": "hn-50847451",
+      "title": "Pretraining data can play a large role in misalignment",
+      "score": 85,
+      "reason": "文章内容深度高，与AI安全领域紧密相关，具有实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5210071",
+      "title": "Your agent passed every check — because your checks never ran",
+      "score": 85,
+      "reason": "文章内容有深度，与AI代理技术相关，提供实用见解，非标题党。",
       "source": "devto",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5216749",
-      "title": "C# 15 Unpacked: Popping the Hood on Extension Indexers and Finding a Static Method",
+      "id": "hn-50814585",
+      "title": "OpenWrt: Changes to the Security Support Policy",
       "score": 85,
-      "reason": "文章内容专业且有深度，适合C#开发者学习。",
+      "reason": "文章内容专业且有深度，与AI/Agent领域相关，适合收录。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50847154",
+      "title": "A Show HN with 2 points and no comments got 60 cold emails",
+      "score": 75,
+      "reason": "文章内容具有深度，探讨了创业和商业机会，适合收录。",
+      "source": "hackernews",
+      "category": "side-hustle"
+    },
+    {
+      "id": "devto-5230869",
+      "title": "If You Had to Build a Website Today, What Would You Build — and Why?",
+      "score": 75,
+      "reason": "文章内容有价值，适合职业发展思考，但与移动开发无关。",
       "source": "devto",
       "category": "career"
+    },
+    {
+      "id": "hn-50846892",
+      "title": "Artex: AI autonomous penetration testing system",
+      "score": 85,
+      "reason": "文章标题清晰，内容与 AI 和网络安全相关，具有较高的技术深度和实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50842243",
+      "title": "CSS Wrapped 2026",
+      "score": 85,
+      "reason": "文章内容深度高，与移动开发相关，且具有实用价值。",
+      "source": "hackernews",
+      "category": "android"
+    },
+    {
+      "id": "hn-50842439",
+      "title": "Claude likes to silently change your contracts",
+      "score": 85,
+      "reason": "文章内容有深度，与AI安全相关，非标题党，适合收录。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5206200",
+      "title": "You don't have to want to be a developer to build something anymore 🛠️",
+      "score": 75,
+      "reason": "文章内容实用，适合初学者，但深度有限。",
+      "source": "devto",
+      "category": "side-hustle"
+    },
+    {
+      "id": "devto-5233223",
+      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
+      "score": 75,
+      "reason": "文章与AI技术相关，具有深度和实用价值，但互动数据较低。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5214815",
+      "title": "Do Hackathons Still Make Sense in the AI Era?",
+      "score": 85,
+      "reason": "文章具有深度，探讨了AI对黑客松的影响，提供了有价值的见解。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5178639",
+      "title": "Write Human Feedback to an MLflow Trace from TypeScript and Read It Back",
+      "score": 85,
+      "reason": "文章内容专业且实用，提供了具体的技术实现方法。",
+      "source": "devto",
+      "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-50826766",
-      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-      "score": 20,
-      "reason": "标题党：标题具有误导性，内容与移动开发无关，深度不足。",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50825765",
-      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "id": "hn-50817238",
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
       "score": 65,
       "reason": "分数 65 < 75",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "hn-50829626",
-      "title": "The Last Boring Slide",
+      "id": "hn-50847856",
+      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
       "score": 65,
       "reason": "分数 65 < 75",
       "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-5227903",
+      "title": "What's one thing you're figuring out this week? #02",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "devto",
       "method": "llm"
     }
   ]

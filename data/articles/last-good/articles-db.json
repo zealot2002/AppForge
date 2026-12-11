@@ -1,18 +1,642 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-10T02:38:26.394Z",
+  "exportedAt": "2026-12-11T05:29:49.790Z",
   "articles": [
+    {
+      "id": "hn-50847451",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-safety",
+        "data-quality",
+        "llms",
+        "misalignment",
+        "pretraining"
+      ],
+      "title": {
+        "zh": "预训练数据在 misalignment 中的重要作用",
+        "en": "Pretraining data can play a large role in misalignment"
+      },
+      "summary": {
+        "zh": "文章探讨了预训练数据在AI模型对齐问题中的重要作用，强调了数据质量对模型行为的影响。",
+        "en": "The article discusses the significant role of pretraining data in AI model alignment, emphasizing the impact of data quality on model behavior."
+      },
+      "publishedAt": "2026-12-11T01:42:06.000Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI安全领域紧密相关，具有实用价值。",
+      "hotScore": 381.6,
+      "metrics": {
+        "stars": 102,
+        "comments": 72,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50847154",
+      "url": "https://eskibars.github.io/eskibars/HN-50694644/",
+      "source": "hackernews",
+      "category": "side-hustle",
+      "tags": [
+        "cold-emails",
+        "entrepreneurship",
+        "hn",
+        "productivity"
+      ],
+      "title": {
+        "zh": "一个只有两点且没有评论的 Show HN 贴子收到了 60 封冷邮件",
+        "en": "A Show HN with 2 points and no comments got 60 cold emails"
+      },
+      "summary": {
+        "zh": "一个只有两点且没有评论的 Show HN 贴子收到了 60 封冷邮件，文章探讨了如何通过简单的帖子获得大量商业机会。",
+        "en": "A Show HN post with only two points and no comments received 60 cold emails, exploring how simple posts can lead to significant business opportunities."
+      },
+      "publishedAt": "2026-12-11T01:00:30.000Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容具有深度，探讨了创业和商业机会，适合收录。",
+      "hotScore": 259.2,
+      "metrics": {
+        "stars": 84,
+        "comments": 44,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50846892",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "autonomous",
+        "github",
+        "penetration-testing",
+        "security"
+      ],
+      "title": {
+        "zh": "Artex: AI autonomous penetration testing system",
+        "en": "Artex: AI autonomous penetration testing system"
+      },
+      "summary": {
+        "zh": "Artex 是一个 AI 自主渗透测试系统，旨在通过自动化手段提升网络安全评估的效率和准确性。",
+        "en": "Artex is an AI autonomous penetration testing system designed to enhance the efficiency and accuracy of cybersecurity assessments through automation."
+      },
+      "publishedAt": "2026-12-11T00:31:36.000Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章标题清晰，内容与 AI 和网络安全相关，具有较高的技术深度和实用价值。",
+      "hotScore": 200.4,
+      "metrics": {
+        "stars": 83,
+        "comments": 28,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5233223",
+      "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "challenge",
+        "devto",
+        "sdk",
+        "smartspectra"
+      ],
+      "title": {
+        "zh": "祝贺Presage SmartSpectra SDK挑战赛获奖者！",
+        "en": "Congrats to the Presage SmartSpectra SDK Challenge Winners!"
+      },
+      "summary": {
+        "zh": "宣布了Presage SmartSpectra SDK挑战赛的获奖者。",
+        "en": "Announcing the winners of the Presage SmartSpectra SDK Challenge!"
+      },
+      "publishedAt": "2026-12-10T19:42:55Z",
+      "date": "2026-12-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章与AI技术相关，具有深度和实用价值，但互动数据较低。",
+      "hotScore": 147.6,
+      "metrics": {
+        "stars": 34,
+        "comments": 7,
+        "favorites": 34
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50842707",
+      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "deepseek",
+        "ipo",
+        "shanghai",
+        "valuation"
+      ],
+      "title": {
+        "zh": "DeepSeek 据报寻求在上海 IPO 2500 亿美元估值",
+        "en": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO"
+      },
+      "summary": {
+        "zh": "据报道，DeepSeek 公司计划在上海进行 IPO，并寻求 2500 亿美元的估值。",
+        "en": "Reportedly, DeepSeek plans an IPO in Shanghai seeking a $250B valuation."
+      },
+      "publishedAt": "2026-12-10T19:11:45.000Z",
+      "date": "2026-12-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章涉及 AI 行业的重要动态，具有深度和时效性，但缺乏具体技术细节。",
+      "hotScore": 1123.2,
+      "metrics": {
+        "stars": 339,
+        "comments": 199,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50842439",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "claudeforai",
+        "contract",
+        "ml",
+        "security"
+      ],
+      "title": {
+        "zh": "Claude likes to silently change your contracts",
+        "en": "Claude likes to silently change your contracts"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了Claude AI在合同中的潜在风险，可能对AI安全领域的研究者有参考价值。",
+        "en": "This article discusses the potential risks of Claude AI in contracts, which may be valuable for researchers in the field of AI security."
+      },
+      "publishedAt": "2026-12-10T18:55:46.000Z",
+      "date": "2026-12-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI安全相关，非标题党，适合收录。",
+      "hotScore": 180,
+      "metrics": {
+        "stars": 90,
+        "comments": 20,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50842243",
+      "url": "https://developer.chrome.com/blog/css-wrapped-2026",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "browser",
+        "chrome",
+        "css",
+        "developer",
+        "web"
+      ],
+      "title": {
+        "zh": "CSS Wrapped 2026",
+        "en": "CSS Wrapped 2026"
+      },
+      "summary": {
+        "zh": "CSS Wrapped 2026 是一篇关于 Chrome 浏览器中 CSS 新特性的文章，适合开发者了解最新技术趋势。",
+        "en": "CSS Wrapped 2026 is an article about new CSS features in Chrome browser, suitable for developers to understand the latest technology trends."
+      },
+      "publishedAt": "2026-12-10T18:42:38.000Z",
+      "date": "2026-12-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与移动开发相关，且具有实用价值。",
+      "hotScore": 198,
+      "metrics": {
+        "stars": 81,
+        "comments": 28,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50841026",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "google-ai",
+        "innovation",
+        "model-research",
+        "transcription"
+      ],
+      "title": {
+        "zh": "Gemini Transcribe 1",
+        "en": "Gemini Transcribe 1"
+      },
+      "summary": {
+        "zh": "谷歌发布Gemini Transcribe 1模型，专注于语音转文本技术。",
+        "en": "Google releases Gemini Transcribe 1 model, focusing on speech-to-text technology."
+      },
+      "publishedAt": "2026-12-10T17:17:34.000Z",
+      "date": "2026-12-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且具有技术深度，与AI领域高度相关。",
+      "hotScore": 1476,
+      "metrics": {
+        "stars": 465,
+        "comments": 255,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50838361",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai research",
+        "biotechnology",
+        "cell biology",
+        "deep learning",
+        "protein folding"
+      ],
+      "title": {
+        "zh": "AlphaFold Kinome: 绘制细胞内部连接",
+        "en": "AlphaFold Kinome: Mapping the internal wiring of the cell"
+      },
+      "summary": {
+        "zh": "AlphaFold Kinome 项目利用深度学习技术绘制细胞内部信号传导的复杂网络，为生物学研究提供新工具。",
+        "en": "The AlphaFold Kinome project uses deep learning to map the complex network of intracellular signal transduction, providing a new tool for biological research."
+      },
+      "publishedAt": "2026-12-10T14:04:16.000Z",
+      "date": "2026-12-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 95,
+      "aiReason": "深度学习与生物技术的交叉研究，具有高技术深度和实用价值。",
+      "hotScore": 506.4,
+      "metrics": {
+        "stars": 284,
+        "comments": 46,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50837498",
+      "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "ai",
+        "development",
+        "gaming",
+        "mobile",
+        "programming",
+        "vehicles"
+      ],
+      "title": {
+        "zh": "编程游戏中的车辆",
+        "en": "Programming Vehicles in Games"
+      },
+      "summary": {
+        "zh": "本文探讨了在游戏中编程车辆的技术细节，适合对游戏开发和移动技术感兴趣的读者。",
+        "en": "This article explores the technical aspects of programming vehicles in games, suitable for readers interested in game development and mobile technology."
+      },
+      "publishedAt": "2026-12-10T12:48:51.000Z",
+      "date": "2026-12-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，适合目标读者群体。",
+      "hotScore": 399.6,
+      "metrics": {
+        "stars": 180,
+        "comments": 51,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50837317",
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "mobiledev",
+        "or",
+        "patching",
+        "security",
+        "vulnerabilities"
+      ],
+      "title": {
+        "zh": "Or中的未修复关键漏洞",
+        "en": "Unpatched Critical Vulnerabilities in Orjson"
+      },
+      "summary": {
+        "zh": "文章讨论了Or库中未修复的关键漏洞，对Android开发者有重要参考价值。",
+        "en": "The article discusses critical vulnerabilities in the Or library that remain unpatched, offering significant value to Android developers."
+      },
+      "publishedAt": "2026-12-10T12:32:16.000Z",
+      "date": "2026-12-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且实用，对移动开发者有直接帮助，非标题党。",
+      "hotScore": 411.6,
+      "metrics": {
+        "stars": 205,
+        "comments": 46,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5206200",
+      "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
+      "source": "devto",
+      "category": "side-hustle",
+      "tags": [
+        "beginner",
+        "build",
+        "coding",
+        "no-dev",
+        "podcast"
+      ],
+      "title": {
+        "zh": "You don't have to want to be a developer to build something anymore 🛠️",
+        "en": "You don't have to want to be a developer to build something anymore 🛠️"
+      },
+      "summary": {
+        "zh": "这篇文章讨论了如何在没有成为开发者的意愿下构建项目，特别是通过学习播客来学习编程。",
+        "en": "This article discusses how to build projects without the intention of becoming a developer, especially by learning coding through podcasts."
+      },
+      "publishedAt": "2026-12-10T12:21:02Z",
+      "date": "2026-12-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容实用，适合初学者，但深度有限。",
+      "hotScore": 154.8,
+      "metrics": {
+        "stars": 37,
+        "comments": 6,
+        "favorites": 37
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5230869",
+      "url": "https://dev.to/necoz/if-you-had-to-build-a-website-today-what-would-you-build-and-why-2lfd",
+      "source": "devto",
+      "category": "career",
+      "tags": [
+        "career-advice",
+        "innovation",
+        "productivity",
+        "web-development"
+      ],
+      "title": {
+        "zh": "如果今天必须构建一个网站，你会构建什么——以及为什么？",
+        "en": "If You Had to Build a Website Today, What Would You Build — and Why?"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了如果不受限制地构建网站，会选择构建什么以及原因，适合职业发展思考。",
+        "en": "The article explores what one would build and why if given free rein to create a website, suitable for career development thinking."
+      },
+      "publishedAt": "2026-12-10T11:04:48Z",
+      "date": "2026-12-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容有价值，适合职业发展思考，但与移动开发无关。",
+      "hotScore": 237.6,
+      "metrics": {
+        "stars": 50,
+        "comments": 16,
+        "favorites": 50
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50835942",
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "applock",
+        "ios",
+        "payments",
+        "security"
+      ],
+      "title": {
+        "zh": "Apple tests locking iPhone apps over missed device payments",
+        "en": "Apple tests locking iPhone apps over missed device payments"
+      },
+      "summary": {
+        "zh": "苹果测试通过设备付款失败锁定iPhone应用的功能。",
+        "en": "Apple tests locking iPhone apps over missed device payments."
+      },
+      "publishedAt": "2026-12-10T10:00:28.000Z",
+      "date": "2026-12-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章涉及苹果公司的重要测试，具有技术深度和时效性。",
+      "hotScore": 1254,
+      "metrics": {
+        "stars": 262,
+        "comments": 261,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5230058",
+      "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
+      "source": "devto",
+      "category": "career",
+      "tags": [
+        "business-strategy",
+        "decision-making",
+        "leadership",
+        "strategic-thinking"
+      ],
+      "title": {
+        "zh": "The 36 Stratagems: Beyond the Final Page",
+        "en": "The 36 Stratagems: Beyond the Final Page"
+      },
+      "summary": {
+        "zh": "本文探讨了《三十六计》在现代职场中的应用，为读者提供战略思维和领导力提升的见解。",
+        "en": "This article explores the application of The 36 Stratagems in modern workplaces, offering insights into strategic thinking and leadership development."
+      },
+      "publishedAt": "2026-12-10T09:36:13Z",
+      "date": "2026-12-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容有深度，与职业发展相关，但与移动开发无关，适合收录在职业发展类别中。",
+      "hotScore": 496.8,
+      "metrics": {
+        "stars": 100,
+        "comments": 38,
+        "favorites": 100
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50835309",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "android",
+        "google-wifi",
+        "hacking",
+        "technical-tips",
+        "troubleshooting"
+      ],
+      "title": {
+        "zh": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+        "en": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall"
+      },
+      "summary": {
+        "zh": "文章介绍了如何通过创意方法修复六个Google WiFi设备，展示了技术深度和实用价值。",
+        "en": "The article explains how to fix six Google WiFi devices using a creative approach, demonstrating technical depth and practical value."
+      },
+      "publishedAt": "2026-12-10T08:34:00.000Z",
+      "date": "2026-12-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，提供实用技术解决方案，非标题党。",
+      "hotScore": 558,
+      "metrics": {
+        "stars": 198,
+        "comments": 89,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5207716",
+      "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "agile",
+        "ai",
+        "software-quality",
+        "testing-strategies",
+        "unit-testing"
+      ],
+      "title": {
+        "zh": "More Tests, Less Confidence: Unit Testing in the AI Age",
+        "en": "More Tests, Less Confidence: Unit Testing in the AI Age"
+      },
+      "summary": {
+        "zh": "文章探讨了在AI时代进行单元测试的挑战和误区，强调了测试与置信度之间的反比关系。",
+        "en": "The article discusses the challenges and pitfalls of unit testing in the AI era, emphasizing the inverse relationship between testing and confidence."
+      },
+      "publishedAt": "2026-12-10T08:02:14Z",
+      "date": "2026-12-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，实用性强，与AI技术相关，符合收录标准。",
+      "hotScore": 464.4,
+      "metrics": {
+        "stars": 72,
+        "comments": 57,
+        "favorites": 72
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50833569",
+      "url": "https://github.com/tiann/iDroid",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "android-app",
+        "developer-tools",
+        "ios-emulation",
+        "technical-guide",
+        "xcode"
+      ],
+      "title": {
+        "zh": "在Android上运行iOS 27作为应用程序",
+        "en": "Run iOS 27 as an App on Android"
+      },
+      "summary": {
+        "zh": "本文介绍了如何在Android设备上运行iOS 27作为应用程序，涉及技术细节和步骤。",
+        "en": "This article explains how to run iOS 27 as an app on Android, covering technical details and steps."
+      },
+      "publishedAt": "2026-12-10T04:39:10.000Z",
+      "date": "2026-12-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容具有技术深度和实用价值，适合移动开发者参考。",
+      "hotScore": 1255.2,
+      "metrics": {
+        "stars": 509,
+        "comments": 179,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-50831338",
       "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "advisory",
-        "cisco",
-        "email",
-        "rce",
-        "security"
+        "hackernews"
       ],
       "title": {
         "zh": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
@@ -20,7 +644,7 @@
       },
       "summary": {
         "zh": "Cisco Secure Email Gateway 存在未经身份验证的 root 远程代码执行漏洞，目前正被积极利用。",
-        "en": "Cisco Secure Email Gateway has an unauthenticated root remote code execution vulnerability under active exploitation."
+        "en": "Cisco Secure Email Gateway 存在未经身份验证的 root 远程代码执行漏洞，目前正被积极利用。"
       },
       "publishedAt": "2026-12-10T00:10:33.000Z",
       "date": "2026-12-10",
@@ -28,10 +652,10 @@
       "curated": "ai",
       "aiScore": 95,
       "aiReason": "文章内容专业且具有深度，对网络安全领域有重要实用价值。",
-      "hotScore": 207.6,
+      "hotScore": 620.4,
       "metrics": {
-        "stars": 68,
-        "comments": 35,
+        "stars": 220,
+        "comments": 99,
         "favorites": 0
       },
       "archivedAt": null,
@@ -289,10 +913,9 @@
       "source": "devto",
       "category": "android",
       "tags": [
-        "concurrency",
-        "ownership",
+        "beginners",
+        "learning",
         "programming",
-        "programming-language",
         "rust"
       ],
       "title": {
@@ -301,7 +924,7 @@
       },
       "summary": {
         "zh": "本文介绍了Rust语言中的所有权和借用概念，适合想深入了解Rust编程语言的开发者。",
-        "en": "This article introduces Rust's ownership and borrowing concepts, suitable for developers looking to deepen their understanding of the Rust programming language."
+        "en": "Hoi hoi! 😸  Let's learn another tiny bit of Rust! 🍻  Last time, we learned who owns the cat and how..."
       },
       "publishedAt": "2026-12-09T15:24:26Z",
       "date": "2026-12-09",
@@ -309,11 +932,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，适合对Rust编程语言感兴趣的读者。",
-      "hotScore": 306,
+      "hotScore": 460.8,
       "metrics": {
-        "stars": 73,
-        "comments": 12,
-        "favorites": 73
+        "stars": 97,
+        "comments": 31,
+        "favorites": 97
       },
       "archivedAt": null,
       "archivedReason": null
@@ -349,6 +972,41 @@
         "stars": 488,
         "comments": 165,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5178639",
+      "url": "https://dev.to/gde/write-human-feedback-to-an-mlflow-trace-from-typescript-and-read-it-back-4696",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "data-tracking",
+        "feedback",
+        "machine-learning",
+        "mlflow",
+        "typescript"
+      ],
+      "title": {
+        "zh": "从TypeScript向MLflow跟踪写入人类反馈并读取回来",
+        "en": "Write Human Feedback to an MLflow Trace from TypeScript and Read It Back"
+      },
+      "summary": {
+        "zh": "本文介绍了如何使用TypeScript SDK向MLflow跟踪写入人类反馈并读取回来，适合对机器学习流程跟踪和TypeScript开发感兴趣的开发者。",
+        "en": "This article introduces how to write human feedback to an MLflow trace from TypeScript and read it back, suitable for developers interested in machine learning process tracking and TypeScript development."
+      },
+      "publishedAt": "2026-12-09T14:57:00Z",
+      "date": "2026-12-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且实用，提供了具体的技术实现方法。",
+      "hotScore": 118.8,
+      "metrics": {
+        "stars": 26,
+        "comments": 7,
+        "favorites": 26
       },
       "archivedAt": null,
       "archivedReason": null
@@ -394,19 +1052,15 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-trends",
-        "future-tech",
-        "intelligence-explosion",
-        "prediction",
-        "tech-analysis"
+        "hackernews"
       ],
       "title": {
         "zh": "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
-        "en": "Looks Like the Intelligence Explosion Will Happen in 2027 After All"
+        "en": "Looks like the intelligence explosion will happen in 2027 after all"
       },
       "summary": {
         "zh": "文章探讨了人工智能爆炸性增长的潜在时间线，并分析了相关趋势和预测。",
-        "en": "The article discusses the potential timeline for an intelligence explosion in AI and analyzes related trends and predictions."
+        "en": "文章探讨了人工智能爆炸性增长的潜在时间线，并分析了相关趋势和预测。"
       },
       "publishedAt": "2026-12-09T13:08:53.000Z",
       "date": "2026-12-09",
@@ -414,10 +1068,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度，探讨了AI领域的未来趋势，符合高质量、非标题党的标准。",
-      "hotScore": 379.2,
+      "hotScore": 1976.4,
       "metrics": {
-        "stars": 76,
-        "comments": 80,
+        "stars": 276,
+        "comments": 457,
         "favorites": 0
       },
       "archivedAt": null,
@@ -429,11 +1083,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-agents",
-        "devops",
-        "open-source",
-        "performance",
-        "runtime"
+        "ai",
+        "llm",
+        "productivity",
+        "programming"
       ],
       "title": {
         "zh": "What Actually Determines AI Agent Runtime",
@@ -441,7 +1094,7 @@
       },
       "summary": {
         "zh": "本文探讨了影响AI代理运行时间的关键因素，包括开源库审计和PR历史分析。",
-        "en": "This article explores the key factors that determine AI agent runtime, including auditing open-source repositories and analyzing PR history."
+        "en": "\"Hey, how long will it take you to audit twenty open source repositories against the PR history on..."
       },
       "publishedAt": "2026-12-09T09:06:38Z",
       "date": "2026-12-09",
@@ -449,11 +1102,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI代理技术相关，非标题党。",
-      "hotScore": 255.6,
+      "hotScore": 338.4,
       "metrics": {
-        "stars": 44,
-        "comments": 27,
-        "favorites": 44
+        "stars": 56,
+        "comments": 38,
+        "favorites": 56
       },
       "archivedAt": null,
       "archivedReason": null
@@ -518,11 +1171,82 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容有价值，与开发者社区建设相关，但与移动开发直接关联性不强。",
-      "hotScore": 482.4,
+      "hotScore": 525.6,
       "metrics": {
-        "stars": 88,
-        "comments": 46,
-        "favorites": 88
+        "stars": 94,
+        "comments": 52,
+        "favorites": 94
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5218418",
+      "url": "https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-automation",
+        "developer-agent",
+        "productivity",
+        "programming",
+        "qa",
+        "software-testing"
+      ],
+      "title": {
+        "zh": "我的开发者代理为何从不运行测试，以及保持其专注的规则",
+        "en": "Why my developer agent never runs tests, and the rules that keep it on task"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了开发者代理为何从不运行测试，以及如何通过规则来确保其任务执行。",
+        "en": "This article explores why a developer agent never runs tests and the rules that keep it on task."
+      },
+      "publishedAt": "2026-12-09T01:44:41Z",
+      "date": "2026-12-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，实用性强，与AI代理技术相关，非标题党。",
+      "hotScore": 489.6,
+      "metrics": {
+        "stars": 22,
+        "comments": 114,
+        "favorites": 22
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50814585",
+      "url": "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "firmware",
+        "network",
+        "openwrt",
+        "policy",
+        "security"
+      ],
+      "title": {
+        "zh": "OpenWrt: Changes to the Security Support Policy",
+        "en": "OpenWrt: Changes to the Security Support Policy"
+      },
+      "summary": {
+        "zh": "本文讨论了OpenWrt安全支持政策的变更，对网络安全和系统维护有重要意义。",
+        "en": "This article discusses changes to the OpenWrt security support policy, which is significant for network security and system maintenance."
+      },
+      "publishedAt": "2026-12-08T21:06:14.000Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，与AI/Agent领域相关，适合收录。",
+      "hotScore": 282,
+      "metrics": {
+        "stars": 133,
+        "comments": 34,
+        "favorites": 0
       },
       "archivedAt": null,
       "archivedReason": null
@@ -595,11 +1319,10 @@
       "source": "devto",
       "category": "career",
       "tags": [
-        "advent-calendar",
         "csharp",
-        "extension-indexers",
-        "programming",
-        "static-method"
+        "dotnet",
+        "microsoft",
+        "programming"
       ],
       "title": {
         "zh": "C# 15 Unpacked: Popping the Hood on Extension Indexers and Finding a Static Method",
@@ -607,7 +1330,7 @@
       },
       "summary": {
         "zh": "这篇文章深入探讨了C# 15的新特性，特别是扩展索引器和静态方法的发现，适合想要提升C#技能的开发者。",
-        "en": "This article delves into the new features of C# 15, focusing on extension indexers and discovering static methods, suitable for developers looking to enhance their C# skills."
+        "en": "This post is part of the 2026 C# Advent calendar: two C# posts a day, December 1–25.      All the..."
       },
       "publishedAt": "2026-12-08T18:44:19Z",
       "date": "2026-12-08",
@@ -615,11 +1338,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，适合C#开发者学习。",
-      "hotScore": 122.4,
+      "hotScore": 129.6,
       "metrics": {
-        "stars": 29,
+        "stars": 31,
         "comments": 5,
-        "favorites": 29
+        "favorites": 31
       },
       "archivedAt": null,
       "archivedReason": null
@@ -785,12 +1508,10 @@
       "source": "devto",
       "category": "android",
       "tags": [
-        "bug-fixing",
-        "date-formatter",
+        "debugging",
         "java",
         "programming",
-        "swift",
-        "unicode"
+        "webdev"
       ],
       "title": {
         "zh": "为什么你的日期格式化器会在2027年1月无声地打印2026年",
@@ -798,7 +1519,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了在2027年1月1日至3日期间，Java、Swift和Unicode LDML日期格式化器如何无声地输出2026年，并提供了如何捕获和修复此问题的方法。",
-        "en": "This article explores how Java, Swift, and Unicode LDML date formatters will silently output 2026 from January 1 to January 3, 2027, and provides methods to catch and fix this issue."
+        "en": "From January 1 to January 3, 2027, uppercase YYYY tokens in Java, Swift, and Unicode LDML formatters will quietly output 2026. Here is how to catch and fix it before code freeze."
       },
       "publishedAt": "2026-12-08T16:30:00Z",
       "date": "2026-12-08",
@@ -806,11 +1527,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，实用性强，与移动开发直接相关，非标题党。",
-      "hotScore": 165.6,
+      "hotScore": 226.8,
       "metrics": {
-        "stars": 21,
-        "comments": 25,
-        "favorites": 21
+        "stars": 29,
+        "comments": 34,
+        "favorites": 29
       },
       "archivedAt": null,
       "archivedReason": null
@@ -840,10 +1561,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，非标题党，有价值。",
-      "hotScore": 111.6,
+      "hotScore": 122.4,
       "metrics": {
         "stars": 23,
-        "comments": 8,
+        "comments": 11,
         "favorites": 23
       },
       "archivedAt": null,
@@ -922,10 +1643,9 @@
       "category": "ai-agent",
       "tags": [
         "ai",
-        "quality-assurance",
-        "reporting",
         "testing",
-        "webmcp"
+        "typescript",
+        "webdev"
       ],
       "title": {
         "zh": "一个WebMCP测试生成两个工具调用。报告应计数多少？",
@@ -933,7 +1653,7 @@
       },
       "summary": {
         "zh": "文章探讨了在WebMCP测试中，一个测试生成两个工具调用时，报告应如何计数的问题，涉及测试报告的准确性和质量保证。",
-        "en": "The article discusses how a WebMCP test generating two tool calls should be counted in the report, focusing on the accuracy of test reporting and quality assurance."
+        "en": "The HTML report had two green steps. I had written exactly one test. Both numbers were correct. The..."
       },
       "publishedAt": "2026-12-08T14:57:00Z",
       "date": "2026-12-08",
@@ -941,11 +1661,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度，讨论了测试报告的准确性，对AI和测试开发人员有实用价值。",
-      "hotScore": 144,
+      "hotScore": 154.8,
       "metrics": {
-        "stars": 23,
-        "comments": 17,
-        "favorites": 23
+        "stars": 24,
+        "comments": 19,
+        "favorites": 24
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1017,6 +1737,76 @@
       "archivedReason": null
     },
     {
+      "id": "devto-5214815",
+      "url": "https://dev.to/yonka/do-hackathons-still-make-sense-in-the-ai-era-4pba",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "competition",
+        "hackathon",
+        "innovation",
+        "technology"
+      ],
+      "title": {
+        "zh": "Do Hackathons Still Make Sense in the AI Era?",
+        "en": "Do Hackathons Still Make Sense in the AI Era?"
+      },
+      "summary": {
+        "zh": "文章探讨了AI时代黑客松的意义，讨论了竞赛应奖励的内容以及它们是否仍然有价值。",
+        "en": "The article reflects on how AI is changing hackathons, what competitions should reward, and whether they still make sense in the AI era."
+      },
+      "publishedAt": "2026-12-08T13:11:11Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，探讨了AI对黑客松的影响，提供了有价值的见解。",
+      "hotScore": 129.6,
+      "metrics": {
+        "stars": 20,
+        "comments": 16,
+        "favorites": 20
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5210071",
+      "url": "https://dev.to/tokenlat/your-agent-passed-every-check-because-your-checks-never-ran-3pi9",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "agent",
+        "ai",
+        "devops",
+        "quality-assurance",
+        "testing"
+      ],
+      "title": {
+        "zh": "Your agent passed every check — because your checks never ran",
+        "en": "Your agent passed every check — because your checks never ran"
+      },
+      "summary": {
+        "zh": "文章探讨了自动化测试中的陷阱，指出即使代理通过了所有检查，也可能因为检查从未真正运行而存在严重问题。",
+        "en": "The article explores pitfalls in automated testing, pointing out that even if an agent passes all checks, serious issues might exist because the checks were never actually run."
+      },
+      "publishedAt": "2026-12-08T13:00:00Z",
+      "date": "2026-12-08",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI代理技术相关，提供实用见解，非标题党。",
+      "hotScore": 298.8,
+      "metrics": {
+        "stars": 20,
+        "comments": 63,
+        "favorites": 20
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "devto-5214375",
       "url": "https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken",
       "source": "devto",
@@ -1041,11 +1831,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，探讨AI在编程中的应用边界，符合高质量标准。",
-      "hotScore": 388.8,
+      "hotScore": 417.6,
       "metrics": {
-        "stars": 42,
-        "comments": 66,
-        "favorites": 42
+        "stars": 45,
+        "comments": 71,
+        "favorites": 45
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1140,11 +1930,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与移动开发相关，且具有实用价值。",
-      "hotScore": 500.4,
+      "hotScore": 543.6,
       "metrics": {
-        "stars": 67,
-        "comments": 72,
-        "favorites": 67
+        "stars": 72,
+        "comments": 79,
+        "favorites": 72
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1174,11 +1964,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度，探讨AI在编程中的未来影响，与AI技术相关，非标题党。",
-      "hotScore": 1036.8,
+      "hotScore": 1278,
       "metrics": {
-        "stars": 131,
-        "comments": 157,
-        "favorites": 131
+        "stars": 150,
+        "comments": 205,
+        "favorites": 150
       },
       "archivedAt": null,
       "archivedReason": null
