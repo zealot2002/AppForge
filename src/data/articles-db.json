@@ -1,7 +1,463 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-11T05:29:49.790Z",
+  "exportedAt": "2026-12-12T05:22:56.511Z",
   "articles": [
+    {
+      "id": "devto-5214998",
+      "url": "https://dev.to/necoz/the-instructions-that-make-my-agent-behave-the-way-it-does-full-text-22ed",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "agent",
+        "ai",
+        "behavior",
+        "instructions",
+        "nlp"
+      ],
+      "title": {
+        "zh": "使我的代理行为如我所愿的指令",
+        "en": "The Instructions That Make My Agent Behave The Way It Does (Full Text)"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了如何通过指令使智能代理表现出特定行为，适合对AI代理开发感兴趣的开发者。",
+        "en": "This article explores how to make an AI agent behave in a specific way through instructions, suitable for developers interested in AI agent development."
+      },
+      "publishedAt": "2026-12-12T04:11:33Z",
+      "date": "2026-12-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI代理开发直接相关，非标题党。",
+      "hotScore": 104.4,
+      "metrics": {
+        "stars": 23,
+        "comments": 6,
+        "favorites": 23
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50859326",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-comparison",
+        "claude",
+        "cost-efficiency",
+        "gpt-6.3",
+        "intelligence"
+      ],
+      "title": {
+        "zh": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+        "en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
+      },
+      "summary": {
+        "zh": "文章比较了GPT-6.3 Astra和Claude Fable 5.2的性能和成本效率，指出Astra在性能上略逊一筹但成本更低。",
+        "en": "The article compares the performance and cost efficiency of GPT-6.3 Astra and Claude Fable 5.2, noting that Astra is slightly behind in performance but is more cost-effective."
+      },
+      "publishedAt": "2026-12-11T21:12:51.000Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容具有深度，提供了具体的技术比较和成本分析，非标题党。",
+      "hotScore": 927.6,
+      "metrics": {
+        "stars": 338,
+        "comments": 145,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50857431",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "ai-agent",
+        "gpt-6.3",
+        "language-model",
+        "openai"
+      ],
+      "title": {
+        "zh": "GPT-6.3 Astra",
+        "en": "GPT-6.3 Astra"
+      },
+      "summary": {
+        "zh": "介绍OpenAI最新发布的GPT-6.3 Astra模型，展示了其在自然语言处理方面的最新进展。",
+        "en": "Introduces OpenAI's newly released GPT-6.3 Astra model, showcasing its latest advancements in natural language processing."
+      },
+      "publishedAt": "2026-12-11T18:57:48.000Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI技术相关，具有实用价值且时效性强。",
+      "hotScore": 4110,
+      "metrics": {
+        "stars": 1277,
+        "comments": 716,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50857341",
+      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-technology",
+        "autonomous-driving",
+        "data-analysis",
+        "insurance",
+        "safety",
+        "waymo"
+      ],
+      "title": {
+        "zh": "What insurance claims say about Waymo safety",
+        "en": "What insurance claims say about Waymo safety"
+      },
+      "summary": {
+        "zh": "本文通过分析保险索赔数据来评估Waymo自动驾驶汽车的安全性，提供了对自动驾驶技术实际表现的深入见解。",
+        "en": "This article evaluates the safety of Waymo autonomous driving cars by analyzing insurance claim data, offering in-depth insights into the real-world performance of autonomous technology."
+      },
+      "publishedAt": "2026-12-11T18:51:46.000Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI技术相关，非标题党，提供实用价值。",
+      "hotScore": 914.4,
+      "metrics": {
+        "stars": 195,
+        "comments": 189,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50855968",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-research",
+        "evolution-strategies",
+        "fine-tuning",
+        "llm",
+        "reinforcement-learning"
+      ],
+      "title": {
+        "zh": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+        "en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning"
+      },
+      "summary": {
+        "zh": "本文探讨了在大规模下使用进化策略进行LLM微调的方法，超越了传统的强化学习方法。",
+        "en": "This article explores the use of evolution strategies for large-scale LLM fine-tuning beyond traditional reinforcement learning methods."
+      },
+      "publishedAt": "2026-12-11T17:12:56.000Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度和原创性，与AI领域高度相关，适合收录。",
+      "hotScore": 372,
+      "metrics": {
+        "stars": 193,
+        "comments": 39,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50855832",
+      "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "agent",
+        "ai",
+        "devops",
+        "kubernetes",
+        "nginx"
+      ],
+      "title": {
+        "zh": "我向我的代理请求了一个Kubernetes集群。它为我构建了Buubernetes",
+        "en": "I asked my agent for a Kubernetes cluster. It built me Buubernetes"
+      },
+      "summary": {
+        "zh": "文章探讨了如何使用AI代理构建Kubernetes集群，并集成了Nginx Gateway Fabric。",
+        "en": "The article explores how to build a Kubernetes cluster using an AI agent and integrate Nginx Gateway Fabric."
+      },
+      "publishedAt": "2026-12-11T17:03:34.000Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度和实用价值，与AI代理和Kubernetes相关，非标题党。",
+      "hotScore": 246,
+      "metrics": {
+        "stars": 55,
+        "comments": 50,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50854266",
+      "url": "https://github-unwrapped.netlify.app",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "animation",
+        "github",
+        "profile",
+        "storytelling",
+        "web"
+      ],
+      "title": {
+        "zh": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
+        "en": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login"
+      },
+      "summary": {
+        "zh": "GitHub Unwrapped 是一个将 GitHub 个人资料转化为动画故事的项目，无需登录即可查看。",
+        "en": "GitHub Unwrapped is a project that transforms GitHub profiles into animated stories without requiring login."
+      },
+      "publishedAt": "2026-12-11T15:19:34.000Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "具有创新性和技术深度，适合 AI/Agent 类别。",
+      "hotScore": 181.2,
+      "metrics": {
+        "stars": 55,
+        "comments": 32,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50852427",
+      "url": "https://cryptography-letter.ai",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "cryptography",
+        "research",
+        "security",
+        "technology"
+      ],
+      "title": {
+        "zh": "密码学研究人员声明",
+        "en": "A Statement from Cryptography Researchers"
+      },
+      "summary": {
+        "zh": "来自密码学研究人员的声明，讨论了当前加密技术的重要性及未来发展趋势。",
+        "en": "A statement from cryptography researchers discussing the importance of current encryption technologies and future trends."
+      },
+      "publishedAt": "2026-12-11T13:13:34.000Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且具有深度，与AI技术相关，适合收录。",
+      "hotScore": 883.2,
+      "metrics": {
+        "stars": 394,
+        "comments": 114,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50852005",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai policy",
+        "anthropic",
+        "llms",
+        "open source ai",
+        "trace act"
+      ],
+      "title": {
+        "zh": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+        "en": "Dario Amodei wants to destroy open LLMs through the TRACE Act?"
+      },
+      "summary": {
+        "zh": "本文讨论了Anthropic CEO Dario Amodei 对 TRACE 法案的看法，以及该法案可能对开源大型语言模型的影响。",
+        "en": "This article discusses Anthropic CEO Dario Amodei's views on the TRACE Act and its potential impact on open-source large language models."
+      },
+      "publishedAt": "2026-12-11T12:28:05.000Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容具有深度，探讨了AI政策对开源LLM的影响，符合高质量标准。",
+      "hotScore": 5598,
+      "metrics": {
+        "stars": 1902,
+        "comments": 921,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50850547",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-research",
+        "ai-risk",
+        "alignment",
+        "anthropic",
+        "risk-assessment"
+      ],
+      "title": {
+        "zh": "更新我们的 8 月风险报告中的对齐和 AI 研发风险评估",
+        "en": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+      },
+      "summary": {
+        "zh": "本文更新了 Anthropic 公司 8 月份风险报告中关于 AI 对齐和 AI 研发风险评估的内容。",
+        "en": "This article updates the alignment and AI R&D risk assessments from Anthropic's August Risk Report."
+      },
+      "publishedAt": "2026-12-11T09:13:04.000Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，与 AI 风险评估相关，适合 AI 策展。",
+      "hotScore": 531.6,
+      "metrics": {
+        "stars": 122,
+        "comments": 107,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5236300",
+      "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
+      "source": "devto",
+      "category": "career",
+      "tags": [
+        "competition",
+        "hackathon",
+        "programming",
+        "skills",
+        "winning"
+      ],
+      "title": {
+        "zh": "Losing a Hackathon Is Cheap: Study the Winners",
+        "en": "Losing a Hackathon Is Cheap: Study the Winners"
+      },
+      "summary": {
+        "zh": "本文分析了在黑客马拉松中失败的价值，建议学习获胜者的策略。",
+        "en": "This article analyzes the value of losing in hackathons and suggests learning from the winners."
+      },
+      "publishedAt": "2026-12-11T08:58:12Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与职业发展相关，非标题党。",
+      "hotScore": 219.6,
+      "metrics": {
+        "stars": 42,
+        "comments": 19,
+        "favorites": 42
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50850418",
+      "url": "https://openface.co/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-models",
+        "archive",
+        "computer-vision",
+        "deep-learning",
+        "open-source"
+      ],
+      "title": {
+        "zh": "OpenFace – A permanent archive for open-source AI models",
+        "en": "OpenFace – A permanent archive for open-source AI models"
+      },
+      "summary": {
+        "zh": "OpenFace 是一个永久存档开放源代码 AI 模型的平台，专注于人脸识别和表情分析技术。",
+        "en": "OpenFace is a permanent archive for open-source AI models, focusing on facial recognition and expression analysis technologies."
+      },
+      "publishedAt": "2026-12-11T08:57:01.000Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，与 AI 技术相关，适合收录。",
+      "hotScore": 1776,
+      "metrics": {
+        "stars": 940,
+        "comments": 180,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50848787",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "hacking",
+        "open-source",
+        "parenting",
+        "security"
+      ],
+      "title": {
+        "zh": "Is your son an open source AI hacker?",
+        "en": "Is your son an open source AI hacker?"
+      },
+      "summary": {
+        "zh": "文章探讨了如何引导孩子参与开源AI项目，涉及安全和伦理问题。",
+        "en": "The article discusses how to guide children to participate in open-source AI projects, covering security and ethical issues."
+      },
+      "publishedAt": "2026-12-11T05:00:21.000Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容有深度，与AI技术相关，但与移动开发无关，适合AI领域策展。",
+      "hotScore": 2035.2,
+      "metrics": {
+        "stars": 1111,
+        "comments": 195,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-50847451",
       "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
@@ -77,11 +533,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "autonomous",
-        "github",
-        "penetration-testing",
-        "security"
+        "hackernews"
       ],
       "title": {
         "zh": "Artex: AI autonomous penetration testing system",
@@ -89,7 +541,7 @@
       },
       "summary": {
         "zh": "Artex 是一个 AI 自主渗透测试系统，旨在通过自动化手段提升网络安全评估的效率和准确性。",
-        "en": "Artex is an AI autonomous penetration testing system designed to enhance the efficiency and accuracy of cybersecurity assessments through automation."
+        "en": "Artex 是一个 AI 自主渗透测试系统，旨在通过自动化手段提升网络安全评估的效率和准确性。"
       },
       "publishedAt": "2026-12-11T00:31:36.000Z",
       "date": "2026-12-11",
@@ -97,11 +549,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章标题清晰，内容与 AI 和网络安全相关，具有较高的技术深度和实用价值。",
-      "hotScore": 200.4,
+      "hotScore": 518.4,
       "metrics": {
-        "stars": 83,
-        "comments": 28,
+        "stars": 201,
+        "comments": 77,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5234445",
+      "url": "https://dev.to/copyleftdev/your-browser-agent-needs-the-password-your-llm-doesnt-1be3",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "browser",
+        "llm",
+        "rust",
+        "security",
+        "testing"
+      ],
+      "title": {
+        "zh": "Your browser agent needs the password. Your LLM doesn’t.",
+        "en": "Your browser agent needs the password. Your LLM doesn’t."
+      },
+      "summary": {
+        "zh": "本文探讨了如何使用 Rust 工作线程从保险库中填充密码，检查表单在发布前的状态，并测试模型所见内容。",
+        "en": "This article explores how to use a Rust worker to fill a password from a vault, check the live form before release, and test exactly what the model saw."
+      },
+      "publishedAt": "2026-12-10T21:55:48Z",
+      "date": "2026-12-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，技术实用性强，与 AI/Agent 相关，非标题党。",
+      "hotScore": 172.8,
+      "metrics": {
+        "stars": 20,
+        "comments": 28,
+        "favorites": 20
       },
       "archivedAt": null,
       "archivedReason": null
@@ -113,10 +600,8 @@
       "category": "ai-agent",
       "tags": [
         "ai",
-        "challenge",
-        "devto",
-        "sdk",
-        "smartspectra"
+        "devchallenge",
+        "presagechallenge"
       ],
       "title": {
         "zh": "祝贺Presage SmartSpectra SDK挑战赛获奖者！",
@@ -124,7 +609,7 @@
       },
       "summary": {
         "zh": "宣布了Presage SmartSpectra SDK挑战赛的获奖者。",
-        "en": "Announcing the winners of the Presage SmartSpectra SDK Challenge!"
+        "en": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge!  We asked you to..."
       },
       "publishedAt": "2026-12-10T19:42:55Z",
       "date": "2026-12-10",
@@ -132,11 +617,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章与AI技术相关，具有深度和实用价值，但互动数据较低。",
-      "hotScore": 147.6,
+      "hotScore": 244.8,
       "metrics": {
-        "stars": 34,
-        "comments": 7,
-        "favorites": 34
+        "stars": 58,
+        "comments": 10,
+        "favorites": 58
       },
       "archivedAt": null,
       "archivedReason": null
@@ -393,11 +878,10 @@
       "source": "devto",
       "category": "side-hustle",
       "tags": [
-        "beginner",
-        "build",
-        "coding",
-        "no-dev",
-        "podcast"
+        "ai",
+        "beginners",
+        "discuss",
+        "vibecoding"
       ],
       "title": {
         "zh": "You don't have to want to be a developer to build something anymore 🛠️",
@@ -405,7 +889,7 @@
       },
       "summary": {
         "zh": "这篇文章讨论了如何在没有成为开发者的意愿下构建项目，特别是通过学习播客来学习编程。",
-        "en": "This article discusses how to build projects without the intention of becoming a developer, especially by learning coding through podcasts."
+        "en": "Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used..."
       },
       "publishedAt": "2026-12-10T12:21:02Z",
       "date": "2026-12-10",
@@ -413,11 +897,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容实用，适合初学者，但深度有限。",
-      "hotScore": 154.8,
+      "hotScore": 201.6,
       "metrics": {
-        "stars": 37,
-        "comments": 6,
-        "favorites": 37
+        "stars": 46,
+        "comments": 10,
+        "favorites": 46
       },
       "archivedAt": null,
       "archivedReason": null
@@ -428,10 +912,8 @@
       "source": "devto",
       "category": "career",
       "tags": [
-        "career-advice",
-        "innovation",
-        "productivity",
-        "web-development"
+        "discuss",
+        "programming"
       ],
       "title": {
         "zh": "如果今天必须构建一个网站，你会构建什么——以及为什么？",
@@ -439,7 +921,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了如果不受限制地构建网站，会选择构建什么以及原因，适合职业发展思考。",
-        "en": "The article explores what one would build and why if given free rein to create a website, suitable for career development thinking."
+        "en": "Let's imagine you have a completely free hand to build a website.  . No pressure to monetize..."
       },
       "publishedAt": "2026-12-10T11:04:48Z",
       "date": "2026-12-10",
@@ -447,10 +929,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容有价值，适合职业发展思考，但与移动开发无关。",
-      "hotScore": 237.6,
+      "hotScore": 241.2,
       "metrics": {
         "stars": 50,
-        "comments": 16,
+        "comments": 17,
         "favorites": 50
       },
       "archivedAt": null,
@@ -497,10 +979,10 @@
       "source": "devto",
       "category": "career",
       "tags": [
-        "business-strategy",
-        "decision-making",
-        "leadership",
-        "strategic-thinking"
+        "ai",
+        "discuss",
+        "programming",
+        "writing"
       ],
       "title": {
         "zh": "The 36 Stratagems: Beyond the Final Page",
@@ -508,7 +990,7 @@
       },
       "summary": {
         "zh": "本文探讨了《三十六计》在现代职场中的应用，为读者提供战略思维和领导力提升的见解。",
-        "en": "This article explores the application of The 36 Stratagems in modern workplaces, offering insights into strategic thinking and leadership development."
+        "en": "The 36 Stratagems: Beyond the Final Page   An invitation from The Third Cup to readers who..."
       },
       "publishedAt": "2026-12-10T09:36:13Z",
       "date": "2026-12-10",
@@ -516,11 +998,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容有深度，与职业发展相关，但与移动开发无关，适合收录在职业发展类别中。",
-      "hotScore": 496.8,
+      "hotScore": 561.6,
       "metrics": {
-        "stars": 100,
-        "comments": 38,
-        "favorites": 100
+        "stars": 107,
+        "comments": 49,
+        "favorites": 107
       },
       "archivedAt": null,
       "archivedReason": null
@@ -566,11 +1048,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "agile",
         "ai",
-        "software-quality",
-        "testing-strategies",
-        "unit-testing"
+        "discuss",
+        "programming",
+        "testing"
       ],
       "title": {
         "zh": "More Tests, Less Confidence: Unit Testing in the AI Age",
@@ -578,7 +1059,7 @@
       },
       "summary": {
         "zh": "文章探讨了在AI时代进行单元测试的挑战和误区，强调了测试与置信度之间的反比关系。",
-        "en": "The article discusses the challenges and pitfalls of unit testing in the AI era, emphasizing the inverse relationship between testing and confidence."
+        "en": "Recently, I've seen a few posts about unit testing in the AI age, and I've also spoken with several..."
       },
       "publishedAt": "2026-12-10T08:02:14Z",
       "date": "2026-12-10",
@@ -586,11 +1067,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI技术相关，符合收录标准。",
-      "hotScore": 464.4,
+      "hotScore": 709.2,
       "metrics": {
-        "stars": 72,
-        "comments": 57,
-        "favorites": 72
+        "stars": 97,
+        "comments": 100,
+        "favorites": 97
       },
       "archivedAt": null,
       "archivedReason": null
@@ -932,11 +1413,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，适合对Rust编程语言感兴趣的读者。",
-      "hotScore": 460.8,
+      "hotScore": 518.4,
       "metrics": {
-        "stars": 97,
-        "comments": 31,
-        "favorites": 97
+        "stars": 102,
+        "comments": 42,
+        "favorites": 102
       },
       "archivedAt": null,
       "archivedReason": null
@@ -982,10 +1463,9 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "data-tracking",
-        "feedback",
-        "machine-learning",
+        "ai",
         "mlflow",
+        "observability",
         "typescript"
       ],
       "title": {
@@ -994,7 +1474,7 @@
       },
       "summary": {
         "zh": "本文介绍了如何使用TypeScript SDK向MLflow跟踪写入人类反馈并读取回来，适合对机器学习流程跟踪和TypeScript开发感兴趣的开发者。",
-        "en": "This article introduces how to write human feedback to an MLflow trace from TypeScript and read it back, suitable for developers interested in machine learning process tracking and TypeScript development."
+        "en": "I installed the TypeScript SDK, opened the MLflow example, and checked the method I wanted to..."
       },
       "publishedAt": "2026-12-09T14:57:00Z",
       "date": "2026-12-09",
@@ -1002,11 +1482,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且实用，提供了具体的技术实现方法。",
-      "hotScore": 118.8,
+      "hotScore": 122.4,
       "metrics": {
-        "stars": 26,
+        "stars": 27,
         "comments": 7,
-        "favorites": 26
+        "favorites": 27
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1102,11 +1582,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI代理技术相关，非标题党。",
-      "hotScore": 338.4,
+      "hotScore": 352.8,
       "metrics": {
-        "stars": 56,
-        "comments": 38,
-        "favorites": 56
+        "stars": 57,
+        "comments": 41,
+        "favorites": 57
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50819034",
+      "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "compute",
+        "efficiency",
+        "innovation",
+        "logarithms"
+      ],
+      "title": {
+        "zh": "Tensordyne is making AI more efficient using logarithms",
+        "en": "Tensordyne is making AI more efficient using logarithms"
+      },
+      "summary": {
+        "zh": "Tensordyne 公司正在利用对数技术提升人工智能计算的效率。",
+        "en": "Tensordyne is enhancing AI compute efficiency using logarithms."
+      },
+      "publishedAt": "2026-12-09T06:11:44.000Z",
+      "date": "2026-12-09",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容具有技术深度，与 AI 技术相关，且提供原创性见解。",
+      "hotScore": 166.8,
+      "metrics": {
+        "stars": 88,
+        "comments": 17,
+        "favorites": 0
       },
       "archivedAt": null,
       "archivedReason": null

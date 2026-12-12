@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-12-11T05:26:36.435Z",
-  "exportedAt": "2026-12-11T05:29:49.833Z",
+  "runAt": "2026-12-12T05:18:02.148Z",
+  "exportedAt": "2026-12-12T05:22:56.545Z",
   "sources": {
-    "devto": 21,
-    "hackernews": 19
+    "devto": 12,
+    "hackernews": 16
   },
   "sync": {
-    "inserted": 26,
+    "inserted": 16,
     "updated": 0,
-    "skipped_archived": 0,
+    "skipped_archived": 2,
     "skipped_stale": 1,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 13
+    "skipped_published": 9
   },
   "funnel": {
-    "candidates": 40,
-    "evaluated": 40,
+    "candidates": 28,
+    "evaluated": 28,
     "hardFiltered": null,
-    "llmJudged": 26,
-    "published": 253,
-    "publishedThisRun": 23,
-    "rejected": 3,
-    "rejectedTotal": 228,
-    "passRate": 57.5,
+    "llmJudged": 16,
+    "published": 268,
+    "publishedThisRun": 15,
+    "rejected": 1,
+    "rejectedTotal": 229,
+    "passRate": 53.6,
     "skipped": 0,
     "errors": 0
   },
@@ -141,213 +141,133 @@
   },
   "published": [
     {
-      "id": "hn-50841026",
-      "title": "Gemini Transcribe 1",
-      "score": 85,
-      "reason": "文章内容专业且具有技术深度，与AI领域高度相关。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50833569",
-      "title": "Run iOS 27 as an App on Android",
-      "score": 85,
-      "reason": "文章内容具有技术深度和实用价值，适合移动开发者参考。",
-      "source": "hackernews",
-      "category": "android"
-    },
-    {
-      "id": "hn-50835942",
-      "title": "Apple tests locking iPhone apps over missed device payments",
-      "score": 85,
-      "reason": "文章涉及苹果公司的重要测试，具有技术深度和时效性。",
-      "source": "hackernews",
-      "category": "ios"
-    },
-    {
-      "id": "hn-50842707",
-      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "id": "hn-50852005",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "score": 75,
-      "reason": "文章涉及 AI 行业的重要动态，具有深度和时效性，但缺乏具体技术细节。",
+      "reason": "文章内容具有深度，探讨了AI政策对开源LLM的影响，符合高质量标准。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50835309",
-      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "id": "hn-50857431",
+      "title": "GPT-6.3 Astra",
       "score": 85,
-      "reason": "文章内容有深度，提供实用技术解决方案，非标题党。",
+      "reason": "文章内容深度高，与AI技术相关，具有实用价值且时效性强。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50838361",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "score": 95,
-      "reason": "深度学习与生物技术的交叉研究，具有高技术深度和实用价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5230058",
-      "title": "The 36 Stratagems: Beyond the Final Page",
+      "id": "hn-50848787",
+      "title": "Is your son an open source AI hacker?",
       "score": 75,
-      "reason": "文章内容有深度，与职业发展相关，但与移动开发无关，适合收录在职业发展类别中。",
+      "reason": "文章内容有深度，与AI技术相关，但与移动开发无关，适合AI领域策展。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50850418",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "score": 85,
+      "reason": "文章内容专业且有深度，与 AI 技术相关，适合收录。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50859326",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "score": 85,
+      "reason": "文章内容具有深度，提供了具体的技术比较和成本分析，非标题党。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50857341",
+      "title": "What insurance claims say about Waymo safety",
+      "score": 85,
+      "reason": "文章内容有深度，与AI技术相关，非标题党，提供实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50852427",
+      "title": "A Statement from Cryptography Researchers",
+      "score": 85,
+      "reason": "文章内容专业且具有深度，与AI技术相关，适合收录。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50850547",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "score": 85,
+      "reason": "文章内容专业且有深度，与 AI 风险评估相关，适合 AI 策展。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50855968",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "score": 85,
+      "reason": "文章具有深度和原创性，与AI领域高度相关，适合收录。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50855832",
+      "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+      "score": 85,
+      "reason": "文章具有技术深度和实用价值，与AI代理和Kubernetes相关，非标题党。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5236300",
+      "title": "Losing a Hackathon Is Cheap: Study the Winners",
+      "score": 85,
+      "reason": "文章内容有深度，与职业发展相关，非标题党。",
       "source": "devto",
       "category": "career"
     },
     {
-      "id": "devto-5218418",
-      "title": "Why my developer agent never runs tests, and the rules that keep it on task",
+      "id": "hn-50854266",
+      "title": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
       "score": 85,
-      "reason": "文章内容深度高，实用性强，与AI代理技术相关，非标题党。",
+      "reason": "具有创新性和技术深度，适合 AI/Agent 类别。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5234445",
+      "title": "Your browser agent needs the password. Your LLM doesn’t.",
+      "score": 85,
+      "reason": "文章内容有深度，技术实用性强，与 AI/Agent 相关，非标题党。",
       "source": "devto",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5207716",
-      "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
+      "id": "hn-50819034",
+      "title": "Tensordyne is making AI more efficient using logarithms",
       "score": 85,
-      "reason": "文章内容深度高，实用性强，与AI技术相关，符合收录标准。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50837317",
-      "title": "Unpatched Critical Vulnerabilities in Orjson",
-      "score": 85,
-      "reason": "文章内容专业且实用，对移动开发者有直接帮助，非标题党。",
-      "source": "hackernews",
-      "category": "android"
-    },
-    {
-      "id": "hn-50837498",
-      "title": "Programming Vehicles in Games",
-      "score": 85,
-      "reason": "文章内容专业且有深度，适合目标读者群体。",
-      "source": "hackernews",
-      "category": "android"
-    },
-    {
-      "id": "hn-50847451",
-      "title": "Pretraining data can play a large role in misalignment",
-      "score": 85,
-      "reason": "文章内容深度高，与AI安全领域紧密相关，具有实用价值。",
+      "reason": "文章内容具有技术深度，与 AI 技术相关，且提供原创性见解。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5210071",
-      "title": "Your agent passed every check — because your checks never ran",
+      "id": "devto-5214998",
+      "title": "The Instructions That Make My Agent Behave The Way It Does (Full Text)",
       "score": 85,
-      "reason": "文章内容有深度，与AI代理技术相关，提供实用见解，非标题党。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50814585",
-      "title": "OpenWrt: Changes to the Security Support Policy",
-      "score": 85,
-      "reason": "文章内容专业且有深度，与AI/Agent领域相关，适合收录。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50847154",
-      "title": "A Show HN with 2 points and no comments got 60 cold emails",
-      "score": 75,
-      "reason": "文章内容具有深度，探讨了创业和商业机会，适合收录。",
-      "source": "hackernews",
-      "category": "side-hustle"
-    },
-    {
-      "id": "devto-5230869",
-      "title": "If You Had to Build a Website Today, What Would You Build — and Why?",
-      "score": 75,
-      "reason": "文章内容有价值，适合职业发展思考，但与移动开发无关。",
-      "source": "devto",
-      "category": "career"
-    },
-    {
-      "id": "hn-50846892",
-      "title": "Artex: AI autonomous penetration testing system",
-      "score": 85,
-      "reason": "文章标题清晰，内容与 AI 和网络安全相关，具有较高的技术深度和实用价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50842243",
-      "title": "CSS Wrapped 2026",
-      "score": 85,
-      "reason": "文章内容深度高，与移动开发相关，且具有实用价值。",
-      "source": "hackernews",
-      "category": "android"
-    },
-    {
-      "id": "hn-50842439",
-      "title": "Claude likes to silently change your contracts",
-      "score": 85,
-      "reason": "文章内容有深度，与AI安全相关，非标题党，适合收录。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5206200",
-      "title": "You don't have to want to be a developer to build something anymore 🛠️",
-      "score": 75,
-      "reason": "文章内容实用，适合初学者，但深度有限。",
-      "source": "devto",
-      "category": "side-hustle"
-    },
-    {
-      "id": "devto-5233223",
-      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
-      "score": 75,
-      "reason": "文章与AI技术相关，具有深度和实用价值，但互动数据较低。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5214815",
-      "title": "Do Hackathons Still Make Sense in the AI Era?",
-      "score": 85,
-      "reason": "文章具有深度，探讨了AI对黑客松的影响，提供了有价值的见解。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5178639",
-      "title": "Write Human Feedback to an MLflow Trace from TypeScript and Read It Back",
-      "score": 85,
-      "reason": "文章内容专业且实用，提供了具体的技术实现方法。",
+      "reason": "文章内容深度高，与AI代理开发直接相关，非标题党。",
       "source": "devto",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-50817238",
-      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "id": "hn-50855390",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
       "score": 65,
       "reason": "分数 65 < 75",
       "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50847856",
-      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
-      "id": "devto-5227903",
-      "title": "What's one thing you're figuring out this week? #02",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "devto",
       "method": "llm"
     }
   ]
