@@ -1,7 +1,498 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-12T05:22:56.511Z",
+  "exportedAt": "2026-12-13T04:02:07.129Z",
   "articles": [
+    {
+      "id": "hn-50871734",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "hdd",
+        "prices",
+        "seagate",
+        "supply-chain",
+        "technology"
+      ],
+      "title": {
+        "zh": "Seagate 售出明年所有硬盘供应，提高价格以测试需求",
+        "en": "Seagate has sold out all of next years HDD supply, raising prices to test demand"
+      },
+      "summary": {
+        "zh": "Seagate 已售出明年所有硬盘供应，并提高价格以测试需求，利润大幅增长。",
+        "en": "Seagate has sold out all of next year's HDD supply and raised prices to test demand, with margins surging from 20% to 60%."
+      },
+      "publishedAt": "2026-12-13T01:05:38.000Z",
+      "date": "2026-12-13",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章提供深度行业分析，与职业发展相关，非标题党。",
+      "hotScore": 276,
+      "metrics": {
+        "stars": 83,
+        "comments": 49,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50871407",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "development",
+        "install",
+        "mobile",
+        "pwa",
+        "web"
+      ],
+      "title": {
+        "zh": "安装PWA变得更容易",
+        "en": "Installing PWA just became way easier"
+      },
+      "summary": {
+        "zh": "这篇文章介绍了如何更轻松地安装PWA，对移动开发者有实用价值。",
+        "en": "This article introduces how to install PWA more easily, offering practical value for mobile developers."
+      },
+      "publishedAt": "2026-12-13T00:21:40.000Z",
+      "date": "2026-12-13",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "内容与移动开发相关，具有技术深度和实用价值。",
+      "hotScore": 192,
+      "metrics": {
+        "stars": 88,
+        "comments": 24,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50870672",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "lean",
+        "mathematics",
+        "proof",
+        "riemann-hypothesis"
+      ],
+      "title": {
+        "zh": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+        "en": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"
+      },
+      "summary": {
+        "zh": "OpenAI 完成了对扩展黎曼假设的证明，并通过 Lean 检查。",
+        "en": "OpenAI has completed a proof of the Extended Riemann Hypothesis and passed Lean checks."
+      },
+      "publishedAt": "2026-12-12T22:48:46.000Z",
+      "date": "2026-12-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 95,
+      "aiReason": "文章内容具有高原创性和技术深度，对 AI 和数学领域有重要意义。",
+      "hotScore": 751.2,
+      "metrics": {
+        "stars": 227,
+        "comments": 133,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50869920",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-research",
+        "mathematics",
+        "openai",
+        "proof",
+        "schunuel-conjecture"
+      ],
+      "title": {
+        "zh": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+        "en": "OpenAI claims a proof of Schanuel's conjecture [pdf]"
+      },
+      "summary": {
+        "zh": "OpenAI 宣布在数学领域取得重大突破，声称证明了Schunuel猜想。",
+        "en": "OpenAI claims a significant breakthrough in mathematics by proving Schunuel's conjecture."
+      },
+      "publishedAt": "2026-12-12T21:35:37.000Z",
+      "date": "2026-12-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 95,
+      "aiReason": "文章内容具有高原创性和技术深度，对AI研究领域具有重要价值。",
+      "hotScore": 387.6,
+      "metrics": {
+        "stars": 113,
+        "comments": 70,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50869544",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-models",
+        "business",
+        "openai",
+        "revenue",
+        "technology"
+      ],
+      "title": {
+        "zh": "OpenAI reportedly sees major revenue slowdown",
+        "en": "OpenAI reportedly sees major revenue slowdown"
+      },
+      "summary": {
+        "zh": "报道称OpenAI的收入增长出现显著放缓，这对其未来的新模型发布至关重要。",
+        "en": "Reportedly, OpenAI is experiencing a major slowdown in revenue growth, which is crucial for its future new model launches."
+      },
+      "publishedAt": "2026-12-12T21:00:02.000Z",
+      "date": "2026-12-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容与AI技术发展相关，具有深度和时效性，非标题党。",
+      "hotScore": 634.8,
+      "metrics": {
+        "stars": 145,
+        "comments": 128,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50868134",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "source": "hackernews",
+      "category": "side-hustle",
+      "tags": [
+        "hardware-hacking",
+        "home-automation",
+        "i2c",
+        "ikea",
+        "iot"
+      ],
+      "title": {
+        "zh": "Show HN: 通过写入传感器 I²C 总线修复 IKEA 锁定的空气监测器",
+        "en": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus"
+      },
+      "summary": {
+        "zh": "作者通过向 IKEA 空气监测器的传感器 I²C 总线写入数据，修复了其被锁定的状态。",
+        "en": "The author fixed a locked IKEA air monitor by writing to its sensor's I²C bus."
+      },
+      "publishedAt": "2026-12-12T18:35:46.000Z",
+      "date": "2026-12-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度和实用价值，适合对硬件黑客和智能家居感兴趣的读者。",
+      "hotScore": 196.8,
+      "metrics": {
+        "stars": 83,
+        "comments": 27,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50867875",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-research",
+        "conjecture",
+        "mathematics",
+        "number-theory",
+        "preprint"
+      ],
+      "title": {
+        "zh": "The abc conjecture [pdf]",
+        "en": "The abc conjecture [pdf]"
+      },
+      "summary": {
+        "zh": "本文探讨了著名的abc猜想，这是一篇数学预印本论文，对AI研究有重要意义。",
+        "en": "This article explores the famous abc conjecture, a mathematical preprint paper with significant implications for AI research."
+      },
+      "publishedAt": "2026-12-12T18:11:14.000Z",
+      "date": "2026-12-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 95,
+      "aiReason": "深度数学内容，对AI研究有实际价值，非标题党。",
+      "hotScore": 2347.2,
+      "metrics": {
+        "stars": 507,
+        "comments": 483,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50867196",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "gaming-technology",
+        "innovation",
+        "projection-mapping",
+        "tabletop-games"
+      ],
+      "title": {
+        "zh": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+        "en": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games"
+      },
+      "summary": {
+        "zh": "TableTop-Beamer 是一款利用投影映射技术为桌面游戏提供沉浸式体验的项目，展示了AI在游戏领域的创新应用。",
+        "en": "TableTop-Beamer is a project that uses projection mapping technology to provide an immersive experience for tabletop games, showcasing AI's innovative application in the gaming field."
+      },
+      "publishedAt": "2026-12-12T17:02:50.000Z",
+      "date": "2026-12-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI技术相关，具有实用价值且原创性强。",
+      "hotScore": 570,
+      "metrics": {
+        "stars": 298,
+        "comments": 59,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50866006",
+      "url": "https://github.com/dadanobel/ptolemy",
+      "source": "hackernews",
+      "category": "side-hustle",
+      "tags": [
+        "3d-acceleration",
+        "apple-silicon",
+        "emulator",
+        "macos",
+        "xcode"
+      ],
+      "title": {
+        "zh": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+        "en": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon"
+      },
+      "summary": {
+        "zh": "Ptolemy 是一个专为 Apple Silicon 设计的 3D 加速 Mac OS 9 和 X 模拟器。",
+        "en": "Ptolemy is a 3D-accelerated Mac OS 9 and X emulator designed for Apple Silicon."
+      },
+      "publishedAt": "2026-12-12T14:46:13.000Z",
+      "date": "2026-12-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度和实用价值，适合对模拟器和 Apple Silicon 技术感兴趣的读者。",
+      "hotScore": 252,
+      "metrics": {
+        "stars": 108,
+        "comments": 34,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5248059",
+      "url": "https://dev.to/hanzla/i-made-claude-play-chess-against-claude-and-one-of-them-trapped-its-own-king-c5k",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "ai-agent",
+        "chess",
+        "machine-learning",
+        "natural-language-processing"
+      ],
+      "title": {
+        "zh": "我让Claude与Claude下棋，其中一个将死了自己的国王",
+        "en": "I made Claude play chess against Claude and one of them trapped its own king"
+      },
+      "summary": {
+        "zh": "作者让两个Claude模型进行国际象棋对弈，其中一个模型意外地将自己的国王将死。",
+        "en": "The author made two Claude models play chess against each other, and one of them accidentally checkmated its own king."
+      },
+      "publishedAt": "2026-12-12T13:47:57Z",
+      "date": "2026-12-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容具有技术深度，探讨了AI模型的行为和决策过程，适合AI领域读者。",
+      "hotScore": 151.2,
+      "metrics": {
+        "stars": 35,
+        "comments": 7,
+        "favorites": 35
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50864434",
+      "url": "https://github.com/plainprince/pwb",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "distributed systems",
+        "github",
+        "networking",
+        "open-source",
+        "p2p",
+        "peer-to-peer"
+      ],
+      "title": {
+        "zh": "Show HN: Building a peer to peer 'internet'",
+        "en": "Show HN: Building a peer to peer \"internet\""
+      },
+      "summary": {
+        "zh": "这篇文章介绍了如何构建一个点对点的“互联网”，展示了分布式系统的设计和实现。",
+        "en": "This article introduces how to build a peer-to-peer 'internet', showcasing the design and implementation of distributed systems."
+      },
+      "publishedAt": "2026-12-12T10:35:10.000Z",
+      "date": "2026-12-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI/Agent相关，且来自Hacker News，具有较高的技术价值。",
+      "hotScore": 734.4,
+      "metrics": {
+        "stars": 222,
+        "comments": 130,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50864336",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "consumer-rights",
+        "privacy",
+        "subscription",
+        "trial"
+      ],
+      "title": {
+        "zh": "Apple Store subscription trial sign-ups",
+        "en": "Apple Store subscription trial sign-ups"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了Apple Store订阅试用服务的潜在隐私问题和消费者权益。",
+        "en": "This article discusses the potential privacy issues and consumer rights associated with Apple Store subscription trial services."
+      },
+      "publishedAt": "2026-12-12T10:14:16.000Z",
+      "date": "2026-12-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容具有深度，对iOS生态系统和消费者权益有实际价值。",
+      "hotScore": 1576.8,
+      "metrics": {
+        "stars": 471,
+        "comments": 281,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5246264",
+      "url": "https://dev.to/necoz/i-built-a-neuroplastic-ai-from-scratch-in-pure-python-no-pytorch-heres-how-it-learns-on-the-fly-5h26",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "deep-learning",
+        "neuroplastic",
+        "no-pytorch",
+        "python"
+      ],
+      "title": {
+        "zh": "我用纯Python从零构建神经可塑性AI（不使用PyTorch），这是它如何动态学习的。",
+        "en": "I Built a Neuroplastic AI from Scratch in Pure Python (No PyTorch). Here’s How It Learns on the Fly."
+      },
+      "summary": {
+        "zh": "作者从零开始用纯Python构建了一个神经可塑性AI，不使用PyTorch，并解释了其动态学习过程。",
+        "en": "The author built a neuroplastic AI from scratch using pure Python without PyTorch and explains how it learns on the fly."
+      },
+      "publishedAt": "2026-12-12T09:00:13Z",
+      "date": "2026-12-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，原创性强，与AI技术相关，适合收录。",
+      "hotScore": 136.8,
+      "metrics": {
+        "stars": 31,
+        "comments": 7,
+        "favorites": 31
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50863065",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-research",
+        "data-manipulation",
+        "deepfake",
+        "ethics",
+        "search-engine"
+      ],
+      "title": {
+        "zh": "Search smuggling: AI rigs its research to prove its point",
+        "en": "Search smuggling: AI rigs its research to prove its point"
+      },
+      "summary": {
+        "zh": "文章探讨了AI如何通过操纵研究数据来证明其观点，揭示了研究中的不诚实行为。",
+        "en": "The article explores how AI manipulates research data to prove its point, uncovering dishonest practices in research."
+      },
+      "publishedAt": "2026-12-12T06:09:21.000Z",
+      "date": "2026-12-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，探讨了AI研究中的伦理问题，适合AI领域读者。",
+      "hotScore": 1572,
+      "metrics": {
+        "stars": 710,
+        "comments": 200,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "devto-5214998",
       "url": "https://dev.to/necoz/the-instructions-that-make-my-agent-behave-the-way-it-does-full-text-22ed",
@@ -38,16 +529,82 @@
       "archivedReason": null
     },
     {
+      "id": "hn-50861338",
+      "url": "https://blog.railway.com/p/railway-websites",
+      "source": "hackernews",
+      "category": "side-hustle",
+      "tags": [
+        "free",
+        "hosting",
+        "railway",
+        "static-site",
+        "web-hosting"
+      ],
+      "title": {
+        "zh": "Railway Websites: host static sites for free",
+        "en": "Railway Websites: host static sites for free"
+      },
+      "summary": {
+        "zh": "介绍如何使用 Railway Websites 免费托管静态网站，适合希望低成本建立个人网站的读者。",
+        "en": "Introduces how to use Railway Websites to host static sites for free, suitable for readers looking to establish personal websites at low cost."
+      },
+      "publishedAt": "2026-12-12T00:43:59.000Z",
+      "date": "2026-12-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章提供实用且免费的技术解决方案，内容有价值且与移动开发间接相关（可通过移动端访问和管理）",
+      "hotScore": 133.2,
+      "metrics": {
+        "stars": 60,
+        "comments": 17,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50860741",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "deep-learning",
+        "google-cloud",
+        "machine-learning",
+        "tensorflow"
+      ],
+      "title": {
+        "zh": "What's new in TensorFlow 2.22",
+        "en": "What's new in TensorFlow 2.22"
+      },
+      "summary": {
+        "zh": "本文介绍了TensorFlow 2.22的新功能和改进，对AI开发者和研究人员有实用价值。",
+        "en": "This article introduces new features and improvements in TensorFlow 2.22, offering practical value for AI developers and researchers."
+      },
+      "publishedAt": "2026-12-11T23:26:07.000Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "内容深度高，与AI技术相关，非标题党，有价值。",
+      "hotScore": 376.8,
+      "metrics": {
+        "stars": 176,
+        "comments": 46,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-50859326",
       "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-comparison",
-        "claude",
-        "cost-efficiency",
-        "gpt-6.3",
-        "intelligence"
+        "hackernews"
       ],
       "title": {
         "zh": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
@@ -55,7 +612,7 @@
       },
       "summary": {
         "zh": "文章比较了GPT-6.3 Astra和Claude Fable 5.2的性能和成本效率，指出Astra在性能上略逊一筹但成本更低。",
-        "en": "The article compares the performance and cost efficiency of GPT-6.3 Astra and Claude Fable 5.2, noting that Astra is slightly behind in performance but is more cost-effective."
+        "en": "文章比较了GPT-6.3 Astra和Claude Fable 5.2的性能和成本效率，指出Astra在性能上略逊一筹但成本更低。"
       },
       "publishedAt": "2026-12-11T21:12:51.000Z",
       "date": "2026-12-11",
@@ -63,11 +620,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有深度，提供了具体的技术比较和成本分析，非标题党。",
-      "hotScore": 927.6,
+      "hotScore": 1443.6,
       "metrics": {
-        "stars": 338,
-        "comments": 145,
+        "stars": 504,
+        "comments": 233,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5242956",
+      "url": "https://dev.to/le_beltagy/your-ai-gateway-has-a-fallback-does-it-have-permission-3n6d",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-dev",
+        "ai-gateway",
+        "fallback",
+        "permissions",
+        "security"
+      ],
+      "title": {
+        "zh": "Your AI Gateway Has a Fallback. Does It Have Permission?",
+        "en": "Your AI Gateway Has a Fallback. Does It Have Permission?"
+      },
+      "summary": {
+        "zh": "文章探讨了AI网关在主模型超时时如何切换到备用模型，并讨论了备用模型是否具备必要的权限。",
+        "en": "The article discusses how an AI gateway switches to a backup model when the primary model times out and whether the backup model has the necessary permissions."
+      },
+      "publishedAt": "2026-12-11T20:59:05Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，适合AI开发者参考。",
+      "hotScore": 140.4,
+      "metrics": {
+        "stars": 24,
+        "comments": 15,
+        "favorites": 24
       },
       "archivedAt": null,
       "archivedReason": null
@@ -78,11 +670,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "ai-agent",
-        "gpt-6.3",
-        "language-model",
-        "openai"
+        "hackernews"
       ],
       "title": {
         "zh": "GPT-6.3 Astra",
@@ -90,7 +678,7 @@
       },
       "summary": {
         "zh": "介绍OpenAI最新发布的GPT-6.3 Astra模型，展示了其在自然语言处理方面的最新进展。",
-        "en": "Introduces OpenAI's newly released GPT-6.3 Astra model, showcasing its latest advancements in natural language processing."
+        "en": "介绍OpenAI最新发布的GPT-6.3 Astra模型，展示了其在自然语言处理方面的最新进展。"
       },
       "publishedAt": "2026-12-11T18:57:48.000Z",
       "date": "2026-12-11",
@@ -98,10 +686,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI技术相关，具有实用价值且时效性强。",
-      "hotScore": 4110,
+      "hotScore": 5551.2,
       "metrics": {
-        "stars": 1277,
-        "comments": 716,
+        "stars": 1719,
+        "comments": 969,
         "favorites": 0
       },
       "archivedAt": null,
@@ -149,11 +737,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-research",
-        "evolution-strategies",
-        "fine-tuning",
-        "llm",
-        "reinforcement-learning"
+        "hackernews"
       ],
       "title": {
         "zh": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
@@ -161,7 +745,7 @@
       },
       "summary": {
         "zh": "本文探讨了在大规模下使用进化策略进行LLM微调的方法，超越了传统的强化学习方法。",
-        "en": "This article explores the use of evolution strategies for large-scale LLM fine-tuning beyond traditional reinforcement learning methods."
+        "en": "本文探讨了在大规模下使用进化策略进行LLM微调的方法，超越了传统的强化学习方法。"
       },
       "publishedAt": "2026-12-11T17:12:56.000Z",
       "date": "2026-12-11",
@@ -169,10 +753,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度和原创性，与AI领域高度相关，适合收录。",
-      "hotScore": 372,
+      "hotScore": 418.8,
       "metrics": {
-        "stars": 193,
-        "comments": 39,
+        "stars": 223,
+        "comments": 42,
         "favorites": 0
       },
       "archivedAt": null,
@@ -214,6 +798,77 @@
       "archivedReason": null
     },
     {
+      "id": "devto-5233404",
+      "url": "https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-at-every-power-profile-1lo2",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "gemma 4",
+        "gpu performance",
+        "intel iris xe",
+        "llama.cpp",
+        "power profiles"
+      ],
+      "title": {
+        "zh": "Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile",
+        "en": "Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile"
+      },
+      "summary": {
+        "zh": "文章详细测试了Gemma 4 E2B模型在Intel Iris Xe GPU和CPU上的性能表现，分析了不同电源配置下的速度差异。",
+        "en": "The article thoroughly tests the performance of the Gemma 4 E2B model on the Intel Iris Xe GPU and CPU, analyzing speed differences under various power profiles."
+      },
+      "publishedAt": "2026-12-11T16:32:03Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，提供了详细的性能测试数据，符合高质量标准。",
+      "hotScore": 86.4,
+      "metrics": {
+        "stars": 20,
+        "comments": 4,
+        "favorites": 20
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5240765",
+      "url": "https://dev.to/necoz/the-research-colony-pheromones-genomes-and-negative-memory-1p2j",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-research",
+        "genomes",
+        "llms",
+        "negative-memory",
+        "neuroscience",
+        "pheromones"
+      ],
+      "title": {
+        "zh": "The Research Colony: Pheromones, Genomes, and Negative Memory",
+        "en": "The Research Colony: Pheromones, Genomes, and Negative Memory"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了气味、基因和负面记忆在LLM生成中的应用，具有一定的深度和原创性。",
+        "en": "This article explores the application of pheromones, genomes, and negative memory in LLM generation, offering a certain depth and originality."
+      },
+      "publishedAt": "2026-12-11T16:20:24Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，非标题党，与AI技术相关，适合收录。",
+      "hotScore": 176.4,
+      "metrics": {
+        "stars": 39,
+        "comments": 10,
+        "favorites": 39
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-50854266",
       "url": "https://github-unwrapped.netlify.app",
       "source": "hackernews",
@@ -249,16 +904,47 @@
       "archivedReason": null
     },
     {
+      "id": "devto-5178688",
+      "url": "https://dev.to/gde/which-parts-of-a-webmcp-tool-schema-reach-gemini-3j8i",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "api",
+        "gemini",
+        "schema",
+        "tooling",
+        "webmcp"
+      ],
+      "title": {
+        "zh": "WebMCP工具Schema中哪些部分会到达Gemini？",
+        "en": "Which Parts of a WebMCP Tool Schema Reach Gemini?"
+      },
+      "summary": {
+        "zh": "本文探讨了WebMCP工具的schema如何与Gemini交互，特别是关于路由类型定义的细节。",
+        "en": "This article explores how a WebMCP tool's schema interacts with Gemini, focusing on the details of route type definitions."
+      },
+      "publishedAt": "2026-12-11T14:58:00Z",
+      "date": "2026-12-11",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，适合AI/Agent领域读者。",
+      "hotScore": 108,
+      "metrics": {
+        "stars": 22,
+        "comments": 8,
+        "favorites": 22
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-50852427",
       "url": "https://cryptography-letter.ai",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "cryptography",
-        "research",
-        "security",
-        "technology"
+        "hackernews"
       ],
       "title": {
         "zh": "密码学研究人员声明",
@@ -266,7 +952,7 @@
       },
       "summary": {
         "zh": "来自密码学研究人员的声明，讨论了当前加密技术的重要性及未来发展趋势。",
-        "en": "A statement from cryptography researchers discussing the importance of current encryption technologies and future trends."
+        "en": "来自密码学研究人员的声明，讨论了当前加密技术的重要性及未来发展趋势。"
       },
       "publishedAt": "2026-12-11T13:13:34.000Z",
       "date": "2026-12-11",
@@ -274,10 +960,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且具有深度，与AI技术相关，适合收录。",
-      "hotScore": 883.2,
+      "hotScore": 1249.2,
       "metrics": {
-        "stars": 394,
-        "comments": 114,
+        "stars": 549,
+        "comments": 164,
         "favorites": 0
       },
       "archivedAt": null,
@@ -359,11 +1045,10 @@
       "source": "devto",
       "category": "career",
       "tags": [
-        "competition",
-        "hackathon",
-        "programming",
-        "skills",
-        "winning"
+        "ai",
+        "career",
+        "devjournal",
+        "hackathon"
       ],
       "title": {
         "zh": "Losing a Hackathon Is Cheap: Study the Winners",
@@ -371,7 +1056,7 @@
       },
       "summary": {
         "zh": "本文分析了在黑客马拉松中失败的价值，建议学习获胜者的策略。",
-        "en": "This article analyzes the value of losing in hackathons and suggests learning from the winners."
+        "en": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just..."
       },
       "publishedAt": "2026-12-11T08:58:12Z",
       "date": "2026-12-11",
@@ -379,11 +1064,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与职业发展相关，非标题党。",
-      "hotScore": 219.6,
+      "hotScore": 237.6,
       "metrics": {
-        "stars": 42,
-        "comments": 19,
-        "favorites": 42
+        "stars": 46,
+        "comments": 20,
+        "favorites": 46
       },
       "archivedAt": null,
       "archivedReason": null
@@ -394,11 +1079,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-models",
-        "archive",
-        "computer-vision",
-        "deep-learning",
-        "open-source"
+        "hackernews"
       ],
       "title": {
         "zh": "OpenFace – A permanent archive for open-source AI models",
@@ -406,7 +1087,7 @@
       },
       "summary": {
         "zh": "OpenFace 是一个永久存档开放源代码 AI 模型的平台，专注于人脸识别和表情分析技术。",
-        "en": "OpenFace is a permanent archive for open-source AI models, focusing on facial recognition and expression analysis technologies."
+        "en": "OpenFace 是一个永久存档开放源代码 AI 模型的平台，专注于人脸识别和表情分析技术。"
       },
       "publishedAt": "2026-12-11T08:57:01.000Z",
       "date": "2026-12-11",
@@ -414,10 +1095,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，与 AI 技术相关，适合收录。",
-      "hotScore": 1776,
+      "hotScore": 1846.8,
       "metrics": {
-        "stars": 940,
-        "comments": 180,
+        "stars": 990,
+        "comments": 183,
         "favorites": 0
       },
       "archivedAt": null,
@@ -429,11 +1110,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "hacking",
-        "open-source",
-        "parenting",
-        "security"
+        "hackernews"
       ],
       "title": {
         "zh": "Is your son an open source AI hacker?",
@@ -441,7 +1118,7 @@
       },
       "summary": {
         "zh": "文章探讨了如何引导孩子参与开源AI项目，涉及安全和伦理问题。",
-        "en": "The article discusses how to guide children to participate in open-source AI projects, covering security and ethical issues."
+        "en": "文章探讨了如何引导孩子参与开源AI项目，涉及安全和伦理问题。"
       },
       "publishedAt": "2026-12-11T05:00:21.000Z",
       "date": "2026-12-11",
@@ -449,10 +1126,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容有深度，与AI技术相关，但与移动开发无关，适合AI领域策展。",
-      "hotScore": 2035.2,
+      "hotScore": 2096.4,
       "metrics": {
-        "stars": 1111,
-        "comments": 195,
+        "stars": 1147,
+        "comments": 200,
         "favorites": 0
       },
       "archivedAt": null,
@@ -564,11 +1241,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "browser",
-        "llm",
+        "ai",
+        "opensource",
         "rust",
-        "security",
-        "testing"
+        "security"
       ],
       "title": {
         "zh": "Your browser agent needs the password. Your LLM doesn’t.",
@@ -576,7 +1252,7 @@
       },
       "summary": {
         "zh": "本文探讨了如何使用 Rust 工作线程从保险库中填充密码，检查表单在发布前的状态，并测试模型所见内容。",
-        "en": "This article explores how to use a Rust worker to fill a password from a vault, check the live form before release, and test exactly what the model saw."
+        "en": "How a Rust worker can fill a password from a vault, check the live form before release, and test exactly what the model saw."
       },
       "publishedAt": "2026-12-10T21:55:48Z",
       "date": "2026-12-10",
@@ -584,11 +1260,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，技术实用性强，与 AI/Agent 相关，非标题党。",
-      "hotScore": 172.8,
+      "hotScore": 198,
       "metrics": {
-        "stars": 20,
-        "comments": 28,
-        "favorites": 20
+        "stars": 21,
+        "comments": 34,
+        "favorites": 21
       },
       "archivedAt": null,
       "archivedReason": null
@@ -617,11 +1293,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章与AI技术相关，具有深度和实用价值，但互动数据较低。",
-      "hotScore": 244.8,
+      "hotScore": 259.2,
       "metrics": {
-        "stars": 58,
-        "comments": 10,
-        "favorites": 58
+        "stars": 59,
+        "comments": 13,
+        "favorites": 59
       },
       "archivedAt": null,
       "archivedReason": null
@@ -656,6 +1332,40 @@
       "metrics": {
         "stars": 339,
         "comments": 199,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50842627",
+      "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "career-advice",
+        "health-tech",
+        "patient-journey",
+        "personal-story"
+      ],
+      "title": {
+        "zh": "一位脑瘤患者的心路历程",
+        "en": "A Brain Tumor Patient's Journey"
+      },
+      "summary": {
+        "zh": "一位脑瘤患者分享其治疗历程和职业发展经验。",
+        "en": "A patient's journey through brain tumor treatment and career development."
+      },
+      "publishedAt": "2026-12-10T19:07:16.000Z",
+      "date": "2026-12-10",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度和实用性，适合职业发展类读者。",
+      "hotScore": 142.8,
+      "metrics": {
+        "stars": 80,
+        "comments": 13,
         "favorites": 0
       },
       "archivedAt": null,
@@ -897,11 +1607,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容实用，适合初学者，但深度有限。",
-      "hotScore": 201.6,
+      "hotScore": 223.2,
       "metrics": {
-        "stars": 46,
-        "comments": 10,
-        "favorites": 46
+        "stars": 49,
+        "comments": 13,
+        "favorites": 49
       },
       "archivedAt": null,
       "archivedReason": null
@@ -998,11 +1708,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容有深度，与职业发展相关，但与移动开发无关，适合收录在职业发展类别中。",
-      "hotScore": 561.6,
+      "hotScore": 594,
       "metrics": {
-        "stars": 107,
-        "comments": 49,
-        "favorites": 107
+        "stars": 115,
+        "comments": 50,
+        "favorites": 115
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1067,11 +1777,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI技术相关，符合收录标准。",
-      "hotScore": 709.2,
+      "hotScore": 777.6,
       "metrics": {
-        "stars": 97,
-        "comments": 100,
-        "favorites": 97
+        "stars": 110,
+        "comments": 106,
+        "favorites": 110
       },
       "archivedAt": null,
       "archivedReason": null
