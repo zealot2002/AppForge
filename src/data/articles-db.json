@@ -1,7 +1,429 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-13T04:02:07.129Z",
+  "exportedAt": "2026-12-14T03:27:03.122Z",
   "articles": [
+    {
+      "id": "hn-50883369",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "cve",
+        "dropbear",
+        "ecdsa",
+        "security",
+        "ssh",
+        "vulnerability"
+      ],
+      "title": {
+        "zh": "CVE-2026-146431: Dropbear SSH 计时漏洞允许提取 Ecdsa 私钥",
+        "en": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key"
+      },
+      "summary": {
+        "zh": "这篇文章详细介绍了CVE-2026-146431，一个影响Dropbear SSH的计时漏洞，允许提取Ecdsa私钥。",
+        "en": "This article details CVE-2026-146431, a timing vulnerability affecting Dropbear SSH that allows extraction of Ecdsa private keys."
+      },
+      "publishedAt": "2026-12-14T00:31:21.000Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 95,
+      "aiReason": "文章内容专业且具有深度，对Android开发者和安全研究人员有实用价值。",
+      "hotScore": 316.8,
+      "metrics": {
+        "stars": 138,
+        "comments": 42,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50882876",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "canonical",
+        "career-path",
+        "namibia",
+        "open-source",
+        "software-development"
+      ],
+      "title": {
+        "zh": "离开Canonical，计划在纳米比亚支持开源软件",
+        "en": "I’m leaving Canonical and planning to support open source software in Namibia"
+      },
+      "summary": {
+        "zh": "一位开发者离开Canonical，计划在纳米比亚支持开源软件。",
+        "en": "A developer is leaving Canonical to support open-source software in Namibia."
+      },
+      "publishedAt": "2026-12-13T23:31:19.000Z",
+      "date": "2026-12-13",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容具有深度，与职业发展相关，但缺乏具体技术细节。",
+      "hotScore": 379.2,
+      "metrics": {
+        "stars": 193,
+        "comments": 41,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50881180",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "android",
+        "customization",
+        "emulation",
+        "macos",
+        "oneplus"
+      ],
+      "title": {
+        "zh": "Native macOS on OnePlus Pad 2 Pro",
+        "en": "Native macOS on OnePlus Pad 2 Pro"
+      },
+      "summary": {
+        "zh": "本文介绍了如何在 OnePlus Pad 2 Pro 上实现原生 macOS 系统的安装和配置。",
+        "en": "This article explains how to install and configure a native macOS system on the OnePlus Pad 2 Pro."
+      },
+      "publishedAt": "2026-12-13T21:00:41.000Z",
+      "date": "2026-12-13",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容具有技术深度，对 Android 设备定制和 macOS 移植有实用价值。",
+      "hotScore": 339.6,
+      "metrics": {
+        "stars": 133,
+        "comments": 50,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50879862",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "innovation",
+        "llm",
+        "productivity",
+        "text-generation"
+      ],
+      "title": {
+        "zh": "AI is writing the equivalent of the public internet every 15 days",
+        "en": "AI is writing the equivalent of the public internet every 15 days"
+      },
+      "summary": {
+        "zh": "文章探讨了AI在文本生成方面的快速发展及其对公共互联网内容的贡献。",
+        "en": "The article explores the rapid advancement of AI in text generation and its contribution to public internet content."
+      },
+      "publishedAt": "2026-12-13T19:06:06.000Z",
+      "date": "2026-12-13",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，探讨了AI技术的重要进展，符合高质量标准。",
+      "hotScore": 1315.2,
+      "metrics": {
+        "stars": 364,
+        "comments": 244,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50879674",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-attack",
+        "ai-security",
+        "campaign",
+        "malicious-ai",
+        "threat-analysis"
+      ],
+      "title": {
+        "zh": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+        "en": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading"
+      },
+      "summary": {
+        "zh": "文章探讨了针对AI代理的实时恶意活动 'AI Hulud'，分析了其攻击方式和影响。",
+        "en": "The article discusses the real-time malicious campaign 'AI Hulud' targeting AI agents, analyzing its attack methods and impact."
+      },
+      "publishedAt": "2026-12-13T18:47:49.000Z",
+      "date": "2026-12-13",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI安全领域紧密相关，具有实用价值且时效性强。",
+      "hotScore": 318,
+      "metrics": {
+        "stars": 91,
+        "comments": 58,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50876782",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "bittorrent",
+        "deterministic",
+        "infohash",
+        "models",
+        "open-weight",
+        "privacy"
+      ],
+      "title": {
+        "zh": "为开源模型生成确定的BitTorrent Infohash",
+        "en": "Deterministic BitTorrent Infohashes for Open-Weight Models"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了如何为开源模型生成确定的BitTorrent infohash，以提高隐私保护。",
+        "en": "This article explores how to generate deterministic BitTorrent infohashes for open-weight models to enhance privacy protection."
+      },
+      "publishedAt": "2026-12-13T14:26:20.000Z",
+      "date": "2026-12-13",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度，与AI/Agent领域相关，且内容实用。",
+      "hotScore": 469.2,
+      "metrics": {
+        "stars": 268,
+        "comments": 41,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50875702",
+      "url": "https://iforgot.apple.com/",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "error",
+        "password",
+        "security",
+        "technical"
+      ],
+      "title": {
+        "zh": "Apple's password reset was offline with error 503",
+        "en": "Apple's password reset was offline with error 503"
+      },
+      "summary": {
+        "zh": "这篇文章讨论了苹果密码重置服务出现的技术问题，涉及错误503和离线状态。",
+        "en": "This article discusses a technical issue with Apple's password reset service, involving error 503 and an offline state."
+      },
+      "publishedAt": "2026-12-13T12:37:27.000Z",
+      "date": "2026-12-13",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容具有技术深度，与移动开发相关，但缺乏中文摘要和原创性。",
+      "hotScore": 1227.6,
+      "metrics": {
+        "stars": 372,
+        "comments": 217,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50874752",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "christmas-tradition",
+        "climate-change",
+        "data-analysis",
+        "environmental-science",
+        "weather-modeling"
+      ],
+      "title": {
+        "zh": "消失的白色圣诞节",
+        "en": "Disappearing White Christmas"
+      },
+      "summary": {
+        "zh": "文章探讨了气候变化对传统白色圣诞节的影响，通过数据分析揭示了气候趋势的变化。",
+        "en": "The article explores the impact of climate change on the traditional white Christmas, revealing trends through data analysis."
+      },
+      "publishedAt": "2026-12-13T10:33:27.000Z",
+      "date": "2026-12-13",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，提供数据分析和科学见解，非标题党。",
+      "hotScore": 1292.4,
+      "metrics": {
+        "stars": 399,
+        "comments": 226,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5252799",
+      "url": "https://dev.to/earlgreyhot1701d/the-keynote-had-me-at-hello-enk",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "developer",
+        "devfest",
+        "keynote",
+        "technology"
+      ],
+      "title": {
+        "zh": "The Keynote Had Me at Hello",
+        "en": "The Keynote Had Me at Hello"
+      },
+      "summary": {
+        "zh": "文章分享了DevFest LA 2026的见闻，包括演讲、蜜蜂和待办事项列表，对AI和开发者有启发。",
+        "en": "The article shares insights from DevFest LA 2026, including keynotes, bees, and a to-do list for developers, offering inspiration in AI and technology."
+      },
+      "publishedAt": "2026-12-13T06:51:41Z",
+      "date": "2026-12-13",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "内容与AI相关，有一定深度和实用价值，但互动数据不高。",
+      "hotScore": 212.4,
+      "metrics": {
+        "stars": 38,
+        "comments": 21,
+        "favorites": 38
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5252747",
+      "url": "https://dev.to/necoz/are-we-there-yet-a-pizza-tracker-for-my-builds-3fpj",
+      "source": "devto",
+      "category": "side-hustle",
+      "tags": [
+        "build-automation",
+        "devtools",
+        "fun-tech",
+        "pizza-tracker",
+        "programming"
+      ],
+      "title": {
+        "zh": "Are We There Yet? A Pizza Tracker for My Builds",
+        "en": "Are We There Yet? A Pizza Tracker for My Builds."
+      },
+      "summary": {
+        "zh": "这篇文章介绍如何创建一个披萨追踪器来监控构建进度，适合喜欢将趣味性与技术结合的开发者。",
+        "en": "This article introduces how to create a pizza tracker to monitor build progress, suitable for developers who enjoy combining fun with technology."
+      },
+      "publishedAt": "2026-12-13T06:40:04Z",
+      "date": "2026-12-13",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容有趣且具有实用价值，适合收录在侧项目类别中。",
+      "hotScore": 198,
+      "metrics": {
+        "stars": 48,
+        "comments": 7,
+        "favorites": 48
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50872883",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "emfi",
+        "firmware-extraction",
+        "hacking",
+        "security",
+        "smart-home"
+      ],
+      "title": {
+        "zh": "使用电磁故障注入提取智能家居设备固件",
+        "en": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection"
+      },
+      "summary": {
+        "zh": "本文探讨了使用电磁故障注入技术提取智能家居设备固件的方法，具有较高的技术深度和实用价值。",
+        "en": "This article explores the method of extracting smart home device firmware using electromagnetic fault injection, offering high technical depth and practical value."
+      },
+      "publishedAt": "2026-12-13T04:34:55.000Z",
+      "date": "2026-12-13",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且具有深度，符合高质量、非标题党的标准。",
+      "hotScore": 308.4,
+      "metrics": {
+        "stars": 188,
+        "comments": 23,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5249689",
+      "url": "https://dev.to/amananandrai/neurips-2026-10-papers-worth-your-time-and-what-the-conference-was-really-about-3mmk",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "conference",
+        "machine-learning",
+        "neurips",
+        "papers"
+      ],
+      "title": {
+        "zh": "NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)",
+        "en": "NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)"
+      },
+      "summary": {
+        "zh": "本文介绍了NeurIPS 2026会议中值得关注的10篇论文，并探讨了会议的真正意义。",
+        "en": "This article introduces 10 papers worth your time from NeurIPS 2026 and explores what the conference was really about."
+      },
+      "publishedAt": "2026-12-13T02:08:18Z",
+      "date": "2026-12-13",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI领域紧密相关，具有实用价值。",
+      "hotScore": 129.6,
+      "metrics": {
+        "stars": 29,
+        "comments": 7,
+        "favorites": 29
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-50871734",
       "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
@@ -43,11 +465,7 @@
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "development",
-        "install",
-        "mobile",
-        "pwa",
-        "web"
+        "hackernews"
       ],
       "title": {
         "zh": "安装PWA变得更容易",
@@ -55,7 +473,7 @@
       },
       "summary": {
         "zh": "这篇文章介绍了如何更轻松地安装PWA，对移动开发者有实用价值。",
-        "en": "This article introduces how to install PWA more easily, offering practical value for mobile developers."
+        "en": "这篇文章介绍了如何更轻松地安装PWA，对移动开发者有实用价值。"
       },
       "publishedAt": "2026-12-13T00:21:40.000Z",
       "date": "2026-12-13",
@@ -63,10 +481,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "内容与移动开发相关，具有技术深度和实用价值。",
-      "hotScore": 192,
+      "hotScore": 1086,
       "metrics": {
-        "stars": 88,
-        "comments": 24,
+        "stars": 320,
+        "comments": 195,
         "favorites": 0
       },
       "archivedAt": null,
@@ -143,6 +561,41 @@
       "archivedReason": null
     },
     {
+      "id": "hn-50869724",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "encryption",
+        "hdcp",
+        "hdmi",
+        "security"
+      ],
+      "title": {
+        "zh": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+        "en": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors"
+      },
+      "summary": {
+        "zh": "一篇关于AI agent破解HDMI 2.x加密的文章，展示了AI在破解加密技术中的应用。",
+        "en": "An article about an AI agent cracking HDMI 2.x encryption, demonstrating the application of AI in breaking encryption technologies."
+      },
+      "publishedAt": "2026-12-12T21:18:38.000Z",
+      "date": "2026-12-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI技术相关，非标题党，有价值。",
+      "hotScore": 1130.4,
+      "metrics": {
+        "stars": 462,
+        "comments": 160,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-50869544",
       "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
       "source": "hackernews",
@@ -183,11 +636,7 @@
       "source": "hackernews",
       "category": "side-hustle",
       "tags": [
-        "hardware-hacking",
-        "home-automation",
-        "i2c",
-        "ikea",
-        "iot"
+        "hackernews"
       ],
       "title": {
         "zh": "Show HN: 通过写入传感器 I²C 总线修复 IKEA 锁定的空气监测器",
@@ -195,7 +644,7 @@
       },
       "summary": {
         "zh": "作者通过向 IKEA 空气监测器的传感器 I²C 总线写入数据，修复了其被锁定的状态。",
-        "en": "The author fixed a locked IKEA air monitor by writing to its sensor's I²C bus."
+        "en": "作者通过向 IKEA 空气监测器的传感器 I²C 总线写入数据，修复了其被锁定的状态。"
       },
       "publishedAt": "2026-12-12T18:35:46.000Z",
       "date": "2026-12-12",
@@ -203,10 +652,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度和实用价值，适合对硬件黑客和智能家居感兴趣的读者。",
-      "hotScore": 196.8,
+      "hotScore": 322.8,
       "metrics": {
-        "stars": 83,
-        "comments": 27,
+        "stars": 125,
+        "comments": 48,
         "favorites": 0
       },
       "archivedAt": null,
@@ -218,11 +667,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-research",
-        "conjecture",
-        "mathematics",
-        "number-theory",
-        "preprint"
+        "hackernews"
       ],
       "title": {
         "zh": "The abc conjecture [pdf]",
@@ -230,7 +675,7 @@
       },
       "summary": {
         "zh": "本文探讨了著名的abc猜想，这是一篇数学预印本论文，对AI研究有重要意义。",
-        "en": "This article explores the famous abc conjecture, a mathematical preprint paper with significant implications for AI research."
+        "en": "本文探讨了著名的abc猜想，这是一篇数学预印本论文，对AI研究有重要意义。"
       },
       "publishedAt": "2026-12-12T18:11:14.000Z",
       "date": "2026-12-12",
@@ -238,10 +683,10 @@
       "curated": "ai",
       "aiScore": 95,
       "aiReason": "深度数学内容，对AI研究有实际价值，非标题党。",
-      "hotScore": 2347.2,
+      "hotScore": 2830.8,
       "metrics": {
-        "stars": 507,
-        "comments": 483,
+        "stars": 619,
+        "comments": 580,
         "favorites": 0
       },
       "archivedAt": null,
@@ -323,11 +768,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "ai-agent",
-        "chess",
-        "machine-learning",
-        "natural-language-processing"
+        "agents",
+        "claude",
+        "discuss",
+        "mcp"
       ],
       "title": {
         "zh": "我让Claude与Claude下棋，其中一个将死了自己的国王",
@@ -335,7 +779,7 @@
       },
       "summary": {
         "zh": "作者让两个Claude模型进行国际象棋对弈，其中一个模型意外地将自己的国王将死。",
-        "en": "The author made two Claude models play chess against each other, and one of them accidentally checkmated its own king."
+        "en": "I was free one day and got bored of the usual work. I did not want to open another client project,..."
       },
       "publishedAt": "2026-12-12T13:47:57Z",
       "date": "2026-12-12",
@@ -343,11 +787,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容具有技术深度，探讨了AI模型的行为和决策过程，适合AI领域读者。",
-      "hotScore": 151.2,
+      "hotScore": 198,
       "metrics": {
-        "stars": 35,
-        "comments": 7,
-        "favorites": 35
+        "stars": 44,
+        "comments": 11,
+        "favorites": 44
       },
       "archivedAt": null,
       "archivedReason": null
@@ -429,10 +873,9 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "deep-learning",
-        "neuroplastic",
-        "no-pytorch",
+        "buildinpublic",
+        "hynaweb",
+        "machinelearning",
         "python"
       ],
       "title": {
@@ -441,7 +884,7 @@
       },
       "summary": {
         "zh": "作者从零开始用纯Python构建了一个神经可塑性AI，不使用PyTorch，并解释了其动态学习过程。",
-        "en": "The author built a neuroplastic AI from scratch using pure Python without PyTorch and explains how it learns on the fly."
+        "en": "God morning. 👑  Most AI models are static. You train them on a massive server, freeze the weights,..."
       },
       "publishedAt": "2026-12-12T09:00:13Z",
       "date": "2026-12-12",
@@ -449,10 +892,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，原创性强，与AI技术相关，适合收录。",
-      "hotScore": 136.8,
+      "hotScore": 144,
       "metrics": {
         "stars": 31,
-        "comments": 7,
+        "comments": 9,
         "favorites": 31
       },
       "archivedAt": null,
@@ -635,11 +1078,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-dev",
-        "ai-gateway",
-        "fallback",
-        "permissions",
-        "security"
+        "ai",
+        "devops",
+        "security",
+        "testing"
       ],
       "title": {
         "zh": "Your AI Gateway Has a Fallback. Does It Have Permission?",
@@ -647,7 +1089,7 @@
       },
       "summary": {
         "zh": "文章探讨了AI网关在主模型超时时如何切换到备用模型，并讨论了备用模型是否具备必要的权限。",
-        "en": "The article discusses how an AI gateway switches to a backup model when the primary model times out and whether the backup model has the necessary permissions."
+        "en": "The model in your approved region times out. Your gateway switches to its backup and returns a..."
       },
       "publishedAt": "2026-12-11T20:59:05Z",
       "date": "2026-12-11",
@@ -655,11 +1097,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，适合AI开发者参考。",
-      "hotScore": 140.4,
+      "hotScore": 154.8,
       "metrics": {
-        "stars": 24,
-        "comments": 15,
-        "favorites": 24
+        "stars": 25,
+        "comments": 18,
+        "favorites": 25
       },
       "archivedAt": null,
       "archivedReason": null
@@ -803,11 +1245,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "gemma 4",
-        "gpu performance",
-        "intel iris xe",
-        "llama.cpp",
-        "power profiles"
+        "gemma",
+        "intel",
+        "llm",
+        "vulkan"
       ],
       "title": {
         "zh": "Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile",
@@ -815,7 +1256,7 @@
       },
       "summary": {
         "zh": "文章详细测试了Gemma 4 E2B模型在Intel Iris Xe GPU和CPU上的性能表现，分析了不同电源配置下的速度差异。",
-        "en": "The article thoroughly tests the performance of the Gemma 4 E2B model on the Intel Iris Xe GPU and CPU, analyzing speed differences under various power profiles."
+        "en": "Gemma 4 E2B on the Iris Xe GPU and the CPU of a Core i7-1360P laptop, through llama.cpp, under the low-power, balanced and performance platform profiles, three passes each. The GPU reads prompts of 64 tokens or more 1.81x to 4.01x faster than the CPU; the two generate level at balanced and performance; at low-power the GPU's speed follows the clock it holds."
       },
       "publishedAt": "2026-12-11T16:32:03Z",
       "date": "2026-12-11",
@@ -838,12 +1279,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-research",
-        "genomes",
-        "llms",
-        "negative-memory",
-        "neuroscience",
-        "pheromones"
+        "ai",
+        "architecture",
+        "python",
+        "testing"
       ],
       "title": {
         "zh": "The Research Colony: Pheromones, Genomes, and Negative Memory",
@@ -851,7 +1290,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了气味、基因和负面记忆在LLM生成中的应用，具有一定的深度和原创性。",
-        "en": "This article explores the application of pheromones, genomes, and negative memory in LLM generation, offering a certain depth and originality."
+        "en": "👋 Hey Necoz!  This is my first post here, and I’m really happy to join you 💚   LLMs can generate..."
       },
       "publishedAt": "2026-12-11T16:20:24Z",
       "date": "2026-12-11",
@@ -859,10 +1298,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，非标题党，与AI技术相关，适合收录。",
-      "hotScore": 176.4,
+      "hotScore": 180,
       "metrics": {
         "stars": 39,
-        "comments": 10,
+        "comments": 11,
         "favorites": 39
       },
       "archivedAt": null,
@@ -909,11 +1348,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "api",
-        "gemini",
-        "schema",
-        "tooling",
-        "webmcp"
+        "ai",
+        "testing",
+        "typescript",
+        "webdev"
       ],
       "title": {
         "zh": "WebMCP工具Schema中哪些部分会到达Gemini？",
@@ -921,7 +1359,7 @@
       },
       "summary": {
         "zh": "本文探讨了WebMCP工具的schema如何与Gemini交互，特别是关于路由类型定义的细节。",
-        "en": "This article explores how a WebMCP tool's schema interacts with Gemini, focusing on the details of route type definitions."
+        "en": "My WebMCP tool declared that a route could be a string or a number. In the object prepared for one..."
       },
       "publishedAt": "2026-12-11T14:58:00Z",
       "date": "2026-12-11",
@@ -929,10 +1367,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，适合AI/Agent领域读者。",
-      "hotScore": 108,
+      "hotScore": 133.2,
       "metrics": {
         "stars": 22,
-        "comments": 8,
+        "comments": 15,
         "favorites": 22
       },
       "archivedAt": null,

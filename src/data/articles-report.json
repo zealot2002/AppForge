@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-12-13T03:59:36.726Z",
-  "exportedAt": "2026-12-13T04:02:07.176Z",
+  "runAt": "2026-12-14T03:25:13.957Z",
+  "exportedAt": "2026-12-14T03:27:03.170Z",
   "sources": {
-    "devto": 14,
-    "hackernews": 23
+    "devto": 10,
+    "hackernews": 15
   },
   "sync": {
-    "inserted": 21,
+    "inserted": 14,
     "updated": 0,
-    "skipped_archived": 2,
+    "skipped_archived": 0,
     "skipped_stale": 1,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 13
+    "skipped_published": 10
   },
   "funnel": {
-    "candidates": 37,
-    "evaluated": 37,
+    "candidates": 25,
+    "evaluated": 25,
     "hardFiltered": null,
-    "llmJudged": 21,
-    "published": 289,
-    "publishedThisRun": 21,
-    "rejected": 0,
-    "rejectedTotal": 229,
-    "passRate": 56.8,
+    "llmJudged": 14,
+    "published": 302,
+    "publishedThisRun": 13,
+    "rejected": 1,
+    "rejectedTotal": 230,
+    "passRate": 52,
     "skipped": 0,
     "errors": 0
   },
@@ -141,281 +141,117 @@
   },
   "published": [
     {
-      "id": "hn-50867875",
-      "title": "The abc conjecture [pdf]",
-      "score": 95,
-      "reason": "深度数学内容，对AI研究有实际价值，非标题党。",
+      "id": "hn-50879862",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "score": 85,
+      "reason": "文章具有深度，探讨了AI技术的重要进展，符合高质量标准。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50864336",
-      "title": "Apple Store subscription trial sign-ups",
+      "id": "hn-50874752",
+      "title": "Disappearing White Christmas",
+      "score": 85,
+      "reason": "文章具有深度，提供数据分析和科学见解，非标题党。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50875702",
+      "title": "Apple's password reset was offline with error 503",
       "score": 75,
-      "reason": "文章内容具有深度，对iOS生态系统和消费者权益有实际价值。",
+      "reason": "文章内容具有技术深度，与移动开发相关，但缺乏中文摘要和原创性。",
       "source": "hackernews",
       "category": "ios"
     },
     {
-      "id": "hn-50863065",
-      "title": "Search smuggling: AI rigs its research to prove its point",
+      "id": "hn-50869724",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
       "score": 85,
-      "reason": "文章具有深度，探讨了AI研究中的伦理问题，适合AI领域读者。",
+      "reason": "文章内容有深度，与AI技术相关，非标题党，有价值。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50870672",
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "score": 95,
-      "reason": "文章内容具有高原创性和技术深度，对 AI 和数学领域有重要意义。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50864434",
-      "title": "Show HN: Building a peer to peer \"internet\"",
+      "id": "hn-50876782",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
       "score": 85,
-      "reason": "文章内容有深度，与AI/Agent相关，且来自Hacker News，具有较高的技术价值。",
+      "reason": "文章具有技术深度，与AI/Agent领域相关，且内容实用。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50869544",
-      "title": "OpenAI reportedly sees major revenue slowdown",
+      "id": "hn-50882876",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
       "score": 75,
-      "reason": "文章内容与AI技术发展相关，具有深度和时效性，非标题党。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50867196",
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "score": 85,
-      "reason": "文章内容深度高，与AI技术相关，具有实用价值且原创性强。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50869920",
-      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-      "score": 95,
-      "reason": "文章内容具有高原创性和技术深度，对AI研究领域具有重要价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50860741",
-      "title": "What's new in TensorFlow 2.22",
-      "score": 85,
-      "reason": "内容深度高，与AI技术相关，非标题党，有价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50871734",
-      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-      "score": 85,
-      "reason": "文章提供深度行业分析，与职业发展相关，非标题党。",
+      "reason": "文章内容具有深度，与职业发展相关，但缺乏具体技术细节。",
       "source": "hackernews",
       "category": "career"
     },
     {
-      "id": "hn-50866006",
-      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "id": "hn-50881180",
+      "title": "Native macOS on OnePlus Pad 2 Pro",
       "score": 85,
-      "reason": "文章具有技术深度和实用价值，适合对模拟器和 Apple Silicon 技术感兴趣的读者。",
-      "source": "hackernews",
-      "category": "side-hustle"
-    },
-    {
-      "id": "hn-50868134",
-      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-      "score": 85,
-      "reason": "文章具有技术深度和实用价值，适合对硬件黑客和智能家居感兴趣的读者。",
-      "source": "hackernews",
-      "category": "side-hustle"
-    },
-    {
-      "id": "hn-50871407",
-      "title": "Installing PWA just became way easier",
-      "score": 85,
-      "reason": "内容与移动开发相关，具有技术深度和实用价值。",
+      "reason": "文章内容具有技术深度，对 Android 设备定制和 macOS 移植有实用价值。",
       "source": "hackernews",
       "category": "android"
     },
     {
-      "id": "devto-5240765",
-      "title": "The Research Colony: Pheromones, Genomes, and Negative Memory",
+      "id": "hn-50879674",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
       "score": 85,
-      "reason": "文章内容有深度，非标题党，与AI技术相关，适合收录。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5248059",
-      "title": "I made Claude play chess against Claude and one of them trapped its own king",
-      "score": 75,
-      "reason": "文章内容具有技术深度，探讨了AI模型的行为和决策过程，适合AI领域读者。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50842627",
-      "title": "A Brain Tumor Patient's Journey",
-      "score": 85,
-      "reason": "文章具有深度和实用性，适合职业发展类读者。",
+      "reason": "文章内容深度高，与AI安全领域紧密相关，具有实用价值且时效性强。",
       "source": "hackernews",
-      "category": "career"
-    },
-    {
-      "id": "devto-5242956",
-      "title": "Your AI Gateway Has a Fallback. Does It Have Permission?",
-      "score": 85,
-      "reason": "文章内容专业且有深度，适合AI开发者参考。",
-      "source": "devto",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5246264",
-      "title": "I Built a Neuroplastic AI from Scratch in Pure Python (No PyTorch). Here’s How It Learns on the Fly.",
-      "score": 85,
-      "reason": "文章内容深度高，原创性强，与AI技术相关，适合收录。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50861338",
-      "title": "Railway Websites: host static sites for free",
-      "score": 75,
-      "reason": "文章提供实用且免费的技术解决方案，内容有价值且与移动开发间接相关（可通过移动端访问和管理）",
+      "id": "hn-50883369",
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "score": 95,
+      "reason": "文章内容专业且具有深度，对Android开发者和安全研究人员有实用价值。",
       "source": "hackernews",
+      "category": "android"
+    },
+    {
+      "id": "hn-50872883",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "score": 85,
+      "reason": "文章内容专业且具有深度，符合高质量、非标题党的标准。",
+      "source": "hackernews",
+      "category": "android"
+    },
+    {
+      "id": "devto-5252799",
+      "title": "The Keynote Had Me at Hello",
+      "score": 75,
+      "reason": "内容与AI相关，有一定深度和实用价值，但互动数据不高。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5252747",
+      "title": "Are We There Yet? A Pizza Tracker for My Builds.",
+      "score": 75,
+      "reason": "文章内容有趣且具有实用价值，适合收录在侧项目类别中。",
+      "source": "devto",
       "category": "side-hustle"
     },
     {
-      "id": "devto-5178688",
-      "title": "Which Parts of a WebMCP Tool Schema Reach Gemini?",
+      "id": "devto-5249689",
+      "title": "NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)",
       "score": 85,
-      "reason": "文章内容专业且有深度，适合AI/Agent领域读者。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5233404",
-      "title": "Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile",
-      "score": 85,
-      "reason": "文章内容专业且有深度，提供了详细的性能测试数据，符合高质量标准。",
+      "reason": "文章内容深度高，与AI领域紧密相关，具有实用价值。",
       "source": "devto",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-50855390",
-      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "id": "hn-50883914",
+      "title": "Young viewers are losing interest in AI-made content",
       "score": 65,
       "reason": "分数 65 < 75",
       "source": "hackernews",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "method": "llm"
-    },
-    {
-      "id": "devto-5227903",
-      "title": "What's one thing you're figuring out this week? #02",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "devto",
-      "url": "https://dev.to/startupcafe/whats-one-thing-youre-figuring-out-this-week-02-1elk",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50847856",
-      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50817238",
-      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50829626",
-      "title": "The Last Boring Slide",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50825765",
-      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50826766",
-      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-      "score": 20,
-      "reason": "标题党：标题具有误导性，内容与移动开发无关，深度不足。",
-      "source": "hackernews",
-      "url": "https://twitter.com/i/trending/2130681329087906197",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50812001",
-      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50797207",
-      "title": "Little Snitch 7 is available",
-      "score": 70,
-      "reason": "分数 70 < 75",
-      "source": "hackernews",
-      "url": "https://www.obdev.at/products/littlesnitch/index.html",
-      "method": "llm"
-    },
-    {
-      "id": "devto-5183219",
-      "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "devto",
-      "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
-      "method": "llm"
-    },
-    {
-      "id": "devto-5185286",
-      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
-      "score": 40,
-      "reason": "分数 40 < 75",
-      "source": "devto",
-      "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
-      "method": "llm"
-    },
-    {
-      "id": "devto-3980327",
-      "title": "Stratagems #1: Mark Johnson Walked Into an AI Audit. The Benchmark Had Everything Figured Out — Except the Truth.",
-      "score": 45,
-      "reason": "分数 45 < 75",
-      "source": "devto",
-      "url": "https://dev.to/xulingfeng/stratagems-1-mark-johnson-walked-into-an-ai-audit-the-benchmark-had-everything-figured-out--adh",
       "method": "llm"
     }
   ]
