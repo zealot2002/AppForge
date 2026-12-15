@@ -1,7 +1,918 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-14T03:27:03.122Z",
+  "exportedAt": "2026-12-15T09:40:30.354Z",
   "articles": [
+    {
+      "id": "hn-50899849",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "activity",
+        "contract",
+        "haiku-os",
+        "open-source",
+        "system-design"
+      ],
+      "title": {
+        "zh": "Haiku Activity and Contract Report, November 2026",
+        "en": "Haiku Activity and Contract Report, November 2026"
+      },
+      "summary": {
+        "zh": "这份报告详细介绍了Haiku操作系统在2026年11月的活动与合同情况，为开发者提供了系统内部运作的深入见解。",
+        "en": "This report provides an in-depth look at the activity and contracts of the Haiku operating system in November 2026, offering developers insights into the system's internal workings."
+      },
+      "publishedAt": "2026-12-15T01:41:33.000Z",
+      "date": "2026-12-15",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且具有深度，与移动开发相关，适合收录。",
+      "hotScore": 216,
+      "metrics": {
+        "stars": 78,
+        "comments": 34,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50899739",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agents",
+        "banking-ai",
+        "brazil",
+        "mcp-server",
+        "nubank"
+      ],
+      "title": {
+        "zh": "巴西的 Nubank 将为 AI 代理提供 MCP 服务器",
+        "en": "Brazil's Nubank will provide an MCP server for AI agents"
+      },
+      "summary": {
+        "zh": "Nubank 巴西将提供 MCP 服务器用于 AI 代理。",
+        "en": "Brazil's Nubank will provide an MCP server for AI agents."
+      },
+      "publishedAt": "2026-12-15T01:24:02.000Z",
+      "date": "2026-12-15",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章与 AI 代理技术相关，具有技术深度和实用价值。",
+      "hotScore": 136.8,
+      "metrics": {
+        "stars": 51,
+        "comments": 21,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5267191",
+      "url": "https://dev.to/necoz/satiscode-the-simple-begginner-friendly-ide-4i2b",
+      "source": "devto",
+      "category": "android",
+      "tags": [
+        "android",
+        "beginner",
+        "ide",
+        "programming",
+        "tools"
+      ],
+      "title": {
+        "zh": "SatisCode: The Simple, Beginner-friendly IDE",
+        "en": "SatisCode: The Simple, Begginner friendly IDE"
+      },
+      "summary": {
+        "zh": "介绍一款简单易用的IDE工具，适合初学者使用。",
+        "en": "Introduces a simple and user-friendly IDE tool suitable for beginners."
+      },
+      "publishedAt": "2026-12-15T01:16:40Z",
+      "date": "2026-12-15",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容实用，适合初学者，但互动数据较低。",
+      "hotScore": 144,
+      "metrics": {
+        "stars": 35,
+        "comments": 5,
+        "favorites": 35
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50899404",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "3d-modeling",
+        "ai-technology",
+        "gpt-6.3",
+        "innovation",
+        "video-creation"
+      ],
+      "title": {
+        "zh": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "en": "GPT-6.3 Astra is a beast at video creation and 3D modeling"
+      },
+      "summary": {
+        "zh": "GPT-6.3 Astra 在视频创建和 3D 建模方面表现出色，展示了 AI 技术的最新进展。",
+        "en": "GPT-6.3 Astra demonstrates exceptional performance in video creation and 3D modeling, showcasing the latest advancements in AI technology."
+      },
+      "publishedAt": "2026-12-15T00:41:50.000Z",
+      "date": "2026-12-15",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与 AI 技术紧密相关，具有实用价值且时效性强。",
+      "hotScore": 1668,
+      "metrics": {
+        "stars": 595,
+        "comments": 265,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50899093",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai research",
+        "formal methods",
+        "lean",
+        "mathematics",
+        "proof verification"
+      ],
+      "title": {
+        "zh": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+        "en": "Verification of the Alpöge–Anonymous–Claude Lean Proofs"
+      },
+      "summary": {
+        "zh": "本文探讨了Alpöge–Anonymous–Claude Lean证明的验证过程，涉及形式化方法和AI研究。",
+        "en": "This article explores the verification process of Alpöge–Anonymous–Claude Lean proofs, involving formal methods and AI research."
+      },
+      "publishedAt": "2026-12-15T00:05:28.000Z",
+      "date": "2026-12-15",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度，与AI研究相关，但与移动开发无关，适合AI领域策展。",
+      "hotScore": 403.2,
+      "metrics": {
+        "stars": 105,
+        "comments": 77,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50895017",
+      "url": "https://openai.com/index/meet-skydive/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "ai-agent",
+        "llm",
+        "openai",
+        "technology"
+      ],
+      "title": {
+        "zh": "Skydive",
+        "en": "Skydive"
+      },
+      "summary": {
+        "zh": "介绍 OpenAI 的 Skydive 项目，一个用于理解和分析 AI 模型的工具。",
+        "en": "Introduces OpenAI's Skydive project, a tool for understanding and analyzing AI models."
+      },
+      "publishedAt": "2026-12-14T19:02:44.000Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与 AI 技术相关，具有深度和实用价值，非标题党。",
+      "hotScore": 5958,
+      "metrics": {
+        "stars": 1401,
+        "comments": 1188,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50894740",
+      "url": "https://peachsim.com/why",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "android",
+        "development",
+        "ios",
+        "mobile-dev",
+        "simulator",
+        "testing"
+      ],
+      "title": {
+        "zh": "模拟iOS和Android",
+        "en": "Simulating iOS and Android"
+      },
+      "summary": {
+        "zh": "本文探讨了如何在开发环境中模拟iOS和Android设备，为移动开发者提供实用工具和技巧。",
+        "en": "This article explores how to simulate iOS and Android devices in a development environment, providing useful tools and tips for mobile developers."
+      },
+      "publishedAt": "2026-12-14T18:45:56.000Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且实用，适合移动开发者阅读。",
+      "hotScore": 362.4,
+      "metrics": {
+        "stars": 212,
+        "comments": 30,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50894420",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "future",
+        "humanities",
+        "social-sciences",
+        "technology"
+      ],
+      "title": {
+        "zh": "等到AI关注人文和社会科学论文时再说",
+        "en": "Wait till AI turns its attention to papers in the humanities and social sciences"
+      },
+      "summary": {
+        "zh": "文章探讨了人工智能在人文和社会科学领域的潜在影响，提出了未来AI可能对这些领域产生重要作用的观点。",
+        "en": "The article discusses the potential impact of AI in the humanities and social sciences, suggesting that AI may play a significant role in these fields in the future."
+      },
+      "publishedAt": "2026-12-14T18:25:33.000Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度和原创性，探讨了AI与人文社会科学的交叉领域，符合高质量内容标准。",
+      "hotScore": 1096.8,
+      "metrics": {
+        "stars": 188,
+        "comments": 242,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50893397",
+      "url": "https://github.com/gradiated/grad",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "developer-tools",
+        "machine-learning",
+        "open-source",
+        "post-training"
+      ],
+      "title": {
+        "zh": "Show HN: Grad – open-source post-training stack for developers",
+        "en": "Show HN: Grad – open-source post-training stack for developers"
+      },
+      "summary": {
+        "zh": "Grad 是一个开源的 post-training 工具栈，旨在帮助开发者更高效地进行模型训练和优化。",
+        "en": "Grad is an open-source post-training stack designed to help developers optimize and streamline their model training processes."
+      },
+      "publishedAt": "2026-12-14T17:25:06.000Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，符合高质量标准，与 AI 技术相关。",
+      "hotScore": 304.8,
+      "metrics": {
+        "stars": 191,
+        "comments": 21,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50893169",
+      "url": "https://gemini.google/overview/agent/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "agent",
+        "ai",
+        "gemini",
+        "google",
+        "overview"
+      ],
+      "title": {
+        "zh": "Gemini Agent",
+        "en": "Gemini Agent"
+      },
+      "summary": {
+        "zh": "Gemini Agent 是 Google 推出的一个 AI 代理工具，提供了关于其功能和用途的概述。",
+        "en": "Gemini Agent is an AI agent tool introduced by Google, providing an overview of its features and uses."
+      },
+      "publishedAt": "2026-12-14T17:12:31.000Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章提供了有深度的技术内容，与 AI 代理相关，适合收录。",
+      "hotScore": 1574.4,
+      "metrics": {
+        "stars": 529,
+        "comments": 261,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50892628",
+      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "agent orange",
+        "health",
+        "myelodysplastic",
+        "syndromes",
+        "veterans"
+      ],
+      "title": {
+        "zh": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+        "en": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets"
+      },
+      "summary": {
+        "zh": "研究表明越南战争退伍军人中，接触橙剂与骨髓增生异常综合征风险增加有关。",
+        "en": "A study indicates a higher risk of myelodysplastic syndromes among Vietnam veterans exposed to Agent Orange."
+      },
+      "publishedAt": "2026-12-14T16:45:03.000Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与职业健康相关，具有深度和实用价值。",
+      "hotScore": 463.2,
+      "metrics": {
+        "stars": 116,
+        "comments": 90,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50892409",
+      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-models",
+        "congress",
+        "open-source",
+        "policy",
+        "privacy"
+      ],
+      "title": {
+        "zh": "Tell Congress: No ID Checks for Open Models",
+        "en": "Tell Congress: No ID Checks for Open Models"
+      },
+      "summary": {
+        "zh": "文章呼吁国会不要对开源AI模型进行身份检查，强调隐私和开放的重要性。",
+        "en": "The article calls on Congress to avoid ID checks for open AI models, emphasizing privacy and openness."
+      },
+      "publishedAt": "2026-12-14T16:32:17.000Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容与AI技术相关，具有深度和实用价值，但互动数据较低。",
+      "hotScore": 945.6,
+      "metrics": {
+        "stars": 488,
+        "comments": 100,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50891904",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "architecture",
+        "llm",
+        "memory",
+        "performance",
+        "python"
+      ],
+      "title": {
+        "zh": "LLM Memory Calculator",
+        "en": "LLM Memory Calculator"
+      },
+      "summary": {
+        "zh": "一个用于计算大型语言模型内存需求的工具和资源库。",
+        "en": "A tool and resource library for calculating memory requirements of large language models."
+      },
+      "publishedAt": "2026-12-14T16:01:18.000Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章提供实用工具，具有技术深度且与AI领域高度相关。",
+      "hotScore": 205.2,
+      "metrics": {
+        "stars": 114,
+        "comments": 19,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50891230",
+      "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "algorithm",
+        "experiment",
+        "healthcare",
+        "nursing",
+        "wage"
+      ],
+      "title": {
+        "zh": "算法工资实验动摇护理行业",
+        "en": "Algorithmic wage experiments destabilize nursing"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了算法在护士工资实验中的应用及其对行业稳定性的影响。",
+        "en": "This article explores the application of algorithms in wage experiments for nurses and its impact on industry stability."
+      },
+      "publishedAt": "2026-12-14T15:22:01.000Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，探讨了算法对护理行业的影响，非标题党且内容有价值。",
+      "hotScore": 973.2,
+      "metrics": {
+        "stars": 205,
+        "comments": 202,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50891170",
+      "url": "https://bbodi.github.io/pomarlang/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "compiling",
+        "language",
+        "open-source",
+        "performance",
+        "system-programming"
+      ],
+      "title": {
+        "zh": "Show HN: Pomar – Small, fast compiling, system programming language",
+        "en": "Show HN: Pomar – Small, fast compiling, system programming language"
+      },
+      "summary": {
+        "zh": "Pomar 是一种小型的系统编程语言，以其快速编译速度而著称。",
+        "en": "Pomar is a small system programming language known for its fast compiling speed."
+      },
+      "publishedAt": "2026-12-14T15:18:16.000Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度且与 AI/系统编程相关，但摘要缺失，互动数据一般。",
+      "hotScore": 314.4,
+      "metrics": {
+        "stars": 58,
+        "comments": 68,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50890881",
+      "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-models",
+        "management",
+        "productivity",
+        "team-formation",
+        "workflows"
+      ],
+      "title": {
+        "zh": "强制人们形成模型",
+        "en": "Force People to Form Models"
+      },
+      "summary": {
+        "zh": "文章探讨了如何通过强制团队形成模型来提高工作效率和协作。",
+        "en": "The article explores how enforcing team formation models can improve work efficiency and collaboration."
+      },
+      "publishedAt": "2026-12-14T15:00:08.000Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容有深度，与AI/Agent相关，但缺乏中文摘要和具体技术细节。",
+      "hotScore": 259.2,
+      "metrics": {
+        "stars": 108,
+        "comments": 36,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5178691",
+      "url": "https://dev.to/gde/trace-one-agent-decision-back-to-two-independent-events-2loe",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "agent-decision",
+        "ai-systems",
+        "decision-making",
+        "event-tracing",
+        "policy-changes"
+      ],
+      "title": {
+        "zh": "追踪智能体决策到两个独立事件",
+        "en": "Trace One Agent Decision Back to Two Independent Events"
+      },
+      "summary": {
+        "zh": "文章探讨了如何追踪智能体决策到两个独立事件，涉及航班变更和政策调整的案例。",
+        "en": "The article explores how to trace an agent's decision back to two independent events, using the examples of a flight change and a travel policy adjustment."
+      },
+      "publishedAt": "2026-12-14T14:53:00Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI智能体决策追踪相关，实用性强。",
+      "hotScore": 126,
+      "metrics": {
+        "stars": 24,
+        "comments": 11,
+        "favorites": 24
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50890071",
+      "url": "https://github.com/rafaelfranca/rails-formal",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "concurrency",
+        "modeling",
+        "rails",
+        "ruby",
+        "tlaplus"
+      ],
+      "title": {
+        "zh": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
+        "en": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails"
+      },
+      "summary": {
+        "zh": "本文介绍了如何使用 TLA+ 对 Ruby on Rails 中的并发设计进行建模，适合对并发编程和形式化方法感兴趣的开发者。",
+        "en": "This article introduces how to model concurrent designs in Ruby on Rails using TLA+, suitable for developers interested in concurrent programming and formal methods."
+      },
+      "publishedAt": "2026-12-14T14:00:42.000Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，与 AI/Agent 相关，适合推荐。",
+      "hotScore": 145.2,
+      "metrics": {
+        "stars": 61,
+        "comments": 20,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50890044",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-model",
+        "ai-updates",
+        "deepseek",
+        "flash",
+        "llm"
+      ],
+      "title": {
+        "zh": "DeepSeek v4.1 Flash 1214 after an hour of use",
+        "en": "DeepSeek v4.1 Flash 1214 after an hour of use"
+      },
+      "summary": {
+        "zh": "文章讨论了DeepSeek v4.1 Flash模型在运行一小时后的表现和更新情况。",
+        "en": "The article discusses the performance and updates of the DeepSeek v4.1 Flash model after an hour of use."
+      },
+      "publishedAt": "2026-12-14T13:59:18.000Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容与AI模型更新相关，具有技术深度和实用价值。",
+      "hotScore": 454.8,
+      "metrics": {
+        "stars": 175,
+        "comments": 68,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50889591",
+      "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "career-advice",
+        "innovation",
+        "software-engineering",
+        "tech-industry",
+        "wisdom"
+      ],
+      "title": {
+        "zh": "科技行业是否正在抛弃五十年的软件工程智慧",
+        "en": "The tech industry is discarding fifty years of software engineering wisdom"
+      },
+      "summary": {
+        "zh": "文章探讨了科技行业是否正在抛弃五十年的软件工程智慧，并分析了行业创新与传统的冲突。",
+        "en": "The article explores whether the tech industry is discarding fifty years of software engineering wisdom and analyzes the conflict between innovation and tradition."
+      },
+      "publishedAt": "2026-12-14T13:26:22.000Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，探讨了行业趋势和职业发展，非标题党且内容有价值。",
+      "hotScore": 684,
+      "metrics": {
+        "stars": 141,
+        "comments": 143,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50888828",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "ai-audio",
+        "analog-dials",
+        "design",
+        "e-ink",
+        "smartphone"
+      ],
+      "title": {
+        "zh": "Radio ga ga用模拟旋钮和电子墨水显示屏取代屏幕，集成AI音频",
+        "en": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio"
+      },
+      "summary": {
+        "zh": "这篇文章介绍了一种名为Radio ga ga的智能手机设计，它用模拟旋钮和电子墨水显示屏取代了传统屏幕，并集成了AI音频功能。",
+        "en": "This article introduces Radio ga ga, a smartphone design that replaces traditional screens with analog dials and an e-ink display, incorporating AI audio functionality."
+      },
+      "publishedAt": "2026-12-14T12:20:10.000Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与移动开发相关，且提供了原创的技术见解。",
+      "hotScore": 259.2,
+      "metrics": {
+        "stars": 72,
+        "comments": 48,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50888574",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "developer",
+        "github",
+        "open-source",
+        "payment",
+        "sponsors"
+      ],
+      "title": {
+        "zh": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+        "en": "GitHub Sponsors is still not paying thousands of dollars to open source devs"
+      },
+      "summary": {
+        "zh": "GitHub Sponsors 仍然没有向开源开发者支付数千美元。",
+        "en": "GitHub Sponsors is still not paying thousands of dollars to open source developers."
+      },
+      "publishedAt": "2026-12-14T11:52:31.000Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章探讨了GitHub Sponsors对开源开发者的支付问题，具有深度和实用价值。",
+      "hotScore": 3016.8,
+      "metrics": {
+        "stars": 1710,
+        "comments": 268,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5261657",
+      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "browser",
+        "coding",
+        "productivity",
+        "translation"
+      ],
+      "title": {
+        "zh": "我只想做一个感觉对了的浏览器翻译器 ☕",
+        "en": "I Just Wanted a Browser Translator That Felt Right ☕"
+      },
+      "summary": {
+        "zh": "作者分享了自己如何与AI合作开发一个浏览器翻译器，并强调用户体验的重要性。",
+        "en": "The author shares how they collaborated with AI to develop a browser translator, emphasizing the importance of user experience."
+      },
+      "publishedAt": "2026-12-14T11:19:51Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，实用性强，与AI技术相关，且具有原创性。",
+      "hotScore": 529.2,
+      "metrics": {
+        "stars": 90,
+        "comments": 57,
+        "favorites": 90
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5193794",
+      "url": "https://dev.to/hadil/securing-a-typescript-mcp-server-with-keycloak-and-oauth-20-jka",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "keycloak",
+        "mcp-server",
+        "oauth",
+        "security",
+        "typescript"
+      ],
+      "title": {
+        "zh": "使用Keycloak和OAuth 2.0保护TypeScript MCP服务器",
+        "en": "Securing a TypeScript MCP Server with Keycloak and OAuth 2.0"
+      },
+      "summary": {
+        "zh": "本文介绍了如何使用Keycloak和OAuth 2.0安全地保护TypeScript MCP服务器，对AI代理访问工具的安全性至关重要。",
+        "en": "This article explains how to secure a TypeScript MCP server using Keycloak and OAuth 2.0, which is crucial for the security of AI agents accessing tools."
+      },
+      "publishedAt": "2026-12-14T09:05:10Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且实用，提供了具体的技术实现方法，符合高质量标准。",
+      "hotScore": 187.2,
+      "metrics": {
+        "stars": 42,
+        "comments": 10,
+        "favorites": 42
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50886353",
+      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "education",
+        "harvard",
+        "mathematics",
+        "technology"
+      ],
+      "title": {
+        "zh": "How AI is impacting Math 55 at Harvard",
+        "en": "How AI is impacting Math 55 at Harvard"
+      },
+      "summary": {
+        "zh": "本文探讨了人工智能如何影响哈佛大学著名的数学课程Math 55。",
+        "en": "This article explores how AI is impacting Harvard's renowned Math 55 course."
+      },
+      "publishedAt": "2026-12-14T06:52:28.000Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI技术相关，具有实用价值且时效性强。",
+      "hotScore": 478.8,
+      "metrics": {
+        "stars": 96,
+        "comments": 101,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5129863",
+      "url": "https://dev.to/debashish_ghosal/i-got-fired-from-the-family-it-department-3ih7",
+      "source": "devto",
+      "category": "career",
+      "tags": [
+        "career-advice",
+        "family-it",
+        "it-department",
+        "technology",
+        "work-life-balance"
+      ],
+      "title": {
+        "zh": "我从家庭IT部门被解雇了",
+        "en": "I Got Fired from the Family IT Department"
+      },
+      "summary": {
+        "zh": "作者分享了作为家庭IT部门二十年的经历，以及最终被解雇后的反思。",
+        "en": "The author shares their experience as the family IT department for twenty years and reflections after being let go."
+      },
+      "publishedAt": "2026-12-14T06:00:00Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容有深度，提供职业建议，与移动开发无关但适合职业类别。",
+      "hotScore": 82.8,
+      "metrics": {
+        "stars": 20,
+        "comments": 3,
+        "favorites": 20
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-50883369",
       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
@@ -44,11 +955,7 @@
       "source": "hackernews",
       "category": "career",
       "tags": [
-        "canonical",
-        "career-path",
-        "namibia",
-        "open-source",
-        "software-development"
+        "hackernews"
       ],
       "title": {
         "zh": "离开Canonical，计划在纳米比亚支持开源软件",
@@ -56,7 +963,7 @@
       },
       "summary": {
         "zh": "一位开发者离开Canonical，计划在纳米比亚支持开源软件。",
-        "en": "A developer is leaving Canonical to support open-source software in Namibia."
+        "en": "一位开发者离开Canonical，计划在纳米比亚支持开源软件。"
       },
       "publishedAt": "2026-12-13T23:31:19.000Z",
       "date": "2026-12-13",
@@ -64,10 +971,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容具有深度，与职业发展相关，但缺乏具体技术细节。",
-      "hotScore": 379.2,
+      "hotScore": 1314,
       "metrics": {
-        "stars": 193,
-        "comments": 41,
+        "stars": 603,
+        "comments": 164,
         "favorites": 0
       },
       "archivedAt": null,
@@ -215,6 +1122,42 @@
       "archivedReason": null
     },
     {
+      "id": "devto-5254987",
+      "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-code-review",
+        "ai-technology",
+        "blender",
+        "claude",
+        "demo",
+        "product-hunt"
+      ],
+      "title": {
+        "zh": "我们的Product Hunt演示需要Blender、Claude、四台笔记本电脑和一个陌生人农场",
+        "en": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers"
+      },
+      "summary": {
+        "zh": "这篇文章介绍了如何使用Blender和Claude构建一个AI代码审查工具，并在Product Hunt上进行了展示。",
+        "en": "This article introduces how to build an AI code review tool using Blender and Claude, and showcases it on Product Hunt."
+      },
+      "publishedAt": "2026-12-13T14:02:59Z",
+      "date": "2026-12-13",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI技术相关，且提供了实用的技术细节。",
+      "hotScore": 237.6,
+      "metrics": {
+        "stars": 55,
+        "comments": 11,
+        "favorites": 55
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-50875702",
       "url": "https://iforgot.apple.com/",
       "source": "hackernews",
@@ -290,11 +1233,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
+        "agents",
         "ai",
-        "developer",
-        "devfest",
-        "keynote",
-        "technology"
+        "discuss",
+        "google"
       ],
       "title": {
         "zh": "The Keynote Had Me at Hello",
@@ -302,7 +1244,7 @@
       },
       "summary": {
         "zh": "文章分享了DevFest LA 2026的见闻，包括演讲、蜜蜂和待办事项列表，对AI和开发者有启发。",
-        "en": "The article shares insights from DevFest LA 2026, including keynotes, bees, and a to-do list for developers, offering inspiration in AI and technology."
+        "en": "DevFest LA 2026. Ten questions, one hive of bees, and a to-do list for my builds.   TL;DR: At DevFest..."
       },
       "publishedAt": "2026-12-13T06:51:41Z",
       "date": "2026-12-13",
@@ -310,11 +1252,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "内容与AI相关，有一定深度和实用价值，但互动数据不高。",
-      "hotScore": 212.4,
+      "hotScore": 331.2,
       "metrics": {
-        "stars": 38,
-        "comments": 21,
-        "favorites": 38
+        "stars": 58,
+        "comments": 34,
+        "favorites": 58
       },
       "archivedAt": null,
       "archivedReason": null
@@ -325,11 +1267,10 @@
       "source": "devto",
       "category": "side-hustle",
       "tags": [
-        "build-automation",
-        "devtools",
-        "fun-tech",
-        "pizza-tracker",
-        "programming"
+        "buildinpublic",
+        "claude",
+        "openai",
+        "vibecoding"
       ],
       "title": {
         "zh": "Are We There Yet? A Pizza Tracker for My Builds",
@@ -337,7 +1278,7 @@
       },
       "summary": {
         "zh": "这篇文章介绍如何创建一个披萨追踪器来监控构建进度，适合喜欢将趣味性与技术结合的开发者。",
-        "en": "This article introduces how to create a pizza tracker to monitor build progress, suitable for developers who enjoy combining fun with technology."
+        "en": "Avanti is Italian for forward. The bar on my desktop is how I know I'm going that way.   TL;DR: I..."
       },
       "publishedAt": "2026-12-13T06:40:04Z",
       "date": "2026-12-13",
@@ -345,11 +1286,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容有趣且具有实用价值，适合收录在侧项目类别中。",
-      "hotScore": 198,
+      "hotScore": 226.8,
       "metrics": {
-        "stars": 48,
-        "comments": 7,
-        "favorites": 48
+        "stars": 54,
+        "comments": 9,
+        "favorites": 54
       },
       "archivedAt": null,
       "archivedReason": null
@@ -396,10 +1337,9 @@
       "category": "ai-agent",
       "tags": [
         "ai",
-        "conference",
-        "machine-learning",
-        "neurips",
-        "papers"
+        "deeplearning",
+        "machinelearning",
+        "research"
       ],
       "title": {
         "zh": "NeurIPS 2026: 10 Papers Worth Your Time (and What the Conference Was Really About)",
@@ -407,7 +1347,7 @@
       },
       "summary": {
         "zh": "本文介绍了NeurIPS 2026会议中值得关注的10篇论文，并探讨了会议的真正意义。",
-        "en": "This article introduces 10 papers worth your time from NeurIPS 2026 and explores what the conference was really about."
+        "en": "NeurIPS turned 40 this year, and it celebrated by getting bigger than ever. The 2026 edition ran..."
       },
       "publishedAt": "2026-12-13T02:08:18Z",
       "date": "2026-12-13",
@@ -415,11 +1355,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI领域紧密相关，具有实用价值。",
-      "hotScore": 129.6,
+      "hotScore": 144,
       "metrics": {
-        "stars": 29,
-        "comments": 7,
-        "favorites": 29
+        "stars": 32,
+        "comments": 8,
+        "favorites": 32
       },
       "archivedAt": null,
       "archivedReason": null
@@ -521,6 +1461,42 @@
         "stars": 227,
         "comments": 133,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5250636",
+      "url": "https://dev.to/gde/the-adk-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-5a4o",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "deep-learning",
+        "gemma-4",
+        "gtx-1650-ti",
+        "llama.cpp",
+        "nlp"
+      ],
+      "title": {
+        "zh": "The ADK Hello World on Gemma 4, From a 4 GB Laptop GPU",
+        "en": "The ADK Hello World on Gemma 4, From a 4 GB Laptop GPU"
+      },
+      "summary": {
+        "zh": "文章介绍了在Gemma 4模型上使用ADK 2.x开发Hello World代理，并在4GB GTX 1650 Ti显卡上通过llama.cpp进行服务，展示了较高的性能和实用性。",
+        "en": "The article introduces the development of an ADK 2.x hello world agent on Gemma 4, served by llama.cpp on a 4GB GTX 1650 Ti GPU, demonstrating high performance and practicality."
+      },
+      "publishedAt": "2026-12-12T22:46:12Z",
+      "date": "2026-12-12",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，实用性强，与AI代理技术紧密相关，非标题党。",
+      "hotScore": 90,
+      "metrics": {
+        "stars": 21,
+        "comments": 4,
+        "favorites": 21
       },
       "archivedAt": null,
       "archivedReason": null
@@ -787,11 +1763,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容具有技术深度，探讨了AI模型的行为和决策过程，适合AI领域读者。",
-      "hotScore": 198,
+      "hotScore": 212.4,
       "metrics": {
-        "stars": 44,
-        "comments": 11,
-        "favorites": 44
+        "stars": 46,
+        "comments": 13,
+        "favorites": 46
       },
       "archivedAt": null,
       "archivedReason": null
