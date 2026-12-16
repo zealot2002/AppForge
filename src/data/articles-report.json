@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-12-16T05:38:38.309Z",
-  "exportedAt": "2026-12-16T05:41:31.745Z",
+  "runAt": "2026-12-16T20:51:14.525Z",
+  "exportedAt": "2026-12-16T20:53:57.521Z",
   "sources": {
-    "devto": 17,
-    "hackernews": 23
+    "devto": 21,
+    "hackernews": 29
   },
   "sync": {
-    "inserted": 24,
+    "inserted": 26,
     "updated": 0,
     "skipped_archived": 0,
     "skipped_stale": 2,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 14
+    "skipped_published": 22
   },
   "funnel": {
-    "candidates": 40,
-    "evaluated": 40,
+    "candidates": 50,
+    "evaluated": 50,
     "hardFiltered": null,
-    "llmJudged": 24,
-    "published": 353,
+    "llmJudged": 26,
+    "published": 376,
     "publishedThisRun": 23,
-    "rejected": 1,
-    "rejectedTotal": 231,
-    "passRate": 57.5,
+    "rejected": 3,
+    "rejectedTotal": 234,
+    "passRate": 46,
     "skipped": 0,
     "errors": 0
   },
@@ -141,196 +141,212 @@
   },
   "published": [
     {
-      "id": "hn-50906571",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "id": "hn-50915069",
+      "title": "I figured out how to handle cell phones in my classroom",
+      "score": 75,
+      "reason": "文章内容实用，具有教育意义，适合教师职业发展。",
+      "source": "hackernews",
+      "category": "career"
+    },
+    {
+      "id": "hn-50921547",
+      "title": "Gemini Titanium",
       "score": 85,
-      "reason": "文章涉及iOS安全领域的重要发现，具有技术深度和时效性。",
+      "reason": "文章深度高，与AI技术相关，非标题党，有价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50921426",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "score": 85,
+      "reason": "文章内容与AI技术相关，具有深度和时效性，非标题党。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50920167",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "score": 85,
+      "reason": "文章内容与移动开发相关，具有技术深度和实用价值。",
       "source": "hackernews",
       "category": "ios"
     },
     {
-      "id": "hn-50909348",
-      "title": "OpenPilot 1.0",
+      "id": "hn-50917360",
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
       "score": 85,
-      "reason": "文章内容深度高，与移动开发相关，具有实用价值。",
+      "reason": "文章内容深度高，与AI/Agent技术相关，具有实用价值。",
       "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50914594",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "score": 85,
+      "reason": "文章内容专业且有深度，适合AI/Agent领域读者。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50920909",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "score": 85,
+      "reason": "文章具有技术深度和实用价值，与 AI 领域相关，非标题党。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50921804",
+      "title": "AI undermines decades of research on effective problem solving",
+      "score": 85,
+      "reason": "文章内容有深度，探讨了AI对问题解决研究的重大影响，符合高质量标准。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50913292",
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "score": 85,
+      "reason": "文章具有深度且与AI技术相关，适合收录。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5276404",
+      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+      "score": 85,
+      "reason": "文章内容深度，结合实时演示，具有实用价值且与移动开发相关。",
+      "source": "devto",
       "category": "android"
     },
     {
-      "id": "hn-50905666",
-      "title": "Go Contributions in the LLM Era",
-      "score": 85,
-      "reason": "文章内容专业且有深度，适合AI技术爱好者阅读。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50911359",
-      "title": "AI was cheap until we couldn't work without it",
-      "score": 85,
-      "reason": "文章具有深度，探讨了AI技术对工作方式的深远影响，符合高质量、非标题党的标准。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50902382",
-      "title": "Beal's Conjecture Solved [pdf]",
-      "score": 95,
-      "reason": "高原创性和技术深度，与AI研究紧密相关，非标题党内容。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50911482",
-      "title": "Gemini Decision 2",
-      "score": 85,
-      "reason": "文章内容深度高，与AI技术相关，具有实用价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50906767",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "score": 85,
-      "reason": "文章内容具有技术深度，对AI SDK的性能问题进行了深入分析，适合AI/Agent领域读者。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50906936",
-      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "id": "devto-5269716",
+      "title": "The Third Cup Has a New Door: Now on GitHub ☕",
       "score": 75,
-      "reason": "文章内容与 AI 技术相关，具有实用价值，但缺乏深度和原创性。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5243454",
-      "title": "Nobody Talks About the Boring Parts of Being a Developer",
-      "score": 85,
-      "reason": "内容深度高，与职业发展相关，非标题党，有价值。",
+      "reason": "文章内容真实，与开源社区和项目管理相关，适合开发者阅读，但与移动开发无直接关联。",
       "source": "devto",
-      "category": "career"
-    },
-    {
-      "id": "devto-5229743",
-      "title": "The Third Cup: My AI Fixed the Test by Skipping It",
-      "score": 85,
-      "reason": "文章内容有深度，探讨了AI在测试中的实际应用和潜在问题，非标题党。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50908817",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "score": 85,
-      "reason": "文章深度高，与 AI 音乐生成相关，符合高质量标准。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50905922",
-      "title": "Browser in the Agent API",
-      "score": 85,
-      "reason": "文章内容具有技术深度，与AI代理技术相关，且来源可靠。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50914441",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "score": 85,
-      "reason": "文章内容深度高，与AI安全领域紧密相关，具有实用价值且时效性强。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5274098",
-      "title": "Our AI Classifier Caught Every Malicious Operator. It Also Caught Every Honest One",
-      "score": 85,
-      "reason": "文章具有技术深度，讨论了AI分类器的实际应用和挑战，非标题党。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5182455",
-      "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
-      "score": 92,
-      "reason": "文章内容深度高，实用性强，与AI安全相关，非标题党。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50903429",
-      "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
-      "score": 75,
-      "reason": "文章内容有深度，与硬件技术相关，但与移动开发无关，适合收录在side-hustle分类下。",
-      "source": "hackernews",
       "category": "side-hustle"
     },
     {
-      "id": "hn-50913660",
-      "title": "Way faster lossless compression with LLMs",
+      "id": "hn-50922254",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
       "score": 85,
-      "reason": "文章内容具有技术深度，与AI领域紧密相关，且提供了有价值的见解。",
+      "reason": "文章内容具有技术深度，提供了实质性的 AI 技术比较，与 AI/Agent 相关，非标题党。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50907564",
-      "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+      "id": "hn-50916885",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "score": 85,
+      "reason": "文章内容与AI技术相关，具有深度和实用价值，非标题党。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50919046",
+      "title": "Dynamic Weird Machine Programming",
+      "score": 85,
+      "reason": "文章内容有深度，与AI技术相关，且来自权威来源",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50924548",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "score": 85,
+      "reason": "文章内容专业且有深度，提供了有价值的技术信息。",
+      "source": "hackernews",
+      "category": "ios"
+    },
+    {
+      "id": "devto-5280399",
+      "title": "Nobody Orders the Documentation ☕",
       "score": 75,
-      "reason": "文章内容专业且有深度，与AI/Agent领域相关，但与移动开发无关。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5262807",
-      "title": "The Learner's Point #02: Pydantic — The Incredible Laxity of Pydantic",
-      "score": 85,
-      "reason": "文章内容专业且有深度，适合AI/Agent领域读者。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5261852",
-      "title": "9 Small Desktop Tools to Build That Will Teach You Real Programming 🛠️",
-      "score": 85,
-      "reason": "文章内容实用，提供具体工具和项目建议，适合编程学习者。",
+      "reason": "文章内容有价值，与职业发展相关，非标题党。",
       "source": "devto",
       "category": "career"
     },
     {
-      "id": "devto-5272684",
-      "title": "Works as Designed: Discarding Too Much of a CSS Rule",
+      "id": "devto-5275209",
+      "title": "Best Python Libraries for Web Scraping: Top 7 I Compared",
       "score": 85,
-      "reason": "文章内容有深度，对前端开发者有实用价值，且标题不夸张。",
-      "source": "devto",
-      "category": "android"
-    },
-    {
-      "id": "devto-5241554",
-      "title": "With Thinking On, Gemma 4 E2B Reads Diagrams Like E4B on an 8 GB GPU",
-      "score": 85,
-      "reason": "文章内容具有技术深度，提供了有价值的实验数据和对比分析。",
+      "reason": "文章内容深度高，实用性强，适合AI/Agent领域读者。",
       "source": "devto",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5273354",
-      "title": "Building a Software Factory: Full Tutorial",
+      "id": "devto-5280385",
+      "title": "6 Best AI Observability Platforms",
       "score": 85,
-      "reason": "文章内容深度高，实用性强，与AI技术相关，非标题党。",
+      "reason": "文章内容专业且有深度，适合AI开发者参考。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5274406",
+      "title": "I ask this question 1 year ago and still no one is able to answer it: \"We Automated Writing Code. But WHO Is Going to Understand the System?\"",
+      "score": 85,
+      "reason": "文章深入探讨AI自动化与系统理解的结合，具有深度和实用价值。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50924467",
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "score": 85,
+      "reason": "文章具有高原创性和技术深度，适合AI领域读者。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50890734",
+      "title": "Wiki-numbers: Every number in English Wikipedia",
+      "score": 85,
+      "reason": "文章具有技术深度和实用价值，适合AI领域读者。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50897442",
+      "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+      "score": 75,
+      "reason": "文章内容有价值，提供职业建议，但互动数据较低。",
+      "source": "hackernews",
+      "category": "career"
+    },
+    {
+      "id": "devto-5266553",
+      "title": "A Strands Agents Hello World on Gemma 4, From a 4 GB Laptop GPU",
+      "score": 85,
+      "reason": "文章内容深度高，实用性强，与AI开发紧密相关，非标题党。",
       "source": "devto",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-50910402",
-      "title": "Apple permanently locked my wife's account without explanation",
-      "score": 70,
-      "reason": "分数 70 < 75",
+      "id": "hn-50921788",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50921838",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50923141",
+      "title": "Toronto approves one-year data centre moratorium",
+      "score": 65,
+      "reason": "分数 65 < 75",
       "source": "hackernews",
       "method": "llm"
     }
