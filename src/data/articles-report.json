@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-12-15T09:37:02.971Z",
-  "exportedAt": "2026-12-15T09:40:30.405Z",
+  "runAt": "2026-12-16T05:38:38.309Z",
+  "exportedAt": "2026-12-16T05:41:31.745Z",
   "sources": {
-    "devto": 11,
-    "hackernews": 22
+    "devto": 17,
+    "hackernews": 23
   },
   "sync": {
-    "inserted": 28,
+    "inserted": 24,
     "updated": 0,
     "skipped_archived": 0,
-    "skipped_stale": 0,
+    "skipped_stale": 2,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 5
+    "skipped_published": 14
   },
   "funnel": {
-    "candidates": 33,
-    "evaluated": 33,
+    "candidates": 40,
+    "evaluated": 40,
     "hardFiltered": null,
-    "llmJudged": 28,
-    "published": 330,
-    "publishedThisRun": 28,
-    "rejected": 0,
-    "rejectedTotal": 230,
-    "passRate": 84.8,
+    "llmJudged": 24,
+    "published": 353,
+    "publishedThisRun": 23,
+    "rejected": 1,
+    "rejectedTotal": 231,
+    "passRate": 57.5,
     "skipped": 0,
     "errors": 0
   },
@@ -141,337 +141,197 @@
   },
   "published": [
     {
-      "id": "hn-50895017",
-      "title": "Skydive",
+      "id": "hn-50906571",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
       "score": 85,
-      "reason": "文章内容与 AI 技术相关，具有深度和实用价值，非标题党。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50888574",
-      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-      "score": 85,
-      "reason": "文章探讨了GitHub Sponsors对开源开发者的支付问题，具有深度和实用价值。",
-      "source": "hackernews",
-      "category": "career"
-    },
-    {
-      "id": "hn-50899404",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "score": 85,
-      "reason": "文章内容深度高，与 AI 技术紧密相关，具有实用价值且时效性强。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50893169",
-      "title": "Gemini Agent",
-      "score": 85,
-      "reason": "文章提供了有深度的技术内容，与 AI 代理相关，适合收录。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50894420",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "score": 85,
-      "reason": "文章具有深度和原创性，探讨了AI与人文社会科学的交叉领域，符合高质量内容标准。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50891230",
-      "title": "Algorithmic wage experiments destabilize nursing",
-      "score": 85,
-      "reason": "文章具有深度，探讨了算法对护理行业的影响，非标题党且内容有价值。",
-      "source": "hackernews",
-      "category": "career"
-    },
-    {
-      "id": "hn-50892409",
-      "title": "Tell Congress: No ID Checks for Open Models",
-      "score": 75,
-      "reason": "文章内容与AI技术相关，具有深度和实用价值，但互动数据较低。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50889591",
-      "title": "The tech industry is discarding fifty years of software engineering wisdom",
-      "score": 85,
-      "reason": "文章具有深度，探讨了行业趋势和职业发展，非标题党且内容有价值。",
-      "source": "hackernews",
-      "category": "career"
-    },
-    {
-      "id": "devto-5261657",
-      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
-      "score": 85,
-      "reason": "文章内容深度高，实用性强，与AI技术相关，且具有原创性。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50886353",
-      "title": "How AI is impacting Math 55 at Harvard",
-      "score": 85,
-      "reason": "文章内容深度高，与AI技术相关，具有实用价值且时效性强。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50892628",
-      "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
-      "score": 85,
-      "reason": "文章内容与职业健康相关，具有深度和实用价值。",
-      "source": "hackernews",
-      "category": "career"
-    },
-    {
-      "id": "hn-50890044",
-      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-      "score": 75,
-      "reason": "文章内容与AI模型更新相关，具有技术深度和实用价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50899093",
-      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-      "score": 85,
-      "reason": "文章具有技术深度，与AI研究相关，但与移动开发无关，适合AI领域策展。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50894740",
-      "title": "Simulating iOS and Android",
-      "score": 85,
-      "reason": "文章内容专业且实用，适合移动开发者阅读。",
+      "reason": "文章涉及iOS安全领域的重要发现，具有技术深度和时效性。",
       "source": "hackernews",
       "category": "ios"
     },
     {
-      "id": "hn-50891170",
-      "title": "Show HN: Pomar – Small, fast compiling, system programming language",
+      "id": "hn-50909348",
+      "title": "OpenPilot 1.0",
       "score": 85,
-      "reason": "文章具有技术深度且与 AI/系统编程相关，但摘要缺失，互动数据一般。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50893397",
-      "title": "Show HN: Grad – open-source post-training stack for developers",
-      "score": 85,
-      "reason": "文章内容专业且有深度，符合高质量标准，与 AI 技术相关。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50890881",
-      "title": "Force People to Form Models",
-      "score": 75,
-      "reason": "文章内容有深度，与AI/Agent相关，但缺乏中文摘要和具体技术细节。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50888828",
-      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "score": 85,
-      "reason": "文章内容有深度，与移动开发相关，且提供了原创的技术见解。",
+      "reason": "文章内容深度高，与移动开发相关，具有实用价值。",
       "source": "hackernews",
       "category": "android"
     },
     {
-      "id": "devto-5254987",
-      "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
+      "id": "hn-50905666",
+      "title": "Go Contributions in the LLM Era",
       "score": 85,
-      "reason": "文章内容有深度，与AI技术相关，且提供了实用的技术细节。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50899849",
-      "title": "Haiku Activity and Contract Report, November 2026",
-      "score": 85,
-      "reason": "文章内容专业且具有深度，与移动开发相关，适合收录。",
-      "source": "hackernews",
-      "category": "android"
-    },
-    {
-      "id": "hn-50891904",
-      "title": "LLM Memory Calculator",
-      "score": 85,
-      "reason": "文章提供实用工具，具有技术深度且与AI领域高度相关。",
+      "reason": "文章内容专业且有深度，适合AI技术爱好者阅读。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5193794",
-      "title": "Securing a TypeScript MCP Server with Keycloak and OAuth 2.0",
+      "id": "hn-50911359",
+      "title": "AI was cheap until we couldn't work without it",
       "score": 85,
-      "reason": "文章内容专业且实用，提供了具体的技术实现方法，符合高质量标准。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50890071",
-      "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
-      "score": 85,
-      "reason": "文章内容专业且有深度，与 AI/Agent 相关，适合推荐。",
+      "reason": "文章具有深度，探讨了AI技术对工作方式的深远影响，符合高质量、非标题党的标准。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5267191",
-      "title": "SatisCode: The Simple, Begginner friendly IDE",
+      "id": "hn-50902382",
+      "title": "Beal's Conjecture Solved [pdf]",
+      "score": 95,
+      "reason": "高原创性和技术深度，与AI研究紧密相关，非标题党内容。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50911482",
+      "title": "Gemini Decision 2",
+      "score": 85,
+      "reason": "文章内容深度高，与AI技术相关，具有实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50906767",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "score": 85,
+      "reason": "文章内容具有技术深度，对AI SDK的性能问题进行了深入分析，适合AI/Agent领域读者。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50906936",
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
       "score": 75,
-      "reason": "文章内容实用，适合初学者，但互动数据较低。",
-      "source": "devto",
-      "category": "android"
-    },
-    {
-      "id": "hn-50899739",
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "score": 85,
-      "reason": "文章与 AI 代理技术相关，具有技术深度和实用价值。",
+      "reason": "文章内容与 AI 技术相关，具有实用价值，但缺乏深度和原创性。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5178691",
-      "title": "Trace One Agent Decision Back to Two Independent Events",
+      "id": "devto-5243454",
+      "title": "Nobody Talks About the Boring Parts of Being a Developer",
       "score": 85,
-      "reason": "文章内容有深度，与AI智能体决策追踪相关，实用性强。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5250636",
-      "title": "The ADK Hello World on Gemma 4, From a 4 GB Laptop GPU",
-      "score": 85,
-      "reason": "文章内容深度高，实用性强，与AI代理技术紧密相关，非标题党。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5129863",
-      "title": "I Got Fired from the Family IT Department",
-      "score": 75,
-      "reason": "文章内容有深度，提供职业建议，与移动开发无关但适合职业类别。",
+      "reason": "内容深度高，与职业发展相关，非标题党，有价值。",
       "source": "devto",
       "category": "career"
+    },
+    {
+      "id": "devto-5229743",
+      "title": "The Third Cup: My AI Fixed the Test by Skipping It",
+      "score": 85,
+      "reason": "文章内容有深度，探讨了AI在测试中的实际应用和潜在问题，非标题党。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50908817",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "score": 85,
+      "reason": "文章深度高，与 AI 音乐生成相关，符合高质量标准。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50905922",
+      "title": "Browser in the Agent API",
+      "score": 85,
+      "reason": "文章内容具有技术深度，与AI代理技术相关，且来源可靠。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50914441",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "score": 85,
+      "reason": "文章内容深度高，与AI安全领域紧密相关，具有实用价值且时效性强。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5274098",
+      "title": "Our AI Classifier Caught Every Malicious Operator. It Also Caught Every Honest One",
+      "score": 85,
+      "reason": "文章具有技术深度，讨论了AI分类器的实际应用和挑战，非标题党。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5182455",
+      "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
+      "score": 92,
+      "reason": "文章内容深度高，实用性强，与AI安全相关，非标题党。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50903429",
+      "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+      "score": 75,
+      "reason": "文章内容有深度，与硬件技术相关，但与移动开发无关，适合收录在side-hustle分类下。",
+      "source": "hackernews",
+      "category": "side-hustle"
+    },
+    {
+      "id": "hn-50913660",
+      "title": "Way faster lossless compression with LLMs",
+      "score": 85,
+      "reason": "文章内容具有技术深度，与AI领域紧密相关，且提供了有价值的见解。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50907564",
+      "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+      "score": 75,
+      "reason": "文章内容专业且有深度，与AI/Agent领域相关，但与移动开发无关。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5262807",
+      "title": "The Learner's Point #02: Pydantic — The Incredible Laxity of Pydantic",
+      "score": 85,
+      "reason": "文章内容专业且有深度，适合AI/Agent领域读者。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5261852",
+      "title": "9 Small Desktop Tools to Build That Will Teach You Real Programming 🛠️",
+      "score": 85,
+      "reason": "文章内容实用，提供具体工具和项目建议，适合编程学习者。",
+      "source": "devto",
+      "category": "career"
+    },
+    {
+      "id": "devto-5272684",
+      "title": "Works as Designed: Discarding Too Much of a CSS Rule",
+      "score": 85,
+      "reason": "文章内容有深度，对前端开发者有实用价值，且标题不夸张。",
+      "source": "devto",
+      "category": "android"
+    },
+    {
+      "id": "devto-5241554",
+      "title": "With Thinking On, Gemma 4 E2B Reads Diagrams Like E4B on an 8 GB GPU",
+      "score": 85,
+      "reason": "文章内容具有技术深度，提供了有价值的实验数据和对比分析。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5273354",
+      "title": "Building a Software Factory: Full Tutorial",
+      "score": 85,
+      "reason": "文章内容深度高，实用性强，与AI技术相关，非标题党。",
+      "source": "devto",
+      "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-50883914",
-      "title": "Young viewers are losing interest in AI-made content",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50855390",
-      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "method": "llm"
-    },
-    {
-      "id": "devto-5227903",
-      "title": "What's one thing you're figuring out this week? #02",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "devto",
-      "url": "https://dev.to/startupcafe/whats-one-thing-youre-figuring-out-this-week-02-1elk",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50847856",
-      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50817238",
-      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50829626",
-      "title": "The Last Boring Slide",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50825765",
-      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50826766",
-      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-      "score": 20,
-      "reason": "标题党：标题具有误导性，内容与移动开发无关，深度不足。",
-      "source": "hackernews",
-      "url": "https://twitter.com/i/trending/2130681329087906197",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50812001",
-      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50797207",
-      "title": "Little Snitch 7 is available",
+      "id": "hn-50910402",
+      "title": "Apple permanently locked my wife's account without explanation",
       "score": 70,
       "reason": "分数 70 < 75",
       "source": "hackernews",
-      "url": "https://www.obdev.at/products/littlesnitch/index.html",
-      "method": "llm"
-    },
-    {
-      "id": "devto-5183219",
-      "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "devto",
-      "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
-      "method": "llm"
-    },
-    {
-      "id": "devto-5185286",
-      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
-      "score": 40,
-      "reason": "分数 40 < 75",
-      "source": "devto",
-      "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
       "method": "llm"
     }
   ]
