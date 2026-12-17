@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-12-16T20:51:14.525Z",
-  "exportedAt": "2026-12-16T20:53:57.521Z",
+  "runAt": "2026-12-17T04:54:22.818Z",
+  "exportedAt": "2026-12-17T04:56:05.528Z",
   "sources": {
-    "devto": 21,
-    "hackernews": 29
+    "devto": 25,
+    "hackernews": 30
   },
   "sync": {
-    "inserted": 26,
+    "inserted": 11,
     "updated": 0,
-    "skipped_archived": 0,
+    "skipped_archived": 2,
     "skipped_stale": 2,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 22
+    "skipped_published": 40
   },
   "funnel": {
-    "candidates": 50,
-    "evaluated": 50,
+    "candidates": 55,
+    "evaluated": 55,
     "hardFiltered": null,
-    "llmJudged": 26,
-    "published": 376,
-    "publishedThisRun": 23,
-    "rejected": 3,
+    "llmJudged": 11,
+    "published": 387,
+    "publishedThisRun": 11,
+    "rejected": 0,
     "rejectedTotal": 234,
-    "passRate": 46,
+    "passRate": 20,
     "skipped": 0,
     "errors": 0
   },
@@ -141,197 +141,102 @@
   },
   "published": [
     {
-      "id": "hn-50915069",
-      "title": "I figured out how to handle cell phones in my classroom",
-      "score": 75,
-      "reason": "文章内容实用，具有教育意义，适合教师职业发展。",
-      "source": "hackernews",
-      "category": "career"
-    },
-    {
-      "id": "hn-50921547",
-      "title": "Gemini Titanium",
+      "id": "hn-50925298",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
       "score": 85,
-      "reason": "文章深度高，与AI技术相关，非标题党，有价值。",
+      "reason": "文章内容深度高，与AI技术相关，具有实用价值。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50921426",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "id": "hn-50925648",
+      "title": "Muse Ember 1.1",
       "score": 85,
-      "reason": "文章内容与AI技术相关，具有深度和时效性，非标题党。",
+      "reason": "文章与 AI 技术相关，具有一定的深度和实用价值。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50920167",
-      "title": "Micron and Apple expand partnership with American-made memory",
+      "id": "hn-50927560",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "score": 85,
-      "reason": "文章内容与移动开发相关，具有技术深度和实用价值。",
+      "reason": "文章具有深度和原创性，展示了AI在老年人生活中的应用，符合高质量标准。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50921498",
+      "title": "What's using all my System Data on iOS?",
+      "score": 85,
+      "reason": "文章内容专业且有深度，对iOS开发者有实用价值。",
       "source": "hackernews",
       "category": "ios"
     },
     {
-      "id": "hn-50917360",
-      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "id": "devto-5277061",
+      "title": "Why my documenter agent starts from the diff, then checks its own draft",
       "score": 85,
-      "reason": "文章内容深度高，与AI/Agent技术相关，具有实用价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50914594",
-      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-      "score": 85,
-      "reason": "文章内容专业且有深度，适合AI/Agent领域读者。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50920909",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "score": 85,
-      "reason": "文章具有技术深度和实用价值，与 AI 领域相关，非标题党。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50921804",
-      "title": "AI undermines decades of research on effective problem solving",
-      "score": 85,
-      "reason": "文章内容有深度，探讨了AI对问题解决研究的重大影响，符合高质量标准。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50913292",
-      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-      "score": 85,
-      "reason": "文章具有深度且与AI技术相关，适合收录。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5276404",
-      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
-      "score": 85,
-      "reason": "文章内容深度，结合实时演示，具有实用价值且与移动开发相关。",
+      "reason": "文章内容深度高，实用性强，与AI代理技术相关，非标题党。",
       "source": "devto",
-      "category": "android"
+      "category": "ai-agent"
     },
     {
-      "id": "devto-5269716",
-      "title": "The Third Cup Has a New Door: Now on GitHub ☕",
-      "score": 75,
-      "reason": "文章内容真实，与开源社区和项目管理相关，适合开发者阅读，但与移动开发无直接关联。",
+      "id": "hn-50921576",
+      "title": "Some final thoughts for the students in my grad programming languages class",
+      "score": 85,
+      "reason": "文章内容深度高，与职业发展相关，适合收录。",
+      "source": "hackernews",
+      "category": "career"
+    },
+    {
+      "id": "devto-5270911",
+      "title": "How to Check Ansible Playbooks Safely Before Production with the Exastro Dry Run",
+      "score": 85,
+      "reason": "文章内容实用，技术深度足够，与 AI/Agent 相关，非标题党。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50922922",
+      "title": "LoomNano: Three tiny transformers you can train from scratch",
+      "score": 85,
+      "reason": "文章内容与AI技术相关，具有技术深度和实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5280212",
+      "title": "Lessons I learned from building a Mac app for Colima!",
+      "score": 85,
+      "reason": "文章内容实用，技术深度足够，与移动开发相关，非标题党。",
       "source": "devto",
       "category": "side-hustle"
     },
     {
-      "id": "hn-50922254",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "id": "devto-5178772",
+      "title": "No Flights Found, or Did One Search Source Never Answer?",
       "score": 85,
-      "reason": "文章内容具有技术深度，提供了实质性的 AI 技术比较，与 AI/Agent 相关，非标题党。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50916885",
-      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "score": 85,
-      "reason": "文章内容与AI技术相关，具有深度和实用价值，非标题党。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50919046",
-      "title": "Dynamic Weird Machine Programming",
-      "score": 85,
-      "reason": "文章内容有深度，与AI技术相关，且来自权威来源",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50924548",
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "score": 85,
-      "reason": "文章内容专业且有深度，提供了有价值的技术信息。",
-      "source": "hackernews",
-      "category": "ios"
-    },
-    {
-      "id": "devto-5280399",
-      "title": "Nobody Orders the Documentation ☕",
-      "score": 75,
-      "reason": "文章内容有价值，与职业发展相关，非标题党。",
-      "source": "devto",
-      "category": "career"
-    },
-    {
-      "id": "devto-5275209",
-      "title": "Best Python Libraries for Web Scraping: Top 7 I Compared",
-      "score": 85,
-      "reason": "文章内容深度高，实用性强，适合AI/Agent领域读者。",
+      "reason": "文章内容专业且有深度，适合AI/Agent领域读者。",
       "source": "devto",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5280385",
-      "title": "6 Best AI Observability Platforms",
+      "id": "devto-5262767",
+      "title": "The 8 Claude Code mods I'm using right now",
       "score": 85,
-      "reason": "文章内容专业且有深度，适合AI开发者参考。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5274406",
-      "title": "I ask this question 1 year ago and still no one is able to answer it: \"We Automated Writing Code. But WHO Is Going to Understand the System?\"",
-      "score": 85,
-      "reason": "文章深入探讨AI自动化与系统理解的结合，具有深度和实用价值。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50924467",
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "score": 85,
-      "reason": "文章具有高原创性和技术深度，适合AI领域读者。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50890734",
-      "title": "Wiki-numbers: Every number in English Wikipedia",
-      "score": 85,
-      "reason": "文章具有技术深度和实用价值，适合AI领域读者。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50897442",
-      "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
-      "score": 75,
-      "reason": "文章内容有价值，提供职业建议，但互动数据较低。",
-      "source": "hackernews",
-      "category": "career"
-    },
-    {
-      "id": "devto-5266553",
-      "title": "A Strands Agents Hello World on Gemma 4, From a 4 GB Laptop GPU",
-      "score": 85,
-      "reason": "文章内容深度高，实用性强，与AI开发紧密相关，非标题党。",
+      "reason": "文章内容实用，技术深度足够，与AI技术相关，非标题党。",
       "source": "devto",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-50921788",
-      "title": "Allstate has been attacked almost continuously by AI tools",
+      "id": "hn-50923141",
+      "title": "Toronto approves one-year data centre moratorium",
       "score": 65,
       "reason": "分数 65 < 75",
       "source": "hackernews",
+      "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
       "method": "llm"
     },
     {
@@ -340,14 +245,97 @@
       "score": 65,
       "reason": "分数 65 < 75",
       "source": "hackernews",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "method": "llm"
     },
     {
-      "id": "hn-50923141",
-      "title": "Toronto approves one-year data centre moratorium",
+      "id": "hn-50921788",
+      "title": "Allstate has been attacked almost continuously by AI tools",
       "score": 65,
       "reason": "分数 65 < 75",
       "source": "hackernews",
+      "url": "https://www.allstate.com/serviceupdate",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50910402",
+      "title": "Apple permanently locked my wife's account without explanation",
+      "score": 70,
+      "reason": "分数 70 < 75",
+      "source": "hackernews",
+      "url": "https://www.reddit.com/r/DataHoarder/comments/1ylezej/apple_permanently_locked_my_wifes_account_without/",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50883914",
+      "title": "Young viewers are losing interest in AI-made content",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50855390",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "method": "llm"
+    },
+    {
+      "id": "devto-5227903",
+      "title": "What's one thing you're figuring out this week? #02",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "devto",
+      "url": "https://dev.to/startupcafe/whats-one-thing-youre-figuring-out-this-week-02-1elk",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50847856",
+      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50817238",
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50829626",
+      "title": "The Last Boring Slide",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50825765",
+      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50826766",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "score": 20,
+      "reason": "标题党：标题具有误导性，内容与移动开发无关，深度不足。",
+      "source": "hackernews",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
       "method": "llm"
     }
   ]

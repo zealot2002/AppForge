@@ -1,18 +1,119 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-16T20:53:57.482Z",
+  "exportedAt": "2026-12-17T04:56:05.490Z",
   "articles": [
+    {
+      "id": "hn-50927560",
+      "url": "https://wisdomtable.ai/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "elderly",
+        "innovation",
+        "tech",
+        "wisdom"
+      ],
+      "title": {
+        "zh": "Show HN: I'm 80 and built a wisdom playground with AI",
+        "en": "Show HN: I'm 80 and built a wisdom playground with AI"
+      },
+      "summary": {
+        "zh": "一位80岁的开发者使用AI构建了一个智慧游乐场，展示了技术如何跨越年龄界限。",
+        "en": "An 80-year-old developer built a wisdom playground with AI, demonstrating how technology transcends age boundaries."
+      },
+      "publishedAt": "2026-12-16T23:02:25.000Z",
+      "date": "2026-12-16",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度和原创性，展示了AI在老年人生活中的应用，符合高质量标准。",
+      "hotScore": 396,
+      "metrics": {
+        "stars": 195,
+        "comments": 45,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50925648",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-model",
+        "ai-technology",
+        "language-model",
+        "meta-ai",
+        "muse-ember"
+      ],
+      "title": {
+        "zh": "Muse Ember 1.1",
+        "en": "Muse Ember 1.1"
+      },
+      "summary": {
+        "zh": "Muse Ember 1.1 是 Meta AI 推出的一个语言模型，文章可能涉及该模型的更新和功能介绍。",
+        "en": "Muse Ember 1.1 is a language model released by Meta AI, and the article likely covers updates and features of the model."
+      },
+      "publishedAt": "2026-12-16T20:31:53.000Z",
+      "date": "2026-12-16",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章与 AI 技术相关，具有一定的深度和实用价值。",
+      "hotScore": 426,
+      "metrics": {
+        "stars": 154,
+        "comments": 67,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50925298",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-live",
+        "ai-research",
+        "gemini-models",
+        "google-ai",
+        "natural-language"
+      ],
+      "title": {
+        "zh": "Gemini Live 1 and Gemini Live Duplex 1",
+        "en": "Gemini Live 1 and Gemini Live Duplex 1"
+      },
+      "summary": {
+        "zh": "谷歌发布了Gemini Live 1和Gemini Live Duplex 1模型，展示了AI在自然语言交互方面的最新进展。",
+        "en": "Google has released the Gemini Live 1 and Gemini Live Duplex 1 models, showcasing the latest advancements in AI for natural language interaction."
+      },
+      "publishedAt": "2026-12-16T20:07:25.000Z",
+      "date": "2026-12-16",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI技术相关，具有实用价值。",
+      "hotScore": 696,
+      "metrics": {
+        "stars": 265,
+        "comments": 105,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-50924548",
       "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
       "source": "hackernews",
       "category": "ios",
       "tags": [
-        "camera-access",
-        "cve-2026-86990",
-        "ios",
-        "privacy",
-        "security"
+        "hackernews"
       ],
       "title": {
         "zh": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
@@ -20,7 +121,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了iOS系统中一个安全漏洞，即Tapping Don't Allow设置未能阻止应用访问相机。",
-        "en": "This article explores a security vulnerability in iOS where the Tapping Don't Allow setting failed to prevent an app from accessing the camera."
+        "en": "这篇文章探讨了iOS系统中一个安全漏洞，即Tapping Don't Allow设置未能阻止应用访问相机。"
       },
       "publishedAt": "2026-12-16T19:19:40.000Z",
       "date": "2026-12-16",
@@ -28,10 +129,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，提供了有价值的技术信息。",
-      "hotScore": 216,
+      "hotScore": 854.4,
       "metrics": {
-        "stars": 108,
-        "comments": 24,
+        "stars": 385,
+        "comments": 109,
         "favorites": 0
       },
       "archivedAt": null,
@@ -43,11 +144,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-theory",
-        "algorithms",
-        "deep-learning",
-        "mathematics",
-        "quantum-computing"
+        "hackernews"
       ],
       "title": {
         "zh": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
@@ -55,7 +152,7 @@
       },
       "summary": {
         "zh": "本文探讨了Alpöge–Anon–Claude提出的41个定理之外的进一步定理，涉及数学和AI理论的深度研究。",
-        "en": "This article explores further theorems beyond the 41 dropped by Alpöge–Anon–Claude, involving in-depth research in mathematics and AI theory."
+        "en": "本文探讨了Alpöge–Anon–Claude提出的41个定理之外的进一步定理，涉及数学和AI理论的深度研究。"
       },
       "publishedAt": "2026-12-16T19:15:05.000Z",
       "date": "2026-12-16",
@@ -63,10 +160,45 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有高原创性和技术深度，适合AI领域读者。",
-      "hotScore": 124.8,
+      "hotScore": 535.2,
       "metrics": {
-        "stars": 59,
-        "comments": 15,
+        "stars": 143,
+        "comments": 101,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50922922",
+      "url": "https://github.com/kaicianflone/LoomNano",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "deep-learning",
+        "machine-learning",
+        "model-optimization",
+        "natural-language-processing",
+        "transformers"
+      ],
+      "title": {
+        "zh": "LoomNano: Three tiny transformers you can train from scratch",
+        "en": "LoomNano: Three tiny transformers you can train from scratch"
+      },
+      "summary": {
+        "zh": "介绍LoomNano，一个可以从头训练的三个小型transformer模型。",
+        "en": "Introduces LoomNano, a set of three small transformers that can be trained from scratch."
+      },
+      "publishedAt": "2026-12-16T17:40:07.000Z",
+      "date": "2026-12-16",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与AI技术相关，具有技术深度和实用价值。",
+      "hotScore": 144,
+      "metrics": {
+        "stars": 90,
+        "comments": 10,
         "favorites": 0
       },
       "archivedAt": null,
@@ -78,11 +210,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-comparison",
-        "coding-benchmark",
-        "deepseek",
-        "gpt-6",
-        "technology"
+        "hackernews"
       ],
       "title": {
         "zh": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
@@ -90,7 +218,7 @@
       },
       "summary": {
         "zh": "DeepSeek Flash 在编程基准测试中击败了 Sonnet 5.5 和 GPT-6 Astra，展示了其在 AI 编程领域的竞争力。",
-        "en": "DeepSeek Flash outperforms Sonnet 5.5 and GPT-6 Astra in coding benchmarks, demonstrating its competitiveness in AI programming."
+        "en": "DeepSeek Flash 在编程基准测试中击败了 Sonnet 5.5 和 GPT-6 Astra，展示了其在 AI 编程领域的竞争力。"
       },
       "publishedAt": "2026-12-16T16:53:55.000Z",
       "date": "2026-12-16",
@@ -98,10 +226,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度，提供了实质性的 AI 技术比较，与 AI/Agent 相关，非标题党。",
-      "hotScore": 417.6,
+      "hotScore": 577.2,
       "metrics": {
-        "stars": 174,
-        "comments": 58,
+        "stars": 214,
+        "comments": 89,
         "favorites": 0
       },
       "archivedAt": null,
@@ -113,11 +241,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "innovation",
-        "machine-learning",
-        "problem-solving",
-        "research"
+        "hackernews"
       ],
       "title": {
         "zh": "AI undermines decades of research on effective problem solving",
@@ -125,7 +249,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了AI如何挑战数十年来关于有效问题解决的研究成果，内容具有深度和原创性。",
-        "en": "This article explores how AI challenges decades of research on effective problem-solving, offering depth and originality."
+        "en": "这篇文章探讨了AI如何挑战数十年来关于有效问题解决的研究成果，内容具有深度和原创性。"
       },
       "publishedAt": "2026-12-16T16:23:17.000Z",
       "date": "2026-12-16",
@@ -133,10 +257,45 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，探讨了AI对问题解决研究的重大影响，符合高质量标准。",
-      "hotScore": 600,
+      "hotScore": 1191.6,
       "metrics": {
-        "stars": 218,
-        "comments": 94,
+        "stars": 423,
+        "comments": 190,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50921576",
+      "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "career advice",
+        "computing",
+        "education",
+        "grad studies",
+        "programming languages"
+      ],
+      "title": {
+        "zh": "Some final thoughts for the students in my grad programming languages class",
+        "en": "Some final thoughts for the students in my grad programming languages class"
+      },
+      "summary": {
+        "zh": "作者为研究生编程语言课程的学生提供了一些最终的思考和建议，涵盖了职业发展和技术学习的深度内容。",
+        "en": "The author provides some final thoughts and advice for students in a graduate programming languages course, covering career development and in-depth technical learning."
+      },
+      "publishedAt": "2026-12-16T16:05:36.000Z",
+      "date": "2026-12-16",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与职业发展相关，适合收录。",
+      "hotScore": 279.6,
+      "metrics": {
+        "stars": 92,
+        "comments": 47,
         "favorites": 0
       },
       "archivedAt": null,
@@ -148,11 +307,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-research",
-        "cyber-defense",
-        "frontier-technology",
-        "gemini-models",
-        "google-ai"
+        "hackernews"
       ],
       "title": {
         "zh": "Gemini Titanium",
@@ -160,7 +315,7 @@
       },
       "summary": {
         "zh": "谷歌发布Gemini Titanium模型，专注于网络安全防御，展示前沿AI技术。",
-        "en": "Google releases the Gemini Titanium model, focused on cyber-defense, showcasing cutting-edge AI technology."
+        "en": "谷歌发布Gemini Titanium模型，专注于网络安全防御，展示前沿AI技术。"
       },
       "publishedAt": "2026-12-16T16:03:28.000Z",
       "date": "2026-12-16",
@@ -168,10 +323,45 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章深度高，与AI技术相关，非标题党，有价值。",
-      "hotScore": 1561.2,
+      "hotScore": 1917.6,
       "metrics": {
-        "stars": 545,
-        "comments": 252,
+        "stars": 668,
+        "comments": 310,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50921498",
+      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "debugging",
+        "ios",
+        "privacy",
+        "storage",
+        "system-data"
+      ],
+      "title": {
+        "zh": "What's using all my System Data on iOS?",
+        "en": "What's using all my System Data on iOS?"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了在iOS设备上哪些应用或系统进程正在使用系统数据，并提供了分析和调试的方法。",
+        "en": "This article explores which apps or system processes are using system data on iOS devices and provides methods for analysis and debugging."
+      },
+      "publishedAt": "2026-12-16T16:00:10.000Z",
+      "date": "2026-12-16",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，对iOS开发者有实用价值。",
+      "hotScore": 368.4,
+      "metrics": {
+        "stars": 148,
+        "comments": 53,
         "favorites": 0
       },
       "archivedAt": null,
@@ -183,11 +373,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "education",
-        "ftc",
-        "google",
-        "settlement"
+        "hackernews"
       ],
       "title": {
         "zh": "谷歌支付10亿美元，让学校选择退出FTC的AI模式",
@@ -195,7 +381,7 @@
       },
       "summary": {
         "zh": "谷歌同意支付10亿美元，允许学校选择退出FTC的AI模式。",
-        "en": "Google agrees to pay $1B, letting schools opt out of AI mode in FTC settlement."
+        "en": "谷歌同意支付10亿美元，允许学校选择退出FTC的AI模式。"
       },
       "publishedAt": "2026-12-16T15:54:59.000Z",
       "date": "2026-12-16",
@@ -203,10 +389,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容与AI技术相关，具有深度和时效性，非标题党。",
-      "hotScore": 1186.8,
+      "hotScore": 1506,
       "metrics": {
-        "stars": 449,
-        "comments": 180,
+        "stars": 577,
+        "comments": 226,
         "favorites": 0
       },
       "archivedAt": null,
@@ -218,11 +404,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "alternative",
-        "github",
-        "ml",
-        "open-source"
+        "hackernews"
       ],
       "title": {
         "zh": "Opensky – Open-source alternative to OpenAI Skydive",
@@ -230,7 +412,7 @@
       },
       "summary": {
         "zh": "Opensky 是一个开源项目，作为 OpenAI Skydive 的替代方案，专注于 AI 领域。",
-        "en": "Opensky is an open-source project serving as an alternative to OpenAI Skydive, focusing on the AI field."
+        "en": "Opensky 是一个开源项目，作为 OpenAI Skydive 的替代方案，专注于 AI 领域。"
       },
       "publishedAt": "2026-12-16T15:19:06.000Z",
       "date": "2026-12-16",
@@ -238,11 +420,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度和实用价值，与 AI 领域相关，非标题党。",
-      "hotScore": 690,
+      "hotScore": 996,
       "metrics": {
-        "stars": 311,
-        "comments": 88,
+        "stars": 467,
+        "comments": 121,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5178772",
+      "url": "https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "api",
+        "debugging",
+        "flights",
+        "it",
+        "search"
+      ],
+      "title": {
+        "zh": "No Flights Found, or Did One Search Source Never Answer?",
+        "en": "No Flights Found, or Did One Search Source Never Answer?"
+      },
+      "summary": {
+        "zh": "文章探讨了两个航班搜索请求返回相同空数组的案例，分析了搜索源可能未响应的情况。",
+        "en": "The article explores two flight search requests returning the same empty array, analyzing the scenario where search sources might not have responded."
+      },
+      "publishedAt": "2026-12-16T14:54:00Z",
+      "date": "2026-12-16",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，适合AI/Agent领域读者。",
+      "hotScore": 111.6,
+      "metrics": {
+        "stars": 23,
+        "comments": 8,
+        "favorites": 23
       },
       "archivedAt": null,
       "archivedReason": null
@@ -253,12 +470,7 @@
       "source": "hackernews",
       "category": "ios",
       "tags": [
-        "american-made",
-        "apple",
-        "memory",
-        "micron",
-        "partnership",
-        "technology"
+        "hackernews"
       ],
       "title": {
         "zh": "Micron and Apple expand partnership with American-made memory",
@@ -266,7 +478,7 @@
       },
       "summary": {
         "zh": "美光和苹果扩大了在美国制造的内存合作。",
-        "en": "Micron and Apple have expanded their partnership with American-made memory."
+        "en": "美光和苹果扩大了在美国制造的内存合作。"
       },
       "publishedAt": "2026-12-16T14:29:14.000Z",
       "date": "2026-12-16",
@@ -274,10 +486,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容与移动开发相关，具有技术深度和实用价值。",
-      "hotScore": 903.6,
+      "hotScore": 1291.2,
       "metrics": {
-        "stars": 342,
-        "comments": 137,
+        "stars": 452,
+        "comments": 208,
         "favorites": 0
       },
       "archivedAt": null,
@@ -289,11 +501,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "dynamic programming",
-        "machine learning",
-        "openai",
-        "programming paradigms"
+        "hackernews"
       ],
       "title": {
         "zh": "Dynamic Weird Machine Programming",
@@ -301,7 +509,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了动态编程在机器学习中的应用，特别是OpenAI的最新进展。",
-        "en": "This article explores the application of dynamic programming in machine learning, particularly OpenAI's latest advancements."
+        "en": "这篇文章探讨了动态编程在机器学习中的应用，特别是OpenAI的最新进展。"
       },
       "publishedAt": "2026-12-16T13:05:07.000Z",
       "date": "2026-12-16",
@@ -309,10 +517,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，且来自权威来源",
-      "hotScore": 307.2,
+      "hotScore": 326.4,
       "metrics": {
-        "stars": 97,
-        "comments": 53,
+        "stars": 101,
+        "comments": 57,
         "favorites": 0
       },
       "archivedAt": null,
@@ -324,11 +532,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "3d",
-        "browser",
-        "graphics",
-        "real-time",
-        "webgl"
+        "hackernews"
       ],
       "title": {
         "zh": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
@@ -336,7 +540,7 @@
       },
       "summary": {
         "zh": "本文介绍了如何在WebGL 2中实时渲染体积云，展示了高级图形技术在浏览器中的应用。",
-        "en": "This article introduces how to render volumetric clouds in WebGL 2 in real-time, demonstrating the application of advanced graphics techniques in the browser."
+        "en": "本文介绍了如何在WebGL 2中实时渲染体积云，展示了高级图形技术在浏览器中的应用。"
       },
       "publishedAt": "2026-12-16T10:14:21.000Z",
       "date": "2026-12-16",
@@ -344,10 +548,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI/Agent技术相关，具有实用价值。",
-      "hotScore": 781.2,
+      "hotScore": 852,
       "metrics": {
-        "stars": 411,
-        "comments": 80,
+        "stars": 452,
+        "comments": 86,
         "favorites": 0
       },
       "archivedAt": null,
@@ -394,11 +598,10 @@
       "source": "devto",
       "category": "android",
       "tags": [
-        "demo",
-        "future-tech",
-        "mcp-apps",
-        "mobile-apps",
-        "web"
+        "agents",
+        "ai",
+        "mcp",
+        "webdev"
       ],
       "title": {
         "zh": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
@@ -406,7 +609,7 @@
       },
       "summary": {
         "zh": "文章探讨了MCP应用是否将取代浏览器，并提供了实时演示来支持其观点。",
-        "en": "The article explores whether MCP apps will replace browsers, supported by a live demo."
+        "en": "Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with..."
       },
       "publishedAt": "2026-12-16T08:37:07Z",
       "date": "2026-12-16",
@@ -414,11 +617,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度，结合实时演示，具有实用价值且与移动开发相关。",
-      "hotScore": 518.4,
+      "hotScore": 597.6,
       "metrics": {
-        "stars": 86,
-        "comments": 58,
-        "favorites": 86
+        "stars": 96,
+        "comments": 70,
+        "favorites": 96
       },
       "archivedAt": null,
       "archivedReason": null
@@ -429,11 +632,10 @@
       "source": "devto",
       "category": "career",
       "tags": [
-        "career",
-        "developer",
-        "documentation",
-        "productivity",
-        "writing"
+        "ai",
+        "devops",
+        "discuss",
+        "documentation"
       ],
       "title": {
         "zh": "Nobody Orders the Documentation ☕",
@@ -441,7 +643,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了文档工作的重要性以及如何提高文档质量，适合开发者提升职业素养。",
-        "en": "The article discusses the importance of documentation and how to improve its quality, suitable for developers to enhance their professional skills."
+        "en": "First time in here. I have been reading from the window for a few weeks, and today I finally came in..."
       },
       "publishedAt": "2026-12-16T07:31:42Z",
       "date": "2026-12-16",
@@ -449,10 +651,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容有价值，与职业发展相关，非标题党。",
-      "hotScore": 208.8,
+      "hotScore": 216,
       "metrics": {
         "stars": 48,
-        "comments": 10,
+        "comments": 12,
         "favorites": 48
       },
       "archivedAt": null,
@@ -494,15 +696,50 @@
       "archivedReason": null
     },
     {
+      "id": "devto-5280212",
+      "url": "https://dev.to/necoz/lessons-i-learned-from-building-a-mac-app-for-colima-4id7",
+      "source": "devto",
+      "category": "side-hustle",
+      "tags": [
+        "appdevelopment",
+        "clientapp",
+        "colima",
+        "ios",
+        "macos",
+        "swift"
+      ],
+      "title": {
+        "zh": "从开发 Colima Desk 中学到的经验教训",
+        "en": "Lessons I learned from building a Mac app for Colima!"
+      },
+      "summary": {
+        "zh": "作者分享了开发 Colima Desk（一个 macOS 应用）的经验和教训，涉及技术选型、开发流程和遇到的挑战。",
+        "en": "The author shares their experiences and lessons learned from building Colima Desk, a native macOS app, covering technical choices, development process, and challenges faced."
+      },
+      "publishedAt": "2026-12-16T07:12:01Z",
+      "date": "2026-12-16",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容实用，技术深度足够，与移动开发相关，非标题党。",
+      "hotScore": 140.4,
+      "metrics": {
+        "stars": 36,
+        "comments": 3,
+        "favorites": 36
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "devto-5269716",
       "url": "https://dev.to/thethirdcup/the-third-cup-has-a-new-door-now-on-github-30he",
       "source": "devto",
       "category": "side-hustle",
       "tags": [
-        "coffee",
         "community",
-        "developer",
-        "github",
+        "discuss",
+        "opensource",
         "programming"
       ],
       "title": {
@@ -511,7 +748,7 @@
       },
       "summary": {
         "zh": "这篇文章讲述了The Third Cup项目从dev.to平台迁移到GitHub的新动态，适合开发者了解开源社区和项目管理的经验。",
-        "en": "This article discusses the migration of The Third Cup project from Dev.to to GitHub, suitable for developers interested in open-source community and project management experiences."
+        "en": "Some cafés have only one door.  You walk in, order a coffee, find a seat, listen to someone else's..."
       },
       "publishedAt": "2026-12-16T05:53:03Z",
       "date": "2026-12-16",
@@ -519,11 +756,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容真实，与开源社区和项目管理相关，适合开发者阅读，但与移动开发无直接关联。",
-      "hotScore": 507.6,
+      "hotScore": 540,
       "metrics": {
-        "stars": 112,
-        "comments": 29,
-        "favorites": 112
+        "stars": 115,
+        "comments": 35,
+        "favorites": 115
       },
       "archivedAt": null,
       "archivedReason": null
@@ -534,11 +771,7 @@
       "source": "hackernews",
       "category": "career",
       "tags": [
-        "cellphones",
-        "classroom",
-        "education",
-        "management",
-        "technology"
+        "hackernews"
       ],
       "title": {
         "zh": "如何在课堂中处理手机",
@@ -546,7 +779,7 @@
       },
       "summary": {
         "zh": "作者分享了自己在课堂中有效管理手机的经验和方法。",
-        "en": "The author shares their experience and methods for effectively managing cell phones in the classroom."
+        "en": "作者分享了自己在课堂中有效管理手机的经验和方法。"
       },
       "publishedAt": "2026-12-16T04:54:00.000Z",
       "date": "2026-12-16",
@@ -554,10 +787,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容实用，具有教育意义，适合教师职业发展。",
-      "hotScore": 2452.8,
+      "hotScore": 2551.2,
       "metrics": {
-        "stars": 607,
-        "comments": 479,
+        "stars": 632,
+        "comments": 498,
         "favorites": 0
       },
       "archivedAt": null,
@@ -569,11 +802,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "cryptography",
-        "discrete-logarithm",
-        "elliptic-curves",
-        "mathematics",
-        "security"
+        "hackernews"
       ],
       "title": {
         "zh": "椭圆曲线离散对数在L[1/2]时间内计算",
@@ -581,7 +810,7 @@
       },
       "summary": {
         "zh": "本文探讨了在L[1/2]时间内计算椭圆曲线离散对数的方法，对密码学领域有重要意义。",
-        "en": "This article explores the method of computing elliptic curve discrete logarithms in L[1/2] time, which is significant in the field of cryptography."
+        "en": "本文探讨了在L[1/2]时间内计算椭圆曲线离散对数的方法，对密码学领域有重要意义。"
       },
       "publishedAt": "2026-12-16T03:48:24.000Z",
       "date": "2026-12-16",
@@ -589,10 +818,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，适合AI/Agent领域读者。",
-      "hotScore": 709.2,
+      "hotScore": 782.4,
       "metrics": {
-        "stars": 252,
-        "comments": 113,
+        "stars": 268,
+        "comments": 128,
         "favorites": 0
       },
       "archivedAt": null,
@@ -620,10 +849,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI安全领域紧密相关，具有实用价值且时效性强。",
-      "hotScore": 1566,
+      "hotScore": 1640.4,
       "metrics": {
-        "stars": 480,
-        "comments": 275,
+        "stars": 503,
+        "comments": 288,
         "favorites": 0
       },
       "archivedAt": null,
@@ -651,10 +880,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度，与AI领域紧密相关，且提供了有价值的见解。",
-      "hotScore": 583.2,
+      "hotScore": 595.2,
       "metrics": {
-        "stars": 189,
-        "comments": 99,
+        "stars": 193,
+        "comments": 101,
         "favorites": 0
       },
       "archivedAt": null,
@@ -691,6 +920,41 @@
         "stars": 92,
         "comments": 126,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5277061",
+      "url": "https://dev.to/shubham399/why-my-documenter-agent-starts-from-the-diff-then-checks-its-own-draft-3pbm",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agents",
+        "code-generation",
+        "documenter",
+        "prose",
+        "qa"
+      ],
+      "title": {
+        "zh": "我的文档生成器代理为何从差异开始，然后检查自己的草稿",
+        "en": "Why my documenter agent starts from the diff, then checks its own draft"
+      },
+      "summary": {
+        "zh": "本文探讨了如何通过文档生成器代理在代码审查通过后撰写文档，并更新受影响的文档，同时检查草稿与代码的一致性。",
+        "en": "This article explores how a documenter agent writes documentation only after QA passes, updates every document affected by the change, and checks its own draft against the code."
+      },
+      "publishedAt": "2026-12-16T00:47:17Z",
+      "date": "2026-12-16",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，实用性强，与AI代理技术相关，非标题党。",
+      "hotScore": 352.8,
+      "metrics": {
+        "stars": 20,
+        "comments": 78,
+        "favorites": 20
       },
       "archivedAt": null,
       "archivedReason": null
@@ -748,10 +1012,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度，探讨了AI技术对工作方式的深远影响，符合高质量、非标题党的标准。",
-      "hotScore": 1971.6,
+      "hotScore": 2054.4,
       "metrics": {
-        "stars": 371,
-        "comments": 424,
+        "stars": 389,
+        "comments": 441,
         "favorites": 0
       },
       "archivedAt": null,
@@ -779,10 +1043,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与移动开发相关，具有实用价值。",
-      "hotScore": 2799.6,
+      "hotScore": 2890.8,
       "metrics": {
-        "stars": 1085,
-        "comments": 416,
+        "stars": 1107,
+        "comments": 434,
         "favorites": 0
       },
       "archivedAt": null,
@@ -794,11 +1058,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "beautifulsoup",
-        "libraries",
+        "discuss",
+        "programming",
         "python",
-        "selenium",
-        "web-scraping"
+        "webscraping"
       ],
       "title": {
         "zh": "Best Python Libraries for Web Scraping: Top 7 I Compared",
@@ -806,7 +1069,7 @@
       },
       "summary": {
         "zh": "作者比较了七种Python网络爬虫库，包括Selenium、Requests、Beautiful Soup等，并给出了自己的评价。",
-        "en": "The author compares seven Python web scraping libraries including Selenium, Requests, Beautiful Soup, etc., and provides their own evaluation."
+        "en": "I compared seven Python web scraping libraries: Selenium, Requests, Beautiful Soup, SeleniumBase,..."
       },
       "publishedAt": "2026-12-15T18:48:04Z",
       "date": "2026-12-15",
@@ -895,11 +1158,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-ethics",
-        "code-automation",
-        "future-of-tech",
-        "software-engineering",
-        "system-understanding"
+        "ai",
+        "architecture",
+        "discuss",
+        "softwareengineering"
       ],
       "title": {
         "zh": "一年前我问的问题，至今无人能答：我们自动化编写代码，但谁会理解这个系统？",
@@ -907,7 +1169,7 @@
       },
       "summary": {
         "zh": "作者探讨自动化代码编写后，系统理解的重要性及挑战，强调AI时代下人机协作的必要性。",
-        "en": "The author discusses the importance and challenges of understanding systems after automating code writing, emphasizing the necessity of human-machine collaboration in the AI era."
+        "en": "Some considerations after spending a few months keeping my mouth shut and observing the evolution of..."
       },
       "publishedAt": "2026-12-15T16:50:31Z",
       "date": "2026-12-15",
@@ -915,11 +1177,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章深入探讨AI自动化与系统理解的结合，具有深度和实用价值。",
-      "hotScore": 133.2,
+      "hotScore": 140.4,
       "metrics": {
-        "stars": 24,
-        "comments": 13,
-        "favorites": 24
+        "stars": 25,
+        "comments": 14,
+        "favorites": 25
       },
       "archivedAt": null,
       "archivedReason": null
@@ -981,10 +1243,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度，对AI SDK的性能问题进行了深入分析，适合AI/Agent领域读者。",
-      "hotScore": 738,
+      "hotScore": 753.6,
       "metrics": {
-        "stars": 243,
-        "comments": 124,
+        "stars": 247,
+        "comments": 127,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1015,11 +1277,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度，讨论了AI分类器的实际应用和挑战，非标题党。",
-      "hotScore": 525.6,
+      "hotScore": 576,
       "metrics": {
-        "stars": 43,
-        "comments": 103,
-        "favorites": 43
+        "stars": 45,
+        "comments": 115,
+        "favorites": 45
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1046,10 +1308,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章涉及iOS安全领域的重要发现，具有技术深度和时效性。",
-      "hotScore": 7406.4,
+      "hotScore": 7504.8,
       "metrics": {
-        "stars": 2464,
-        "comments": 1236,
+        "stars": 2489,
+        "comments": 1255,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1219,11 +1481,11 @@
       "curated": "ai",
       "aiScore": 92,
       "aiReason": "文章内容深度高，实用性强，与AI安全相关，非标题党。",
-      "hotScore": 309.6,
+      "hotScore": 363.6,
       "metrics": {
-        "stars": 35,
-        "comments": 51,
-        "favorites": 35
+        "stars": 46,
+        "comments": 55,
+        "favorites": 46
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1289,11 +1551,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，探讨了AI在测试中的实际应用和潜在问题，非标题党。",
-      "hotScore": 518.4,
+      "hotScore": 525.6,
       "metrics": {
         "stars": 68,
-        "comments": 76,
+        "comments": 78,
         "favorites": 68
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5270911",
+      "url": "https://dev.to/exastro_comm/how-to-check-ansible-playbooks-safely-before-production-with-the-exastro-dry-run-n5c",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ansible",
+        "automation",
+        "devops",
+        "dry-run",
+        "security"
+      ],
+      "title": {
+        "zh": "如何安全地检查 Ansible Playbooks 在生产前的部署",
+        "en": "How to Check Ansible Playbooks Safely Before Production with the Exastro Dry Run"
+      },
+      "summary": {
+        "zh": "本文介绍了如何使用 Exastro 工具在 Ansible Playbooks 部署到生产环境前进行安全检查。",
+        "en": "This article explains how to safely check Ansible Playbooks before production deployment using the Exastro Dry Run tool."
+      },
+      "publishedAt": "2026-12-15T09:46:17Z",
+      "date": "2026-12-15",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容实用，技术深度足够，与 AI/Agent 相关，非标题党。",
+      "hotScore": 180,
+      "metrics": {
+        "stars": 45,
+        "comments": 5,
+        "favorites": 45
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1323,11 +1620,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "内容深度高，与职业发展相关，非标题党，有价值。",
-      "hotScore": 648,
+      "hotScore": 691.2,
       "metrics": {
-        "stars": 100,
-        "comments": 80,
-        "favorites": 100
+        "stars": 109,
+        "comments": 83,
+        "favorites": 109
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1535,11 +1832,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai development",
-        "gemma 4",
-        "laptop gpu",
-        "llama.cpp",
-        "weather agent"
+        "gemma",
+        "llamacpp",
+        "llm",
+        "strands"
       ],
       "title": {
         "zh": "在Gemma 4上使用Strands Agents的Hello World，从4GB笔记本电脑GPU",
@@ -1547,7 +1843,7 @@
       },
       "summary": {
         "zh": "文章介绍了如何在4GB GTX 1650 Ti笔记本电脑GPU上使用Strands Agents 1.69.0和Gemma 4 E2B/E4B模型开发天气和时间代理，展示了在资源受限环境下的AI应用。",
-        "en": "The article introduces developing a weather-and-time agent using Strands Agents 1.69.0 and Gemma 4 E2B/E4B models on a 4GB GTX 1650 Ti laptop GPU, demonstrating AI applications in resource-constrained environments."
+        "en": "A weather-and-time agent on Strands Agents 1.69.0, against Gemma 4 E2B and E4B served by llama.cpp on a 4 GB GTX 1650 Ti, scored by code over 200 runs per setting. E2B answers right 199 times in 200 with a retry for empty turns and a tool for time differences."
       },
       "publishedAt": "2026-12-14T22:57:51Z",
       "date": "2026-12-14",
@@ -1555,11 +1851,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI开发紧密相关，非标题党。",
-      "hotScore": 82.8,
+      "hotScore": 86.4,
       "metrics": {
-        "stars": 20,
+        "stars": 21,
         "comments": 3,
-        "favorites": 20
+        "favorites": 21
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1570,11 +1866,7 @@
       "source": "hackernews",
       "category": "career",
       "tags": [
-        "career-advice",
-        "mail-delivery",
-        "professionalism",
-        "resilience",
-        "work-life"
+        "hackernews"
       ],
       "title": {
         "zh": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
@@ -1582,7 +1874,7 @@
       },
       "summary": {
         "zh": "文章讲述了成为邮递员所需的专业精神和应对各种工作挑战的能力。",
-        "en": "The article discusses the required professionalism and resilience to handle various work challenges as a mail carrier."
+        "en": "文章讲述了成为邮递员所需的专业精神和应对各种工作挑战的能力。"
       },
       "publishedAt": "2026-12-14T21:31:35.000Z",
       "date": "2026-12-14",
@@ -1590,10 +1882,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容有价值，提供职业建议，但互动数据较低。",
-      "hotScore": 96,
+      "hotScore": 340.8,
       "metrics": {
-        "stars": 50,
-        "comments": 10,
+        "stars": 158,
+        "comments": 42,
         "favorites": 0
       },
       "archivedAt": null,
@@ -2046,11 +2338,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-analysis",
-        "data-exploration",
-        "natural-language",
-        "number-detection",
-        "wikipedia"
+        "hackernews"
       ],
       "title": {
         "zh": "Wiki-numbers: Every number in English Wikipedia",
@@ -2058,7 +2346,7 @@
       },
       "summary": {
         "zh": "这篇文章深入探讨了如何从英文维基百科中提取和分类所有数字，展示了数据探索和自然语言处理的应用。",
-        "en": "This article delves into the extraction and classification of all numbers from English Wikipedia, showcasing applications in data exploration and natural language processing."
+        "en": "这篇文章深入探讨了如何从英文维基百科中提取和分类所有数字，展示了数据探索和自然语言处理的应用。"
       },
       "publishedAt": "2026-12-14T14:49:08.000Z",
       "date": "2026-12-14",
@@ -2066,10 +2354,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度和实用价值，适合AI领域读者。",
-      "hotScore": 118.8,
+      "hotScore": 145.2,
       "metrics": {
-        "stars": 69,
-        "comments": 10,
+        "stars": 82,
+        "comments": 13,
         "favorites": 0
       },
       "archivedAt": null,
@@ -2215,6 +2503,41 @@
       "archivedReason": null
     },
     {
+      "id": "devto-5262767",
+      "url": "https://dev.to/playfulprogramming/the-8-claude-code-mods-im-using-right-now-1fg5",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-technology",
+        "claude",
+        "code-mods",
+        "devtools",
+        "programming"
+      ],
+      "title": {
+        "zh": "我现在正在使用的8个Claude代码修改工具",
+        "en": "The 8 Claude Code mods I'm using right now"
+      },
+      "summary": {
+        "zh": "作者分享了当前正在使用的8个Claude代码修改工具，并讨论了它们在编程中的实际应用。",
+        "en": "The author shares 8 Claude code mods they are currently using and discusses their practical applications in programming."
+      },
+      "publishedAt": "2026-12-14T12:55:19Z",
+      "date": "2026-12-14",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容实用，技术深度足够，与AI技术相关，非标题党。",
+      "hotScore": 104.4,
+      "metrics": {
+        "stars": 20,
+        "comments": 9,
+        "favorites": 20
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-50888828",
       "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
       "source": "hackernews",
@@ -2309,11 +2632,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI技术相关，且具有原创性。",
-      "hotScore": 612,
+      "hotScore": 626.4,
       "metrics": {
-        "stars": 99,
-        "comments": 71,
-        "favorites": 99
+        "stars": 101,
+        "comments": 73,
+        "favorites": 101
       },
       "archivedAt": null,
       "archivedReason": null
@@ -2343,11 +2666,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容实用，提供具体工具和项目建议，适合编程学习者。",
-      "hotScore": 140.4,
+      "hotScore": 144,
       "metrics": {
-        "stars": 35,
+        "stars": 36,
         "comments": 4,
-        "favorites": 35
+        "favorites": 36
       },
       "archivedAt": null,
       "archivedReason": null
@@ -2377,10 +2700,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且实用，提供了具体的技术实现方法，符合高质量标准。",
-      "hotScore": 277.2,
+      "hotScore": 280.8,
       "metrics": {
         "stars": 53,
-        "comments": 24,
+        "comments": 25,
         "favorites": 53
       },
       "archivedAt": null,
@@ -2446,11 +2769,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容有深度，提供职业建议，与移动开发无关但适合职业类别。",
-      "hotScore": 86.4,
+      "hotScore": 90,
       "metrics": {
-        "stars": 20,
+        "stars": 21,
         "comments": 4,
-        "favorites": 20
+        "favorites": 21
       },
       "archivedAt": null,
       "archivedReason": null
