@@ -1,7 +1,1202 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-17T04:56:05.490Z",
+  "exportedAt": "2026-12-18T17:31:59.885Z",
   "articles": [
+    {
+      "id": "hn-50953587",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-research",
+        "gemini-models",
+        "google-ai",
+        "innovation",
+        "llms"
+      ],
+      "title": {
+        "zh": "Gemini Helium",
+        "en": "Gemini Helium"
+      },
+      "summary": {
+        "zh": "谷歌推出Gemini Helium模型，专注于移动设备上的AI性能优化。",
+        "en": "Google introduces the Gemini Helium model, focusing on optimizing AI performance on mobile devices."
+      },
+      "publishedAt": "2026-12-18T16:33:12.000Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章深入探讨AI模型在移动设备上的优化，具有技术深度和实用价值。",
+      "hotScore": 710.4,
+      "metrics": {
+        "stars": 184,
+        "comments": 136,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50953345",
+      "url": "https://github.com/anthropics/rattle",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-research",
+        "anthropic",
+        "language-model",
+        "nlp",
+        "open-source",
+        "rattle"
+      ],
+      "title": {
+        "zh": "Anthropic's Rattle Language",
+        "en": "Anthropic's Rattle Language"
+      },
+      "summary": {
+        "zh": "Anthropic 发布的 Rattle 语言模型是一个开源项目，专注于自然语言处理和生成。",
+        "en": "Anthropic's Rattle is an open-source language model focused on natural language processing and generation."
+      },
+      "publishedAt": "2026-12-18T16:15:01.000Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度和实用价值，且与 AI 技术相关，适合收录。",
+      "hotScore": 598.8,
+      "metrics": {
+        "stars": 172,
+        "comments": 109,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5304945",
+      "url": "https://dev.to/deavgprime/your-ai-judge-can-tell-who-wrote-it-hiding-the-name-doesnt-help-m4j",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-ethics",
+        "ai-text-detection",
+        "authenticity",
+        "deepfake",
+        "machine-learning",
+        "writing-styles"
+      ],
+      "title": {
+        "zh": "您的AI法官能识别出谁写了它。隐藏名字没有帮助。",
+        "en": "Your AI Judge Can Tell Who Wrote It. Hiding the Name Doesn't Help."
+      },
+      "summary": {
+        "zh": "这篇文章探讨了AI如何识别不同作者撰写的文本，即使作者试图隐藏身份。",
+        "en": "This article explores how AI can identify texts written by different authors, even when the authors attempt to hide their identities."
+      },
+      "publishedAt": "2026-12-18T16:04:54Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，探讨了AI在文本识别方面的技术，对AI领域有实用价值。",
+      "hotScore": 111.6,
+      "metrics": {
+        "stars": 22,
+        "comments": 9,
+        "favorites": 22
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50953208",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "full-duplex",
+        "gpt",
+        "live",
+        "openai",
+        "video"
+      ],
+      "title": {
+        "zh": "GPT-Live-1.2 with full-duplex video",
+        "en": "GPT‑Live‑1.2 with full-duplex video"
+      },
+      "summary": {
+        "zh": "介绍 GPT-Live-1.2 版本，支持全双工视频交互。",
+        "en": "Introducing GPT-Live-1.2, supporting full-duplex video interaction."
+      },
+      "publishedAt": "2026-12-18T16:04:39.000Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与 AI 交互技术相关，具有技术深度和实用价值。",
+      "hotScore": 373.2,
+      "metrics": {
+        "stars": 158,
+        "comments": 51,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5301674",
+      "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agent",
+        "automation",
+        "coffee",
+        "guardrails",
+        "programming"
+      ],
+      "title": {
+        "zh": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+        "en": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told"
+      },
+      "summary": {
+        "zh": "文章探讨了AI代理的约束机制，通过一个咖啡店新咖啡师的例子展示了AI如何精确执行任务。",
+        "en": "The article explores AI agent guardrails, using the example of a new barista in a café to demonstrate how AI can execute tasks precisely."
+      },
+      "publishedAt": "2026-12-18T15:17:01Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI代理技术相关，非标题党。",
+      "hotScore": 169.2,
+      "metrics": {
+        "stars": 40,
+        "comments": 7,
+        "favorites": 40
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50951473",
+      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "apple",
+        "foundation-models",
+        "mobile-ai",
+        "wolfram-language"
+      ],
+      "title": {
+        "zh": "在Wolfram Language会话中使用Apple的基础模型",
+        "en": "Using Apple's foundation models in Wolfram Language sessions"
+      },
+      "summary": {
+        "zh": "本文探讨了如何在Wolfram Language会话中使用Apple的基础模型，为AI应用开发提供了新的思路。",
+        "en": "This article explores how to use Apple's foundation models in Wolfram Language sessions, offering new insights for AI application development."
+      },
+      "publishedAt": "2026-12-18T13:52:56.000Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容具有技术深度，与AI领域相关，适合收录。",
+      "hotScore": 117.6,
+      "metrics": {
+        "stars": 53,
+        "comments": 15,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50951237",
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "android",
+        "archive",
+        "developer",
+        "history",
+        "open-source"
+      ],
+      "title": {
+        "zh": "Long Live Anna's Archive",
+        "en": "Long Live Anna's Archive"
+      },
+      "summary": {
+        "zh": "文章探讨了Anna's Archive的持续维护及其对Android开发者的重要性。",
+        "en": "The article discusses the ongoing maintenance of Anna's Archive and its significance for Android developers."
+      },
+      "publishedAt": "2026-12-18T13:33:32.000Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与移动开发紧密相关，具有实用价值。",
+      "hotScore": 1506,
+      "metrics": {
+        "stars": 673,
+        "comments": 194,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50950000",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "dataretention",
+        "germany",
+        "isp",
+        "privacy",
+        "technologypolicy"
+      ],
+      "title": {
+        "zh": "IP address retention by ISPs approved in Germany",
+        "en": "IP address retention by ISPs approved in Germany"
+      },
+      "summary": {
+        "zh": "德国批准了互联网服务提供商（ISP）保留IP地址的规定，涉及隐私和数据保留政策。",
+        "en": "Germany approves ISPs to retain IP addresses, concerning privacy and data retention policies."
+      },
+      "publishedAt": "2026-12-18T11:30:32.000Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章涉及重要政策更新，具有深度和时效性，适合职业关注方向。",
+      "hotScore": 1450.8,
+      "metrics": {
+        "stars": 375,
+        "comments": 278,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5302440",
+      "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "ai-tools",
+        "context-switching",
+        "productivity",
+        "workflow"
+      ],
+      "title": {
+        "zh": "执行已变得廉价。注意力并未如此。",
+        "en": "Execution Is Cheap Now. Attention Isn't."
+      },
+      "summary": {
+        "zh": "作者探讨了使用AI工具提高生产力的同时，也带来了更多上下文切换的问题。",
+        "en": "The author explores how using AI tools increases productivity but also introduces more context switching."
+      },
+      "publishedAt": "2026-12-18T10:45:00Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章深入讨论了AI工具对工作效率和注意力的双重影响，具有实用价值。",
+      "hotScore": 198,
+      "metrics": {
+        "stars": 42,
+        "comments": 13,
+        "favorites": 42
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5261811",
+      "url": "https://dev.to/wst2002rk/the-tool-said-evidence-incomplete-my-agent-answered-anyway-597b",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "agent-tracing",
+        "ai",
+        "debugging",
+        "sentry",
+        "tool-evaluation"
+      ],
+      "title": {
+        "zh": "The tool said 'evidence incomplete'. My agent answered anyway.",
+        "en": "The tool said \"evidence incomplete\". My agent answered anyway."
+      },
+      "summary": {
+        "zh": "这篇文章探讨了Sentry Agent Tracing Challenge中的一个问题，作者通过一个简单的问题测试了其代理的响应机制，即使工具提示证据不完整。",
+        "en": "This article explores an issue from the Sentry Agent Tracing Challenge, where the author tests the response mechanism of their agent with a simple question, even when the tool indicates evidence is incomplete."
+      },
+      "publishedAt": "2026-12-18T10:18:55Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI代理技术相关，具有实用价值。",
+      "hotScore": 208.8,
+      "metrics": {
+        "stars": 43,
+        "comments": 15,
+        "favorites": 43
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50949205",
+      "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "civilian-deaths",
+        "military",
+        "project-maven",
+        "technology-ethics"
+      ],
+      "title": {
+        "zh": "当美国军方实施AI时，平民死亡人数上升",
+        "en": "When the U.S. Military Implemented AI, Civilian Deaths Rose"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了美国军方实施AI技术后对平民死亡率的影响，涉及技术伦理和军事应用。",
+        "en": "This article explores the impact of AI implementation by the U.S. military on civilian death rates, touching on technology ethics and military applications."
+      },
+      "publishedAt": "2026-12-18T09:50:47.000Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，探讨了AI在军事领域的伦理问题，非标题党，内容有价值。",
+      "hotScore": 181.2,
+      "metrics": {
+        "stars": 55,
+        "comments": 32,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50948647",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-benchmarks",
+        "data-science",
+        "evaluation",
+        "machine-learning",
+        "transparency"
+      ],
+      "title": {
+        "zh": "Lies, Damned Lies, and AI Benchmarks",
+        "en": "Lies, Damned Lies, and AI Benchmarks"
+      },
+      "summary": {
+        "zh": "这篇文章深入探讨了AI基准测试的局限性，强调了透明度和真实世界应用的重要性。",
+        "en": "This article delves into the limitations of AI benchmarks, emphasizing the importance of transparency and real-world applicability."
+      },
+      "publishedAt": "2026-12-18T08:44:07.000Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，对AI基准测试的批判性强，适合AI领域读者。",
+      "hotScore": 910.8,
+      "metrics": {
+        "stars": 336,
+        "comments": 141,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50947359",
+      "url": "https://github.com/web-casa/divemakeup",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "debugging",
+        "go",
+        "open-source",
+        "reverse-engineering",
+        "security"
+      ],
+      "title": {
+        "zh": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+        "en": "Open-source ~30 MB Go alternative to OpenAI Skydive"
+      },
+      "summary": {
+        "zh": "一个开源的 Go 语言工具，用于分析和理解二进制程序，类似于 OpenAI Skydive，大小约 30 MB。",
+        "en": "An open-source Go tool for analyzing and understanding binary programs, similar to OpenAI Skydive, with a size of about 30 MB."
+      },
+      "publishedAt": "2026-12-18T05:30:04.000Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "技术深度高，与 AI 工具开发相关，非标题党。",
+      "hotScore": 654,
+      "metrics": {
+        "stars": 221,
+        "comments": 108,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50946994",
+      "url": "https://www.gr.inc/releases/relic",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-model",
+        "deep-learning",
+        "historical-data",
+        "knowledge-cutoff",
+        "nlp"
+      ],
+      "title": {
+        "zh": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+        "en": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999"
+      },
+      "summary": {
+        "zh": "介绍了一个名为Relic-Y2K的新模型，该模型使用截止到1999年12月31日的知识进行训练。",
+        "en": "Introduces a new model called Relic-Y2K, trained with knowledge cutoff on December 31, 1999."
+      },
+      "publishedAt": "2026-12-18T04:32:10.000Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度，与AI领域相关，且内容原创性强。",
+      "hotScore": 326.4,
+      "metrics": {
+        "stars": 122,
+        "comments": 50,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5295269",
+      "url": "https://dev.to/kakeroth/my-ai-assistant-cant-spoil-the-surprise-party-because-nobody-tells-it-there-is-one-2amo",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "assistant",
+        "challenge",
+        "openclaw",
+        "party",
+        "surprise"
+      ],
+      "title": {
+        "zh": "我的AI助手不能破坏惊喜派对，因为没人告诉它有这样一个派对",
+        "en": "My AI assistant can't spoil the surprise party, because nobody tells it there is one"
+      },
+      "summary": {
+        "zh": "这篇文章是提交给OpenClaw挑战赛第二轮的参赛作品，讨论了如何让AI助手不破坏惊喜派对。",
+        "en": "This article is a submission for the OpenClaw Challenge: Round 2, discussing how to keep an AI assistant from spoiling a surprise party."
+      },
+      "publishedAt": "2026-12-18T01:37:27Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容有深度，与AI助手相关，但互动数据不高，可能需要进一步推广。",
+      "hotScore": 180,
+      "metrics": {
+        "stars": 30,
+        "comments": 20,
+        "favorites": 30
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50944081",
+      "url": "https://github.com/FedNazar/KittenRed",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "c++",
+        "compression",
+        "lz4",
+        "performance",
+        "zlib"
+      ],
+      "title": {
+        "zh": "Show HN: Kitten Red – 压缩比接近 zlib -9，解压速度类似 LZ4",
+        "en": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed"
+      },
+      "summary": {
+        "zh": "Kitten Red 是一种高效的压缩库，其压缩比接近 zlib -9，解压速度类似 LZ4。",
+        "en": "Kitten Red is an efficient compression library with ratios close to zlib -9 and LZ4-like decode speed."
+      },
+      "publishedAt": "2026-12-17T22:46:15.000Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，适合移动开发领域的技术爱好者。",
+      "hotScore": 186,
+      "metrics": {
+        "stars": 74,
+        "comments": 27,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50944080",
+      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "bounty",
+        "false-positive",
+        "security",
+        "update"
+      ],
+      "title": {
+        "zh": "Pangram Bounty Claimed",
+        "en": "Pangram Bounty Claimed"
+      },
+      "summary": {
+        "zh": "这篇文章讨论了Pangram公司关于bounty奖励的更新，特别是关于误报问题的处理。",
+        "en": "This article discusses an update from Pangram regarding bounty rewards, specifically addressing false positives."
+      },
+      "publishedAt": "2026-12-17T22:46:08.000Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容与AI安全相关，具有一定的技术深度和实用价值。",
+      "hotScore": 1206,
+      "metrics": {
+        "stars": 294,
+        "comments": 237,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50943885",
+      "url": "https://lukstei.com/dsh-plugins/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "deepseek",
+        "handoff",
+        "kanban",
+        "plugins",
+        "sidecar",
+        "yaml"
+      ],
+      "title": {
+        "zh": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+        "en": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows"
+      },
+      "summary": {
+        "zh": "作者分享了其开发的DeepSeek Harness插件，包括Kanban、Handoff、Sidecar和YAML Workflows，这些插件旨在提高开发效率。",
+        "en": "The author shares their developed DeepSeek Harness plugins, including Kanban, Handoff, Sidecar, and YAML Workflows, designed to improve development efficiency."
+      },
+      "publishedAt": "2026-12-17T22:30:17.000Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容具有技术深度和实用价值，与AI/Agent领域相关，非标题党。",
+      "hotScore": 142.8,
+      "metrics": {
+        "stars": 77,
+        "comments": 14,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50943225",
+      "url": "https://seriot.ch/security/macos_securityd_system.html",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "keychain",
+        "macos",
+        "privacy",
+        "security"
+      ],
+      "title": {
+        "zh": "macOS securityd hands the System keychain master key to any process",
+        "en": "macOS securityd hands the System keychain master key to any process"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了 macOS 的 securityd 服务如何将系统钥匙串的主密钥交给任何进程，涉及系统安全性和隐私问题。",
+        "en": "This article explores how macOS's securityd service hands the System keychain master key to any process, touching on system security and privacy issues."
+      },
+      "publishedAt": "2026-12-17T21:44:11.000Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与移动开发相关，且提供了有价值的技术信息。",
+      "hotScore": 200.4,
+      "metrics": {
+        "stars": 98,
+        "comments": 23,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5296922",
+      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-security",
+        "ai-text",
+        "deepfake",
+        "synthid",
+        "watermark"
+      ],
+      "title": {
+        "zh": "How SynthID hides a watermark in AI text (and why it skips code)",
+        "en": "How SynthID hides a watermark in AI text (and why it skips code)"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了SynthID如何在AI文本中隐藏水印，并解释了为什么它跳过代码。",
+        "en": "This article explores how SynthID hides a watermark in AI text and why it skips code."
+      },
+      "publishedAt": "2026-12-17T21:24:34Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI技术相关，非标题党，有价值。",
+      "hotScore": 140.4,
+      "metrics": {
+        "stars": 31,
+        "comments": 8,
+        "favorites": 31
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50942394",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "authentication",
+        "cve-2026-127227",
+        "keycloak",
+        "security",
+        "vulnerability"
+      ],
+      "title": {
+        "zh": "Keycloak身份验证绕过/账户接管漏洞",
+        "en": "Keycloak authentication bypass/account takeover vulnerability"
+      },
+      "summary": {
+        "zh": "这篇文章详细介绍了Keycloak的身份验证绕过和账户接管漏洞，对于关注安全性和身份验证的开发者非常有价值。",
+        "en": "This article details the Keycloak authentication bypass and account takeover vulnerability, offering significant value to developers concerned with security and authentication."
+      },
+      "publishedAt": "2026-12-17T20:44:55.000Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 95,
+      "aiReason": "文章内容专业且具有深度，对AI/Agent领域有实际参考价值。",
+      "hotScore": 1033.2,
+      "metrics": {
+        "stars": 444,
+        "comments": 139,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5296564",
+      "url": "https://dev.to/deavgprime/the-page-had-instructions-i-couldnt-see-would-your-agent-read-them-39ai",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agents",
+        "instructions",
+        "museum",
+        "technology",
+        "web-content"
+      ],
+      "title": {
+        "zh": "The Page Had Instructions I Couldn't See. Would Your Agent Read Them?",
+        "en": "The Page Had Instructions I Couldn't See. Would Your Agent Read Them?"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了AI代理是否能够读取和理解网页上不可见的指令，以博物馆网页为例进行分析。",
+        "en": "This article explores whether AI agents can read and understand invisible instructions on web pages, using a museum website as an example."
+      },
+      "publishedAt": "2026-12-17T20:00:27Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度，探讨了AI代理的阅读能力，内容有价值且与AI技术相关。",
+      "hotScore": 194.4,
+      "metrics": {
+        "stars": 25,
+        "comments": 29,
+        "favorites": 25
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50940325",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-model",
+        "ai-news",
+        "flash",
+        "llm",
+        "mistral"
+      ],
+      "title": {
+        "zh": "Mistral 5 Nano and Flash",
+        "en": "Mistral 5 Nano and Flash"
+      },
+      "summary": {
+        "zh": "Mistral AI 发布了新的 Mistral 5 Nano 模型和 Flash 技术，文章详细介绍了这些 AI 技术的特性和应用。",
+        "en": "Mistral AI has released the new Mistral 5 Nano model and Flash technology, with the article detailing the characteristics and applications of these AI technologies."
+      },
+      "publishedAt": "2026-12-17T18:33:57.000Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，适合 AI 技术爱好者阅读。",
+      "hotScore": 3240,
+      "metrics": {
+        "stars": 1578,
+        "comments": 374,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50939439",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "autofill",
+        "data-leak",
+        "password-manager",
+        "privacy",
+        "security"
+      ],
+      "title": {
+        "zh": "1Password autofill 泄露姓名、电子邮件和部分卡号",
+        "en": "1Password autofill leaked name, email and partial card numbers"
+      },
+      "summary": {
+        "zh": "1Password 的自动填充功能泄露了用户姓名、电子邮件和部分卡号，文章详细分析了泄露原因和影响。",
+        "en": "1Password's autofill feature leaked users' names, emails, and partial card numbers; the article details the cause and impact of the leak."
+      },
+      "publishedAt": "2026-12-17T17:43:42.000Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与移动开发直接相关，提供实用安全信息。",
+      "hotScore": 1603.2,
+      "metrics": {
+        "stars": 547,
+        "comments": 263,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50938868",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-conjecture",
+        "anthropic",
+        "conjecture",
+        "llm",
+        "technology"
+      ],
+      "title": {
+        "zh": "Claude Conjectures",
+        "en": "Claude Conjectures"
+      },
+      "summary": {
+        "zh": "Anthropic 公司发布的关于 Claude 的大型语言模型的推测和见解。",
+        "en": "Speculations and insights about Anthropic's Claude large language model."
+      },
+      "publishedAt": "2026-12-17T17:05:34.000Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与 AI 技术相关，具有实用价值。",
+      "hotScore": 2176.8,
+      "metrics": {
+        "stars": 653,
+        "comments": 387,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5030065",
+      "url": "https://dev.to/nathan_tarbert/i-ran-an-ai-support-bot-on-a-local-model-heres-what-broke-2j91",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "community-building",
+        "local-model",
+        "support-bot",
+        "tech-trends"
+      ],
+      "title": {
+        "zh": "在本地模型上运行AI支持机器人（这里出了什么问题）",
+        "en": "I ran an AI support bot on a local model (here's what broke)"
+      },
+      "summary": {
+        "zh": "作者Nathan分享在本地模型上运行AI支持机器人的经验，并讨论了遇到的问题。",
+        "en": "Author Nathan shares his experience running an AI support bot on a local model and discusses the issues encountered."
+      },
+      "publishedAt": "2026-12-17T15:30:59Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，实用性强，与AI技术相关，非标题党。",
+      "hotScore": 298.8,
+      "metrics": {
+        "stars": 48,
+        "comments": 35,
+        "favorites": 48
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50936753",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "desktop",
+        "electron",
+        "native",
+        "rune",
+        "web"
+      ],
+      "title": {
+        "zh": "Goodbye Electron: Native desktop and web on Rune",
+        "en": "Goodbye Electron: Native desktop and web on Rune"
+      },
+      "summary": {
+        "zh": "文章探讨了Rune技术在替代Electron框架，实现原生桌面和网页应用方面的进展。",
+        "en": "The article discusses Rune's advancements in replacing the Electron framework for native desktop and web applications."
+      },
+      "publishedAt": "2026-12-17T15:01:06.000Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容具有技术深度，与AI/Agent领域相关，且提供了实用价值。",
+      "hotScore": 3331.2,
+      "metrics": {
+        "stars": 1000,
+        "comments": 592,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5178814",
+      "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "agent",
+        "ai",
+        "gemini",
+        "travel",
+        "triage"
+      ],
+      "title": {
+        "zh": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
+        "en": "Does a Second Gemini Agent Improve Travel Disruption Triage?"
+      },
+      "summary": {
+        "zh": "本文探讨了使用第二个 Gemini 代理是否可以改进旅行中断分类。",
+        "en": "This article explores whether using a second Gemini agent can improve travel disruption triage."
+      },
+      "publishedAt": "2026-12-17T14:55:00Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度和实用价值，与 AI 代理相关，非标题党。",
+      "hotScore": 129.6,
+      "metrics": {
+        "stars": 26,
+        "comments": 10,
+        "favorites": 26
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5242894",
+      "url": "https://dev.to/kenwalger/your-type-is-not-your-contract-5c4j",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-concepts",
+        "java",
+        "programming",
+        "software-design",
+        "type-systems"
+      ],
+      "title": {
+        "zh": "Your Type Is Not Your Contract",
+        "en": "Your Type Is Not Your Contract"
+      },
+      "summary": {
+        "zh": "本文探讨了类型系统在编程中的保证与局限，并解释了区分的重要性，以Java方法为例。",
+        "en": "This article explores what type systems guarantee, what they don't, and why the distinction matters, using a Java method as an example."
+      },
+      "publishedAt": "2026-12-17T14:07:00Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI技术相关，非标题党且提供实用价值。",
+      "hotScore": 198,
+      "metrics": {
+        "stars": 22,
+        "comments": 33,
+        "favorites": 22
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50935626",
+      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "ai-jobs",
+        "automation",
+        "career-advice",
+        "economy",
+        "future-of-work"
+      ],
+      "title": {
+        "zh": "如果AI取代所有工作，人们将如何度过每一天？",
+        "en": "If AI takes all the jobs, what will people do all day?"
+      },
+      "summary": {
+        "zh": "探讨如果AI取代所有工作，人们将如何度过每一天，涉及未来职业和经济发展。",
+        "en": "Explores what people will do all day if AI takes all the jobs, touching on future careers and economic development."
+      },
+      "publishedAt": "2026-12-17T13:40:46.000Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章深入探讨了AI对职业和经济的影响，具有深度和实用价值。",
+      "hotScore": 1796.4,
+      "metrics": {
+        "stars": 162,
+        "comments": 445,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50935374",
+      "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "developer",
+        "open-source",
+        "oss",
+        "software-fork",
+        "virtualbox"
+      ],
+      "title": {
+        "zh": "前VirtualBox开发者考虑创建分支以避免项目消亡",
+        "en": "Former VirtualBox developers looking at creating a fork so it won't \"perish\""
+      },
+      "summary": {
+        "zh": "前VirtualBox开发者考虑创建分支以避免项目消亡，文章探讨了开源软件项目的可持续性问题。",
+        "en": "Former VirtualBox developers consider creating a fork to avoid the project's decline, discussing the sustainability of open-source software projects."
+      },
+      "publishedAt": "2026-12-17T13:20:29.000Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章具有技术深度，与开源软件开发者的职业发展相关，但与移动开发无关。",
+      "hotScore": 145.2,
+      "metrics": {
+        "stars": 82,
+        "comments": 13,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50931799",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "account",
+        "email",
+        "gmail",
+        "google",
+        "third-party"
+      ],
+      "title": {
+        "zh": "Gmail 'Send as' for third-party accounts is staying",
+        "en": "Gmail \"Send as\" for third-party accounts is staying"
+      },
+      "summary": {
+        "zh": "谷歌宣布Gmail的'Send as'功能将继续支持第三方账户，该功能允许用户以其他邮箱地址发送邮件。",
+        "en": "Google announces that the 'Send as' feature for Gmail will continue to support third-party accounts, allowing users to send emails from other email addresses."
+      },
+      "publishedAt": "2026-12-17T06:42:36.000Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章提供具体信息，与移动开发相关，有实用价值。",
+      "hotScore": 1148.4,
+      "metrics": {
+        "stars": 441,
+        "comments": 172,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5288180",
+      "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
+      "source": "devto",
+      "category": "career",
+      "tags": [
+        "design",
+        "focus",
+        "minimalism",
+        "productivity",
+        "software-engineering"
+      ],
+      "title": {
+        "zh": "The Third Cup: Less Is More",
+        "en": "The Third Cup: Less Is More"
+      },
+      "summary": {
+        "zh": "文章探讨了在软件开发中，过度优化和添加规则可能带来的负面影响，提倡适度简化。",
+        "en": "The article discusses the negative impacts of over-optimization and adding too many rules in software development, advocating for适度 simplification."
+      },
+      "publishedAt": "2026-12-17T06:00:57Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与职业发展相关，且提供了实用的建议。",
+      "hotScore": 529.2,
+      "metrics": {
+        "stars": 98,
+        "comments": 49,
+        "favorites": 98
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5273986",
+      "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "chatbot",
+        "codebase",
+        "free-tier",
+        "integration"
+      ],
+      "title": {
+        "zh": "如何使任何免费聊天机器人与您的多文件代码库工作",
+        "en": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase"
+      },
+      "summary": {
+        "zh": "本文探讨了如何将任何免费的聊天机器人与多文件代码库集成，解决了开发者在使用免费聊天机器人时遇到的问题。",
+        "en": "This article explores how to integrate any free chatbot with a multi-file codebase, addressing the problems developers face when using free chatbots."
+      },
+      "publishedAt": "2026-12-17T04:37:23Z",
+      "date": "2026-12-17",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容实用，技术深度足够，与AI领域高度相关，非标题党。",
+      "hotScore": 248.4,
+      "metrics": {
+        "stars": 58,
+        "comments": 11,
+        "favorites": 58
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-50927560",
       "url": "https://wisdomtable.ai/",
@@ -33,6 +1228,41 @@
         "stars": 195,
         "comments": 45,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5287441",
+      "url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-benchmark",
+        "api-comparison",
+        "confidence-cutoff",
+        "gemini-decision",
+        "latency-test"
+      ],
+      "title": {
+        "zh": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
+        "en": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers"
+      },
+      "summary": {
+        "zh": "文章对比了Gemini Decision 2和Decision 1的性能和功能，提供了详细的基准测试和实际应用数据。",
+        "en": "The article compares the performance and features of Gemini Decision 2 and Decision 1, providing detailed benchmark tests and real-world application data."
+      },
+      "publishedAt": "2026-12-16T22:04:09Z",
+      "date": "2026-12-16",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，数据详实，与AI技术相关，非标题党。",
+      "hotScore": 126,
+      "metrics": {
+        "stars": 31,
+        "comments": 4,
+        "favorites": 31
       },
       "archivedAt": null,
       "archivedReason": null
@@ -267,6 +1497,41 @@
       "archivedReason": null
     },
     {
+      "id": "devto-5284660",
+      "url": "https://dev.to/dhaval_agrvat_6e65394a83/understanding-debt-are-we-shipping-faster-than-we-understand-4p3h",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-ethics",
+        "ai-generated-code",
+        "maintenance",
+        "software-engineering",
+        "technical-debt"
+      ],
+      "title": {
+        "zh": "理解债务：我们是否比理解的速度更快地发布？",
+        "en": "Understanding Debt: Are We Shipping Faster Than We Understand?"
+      },
+      "summary": {
+        "zh": "文章探讨了技术债务在AI生成代码中的影响，以及我们是否在未充分理解的情况下快速发布代码。",
+        "en": "The article explores the impact of technical debt in AI-generated code and whether we are shipping code faster than we understand it."
+      },
+      "publishedAt": "2026-12-16T16:06:12Z",
+      "date": "2026-12-16",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI技术相关，且提供了实用的见解。",
+      "hotScore": 129.6,
+      "metrics": {
+        "stars": 24,
+        "comments": 12,
+        "favorites": 24
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-50921576",
       "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
       "source": "hackernews",
@@ -399,6 +1664,41 @@
       "archivedReason": null
     },
     {
+      "id": "devto-5257997",
+      "url": "https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "adk",
+        "ai-research",
+        "code-coverage",
+        "evaluation",
+        "multi-agent"
+      ],
+      "title": {
+        "zh": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
+        "en": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval"
+      },
+      "summary": {
+        "zh": "本文详细介绍了如何使用 adk eval 对 Google 多智能体 codelab 中的研究人员、裁判和内容构建者的评估集进行 20 次运行，并展示了每次运行的计算结果和 95% 的通过率范围。",
+        "en": "This article details how to use adk eval to run evaluations for the researcher, judge, and content builder in Google's multi-agent codelab 20 times per case, showing computed counts for each run and a 95% pass rate range on every pass."
+      },
+      "publishedAt": "2026-12-16T15:30:02Z",
+      "date": "2026-12-16",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，适合 AI 智能体领域的研究者。",
+      "hotScore": 140.4,
+      "metrics": {
+        "stars": 24,
+        "comments": 15,
+        "favorites": 24
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-50920909",
       "url": "https://github.com/saadkamal/opensky",
       "source": "hackernews",
@@ -435,11 +1735,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "api",
-        "debugging",
-        "flights",
-        "it",
-        "search"
+        "ai",
+        "testing",
+        "typescript",
+        "webdev"
       ],
       "title": {
         "zh": "No Flights Found, or Did One Search Source Never Answer?",
@@ -447,7 +1746,7 @@
       },
       "summary": {
         "zh": "文章探讨了两个航班搜索请求返回相同空数组的案例，分析了搜索源可能未响应的情况。",
-        "en": "The article explores two flight search requests returning the same empty array, analyzing the scenario where search sources might not have responded."
+        "en": "Two flight searches produced the same empty array. In one, both catalogs had answered and found..."
       },
       "publishedAt": "2026-12-16T14:54:00Z",
       "date": "2026-12-16",
@@ -455,11 +1754,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，适合AI/Agent领域读者。",
-      "hotScore": 111.6,
+      "hotScore": 234,
       "metrics": {
-        "stars": 23,
-        "comments": 8,
-        "favorites": 23
+        "stars": 30,
+        "comments": 35,
+        "favorites": 30
       },
       "archivedAt": null,
       "archivedReason": null
@@ -617,11 +1916,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度，结合实时演示，具有实用价值且与移动开发相关。",
-      "hotScore": 597.6,
+      "hotScore": 990,
       "metrics": {
-        "stars": 96,
-        "comments": 70,
-        "favorites": 96
+        "stars": 151,
+        "comments": 124,
+        "favorites": 151
       },
       "archivedAt": null,
       "archivedReason": null
@@ -651,11 +1950,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容有价值，与职业发展相关，非标题党。",
-      "hotScore": 216,
+      "hotScore": 252,
       "metrics": {
-        "stars": 48,
-        "comments": 12,
-        "favorites": 48
+        "stars": 51,
+        "comments": 19,
+        "favorites": 51
       },
       "archivedAt": null,
       "archivedReason": null
@@ -756,11 +2055,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容真实，与开源社区和项目管理相关，适合开发者阅读，但与移动开发无直接关联。",
-      "hotScore": 540,
+      "hotScore": 594,
       "metrics": {
-        "stars": 115,
-        "comments": 35,
-        "favorites": 115
+        "stars": 123,
+        "comments": 42,
+        "favorites": 123
       },
       "archivedAt": null,
       "archivedReason": null
@@ -818,10 +2117,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，适合AI/Agent领域读者。",
-      "hotScore": 782.4,
+      "hotScore": 877.2,
       "metrics": {
-        "stars": 268,
-        "comments": 128,
+        "stars": 302,
+        "comments": 143,
         "favorites": 0
       },
       "archivedAt": null,
@@ -930,11 +2229,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-agents",
-        "code-generation",
-        "documenter",
-        "prose",
-        "qa"
+        "agents",
+        "ai",
+        "automation",
+        "documentation"
       ],
       "title": {
         "zh": "我的文档生成器代理为何从差异开始，然后检查自己的草稿",
@@ -942,7 +2240,7 @@
       },
       "summary": {
         "zh": "本文探讨了如何通过文档生成器代理在代码审查通过后撰写文档，并更新受影响的文档，同时检查草稿与代码的一致性。",
-        "en": "This article explores how a documenter agent writes documentation only after QA passes, updates every document affected by the change, and checks its own draft against the code."
+        "en": "How the documenter agent writes docs only after QA passes, updates every doc the change touches, checks its own draft against the code, and cleans the prose."
       },
       "publishedAt": "2026-12-16T00:47:17Z",
       "date": "2026-12-16",
@@ -950,11 +2248,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI代理技术相关，非标题党。",
-      "hotScore": 352.8,
+      "hotScore": 446.4,
       "metrics": {
-        "stars": 20,
-        "comments": 78,
-        "favorites": 20
+        "stars": 22,
+        "comments": 102,
+        "favorites": 22
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1065,7 +2363,7 @@
       ],
       "title": {
         "zh": "Best Python Libraries for Web Scraping: Top 7 I Compared",
-        "en": "Best Python Libraries for Web Scraping: Top 7 I Compared"
+        "en": "I Compared the 7 Best Python Libraries for Web Scraping: Here's My Top Pick"
       },
       "summary": {
         "zh": "作者比较了七种Python网络爬虫库，包括Selenium、Requests、Beautiful Soup等，并给出了自己的评价。",
@@ -1077,11 +2375,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，适合AI/Agent领域读者。",
-      "hotScore": 187.2,
+      "hotScore": 270,
       "metrics": {
-        "stars": 31,
-        "comments": 21,
-        "favorites": 31
+        "stars": 36,
+        "comments": 39,
+        "favorites": 36
       },
       "archivedAt": null,
       "archivedReason": null
