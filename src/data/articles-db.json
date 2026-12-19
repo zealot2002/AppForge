@@ -1,18 +1,84 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-19T04:11:23.238Z",
+  "exportedAt": "2026-12-19T16:38:44.623Z",
   "articles": [
+    {
+      "id": "hn-50964854",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-safety",
+        "anthropic",
+        "company-culture",
+        "employee-experience",
+        "openai"
+      ],
+      "title": {
+        "zh": "前员工说OpenAI和Anthropic在竞争中优先考虑了胜利而非安全",
+        "en": "Former employees say OpenAI and Anthropic prioritized winning over safety"
+      },
+      "summary": {
+        "zh": "前员工声称OpenAI和Anthropic在竞争中优先考虑了胜利而非安全。",
+        "en": "Former employees claim OpenAI and Anthropic prioritized winning over safety in their competition."
+      },
+      "publishedAt": "2026-12-19T13:39:22.000Z",
+      "date": "2026-12-19",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章涉及AI公司内部文化及竞争策略，具有深度和时效性，但与移动开发无关。",
+      "hotScore": 585.6,
+      "metrics": {
+        "stars": 155,
+        "comments": 111,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50964784",
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "consumption",
+        "innovation",
+        "sustainability",
+        "technology",
+        "wastefulness"
+      ],
+      "title": {
+        "zh": "科技浪费",
+        "en": "The Wastefulness of Tech"
+      },
+      "summary": {
+        "zh": "文章探讨了科技行业中的浪费现象，并提出了对创新和可持续发展的思考。",
+        "en": "The article discusses the wastefulness in the tech industry and proposes thoughts on innovation and sustainability."
+      },
+      "publishedAt": "2026-12-19T13:30:02.000Z",
+      "date": "2026-12-19",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章具有深度，探讨了科技行业的浪费问题，对职业发展有启发意义。",
+      "hotScore": 938.4,
+      "metrics": {
+        "stars": 257,
+        "comments": 175,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-50960304",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-ethics",
-        "ai-research",
-        "ai-security",
-        "anthropic",
-        "safeguards"
+        "hackernews"
       ],
       "title": {
         "zh": "Expanding our safeguards on AI research",
@@ -20,7 +86,7 @@
       },
       "summary": {
         "zh": "Anthropic 公司致力于加强 AI 研究的防护措施，以提升 AI 的安全性和伦理标准。",
-        "en": "Anthropic is committed to enhancing safeguards in AI research to improve AI security and ethical standards."
+        "en": "Anthropic 公司致力于加强 AI 研究的防护措施，以提升 AI 的安全性和伦理标准。"
       },
       "publishedAt": "2026-12-19T01:45:19.000Z",
       "date": "2026-12-19",
@@ -28,10 +94,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且具有深度，与 AI 安全和伦理相关，符合高质量标准。",
-      "hotScore": 384,
+      "hotScore": 3169.2,
       "metrics": {
-        "stars": 116,
-        "comments": 68,
+        "stars": 634,
+        "comments": 669,
         "favorites": 0
       },
       "archivedAt": null,
@@ -43,11 +109,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-models",
-        "creative-ai",
-        "machine-learning",
-        "meta-ai",
-        "video-editing"
+        "hackernews"
       ],
       "title": {
         "zh": "Muse Video 2",
@@ -55,7 +117,7 @@
       },
       "summary": {
         "zh": "Muse Video 2 是 Meta AI 推出的一个基于 AI 的视频编辑工具，旨在简化视频创作流程。",
-        "en": "Muse Video 2 is an AI-powered video editing tool by Meta AI designed to simplify the video creation process."
+        "en": "Muse Video 2 是 Meta AI 推出的一个基于 AI 的视频编辑工具，旨在简化视频创作流程。"
       },
       "publishedAt": "2026-12-19T01:23:13.000Z",
       "date": "2026-12-19",
@@ -63,11 +125,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容与 AI 视频编辑相关，具有技术深度和实用价值。",
-      "hotScore": 230.4,
+      "hotScore": 436.8,
       "metrics": {
-        "stars": 66,
-        "comments": 42,
+        "stars": 112,
+        "comments": 84,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5287768",
+      "url": "https://dev.to/necoz/beyond-the-code-revisiting-problem-solving-fundamentals-in-the-age-of-ai-57o9",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "career",
+        "coding",
+        "education",
+        "problem-solving"
+      ],
+      "title": {
+        "zh": "Beyond the Code: Revisiting Problem-Solving Fundamentals in the Age of AI",
+        "en": "Beyond the Code: Revisiting Problem-Solving Fundamentals in the Age of AI"
+      },
+      "summary": {
+        "zh": "这篇文章回顾了在人工智能时代，重新审视问题解决的基本原则的重要性。",
+        "en": "This article revisits the importance of re-examining fundamental problem-solving principles in the age of AI."
+      },
+      "publishedAt": "2026-12-19T00:46:27Z",
+      "date": "2026-12-19",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI技术相关，且具有实用价值。",
+      "hotScore": 93.6,
+      "metrics": {
+        "stars": 22,
+        "comments": 4,
+        "favorites": 22
       },
       "archivedAt": null,
       "archivedReason": null
@@ -78,11 +175,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-technology",
-        "bug",
-        "parser",
-        "software-security",
-        "verified"
+        "hackernews"
       ],
       "title": {
         "zh": "Anthropic的验证Rattle解析器中的三个漏洞",
@@ -90,7 +183,7 @@
       },
       "summary": {
         "zh": "文章详细分析了Anthropic公司验证过的Rattle解析器中的三个漏洞，内容具有技术深度和实用价值。",
-        "en": "The article provides a detailed analysis of three bugs found in Anthropic's verified Rattle parser, offering technical depth and practical value."
+        "en": "文章详细分析了Anthropic公司验证过的Rattle解析器中的三个漏洞，内容具有技术深度和实用价值。"
       },
       "publishedAt": "2026-12-18T23:17:24.000Z",
       "date": "2026-12-18",
@@ -98,10 +191,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，符合高质量、非标题党的标准。",
-      "hotScore": 720,
+      "hotScore": 1142.4,
       "metrics": {
-        "stars": 348,
-        "comments": 84,
+        "stars": 535,
+        "comments": 139,
         "favorites": 0
       },
       "archivedAt": null,
@@ -113,11 +206,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "image",
-        "immich",
-        "open-source",
-        "storage"
+        "hackernews"
       ],
       "title": {
         "zh": "Immich v4.0",
@@ -125,7 +214,7 @@
       },
       "summary": {
         "zh": "Immich v4.0 发布，一款开源的 AI 驱动的照片管理和存储应用。",
-        "en": "Immich v4.0 release, an open-source AI-driven photo management and storage app."
+        "en": "Immich v4.0 发布，一款开源的 AI 驱动的照片管理和存储应用。"
       },
       "publishedAt": "2026-12-18T21:51:46.000Z",
       "date": "2026-12-18",
@@ -133,10 +222,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且具有技术深度，适合 AI 和移动开发领域读者。",
-      "hotScore": 540,
+      "hotScore": 907.2,
       "metrics": {
-        "stars": 207,
-        "comments": 81,
+        "stars": 336,
+        "comments": 140,
         "favorites": 0
       },
       "archivedAt": null,
@@ -148,11 +237,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-model",
-        "language-model",
-        "meta-ai",
-        "muse-glimmer",
-        "natural-language-processing"
+        "hackernews"
       ],
       "title": {
         "zh": "Muse Glimmer 1.5",
@@ -160,7 +245,7 @@
       },
       "summary": {
         "zh": "Muse Glimmer 1.5 是 Meta AI 发布的新模型，专注于语言处理和生成任务。",
-        "en": "Muse Glimmer 1.5 is a new model released by Meta AI, focusing on language processing and generation tasks."
+        "en": "Muse Glimmer 1.5 是 Meta AI 发布的新模型，专注于语言处理和生成任务。"
       },
       "publishedAt": "2026-12-18T21:24:54.000Z",
       "date": "2026-12-18",
@@ -168,10 +253,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章涉及 AI 模型更新，有技术深度和实用价值。",
-      "hotScore": 897.6,
+      "hotScore": 1524,
       "metrics": {
-        "stars": 391,
-        "comments": 119,
+        "stars": 676,
+        "comments": 198,
         "favorites": 0
       },
       "archivedAt": null,
@@ -269,10 +354,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章深入探讨AI模型在移动设备上的优化，具有技术深度和实用价值。",
-      "hotScore": 2648.4,
+      "hotScore": 3190.8,
       "metrics": {
-        "stars": 638,
-        "comments": 523,
+        "stars": 775,
+        "comments": 628,
         "favorites": 0
       },
       "archivedAt": null,
@@ -300,10 +385,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度和实用价值，且与 AI 技术相关，适合收录。",
-      "hotScore": 2050.8,
+      "hotScore": 2389.2,
       "metrics": {
-        "stars": 605,
-        "comments": 368,
+        "stars": 752,
+        "comments": 413,
         "favorites": 0
       },
       "archivedAt": null,
@@ -367,10 +452,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容与 AI 交互技术相关，具有技术深度和实用价值。",
-      "hotScore": 1177.2,
+      "hotScore": 1288.8,
       "metrics": {
-        "stars": 417,
-        "comments": 188,
+        "stars": 462,
+        "comments": 204,
         "favorites": 0
       },
       "archivedAt": null,
@@ -401,11 +486,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI代理技术相关，非标题党。",
-      "hotScore": 273.6,
+      "hotScore": 504,
       "metrics": {
-        "stars": 57,
-        "comments": 19,
-        "favorites": 57
+        "stars": 71,
+        "comments": 69,
+        "favorites": 71
       },
       "archivedAt": null,
       "archivedReason": null
@@ -416,12 +501,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "accelerators",
-        "ai",
-        "desktop",
-        "gemma",
-        "litert",
-        "performance"
+        "hackernews"
       ],
       "title": {
         "zh": "在桌面环境中更快地运行 Gemma 4 模型",
@@ -429,7 +509,7 @@
       },
       "summary": {
         "zh": "介绍如何使用新的 LiteRT 加速器在桌面环境中更快地运行 Gemma 4 模型。",
-        "en": "Introduces how to run Gemma 4 faster on desktop using new LiteRT accelerators."
+        "en": "介绍如何使用新的 LiteRT 加速器在桌面环境中更快地运行 Gemma 4 模型。"
       },
       "publishedAt": "2026-12-18T14:57:47.000Z",
       "date": "2026-12-18",
@@ -437,10 +517,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容与 AI 技术相关，具有技术深度和实用价值。",
-      "hotScore": 363.6,
+      "hotScore": 436.8,
       "metrics": {
-        "stars": 186,
-        "comments": 39,
+        "stars": 223,
+        "comments": 47,
         "favorites": 0
       },
       "archivedAt": null,
@@ -499,11 +579,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与移动开发紧密相关，具有实用价值。",
-      "hotScore": 2552.4,
+      "hotScore": 2689.2,
       "metrics": {
-        "stars": 1182,
-        "comments": 315,
+        "stars": 1254,
+        "comments": 329,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5303189",
+      "url": "https://dev.to/necoz/the-research-colony-part-ii-colony-won-the-chart-it-lost-the-argument-3j3o",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "blockchain",
+        "development",
+        "ledger",
+        "research",
+        "technology"
+      ],
+      "title": {
+        "zh": "The Research Colony, Part II: Colony Won the Chart. It Lost the Argument.",
+        "en": "The Research Colony, Part II: Colony Won the Chart. It Lost the Argument."
+      },
+      "summary": {
+        "zh": "这是 HFM 研究笔记的第二部分，讨论了研究机构在技术和论点上的得失。",
+        "en": "This is Part II of the HFM research notes, discussing the gains and losses of a research institution in technology and argument."
+      },
+      "publishedAt": "2026-12-18T13:00:10Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，与 AI 技术相关，非标题党，内容有价值。",
+      "hotScore": 140.4,
+      "metrics": {
+        "stars": 35,
+        "comments": 4,
+        "favorites": 35
       },
       "archivedAt": null,
       "archivedReason": null
@@ -530,10 +645,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章涉及重要政策更新，具有深度和时效性，适合职业关注方向。",
-      "hotScore": 1849.2,
+      "hotScore": 1934.4,
       "metrics": {
-        "stars": 461,
-        "comments": 360,
+        "stars": 478,
+        "comments": 378,
         "favorites": 0
       },
       "archivedAt": null,
@@ -564,11 +679,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章深入讨论了AI工具对工作效率和注意力的双重影响，具有实用价值。",
-      "hotScore": 284.4,
+      "hotScore": 352.8,
       "metrics": {
-        "stars": 56,
-        "comments": 23,
-        "favorites": 56
+        "stars": 62,
+        "comments": 36,
+        "favorites": 62
       },
       "archivedAt": null,
       "archivedReason": null
@@ -598,10 +713,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI代理技术相关，具有实用价值。",
-      "hotScore": 252,
+      "hotScore": 266.4,
       "metrics": {
         "stars": 49,
-        "comments": 21,
+        "comments": 25,
         "favorites": 49
       },
       "archivedAt": null,
@@ -652,7 +767,7 @@
       ],
       "title": {
         "zh": "Lies, Damned Lies, and AI Benchmarks",
-        "en": "Lies, Damned Lies, and AI Benchmarks"
+        "en": "Lies, damned lies, and AI benchmarks"
       },
       "summary": {
         "zh": "这篇文章深入探讨了AI基准测试的局限性，强调了透明度和真实世界应用的重要性。",
@@ -664,10 +779,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，对AI基准测试的批判性强，适合AI领域读者。",
-      "hotScore": 1252.8,
+      "hotScore": 1323.6,
       "metrics": {
-        "stars": 507,
-        "comments": 179,
+        "stars": 536,
+        "comments": 189,
         "favorites": 0
       },
       "archivedAt": null,
@@ -679,11 +794,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "agent-harness",
-        "ai-research",
+        "agents",
+        "ai",
         "architecture",
-        "intelligence",
-        "perplexity"
+        "llm"
       ],
       "title": {
         "zh": "Perplexity Rebuilt Its Agent Harness Like a CPU. Here's the Architecture.",
@@ -691,7 +805,7 @@
       },
       "summary": {
         "zh": "本文详细解释了Perplexity如何重建其智能体框架，并探讨了其类似CPU的架构设计。",
-        "en": "This article explains how Perplexity rebuilt its agent harness and explores its CPU-like architecture design."
+        "en": "This is my explainer of Perplexity's research post The emerging computer architecture of intelligence..."
       },
       "publishedAt": "2026-12-18T07:08:15Z",
       "date": "2026-12-18",
@@ -699,11 +813,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI智能体架构相关，非标题党，有价值。",
-      "hotScore": 86.4,
+      "hotScore": 100.8,
       "metrics": {
-        "stars": 20,
-        "comments": 4,
-        "favorites": 20
+        "stars": 22,
+        "comments": 6,
+        "favorites": 22
       },
       "archivedAt": null,
       "archivedReason": null
@@ -795,11 +909,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容有深度，与AI助手相关，但互动数据不高，可能需要进一步推广。",
-      "hotScore": 219.6,
+      "hotScore": 226.8,
       "metrics": {
-        "stars": 31,
-        "comments": 30,
-        "favorites": 31
+        "stars": 32,
+        "comments": 31,
+        "favorites": 32
       },
       "archivedAt": null,
       "archivedReason": null
@@ -966,11 +1080,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，非标题党，有价值。",
-      "hotScore": 140.4,
+      "hotScore": 176.4,
       "metrics": {
-        "stars": 31,
-        "comments": 8,
-        "favorites": 31
+        "stars": 38,
+        "comments": 11,
+        "favorites": 38
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1031,11 +1145,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度，探讨了AI代理的阅读能力，内容有价值且与AI技术相关。",
-      "hotScore": 244.8,
+      "hotScore": 270,
       "metrics": {
-        "stars": 32,
-        "comments": 36,
-        "favorites": 32
+        "stars": 33,
+        "comments": 42,
+        "favorites": 33
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1062,10 +1176,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，适合 AI 技术爱好者阅读。",
-      "hotScore": 3382.8,
+      "hotScore": 3410.4,
       "metrics": {
-        "stars": 1649,
-        "comments": 390,
+        "stars": 1666,
+        "comments": 392,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1166,11 +1280,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI技术相关，非标题党。",
-      "hotScore": 298.8,
+      "hotScore": 306,
       "metrics": {
-        "stars": 48,
-        "comments": 35,
-        "favorites": 48
+        "stars": 49,
+        "comments": 36,
+        "favorites": 49
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1231,10 +1345,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度和实用价值，与 AI 代理相关，非标题党。",
-      "hotScore": 133.2,
+      "hotScore": 136.8,
       "metrics": {
         "stars": 27,
-        "comments": 10,
+        "comments": 11,
         "favorites": 27
       },
       "archivedAt": null,
@@ -1265,11 +1379,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，非标题党且提供实用价值。",
-      "hotScore": 223.2,
+      "hotScore": 259.2,
       "metrics": {
-        "stars": 25,
-        "comments": 37,
-        "favorites": 25
+        "stars": 29,
+        "comments": 43,
+        "favorites": 29
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1400,11 +1514,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与职业发展相关，且提供了实用的建议。",
-      "hotScore": 529.2,
+      "hotScore": 547.2,
       "metrics": {
-        "stars": 98,
-        "comments": 49,
-        "favorites": 98
+        "stars": 99,
+        "comments": 53,
+        "favorites": 99
       },
       "archivedAt": null,
       "archivedReason": null
