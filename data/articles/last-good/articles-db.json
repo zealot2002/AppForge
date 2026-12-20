@@ -1,19 +1,259 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-20T03:56:06.250Z",
+  "exportedAt": "2026-12-20T16:58:42.821Z",
   "articles": [
+    {
+      "id": "devto-5310272",
+      "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-chatbot",
+        "developer-tool",
+        "extension",
+        "project-management",
+        "vscode"
+      ],
+      "title": {
+        "zh": "我厌倦了我的AI聊天机器人对项目要么知道太多要么知道太少",
+        "en": "I got tired of my AI chatbot either knowing too much or too little about my project"
+      },
+      "summary": {
+        "zh": "作者分享了他们开发ReptClip VS Code扩展的经验，探讨了AI聊天机器人在项目知识管理中的局限性。",
+        "en": "The author shares their experience building the ReptClip VS Code extension, exploring the limitations of AI chatbots in project knowledge management."
+      },
+      "publishedAt": "2026-12-20T13:51:21Z",
+      "date": "2026-12-20",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，实用性强，与AI技术相关，非标题党。",
+      "hotScore": 234,
+      "metrics": {
+        "stars": 61,
+        "comments": 4,
+        "favorites": 61
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5319268",
+      "url": "https://dev.to/reptclip/reptclip-61-your-ai-tool-can-now-work-on-your-project-directly-2gl9",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-assistance",
+        "ai-tool",
+        "developer-tool",
+        "project-management",
+        "reptclip"
+      ],
+      "title": {
+        "zh": "ReptClip 6.1: 您的 AI 工具现在可以直接在您的项目上工作",
+        "en": "ReptClip 6.1: Your AI Tool Can Now Work on Your Project Directly"
+      },
+      "summary": {
+        "zh": "ReptClip 6.1 版本新增可选 MCP 服务器，允许 AI 工具直接在项目中读取、搜索等操作。",
+        "en": "ReptClip 6.1 introduces an optional MCP server, enabling AI tools to directly interact with your project for reading, searching, and more."
+      },
+      "publishedAt": "2026-12-20T12:44:53Z",
+      "date": "2026-12-20",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与 AI 工具在项目中的应用直接相关，具有技术深度和实用价值。",
+      "hotScore": 136.8,
+      "metrics": {
+        "stars": 34,
+        "comments": 4,
+        "favorites": 34
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50976255",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "anthropic",
+        "blocklist",
+        "security",
+        "web-dev",
+        "web-traffic"
+      ],
+      "title": {
+        "zh": "Block Anthropic traffic from your websites",
+        "en": "Block Anthropic traffic from your websites"
+      },
+      "summary": {
+        "zh": "本文介绍了如何从你的网站阻止Anthropic流量，涉及技术细节和实际操作步骤。",
+        "en": "This article explains how to block Anthropic traffic from your websites, including technical details and practical steps."
+      },
+      "publishedAt": "2026-12-20T12:37:23.000Z",
+      "date": "2026-12-20",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容实用，技术深度足够，与AI代理相关，但摘要缺失。",
+      "hotScore": 2510.4,
+      "metrics": {
+        "stars": 913,
+        "comments": 393,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50975289",
+      "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "account",
+        "android",
+        "google",
+        "privacy",
+        "search"
+      ],
+      "title": {
+        "zh": "Google confirms sign-in requirement for extensive search results",
+        "en": "Google confirms sign-in requirement for extensive search results"
+      },
+      "summary": {
+        "zh": "谷歌确认搜索结果需要登录账户，文章讨论了这一变化对安卓用户的影响。",
+        "en": "Google confirms search results require account sign-in, discussing the impact on Android users."
+      },
+      "publishedAt": "2026-12-20T10:19:42.000Z",
+      "date": "2026-12-20",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容与移动开发相关，具有技术深度和实用价值。",
+      "hotScore": 333.6,
+      "metrics": {
+        "stars": 98,
+        "comments": 60,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50974454",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "api",
+        "content-mapping",
+        "devtools",
+        "javascript",
+        "typescript"
+      ],
+      "title": {
+        "zh": "TypeScript's new Content Mapper API is a big deal",
+        "en": "TypeScript's new Content Mapper API is a big deal"
+      },
+      "summary": {
+        "zh": "TypeScript 新的 Content Mapper API 对开发者来说非常重要，它提供了更强大的内容映射功能。",
+        "en": "TypeScript's new Content Mapper API is a significant development for developers, offering enhanced content mapping capabilities."
+      },
+      "publishedAt": "2026-12-20T07:48:49.000Z",
+      "date": "2026-12-20",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与 AI/Agent 技术相关，非标题党，有价值。",
+      "hotScore": 826.8,
+      "metrics": {
+        "stars": 389,
+        "comments": 100,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5317537",
+      "url": "https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h",
+      "source": "devto",
+      "category": "side-hustle",
+      "tags": [
+        "developer",
+        "localhost",
+        "productivity",
+        "shipping",
+        "side-projects"
+      ],
+      "title": {
+        "zh": "为什么90%的副业项目死在localhost:3000（以及如何真正发布）",
+        "en": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)"
+      },
+      "summary": {
+        "zh": "文章探讨了为什么90%的副业项目在本地开发环境中（localhost:3000）无法成功发布，并提供了实际可行的建议。",
+        "en": "The article explores why 90% of side projects fail to ship from the localhost environment and offers actionable advice."
+      },
+      "publishedAt": "2026-12-20T07:36:25Z",
+      "date": "2026-12-20",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度实用，与副业项目开发紧密相关，非标题党。",
+      "hotScore": 262.8,
+      "metrics": {
+        "stars": 48,
+        "comments": 25,
+        "favorites": 48
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5315636",
+      "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+      "source": "devto",
+      "category": "side-hustle",
+      "tags": [
+        "devto",
+        "free-tool",
+        "mobile-app",
+        "quick-development",
+        "receipt-tracking"
+      ],
+      "title": {
+        "zh": "To Ship or Not to Ship... Not Quite",
+        "en": "To Ship or Not to Ship... Not Quite"
+      },
+      "summary": {
+        "zh": "文章介绍了一个在一周内开发的免费收据和退货追踪工具，适合开发者快速构建实用应用。",
+        "en": "The article introduces a free receipt and return tracker built in one week, suitable for developers to quickly create practical applications."
+      },
+      "publishedAt": "2026-12-20T01:02:25Z",
+      "date": "2026-12-20",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容实用，提供具体的技术实现案例，非标题党且与移动开发相关。",
+      "hotScore": 162,
+      "metrics": {
+        "stars": 38,
+        "comments": 7,
+        "favorites": 38
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-50971112",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "api",
-        "claude",
-        "comparison",
-        "cost-saving",
-        "pricing"
+        "hackernews"
       ],
       "title": {
         "zh": "不要支付Claude API费用",
@@ -21,7 +261,7 @@
       },
       "summary": {
         "zh": "文章讨论了如何避免支付Claude API的高昂费用，提供了替代方案和成本节约策略。",
-        "en": "The article discusses how to avoid paying high Claude API rates and offers alternative solutions and cost-saving strategies."
+        "en": "文章讨论了如何避免支付Claude API的高昂费用，提供了替代方案和成本节约策略。"
       },
       "publishedAt": "2026-12-19T22:47:07.000Z",
       "date": "2026-12-19",
@@ -29,10 +269,45 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章提供实用建议，内容深度高，与AI技术相关，非标题党。",
-      "hotScore": 1548,
+      "hotScore": 2581.2,
       "metrics": {
-        "stars": 543,
-        "comments": 249,
+        "stars": 921,
+        "comments": 410,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50970919",
+      "url": "https://sshu.sh/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "agent",
+        "automation",
+        "policy",
+        "security",
+        "ssh"
+      ],
+      "title": {
+        "zh": "SSHush – a policy-aware SSH agent",
+        "en": "SSHush – a policy-aware SSH agent"
+      },
+      "summary": {
+        "zh": "SSHush 是一款基于策略的 SSH 代理工具，旨在增强 SSH 连接的安全性。",
+        "en": "SSHush is a policy-aware SSH agent designed to enhance the security of SSH connections."
+      },
+      "publishedAt": "2026-12-19T22:27:57.000Z",
+      "date": "2026-12-19",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度和实用价值，与 AI/Agent 相关，非标题党。",
+      "hotScore": 184.8,
+      "metrics": {
+        "stars": 88,
+        "comments": 22,
         "favorites": 0
       },
       "archivedAt": null,
@@ -44,11 +319,7 @@
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "bug",
-        "desktop",
-        "privacy",
-        "security",
-        "signal"
+        "hackernews"
       ],
       "title": {
         "zh": "Signal Desktop Retains Contact Info After You Delete a Chat",
@@ -56,7 +327,7 @@
       },
       "summary": {
         "zh": "Signal Desktop 在删除聊天后仍保留联系人信息，文章深入探讨了该问题及其潜在影响。",
-        "en": "Signal Desktop retains contact info after chat deletion, exploring the issue and its potential impacts."
+        "en": "Signal Desktop 在删除聊天后仍保留联系人信息，文章深入探讨了该问题及其潜在影响。"
       },
       "publishedAt": "2026-12-19T20:49:45.000Z",
       "date": "2026-12-19",
@@ -64,10 +335,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度，对 Signal Desktop 的隐私和安全问题进行了深入分析。",
-      "hotScore": 142.8,
+      "hotScore": 234,
       "metrics": {
-        "stars": 56,
-        "comments": 21,
+        "stars": 90,
+        "comments": 35,
         "favorites": 0
       },
       "archivedAt": null,
@@ -115,11 +386,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-decision-making",
-        "bias",
-        "customer-decline",
-        "ml-ethics",
-        "transparency"
+        "ai",
+        "discuss",
+        "programming",
+        "startup"
       ],
       "title": {
         "zh": "Can you prove why your AI declined a customer?",
@@ -127,7 +397,7 @@
       },
       "summary": {
         "zh": "本文探讨了AI系统在决策时如何向客户解释其拒绝原因，强调了透明度和道德的重要性。",
-        "en": "This article explores how AI systems can explain their decisions to customers when declining, emphasizing transparency and ethical considerations."
+        "en": "If your product uses AI to make a decision about a person, write down why it made that decision at..."
       },
       "publishedAt": "2026-12-19T18:19:54Z",
       "date": "2026-12-19",
@@ -135,11 +405,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI伦理和决策透明度相关，符合高质量标准。",
-      "hotScore": 244.8,
+      "hotScore": 511.2,
       "metrics": {
-        "stars": 38,
-        "comments": 30,
-        "favorites": 38
+        "stars": 70,
+        "comments": 72,
+        "favorites": 70
       },
       "archivedAt": null,
       "archivedReason": null
@@ -186,11 +456,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "license",
-        "mit",
-        "open-source",
-        "software"
+        "hackernews"
       ],
       "title": {
         "zh": "MIT + NO CLAUDE License (MITNC-1.0)",
@@ -198,7 +464,7 @@
       },
       "summary": {
         "zh": "介绍了一种新的MIT许可证变体MITNC-1.0，旨在限制某些AI模型的使用。",
-        "en": "Introduces a new variant of the MIT license, MITNC-1.0, designed to restrict the use of certain AI models."
+        "en": "介绍了一种新的MIT许可证变体MITNC-1.0，旨在限制某些AI模型的使用。"
       },
       "publishedAt": "2026-12-19T16:14:51.000Z",
       "date": "2026-12-19",
@@ -206,11 +472,81 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度和原创性，与AI领域相关，但摘要缺失，互动数据一般。",
-      "hotScore": 3603.6,
+      "hotScore": 4190.4,
       "metrics": {
-        "stars": 1752,
-        "comments": 417,
+        "stars": 2040,
+        "comments": 484,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50966500",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "linux",
+        "llms",
+        "technology",
+        "video"
+      ],
+      "title": {
+        "zh": "Linux in the Land of LLMs [video]",
+        "en": "Linux in the Land of LLMs [video]"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了Linux在大型语言模型（LLMs）领域的应用，通过视频形式展示相关技术。",
+        "en": "This article explores the application of Linux in the field of Large Language Models (LLMs), demonstrating relevant technologies through a video format."
+      },
+      "publishedAt": "2026-12-19T16:08:32.000Z",
+      "date": "2026-12-19",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "内容具有技术深度，与AI领域相关，适合收录。",
+      "hotScore": 159.6,
+      "metrics": {
+        "stars": 88,
+        "comments": 15,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-4991435",
+      "url": "https://dev.to/debashish_ghosal/my-tamper-evident-log-wasnt-release-day-caught-it-109f",
+      "source": "devto",
+      "category": "android",
+      "tags": [
+        "debugging",
+        "logging",
+        "release",
+        "security",
+        "tamper-evident"
+      ],
+      "title": {
+        "zh": "My Tamper-Evident Log Wasn't. Release Day Caught It.",
+        "en": "My Tamper-Evident Log Wasn't. Release Day Caught It."
+      },
+      "summary": {
+        "zh": "文章探讨了如何通过日志检测篡改，并在发布日发现日志问题。",
+        "en": "The article discusses how to detect tampering through logs and identifies log issues on release day."
+      },
+      "publishedAt": "2026-12-19T16:00:00Z",
+      "date": "2026-12-19",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，实用性强，与移动开发相关。",
+      "hotScore": 129.6,
+      "metrics": {
+        "stars": 20,
+        "comments": 16,
+        "favorites": 20
       },
       "archivedAt": null,
       "archivedReason": null
@@ -272,10 +608,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章具有深度，探讨了科技行业的浪费问题，对职业发展有启发意义。",
-      "hotScore": 1506,
+      "hotScore": 1614,
       "metrics": {
-        "stars": 418,
-        "comments": 279,
+        "stars": 451,
+        "comments": 298,
         "favorites": 0
       },
       "archivedAt": null,
@@ -303,10 +639,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且具有深度，与 AI 安全和伦理相关，符合高质量标准。",
-      "hotScore": 3732,
+      "hotScore": 3880.8,
       "metrics": {
-        "stars": 764,
-        "comments": 782,
+        "stars": 795,
+        "comments": 813,
         "favorites": 0
       },
       "archivedAt": null,
@@ -368,11 +704,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，且具有实用价值。",
-      "hotScore": 97.2,
+      "hotScore": 140.4,
       "metrics": {
-        "stars": 22,
-        "comments": 5,
-        "favorites": 22
+        "stars": 32,
+        "comments": 7,
+        "favorites": 32
       },
       "archivedAt": null,
       "archivedReason": null
@@ -399,10 +735,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，符合高质量、非标题党的标准。",
-      "hotScore": 1210.8,
+      "hotScore": 1248,
       "metrics": {
-        "stars": 565,
-        "comments": 148,
+        "stars": 578,
+        "comments": 154,
         "favorites": 0
       },
       "archivedAt": null,
@@ -461,10 +797,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章涉及 AI 模型更新，有技术深度和实用价值。",
-      "hotScore": 1741.2,
+      "hotScore": 1780.8,
       "metrics": {
-        "stars": 743,
-        "comments": 236,
+        "stars": 758,
+        "comments": 242,
         "favorites": 0
       },
       "archivedAt": null,
@@ -511,11 +847,7 @@
       "source": "hackernews",
       "category": "side-hustle",
       "tags": [
-        "community",
-        "creativity",
-        "fun",
-        "internet",
-        "wikis"
+        "hackernews"
       ],
       "title": {
         "zh": "City Wikis could make the internet kinda fun again",
@@ -523,7 +855,7 @@
       },
       "summary": {
         "zh": "文章探讨了创建城市维基网站的可能性，认为这能让互联网重新变得有趣。",
-        "en": "The article explores the possibility of creating city wiki websites, suggesting they could make the internet fun again."
+        "en": "文章探讨了创建城市维基网站的可能性，认为这能让互联网重新变得有趣。"
       },
       "publishedAt": "2026-12-18T18:47:10.000Z",
       "date": "2026-12-18",
@@ -531,10 +863,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章具有原创性和一定的技术深度，但与移动开发直接相关性较低。",
-      "hotScore": 484.8,
+      "hotScore": 816,
       "metrics": {
-        "stars": 218,
-        "comments": 62,
+        "stars": 344,
+        "comments": 112,
         "favorites": 0
       },
       "archivedAt": null,
@@ -729,11 +1061,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI代理技术相关，非标题党。",
-      "hotScore": 572.4,
+      "hotScore": 734.4,
       "metrics": {
-        "stars": 80,
-        "comments": 79,
-        "favorites": 80
+        "stars": 96,
+        "comments": 108,
+        "favorites": 96
       },
       "archivedAt": null,
       "archivedReason": null
@@ -806,10 +1138,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-summit",
-        "future-tech",
-        "innovation",
-        "technology-trends"
+        "hackernews"
       ],
       "title": {
         "zh": "Notes from atop the A.I. summit",
@@ -817,7 +1146,7 @@
       },
       "summary": {
         "zh": "文章从峰会视角探讨AI技术发展趋势和创新。",
-        "en": "The article explores AI technology trends and innovation from a summit perspective."
+        "en": "文章从峰会视角探讨AI技术发展趋势和创新。"
       },
       "publishedAt": "2026-12-18T13:52:39.000Z",
       "date": "2026-12-18",
@@ -825,10 +1154,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度，与AI技术相关，符合收录标准。",
-      "hotScore": 590.4,
+      "hotScore": 1233.6,
       "metrics": {
-        "stars": 189,
-        "comments": 101,
+        "stars": 308,
+        "comments": 240,
         "favorites": 0
       },
       "archivedAt": null,
@@ -921,10 +1250,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章涉及重要政策更新，具有深度和时效性，适合职业关注方向。",
-      "hotScore": 1971.6,
+      "hotScore": 1993.2,
       "metrics": {
-        "stars": 485,
-        "comments": 386,
+        "stars": 500,
+        "comments": 387,
         "favorites": 0
       },
       "archivedAt": null,
@@ -955,11 +1284,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章深入讨论了AI工具对工作效率和注意力的双重影响，具有实用价值。",
-      "hotScore": 360,
+      "hotScore": 378,
       "metrics": {
-        "stars": 62,
-        "comments": 38,
-        "favorites": 62
+        "stars": 64,
+        "comments": 41,
+        "favorites": 64
       },
       "archivedAt": null,
       "archivedReason": null
@@ -989,11 +1318,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI代理技术相关，具有实用价值。",
-      "hotScore": 266.4,
+      "hotScore": 352.8,
       "metrics": {
-        "stars": 49,
-        "comments": 25,
-        "favorites": 49
+        "stars": 51,
+        "comments": 47,
+        "favorites": 51
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1060,6 +1389,41 @@
         "stars": 536,
         "comments": 189,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5300814",
+      "url": "https://dev.to/jackhole/1-in-5-mcp-registry-entries-installs-an-older-version-than-the-newest-release-o9c",
+      "source": "devto",
+      "category": "android",
+      "tags": [
+        "mcp",
+        "packaging",
+        "registry",
+        "software-maintenance",
+        "versioning"
+      ],
+      "title": {
+        "zh": "1 in 5 MCP Registry entries installs an older version than the newest release",
+        "en": "1 in 5 MCP Registry entries installs an older version than the newest release"
+      },
+      "summary": {
+        "zh": "文章探讨了MCP客户端从官方注册表中安装服务器时版本管理的问题，指出五分之一条目安装了比最新版本更旧的版本。",
+        "en": "The article discusses the version management issue when MCP clients install servers from the official MCP Registry, noting that one in five entries installs an older version than the newest release."
+      },
+      "publishedAt": "2026-12-18T07:40:26Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且具有实用价值，探讨了软件版本管理的重要问题。",
+      "hotScore": 432,
+      "metrics": {
+        "stars": 21,
+        "comments": 99,
+        "favorites": 21
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1185,11 +1549,46 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容有深度，与AI助手相关，但互动数据不高，可能需要进一步推广。",
-      "hotScore": 226.8,
+      "hotScore": 244.8,
       "metrics": {
-        "stars": 32,
+        "stars": 37,
         "comments": 31,
-        "favorites": 32
+        "favorites": 37
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50945257",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "learning",
+        "memorisation",
+        "productivity",
+        "technology"
+      ],
+      "title": {
+        "zh": "我们仍然需要记忆",
+        "en": "We Still Need to Memorise"
+      },
+      "summary": {
+        "zh": "文章探讨了在人工智能时代，记忆的重要性以及如何结合AI工具提升记忆效率。",
+        "en": "The article discusses the importance of memorization in the AI era and how to enhance memory efficiency with AI tools."
+      },
+      "publishedAt": "2026-12-18T00:31:00.000Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容有深度，与AI技术相关，且具有一定的实用价值。",
+      "hotScore": 482.4,
+      "metrics": {
+        "stars": 186,
+        "comments": 72,
+        "favorites": 0
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1356,11 +1755,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，非标题党，有价值。",
-      "hotScore": 187.2,
+      "hotScore": 201.6,
       "metrics": {
-        "stars": 39,
-        "comments": 13,
-        "favorites": 39
+        "stars": 42,
+        "comments": 14,
+        "favorites": 42
       },
       "archivedAt": null,
       "archivedReason": null
