@@ -1,7 +1,220 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-19T16:38:44.623Z",
+  "exportedAt": "2026-12-20T03:56:06.250Z",
   "articles": [
+    {
+      "id": "hn-50971112",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "api",
+        "claude",
+        "comparison",
+        "cost-saving",
+        "pricing"
+      ],
+      "title": {
+        "zh": "不要支付Claude API费用",
+        "en": "Don't pay Claude API rates"
+      },
+      "summary": {
+        "zh": "文章讨论了如何避免支付Claude API的高昂费用，提供了替代方案和成本节约策略。",
+        "en": "The article discusses how to avoid paying high Claude API rates and offers alternative solutions and cost-saving strategies."
+      },
+      "publishedAt": "2026-12-19T22:47:07.000Z",
+      "date": "2026-12-19",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章提供实用建议，内容深度高，与AI技术相关，非标题党。",
+      "hotScore": 1548,
+      "metrics": {
+        "stars": 543,
+        "comments": 249,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50969998",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "bug",
+        "desktop",
+        "privacy",
+        "security",
+        "signal"
+      ],
+      "title": {
+        "zh": "Signal Desktop Retains Contact Info After You Delete a Chat",
+        "en": "Signal Desktop Retains Contact Info After You Delete a Chat"
+      },
+      "summary": {
+        "zh": "Signal Desktop 在删除聊天后仍保留联系人信息，文章深入探讨了该问题及其潜在影响。",
+        "en": "Signal Desktop retains contact info after chat deletion, exploring the issue and its potential impacts."
+      },
+      "publishedAt": "2026-12-19T20:49:45.000Z",
+      "date": "2026-12-19",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度，对 Signal Desktop 的隐私和安全问题进行了深入分析。",
+      "hotScore": 142.8,
+      "metrics": {
+        "stars": 56,
+        "comments": 21,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50969015",
+      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "legal",
+        "license-plate",
+        "pennsylvania",
+        "privacy",
+        "surveillance"
+      ],
+      "title": {
+        "zh": "License plate cameras appear to violate Pennsylvania law against surveillance",
+        "en": "License plate cameras appear to violate Pennsylvania law against surveillance"
+      },
+      "summary": {
+        "zh": "文章讨论了宾夕法尼亚州法律与车牌摄像头之间的潜在冲突，涉及隐私和监控问题。",
+        "en": "The article discusses the potential conflict between Pennsylvania law and license plate cameras, involving privacy and surveillance issues."
+      },
+      "publishedAt": "2026-12-19T19:26:41.000Z",
+      "date": "2026-12-19",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章具有深度，探讨了法律和技术交叉的实质问题，非标题党。",
+      "hotScore": 280.8,
+      "metrics": {
+        "stars": 141,
+        "comments": 31,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5314049",
+      "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-decision-making",
+        "bias",
+        "customer-decline",
+        "ml-ethics",
+        "transparency"
+      ],
+      "title": {
+        "zh": "Can you prove why your AI declined a customer?",
+        "en": "Can you prove why your AI declined a customer?"
+      },
+      "summary": {
+        "zh": "本文探讨了AI系统在决策时如何向客户解释其拒绝原因，强调了透明度和道德的重要性。",
+        "en": "This article explores how AI systems can explain their decisions to customers when declining, emphasizing transparency and ethical considerations."
+      },
+      "publishedAt": "2026-12-19T18:19:54Z",
+      "date": "2026-12-19",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，实用性强，与AI伦理和决策透明度相关，符合高质量标准。",
+      "hotScore": 244.8,
+      "metrics": {
+        "stars": 38,
+        "comments": 30,
+        "favorites": 38
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50967147",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "coding",
+        "google",
+        "optimization",
+        "spanner",
+        "token"
+      ],
+      "title": {
+        "zh": "Google 发布一个开源工具，减少编码代理 token 使用",
+        "en": "Google releases an open-source tool that reduces coding agent token usage"
+      },
+      "summary": {
+        "zh": "Google 发布了一个开源工具，旨在通过代码图减少编码代理的 token 使用。",
+        "en": "Google releases an open-source tool to reduce coding agent token usage by leveraging code graphs."
+      },
+      "publishedAt": "2026-12-19T16:58:16.000Z",
+      "date": "2026-12-19",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与 AI 代理技术相关，具有技术深度和实用价值。",
+      "hotScore": 217.2,
+      "metrics": {
+        "stars": 100,
+        "comments": 27,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50966598",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "license",
+        "mit",
+        "open-source",
+        "software"
+      ],
+      "title": {
+        "zh": "MIT + NO CLAUDE License (MITNC-1.0)",
+        "en": "MIT + NO CLAUDE License (MITNC-1.0)"
+      },
+      "summary": {
+        "zh": "介绍了一种新的MIT许可证变体MITNC-1.0，旨在限制某些AI模型的使用。",
+        "en": "Introduces a new variant of the MIT license, MITNC-1.0, designed to restrict the use of certain AI models."
+      },
+      "publishedAt": "2026-12-19T16:14:51.000Z",
+      "date": "2026-12-19",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度和原创性，与AI领域相关，但摘要缺失，互动数据一般。",
+      "hotScore": 3603.6,
+      "metrics": {
+        "stars": 1752,
+        "comments": 417,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-50964854",
       "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
@@ -43,19 +256,15 @@
       "source": "hackernews",
       "category": "career",
       "tags": [
-        "consumption",
-        "innovation",
-        "sustainability",
-        "technology",
-        "wastefulness"
+        "hackernews"
       ],
       "title": {
         "zh": "科技浪费",
-        "en": "The Wastefulness of Tech"
+        "en": "The wastefulness of tech"
       },
       "summary": {
         "zh": "文章探讨了科技行业中的浪费现象，并提出了对创新和可持续发展的思考。",
-        "en": "The article discusses the wastefulness in the tech industry and proposes thoughts on innovation and sustainability."
+        "en": "文章探讨了科技行业中的浪费现象，并提出了对创新和可持续发展的思考。"
       },
       "publishedAt": "2026-12-19T13:30:02.000Z",
       "date": "2026-12-19",
@@ -63,10 +272,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章具有深度，探讨了科技行业的浪费问题，对职业发展有启发意义。",
-      "hotScore": 938.4,
+      "hotScore": 1506,
       "metrics": {
-        "stars": 257,
-        "comments": 175,
+        "stars": 418,
+        "comments": 279,
         "favorites": 0
       },
       "archivedAt": null,
@@ -94,10 +303,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且具有深度，与 AI 安全和伦理相关，符合高质量标准。",
-      "hotScore": 3169.2,
+      "hotScore": 3732,
       "metrics": {
-        "stars": 634,
-        "comments": 669,
+        "stars": 764,
+        "comments": 782,
         "favorites": 0
       },
       "archivedAt": null,
@@ -140,11 +349,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "career",
-        "coding",
-        "education",
-        "problem-solving"
+        "beginners",
+        "devjournal",
+        "learning",
+        "programming"
       ],
       "title": {
         "zh": "Beyond the Code: Revisiting Problem-Solving Fundamentals in the Age of AI",
@@ -152,7 +360,7 @@
       },
       "summary": {
         "zh": "这篇文章回顾了在人工智能时代，重新审视问题解决的基本原则的重要性。",
-        "en": "This article revisits the importance of re-examining fundamental problem-solving principles in the age of AI."
+        "en": "In my previous Advent of Code post, I shared some of the Python concepts and lessons I encountered..."
       },
       "publishedAt": "2026-12-19T00:46:27Z",
       "date": "2026-12-19",
@@ -160,10 +368,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，且具有实用价值。",
-      "hotScore": 93.6,
+      "hotScore": 97.2,
       "metrics": {
         "stars": 22,
-        "comments": 4,
+        "comments": 5,
         "favorites": 22
       },
       "archivedAt": null,
@@ -191,10 +399,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，符合高质量、非标题党的标准。",
-      "hotScore": 1142.4,
+      "hotScore": 1210.8,
       "metrics": {
-        "stars": 535,
-        "comments": 139,
+        "stars": 565,
+        "comments": 148,
         "favorites": 0
       },
       "archivedAt": null,
@@ -253,10 +461,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章涉及 AI 模型更新，有技术深度和实用价值。",
-      "hotScore": 1524,
+      "hotScore": 1741.2,
       "metrics": {
-        "stars": 676,
-        "comments": 198,
+        "stars": 743,
+        "comments": 236,
         "favorites": 0
       },
       "archivedAt": null,
@@ -292,6 +500,41 @@
       "metrics": {
         "stars": 157,
         "comments": 32,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50955613",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "source": "hackernews",
+      "category": "side-hustle",
+      "tags": [
+        "community",
+        "creativity",
+        "fun",
+        "internet",
+        "wikis"
+      ],
+      "title": {
+        "zh": "City Wikis could make the internet kinda fun again",
+        "en": "City Wikis could make the internet kinda fun again"
+      },
+      "summary": {
+        "zh": "文章探讨了创建城市维基网站的可能性，认为这能让互联网重新变得有趣。",
+        "en": "The article explores the possibility of creating city wiki websites, suggesting they could make the internet fun again."
+      },
+      "publishedAt": "2026-12-18T18:47:10.000Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章具有原创性和一定的技术深度，但与移动开发直接相关性较低。",
+      "hotScore": 484.8,
+      "metrics": {
+        "stars": 218,
+        "comments": 62,
         "favorites": 0
       },
       "archivedAt": null,
@@ -354,10 +597,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章深入探讨AI模型在移动设备上的优化，具有技术深度和实用价值。",
-      "hotScore": 3190.8,
+      "hotScore": 3354,
       "metrics": {
-        "stars": 775,
-        "comments": 628,
+        "stars": 812,
+        "comments": 661,
         "favorites": 0
       },
       "archivedAt": null,
@@ -385,10 +628,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度和实用价值，且与 AI 技术相关，适合收录。",
-      "hotScore": 2389.2,
+      "hotScore": 2560.8,
       "metrics": {
-        "stars": 752,
-        "comments": 413,
+        "stars": 799,
+        "comments": 445,
         "favorites": 0
       },
       "archivedAt": null,
@@ -486,11 +729,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI代理技术相关，非标题党。",
-      "hotScore": 504,
+      "hotScore": 572.4,
       "metrics": {
-        "stars": 71,
-        "comments": 69,
-        "favorites": 71
+        "stars": 80,
+        "comments": 79,
+        "favorites": 80
       },
       "archivedAt": null,
       "archivedReason": null
@@ -517,10 +760,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容与 AI 技术相关，具有技术深度和实用价值。",
-      "hotScore": 436.8,
+      "hotScore": 448.8,
       "metrics": {
-        "stars": 223,
-        "comments": 47,
+        "stars": 230,
+        "comments": 48,
         "favorites": 0
       },
       "archivedAt": null,
@@ -552,6 +795,40 @@
       "metrics": {
         "stars": 85,
         "comments": 24,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50951469",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-summit",
+        "future-tech",
+        "innovation",
+        "technology-trends"
+      ],
+      "title": {
+        "zh": "Notes from atop the A.I. summit",
+        "en": "Notes from atop the A.I. summit"
+      },
+      "summary": {
+        "zh": "文章从峰会视角探讨AI技术发展趋势和创新。",
+        "en": "The article explores AI technology trends and innovation from a summit perspective."
+      },
+      "publishedAt": "2026-12-18T13:52:39.000Z",
+      "date": "2026-12-18",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度，与AI技术相关，符合收录标准。",
+      "hotScore": 590.4,
+      "metrics": {
+        "stars": 189,
+        "comments": 101,
         "favorites": 0
       },
       "archivedAt": null,
@@ -594,11 +871,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "blockchain",
-        "development",
-        "ledger",
+        "ai",
+        "python",
         "research",
-        "technology"
+        "testing"
       ],
       "title": {
         "zh": "The Research Colony, Part II: Colony Won the Chart. It Lost the Argument.",
@@ -606,7 +882,7 @@
       },
       "summary": {
         "zh": "这是 HFM 研究笔记的第二部分，讨论了研究机构在技术和论点上的得失。",
-        "en": "This is Part II of the HFM research notes, discussing the gains and losses of a research institution in technology and argument."
+        "en": "👋 Hey folks!🐈  This is Part II of the HFM research notes. Part I was about the machinery: the ledger,..."
       },
       "publishedAt": "2026-12-18T13:00:10Z",
       "date": "2026-12-18",
@@ -645,10 +921,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章涉及重要政策更新，具有深度和时效性，适合职业关注方向。",
-      "hotScore": 1934.4,
+      "hotScore": 1971.6,
       "metrics": {
-        "stars": 478,
-        "comments": 378,
+        "stars": 485,
+        "comments": 386,
         "favorites": 0
       },
       "archivedAt": null,
@@ -679,10 +955,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章深入讨论了AI工具对工作效率和注意力的双重影响，具有实用价值。",
-      "hotScore": 352.8,
+      "hotScore": 360,
       "metrics": {
         "stars": 62,
-        "comments": 36,
+        "comments": 38,
         "favorites": 62
       },
       "archivedAt": null,
@@ -1080,11 +1356,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，非标题党，有价值。",
-      "hotScore": 176.4,
+      "hotScore": 187.2,
       "metrics": {
-        "stars": 38,
-        "comments": 11,
-        "favorites": 38
+        "stars": 39,
+        "comments": 13,
+        "favorites": 39
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1145,10 +1421,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度，探讨了AI代理的阅读能力，内容有价值且与AI技术相关。",
-      "hotScore": 270,
+      "hotScore": 273.6,
       "metrics": {
         "stars": 33,
-        "comments": 42,
+        "comments": 43,
         "favorites": 33
       },
       "archivedAt": null,
@@ -1176,9 +1452,9 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，适合 AI 技术爱好者阅读。",
-      "hotScore": 3410.4,
+      "hotScore": 3429.6,
       "metrics": {
-        "stars": 1666,
+        "stars": 1682,
         "comments": 392,
         "favorites": 0
       },
@@ -1379,11 +1655,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，非标题党且提供实用价值。",
-      "hotScore": 259.2,
+      "hotScore": 277.2,
       "metrics": {
-        "stars": 29,
+        "stars": 34,
         "comments": 43,
-        "favorites": 29
+        "favorites": 34
       },
       "archivedAt": null,
       "archivedReason": null
