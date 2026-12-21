@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-12-20T16:56:48.981Z",
-  "exportedAt": "2026-12-20T16:58:42.859Z",
+  "runAt": "2026-12-21T04:21:35.168Z",
+  "exportedAt": "2026-12-21T04:24:05.768Z",
   "sources": {
-    "devto": 17,
-    "hackernews": 20
+    "devto": 18,
+    "hackernews": 21
   },
   "sync": {
-    "inserted": 13,
+    "inserted": 19,
     "updated": 0,
     "skipped_archived": 1,
-    "skipped_stale": 3,
+    "skipped_stale": 0,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 20
+    "skipped_published": 19
   },
   "funnel": {
-    "candidates": 37,
-    "evaluated": 37,
+    "candidates": 39,
+    "evaluated": 39,
     "hardFiltered": null,
-    "llmJudged": 13,
-    "published": 457,
-    "publishedThisRun": 12,
-    "rejected": 1,
-    "rejectedTotal": 238,
-    "passRate": 32.4,
+    "llmJudged": 19,
+    "published": 474,
+    "publishedThisRun": 17,
+    "rejected": 2,
+    "rejectedTotal": 240,
+    "passRate": 43.6,
     "skipped": 0,
     "errors": 0
   },
@@ -141,109 +141,157 @@
   },
   "published": [
     {
-      "id": "hn-50976255",
-      "title": "Block Anthropic traffic from your websites",
+      "id": "hn-50983207",
+      "title": "Goodbye, Anthropic",
       "score": 75,
-      "reason": "文章内容实用，技术深度足够，与AI代理相关，但摘要缺失。",
+      "reason": "文章内容具有深度，与AI领域相关，提供了有价值的信息。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50974454",
-      "title": "TypeScript's new Content Mapper API is a big deal",
+      "id": "hn-50980867",
+      "title": "I got a live feed of everyone's Gemini chat titles",
       "score": 85,
-      "reason": "文章内容深度高，与 AI/Agent 技术相关，非标题党，有价值。",
+      "reason": "文章具有技术深度和实用价值，与AI技术相关，非标题党。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50945257",
-      "title": "We Still Need to Memorise",
-      "score": 75,
-      "reason": "文章内容有深度，与AI技术相关，且具有一定的实用价值。",
+      "id": "hn-50983657",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "score": 85,
+      "reason": "文章具有深度，探讨 AI 安全性的前沿技术，与 AI 技术策展方向高度相关。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5300814",
-      "title": "1 in 5 MCP Registry entries installs an older version than the newest release",
-      "score": 85,
-      "reason": "文章内容专业且具有实用价值，探讨了软件版本管理的重要问题。",
-      "source": "devto",
-      "category": "android"
-    },
-    {
-      "id": "hn-50975289",
-      "title": "Google confirms sign-in requirement for extensive search results",
+      "id": "hn-50978800",
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
       "score": 75,
-      "reason": "文章内容与移动开发相关，具有技术深度和实用价值。",
+      "reason": "文章内容与AI/Agent相关，具有科学深度和实用价值。",
       "source": "hackernews",
-      "category": "android"
+      "category": "ai-agent"
     },
     {
-      "id": "devto-5317537",
-      "title": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
+      "id": "hn-50979897",
+      "title": "3FS: High Performance Distributed Filesystem",
       "score": 85,
-      "reason": "文章内容深度实用，与副业项目开发紧密相关，非标题党。",
+      "reason": "文章内容专业且有深度，与 AI 技术相关，适合收录。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50984048",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "score": 85,
+      "reason": "文章涉及 AI 模型预训练的重要动态，具有技术深度和时效性。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5321408",
+      "title": "What If npm install Gave You a Receipt?",
+      "score": 85,
+      "reason": "文章具有原创性和实用价值，提供了具体的技术工具和解决方案。",
       "source": "devto",
       "category": "side-hustle"
     },
     {
-      "id": "devto-5310272",
-      "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
+      "id": "hn-50979732",
+      "title": "What models do when humanity disappears",
       "score": 85,
-      "reason": "文章内容深度高，实用性强，与AI技术相关，非标题党。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50970919",
-      "title": "SSHush – a policy-aware SSH agent",
-      "score": 85,
-      "reason": "文章具有技术深度和实用价值，与 AI/Agent 相关，非标题党。",
+      "reason": "文章具有深度和原创性，探讨了AI的未来可能性。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5315636",
-      "title": "To Ship or Not to Ship... Not Quite",
+      "id": "hn-50977830",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "score": 95,
+      "reason": "深度高，原创性强，与AI领域紧密相关",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50984133",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "score": 85,
+      "reason": "文章内容与AI代理的深度研究相关，具有高原创性和技术深度。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-50984235",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
       "score": 75,
-      "reason": "文章内容实用，提供具体的技术实现案例，非标题党且与移动开发相关。",
-      "source": "devto",
-      "category": "side-hustle"
-    },
-    {
-      "id": "hn-50966500",
-      "title": "Linux in the Land of LLMs [video]",
-      "score": 85,
-      "reason": "内容具有技术深度，与AI领域相关，适合收录。",
+      "reason": "文章具有深度，探讨了 AI 代理在工作场所的实际影响，非标题党。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5319268",
-      "title": "ReptClip 6.1: Your AI Tool Can Now Work on Your Project Directly",
+      "id": "hn-50983461",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
       "score": 85,
-      "reason": "文章内容与 AI 工具在项目中的应用直接相关，具有技术深度和实用价值。",
+      "reason": "文章内容深度，与移动开发相关，具有时效性和实用价值。",
+      "source": "hackernews",
+      "category": "android"
+    },
+    {
+      "id": "devto-5300959",
+      "title": "My agent's PR passed every test. A human still found the bug.",
+      "score": 85,
+      "reason": "文章内容有深度，探讨了AI编程代理的局限性和人类在测试中的重要性。",
       "source": "devto",
       "category": "ai-agent"
     },
     {
-      "id": "devto-4991435",
-      "title": "My Tamper-Evident Log Wasn't. Release Day Caught It.",
+      "id": "hn-50977377",
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "score": 75,
+      "reason": "内容实用，与移动开发相关，但缺乏深度和时效性。",
+      "source": "hackernews",
+      "category": "android"
+    },
+    {
+      "id": "hn-50974465",
+      "title": "Can Archives Remain Open in the Age of AI?",
       "score": 85,
-      "reason": "文章内容有深度，实用性强，与移动开发相关。",
+      "reason": "文章具有深度，探讨了AI对档案管理的影响，符合高质量标准。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5255379",
+      "title": "Offline SMS Buddy: Explaining Confusing SMS to Older Users, 100% On-Device",
+      "score": 85,
+      "reason": "文章内容有深度，与移动开发相关，且具有实用价值。",
       "source": "devto",
       "category": "android"
+    },
+    {
+      "id": "devto-5275319",
+      "title": "AI Code Review in the Terminal 🧑‍💻",
+      "score": 85,
+      "reason": "文章内容深度高，实用性强，与AI技术相关，符合收录标准。",
+      "source": "devto",
+      "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "devto-5318546",
-      "title": "What's the biggest project you've ever built based on Lines of Code (LOC)?",
+      "id": "hn-50983734",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
       "score": 65,
       "reason": "分数 65 < 75",
-      "source": "devto",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50984921",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
       "method": "llm"
     }
   ]
