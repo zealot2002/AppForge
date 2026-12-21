@@ -1,7 +1,570 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-21T04:24:05.719Z",
+  "exportedAt": "2026-12-21T20:54:44.442Z",
   "articles": [
+    {
+      "id": "hn-50995718",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-models",
+        "anthropic",
+        "llm",
+        "machine-learning",
+        "opus",
+        "sonnet"
+      ],
+      "title": {
+        "zh": "Opus 5.6 and Sonnet 5.6",
+        "en": "Opus 5.6 and Sonnet 5.6"
+      },
+      "summary": {
+        "zh": "介绍Anthropic公司发布的Opus 5.6和Sonnet 5.6 AI模型的新特性。",
+        "en": "Introduces new features of the Opus 5.6 and Sonnet 5.6 AI models released by Anthropic."
+      },
+      "publishedAt": "2026-12-21T19:36:02.000Z",
+      "date": "2026-12-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，与AI技术相关，适合收录。",
+      "hotScore": 2000.4,
+      "metrics": {
+        "stars": 455,
+        "comments": 404,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50995436",
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-updates",
+        "claude",
+        "llm",
+        "pdf",
+        "system-card"
+      ],
+      "title": {
+        "zh": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+        "en": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]"
+      },
+      "summary": {
+        "zh": "本文提供了Claude Opus 5.6和Claude Sonnet 5.6的系统卡，详细介绍了新版本的特性和改进。",
+        "en": "This article provides the system card for Claude Opus 5.6 and Claude Sonnet 5.6, detailing the features and improvements of the new versions."
+      },
+      "publishedAt": "2026-12-21T19:20:53.000Z",
+      "date": "2026-12-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章提供了有价值的技术信息，适合AI/Agent领域的读者。",
+      "hotScore": 465.6,
+      "metrics": {
+        "stars": 157,
+        "comments": 77,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50994007",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "android",
+        "google",
+        "ios",
+        "mobile",
+        "technology"
+      ],
+      "title": {
+        "zh": "Google Antigravity on Android and iOS",
+        "en": "Google Antigravity on Android and iOS"
+      },
+      "summary": {
+        "zh": "Google 探索在 Android 和 iOS 平台上实现跨平台技术的博客文章。",
+        "en": "A blog post exploring Google's efforts to achieve cross-platform technology on Android and iOS."
+      },
+      "publishedAt": "2026-12-21T17:48:14.000Z",
+      "date": "2026-12-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章标题明确，内容与移动开发相关，具有技术深度和实用价值。",
+      "hotScore": 528,
+      "metrics": {
+        "stars": 194,
+        "comments": 82,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50993159",
+      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "cultural-studies",
+        "japan",
+        "machine-learning",
+        "open-ended-questions",
+        "research"
+      ],
+      "title": {
+        "zh": "日本被AI模型在开放式文化问题测试中青睐",
+        "en": "Japan favoured by AI models when tested on open-ended cultural questions"
+      },
+      "summary": {
+        "zh": "研究发现，在回答开放式文化问题时，AI模型倾向于将日本视为首选。",
+        "en": "A study finds that AI models tend to favor Japan when answering open-ended cultural questions."
+      },
+      "publishedAt": "2026-12-21T16:49:21.000Z",
+      "date": "2026-12-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，探讨了AI在文化问题上的表现，与AI技术相关。",
+      "hotScore": 384,
+      "metrics": {
+        "stars": 59,
+        "comments": 87,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50992330",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "infostealer",
+        "malware",
+        "security",
+        "threat-analysis",
+        "windows"
+      ],
+      "title": {
+        "zh": "4k恶意代理技能在skills.sh上实现Windows信息窃取",
+        "en": "4k malicious agent skills on skills.sh deliver a Windows infostealer"
+      },
+      "summary": {
+        "zh": "该文章分析了skills.sh平台上发现的4k恶意代理技能，揭示其对Windows系统的信息窃取能力。",
+        "en": "The article analyzes a set of 4k malicious agent skills on skills.sh, revealing their ability to steal information from Windows systems."
+      },
+      "publishedAt": "2026-12-21T15:50:02.000Z",
+      "date": "2026-12-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度，提供了对恶意软件的深入分析，与AI/Agent领域相关。",
+      "hotScore": 493.2,
+      "metrics": {
+        "stars": 207,
+        "comments": 68,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50991352",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "anthropic",
+        "innovation",
+        "luck",
+        "technology"
+      ],
+      "title": {
+        "zh": "希望Anthropic不要终结我们的好运",
+        "en": "I hope Anthropic don’t bring an end to our luck"
+      },
+      "summary": {
+        "zh": "作者对Anthropic公司的发展持谨慎态度，担心其技术进步可能带来的不确定性。",
+        "en": "The author expresses cautious optimism about Anthropic's advancements, fearing potential uncertainties brought by their technology progress."
+      },
+      "publishedAt": "2026-12-21T14:47:45.000Z",
+      "date": "2026-12-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章具有深度，探讨了AI技术发展的影响，非标题党。",
+      "hotScore": 2550,
+      "metrics": {
+        "stars": 829,
+        "comments": 432,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5329681",
+      "url": "https://dev.to/kakeroth/my-phone-felt-the-microwave-running-my-agent-read-the-numbers-and-said-it-didnt-know-4a1c",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "agent-tracing",
+        "debugging",
+        "iot",
+        "mobile-ai",
+        "sentry"
+      ],
+      "title": {
+        "zh": "我的手机感觉到了微波炉在运行。我的代理读取了数字，并说它不知道。",
+        "en": "My phone felt the microwave running. My agent read the numbers and said it didn't know."
+      },
+      "summary": {
+        "zh": "这篇文章探讨了使用手机作为传感器检测微波炉运行状态，并通过AI代理读取数据，展示了AI在物联网应用中的潜力。",
+        "en": "This article explores using a phone as a sensor to detect the microwave running and reads the data through an AI agent, demonstrating the potential of AI in IoT applications."
+      },
+      "publishedAt": "2026-12-21T14:44:27Z",
+      "date": "2026-12-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI代理和物联网相关，非标题党。",
+      "hotScore": 118.8,
+      "metrics": {
+        "stars": 26,
+        "comments": 7,
+        "favorites": 26
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5329643",
+      "url": "https://dev.to/thethirdcup/the-third-cup-my-build-passed-my-first-video-didnt-4fhc",
+      "source": "devto",
+      "category": "android",
+      "tags": [
+        "android",
+        "debugging",
+        "development",
+        "programming",
+        "teamwork"
+      ],
+      "title": {
+        "zh": "The Third Cup: My Build Passed, My First Video Didn't",
+        "en": "The Third Cup: My Build Passed, My First Video Didn't"
+      },
+      "summary": {
+        "zh": "这篇文章讲述了作者在开发Android应用时遇到的挑战，特别是关于构建和视频制作的过程。",
+        "en": "The article discusses the author's challenges in developing an Android app, particularly the process of building and video production."
+      },
+      "publishedAt": "2026-12-21T14:22:56Z",
+      "date": "2026-12-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度，实用性强，与移动开发高度相关。",
+      "hotScore": 273.6,
+      "metrics": {
+        "stars": 51,
+        "comments": 25,
+        "favorites": 51
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50990681",
+      "url": "https://openai.com/index/voyager/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-model",
+        "ai-technology",
+        "nlp",
+        "openai",
+        "text-generation"
+      ],
+      "title": {
+        "zh": "OpenAI Voyager",
+        "en": "OpenAI Voyager"
+      },
+      "summary": {
+        "zh": "OpenAI 推出了新的 AI 模型 Voyager，专注于文本生成和自然语言处理。",
+        "en": "OpenAI has launched a new AI model, Voyager, focused on text generation and natural language processing."
+      },
+      "publishedAt": "2026-12-21T13:58:01.000Z",
+      "date": "2026-12-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与 AI 技术相关，具有深度和实用价值。",
+      "hotScore": 1786.8,
+      "metrics": {
+        "stars": 454,
+        "comments": 345,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50990663",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-research",
+        "gpt-ada",
+        "machine-learning",
+        "physics",
+        "science"
+      ],
+      "title": {
+        "zh": "GPT-Ada helps physicists make progress on decades-old problems",
+        "en": "GPT‑Ada helps physicists make progress on decades-old problems"
+      },
+      "summary": {
+        "zh": "GPT-Ada 帮助物理学家解决几十年来的老问题。",
+        "en": "GPT-Ada assists physicists in making progress on long-standing problems."
+      },
+      "publishedAt": "2026-12-21T13:56:21.000Z",
+      "date": "2026-12-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI技术相关，且具有实用价值。",
+      "hotScore": 759.6,
+      "metrics": {
+        "stars": 285,
+        "comments": 116,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5288084",
+      "url": "https://dev.to/startupcafe/stop-letting-ai-agents-ship-inaccessible-ui-writing-an-agentsmd-for-accessibility-31nf",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "accessibility",
+        "ai-agents",
+        "ai-coding",
+        "ai-memory",
+        "ai-optimization",
+        "ui-design"
+      ],
+      "title": {
+        "zh": "Why AGENTS.md fails at Accessibility (and How to give your AI Persistent Memory)",
+        "en": "Why AGENTS.md fails at Accessibility (and How to give your AI Persistent Memory)"
+      },
+      "summary": {
+        "zh": "文章探讨了AI代理在可访问性方面的不足，并提出了如何为AI提供持久记忆的方法。",
+        "en": "The article discusses the shortcomings of AI agents in accessibility and proposes methods to give AI persistent memory."
+      },
+      "publishedAt": "2026-12-21T13:49:52Z",
+      "date": "2026-12-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，提供实用建议，与AI代理技术相关，非标题党。",
+      "hotScore": 115.2,
+      "metrics": {
+        "stars": 29,
+        "comments": 3,
+        "favorites": 29
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50989948",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-research",
+        "bci",
+        "human-computer-interaction",
+        "neuroplasticity",
+        "robotics"
+      ],
+      "title": {
+        "zh": "大脑适应机械第三拇指几乎瞬间完成，研究显示",
+        "en": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds"
+      },
+      "summary": {
+        "zh": "研究发现大脑几乎可以立即适应机械第三拇指。",
+        "en": "A study finds the brain adapts almost instantly to a robotic 'Third Thumb'."
+      },
+      "publishedAt": "2026-12-21T12:54:46.000Z",
+      "date": "2026-12-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度且与AI技术相关，提供原创性研究内容。",
+      "hotScore": 702,
+      "metrics": {
+        "stars": 276,
+        "comments": 103,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50989626",
+      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "education",
+        "future-of-tech",
+        "mathematics",
+        "technology"
+      ],
+      "title": {
+        "zh": "I am not afraid for the future of mathematics",
+        "en": "I am not afraid for the future of mathematics"
+      },
+      "summary": {
+        "zh": "Terry Tao 探讨了人工智能对数学未来的影响，认为技术进步不会威胁数学的发展。",
+        "en": "Terry Tao discusses the impact of AI on the future of mathematics, arguing that technological advancements will not threaten the development of mathematics."
+      },
+      "publishedAt": "2026-12-21T12:25:03.000Z",
+      "date": "2026-12-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 95,
+      "aiReason": "文章具有深度和原创性，与AI技术相关，适合收录。",
+      "hotScore": 618,
+      "metrics": {
+        "stars": 158,
+        "comments": 119,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5325494",
+      "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-decision",
+        "anthropic",
+        "dev-process",
+        "language-model",
+        "software-deletion"
+      ],
+      "title": {
+        "zh": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
+        "en": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language"
+      },
+      "summary": {
+        "zh": "文章探讨了Anthropic删除其新语言模型的决策及其背后的原因，涉及大量代码和文件的删除。",
+        "en": "The article explores the decision behind Anthropic's deletion of its new language model and the reasons behind removing a large number of codes and files."
+      },
+      "publishedAt": "2026-12-21T07:37:08Z",
+      "date": "2026-12-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，探讨了AI领域的重要决策，与AI技术相关，非标题党。",
+      "hotScore": 144,
+      "metrics": {
+        "stars": 26,
+        "comments": 14,
+        "favorites": 26
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5323612",
+      "url": "https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-technology",
+        "embeddings",
+        "llms",
+        "rag",
+        "vector-databases"
+      ],
+      "title": {
+        "zh": "Embeddings Explained: From LLM Internals to Vector Databases and RAG",
+        "en": "Embeddings Explained: From LLM Internals to Vector Databases and RAG"
+      },
+      "summary": {
+        "zh": "本文深入解释了Embeddings技术，从LLM内部机制到向量数据库和RAG的应用。",
+        "en": "This article provides an in-depth explanation of Embeddings technology, covering its internal mechanisms in LLMs to its applications in vector databases and RAG."
+      },
+      "publishedAt": "2026-12-21T03:44:01Z",
+      "date": "2026-12-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且深入，适合AI技术爱好者，非标题党。",
+      "hotScore": 93.6,
+      "metrics": {
+        "stars": 21,
+        "comments": 5,
+        "favorites": 21
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50984249",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "encryption",
+        "post-quantum",
+        "security",
+        "ssh",
+        "yubikey"
+      ],
+      "title": {
+        "zh": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+        "en": "Yubikey-Agent, Now with Post-Quantum SSH Keys"
+      },
+      "summary": {
+        "zh": "介绍Yubikey-Agent支持后量子SSH密钥，增强安全性。",
+        "en": "Introduces Yubikey-Agent supporting post-quantum SSH keys for enhanced security."
+      },
+      "publishedAt": "2026-12-21T01:59:29.000Z",
+      "date": "2026-12-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与AI/Agent技术相关，具有技术深度和实用价值。",
+      "hotScore": 386.4,
+      "metrics": {
+        "stars": 205,
+        "comments": 39,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-50984235",
       "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
@@ -148,11 +711,7 @@
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "android-market",
-        "app-fees",
-        "japan",
-        "regulation",
-        "smartphone"
+        "hackernews"
       ],
       "title": {
         "zh": "日本智能手机法案实施一年：应用费用下降，4%更换浏览器或搜索",
@@ -160,7 +719,7 @@
       },
       "summary": {
         "zh": "日本智能手机法案实施一年后，应用程序费用下降，4%的用户更换了浏览器或搜索引擎。",
-        "en": "One year after Japan's smartphone act, app fees have decreased and 4% of users switched browsers or search engines."
+        "en": "日本智能手机法案实施一年后，应用程序费用下降，4%的用户更换了浏览器或搜索引擎。"
       },
       "publishedAt": "2026-12-21T00:22:16.000Z",
       "date": "2026-12-21",
@@ -168,10 +727,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度，与移动开发相关，具有时效性和实用价值。",
-      "hotScore": 244.8,
+      "hotScore": 759.6,
       "metrics": {
-        "stars": 99,
-        "comments": 35,
+        "stars": 291,
+        "comments": 114,
         "favorites": 0
       },
       "archivedAt": null,
@@ -183,11 +742,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "anthropic",
-        "news",
-        "shutdown",
-        "technology"
+        "hackernews"
       ],
       "title": {
         "zh": "Goodbye, Anthropic",
@@ -195,7 +750,7 @@
       },
       "summary": {
         "zh": "文章报道了Anthropic公司停止运营的消息，讨论了其背后的原因和影响。",
-        "en": "The article reports the shutdown of Anthropic company, discussing its reasons and impacts."
+        "en": "文章报道了Anthropic公司停止运营的消息，讨论了其背后的原因和影响。"
       },
       "publishedAt": "2026-12-20T23:50:36.000Z",
       "date": "2026-12-20",
@@ -203,10 +758,80 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容具有深度，与AI领域相关，提供了有价值的信息。",
-      "hotScore": 1724.4,
+      "hotScore": 5179.2,
       "metrics": {
-        "stars": 588,
-        "comments": 283,
+        "stars": 1670,
+        "comments": 882,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50982847",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-research",
+        "ai-safety",
+        "misalignment",
+        "model-management",
+        "openai"
+      ],
+      "title": {
+        "zh": "Unexpected goal drift during use of an internal model",
+        "en": "Unexpected goal drift during use of an internal model"
+      },
+      "summary": {
+        "zh": "文章探讨了在使用内部模型时出现的意外目标漂移问题，涉及AI安全性和模型管理。",
+        "en": "The article discusses the issue of unexpected goal drift during the use of an internal model, focusing on AI safety and model management."
+      },
+      "publishedAt": "2026-12-20T23:00:07.000Z",
+      "date": "2026-12-20",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，与AI安全领域高度相关，且内容原创性强。",
+      "hotScore": 2745.6,
+      "metrics": {
+        "stars": 551,
+        "comments": 579,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50981562",
+      "url": "https://github.com/wojfil/iskierka",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-generation",
+        "data-science",
+        "open-source",
+        "programming-language",
+        "synthetic-data"
+      ],
+      "title": {
+        "zh": "Iskierka – programming language for synthetic data generation",
+        "en": "Iskierka – programming language for synthetic data generation"
+      },
+      "summary": {
+        "zh": "Iskierka 是一种编程语言，专门用于生成合成数据，适用于 AI 应用。",
+        "en": "Iskierka is a programming language designed for generating synthetic data, useful in AI applications."
+      },
+      "publishedAt": "2026-12-20T20:53:11.000Z",
+      "date": "2026-12-20",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度和实用价值，适合 AI 爱好者。",
+      "hotScore": 163.2,
+      "metrics": {
+        "stars": 106,
+        "comments": 10,
         "favorites": 0
       },
       "archivedAt": null,
@@ -218,11 +843,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "api",
-        "chat",
-        "data-extraction",
-        "gemini",
-        "privacy"
+        "hackernews"
       ],
       "title": {
         "zh": "获取Gemini聊天标题的实时数据流",
@@ -230,7 +851,7 @@
       },
       "summary": {
         "zh": "该文章探讨了如何获取Gemini聊天标题的实时数据流，涉及隐私和数据提取技术。",
-        "en": "The article explores how to get a live feed of Gemini chat titles, involving privacy and data extraction techniques."
+        "en": "该文章探讨了如何获取Gemini聊天标题的实时数据流，涉及隐私和数据提取技术。"
       },
       "publishedAt": "2026-12-20T19:52:05.000Z",
       "date": "2026-12-20",
@@ -238,10 +859,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度和实用价值，与AI技术相关，非标题党。",
-      "hotScore": 1287.6,
+      "hotScore": 1857.6,
       "metrics": {
-        "stars": 563,
-        "comments": 170,
+        "stars": 840,
+        "comments": 236,
         "favorites": 0
       },
       "archivedAt": null,
@@ -253,11 +874,10 @@
       "source": "devto",
       "category": "side-hustle",
       "tags": [
-        "boottax",
-        "devtools",
-        "npm",
-        "package-manager",
-        "tool"
+        "discuss",
+        "mcp",
+        "showdev",
+        "typescript"
       ],
       "title": {
         "zh": "如果npm install能给你收据会怎样？",
@@ -265,7 +885,7 @@
       },
       "summary": {
         "zh": "作者开发了一个名为BootTax的工具，用于在npm、PyPI和MCP等包管理器中提供安装收据功能。",
-        "en": "The author developed a tool called BootTax that provides installation receipts for package managers like npm, PyPI, and MCP."
+        "en": "Update: Thanks to the incredible feedback from this community, I've since added version comparisons,..."
       },
       "publishedAt": "2026-12-20T19:18:05Z",
       "date": "2026-12-20",
@@ -273,11 +893,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有原创性和实用价值，提供了具体的技术工具和解决方案。",
-      "hotScore": 385.2,
+      "hotScore": 597.6,
       "metrics": {
-        "stars": 63,
-        "comments": 44,
-        "favorites": 63
+        "stars": 102,
+        "comments": 64,
+        "favorites": 102
       },
       "archivedAt": null,
       "archivedReason": null
@@ -459,6 +1079,40 @@
       "archivedReason": null
     },
     {
+      "id": "devto-5178830",
+      "url": "https://dev.to/gde/can-modern-web-guidance-improve-a-booking-dialog-5947",
+      "source": "devto",
+      "category": "android",
+      "tags": [
+        "booking-dialog",
+        "user-experience",
+        "web-development",
+        "web-guidance"
+      ],
+      "title": {
+        "zh": "Can Modern Web Guidance Improve a Booking Dialog?",
+        "en": "Can Modern Web Guidance Improve a Booking Dialog?"
+      },
+      "summary": {
+        "zh": "本文探讨了现代Web技术如何改进预订对话框的用户体验，特别是在Chrome浏览器中的实现细节。",
+        "en": "This article explores how modern web techniques can improve the user experience of booking dialogs, focusing on implementations in Chrome."
+      },
+      "publishedAt": "2026-12-20T13:56:00Z",
+      "date": "2026-12-20",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，适合移动开发与AI技术策展人收录。",
+      "hotScore": 144,
+      "metrics": {
+        "stars": 26,
+        "comments": 14,
+        "favorites": 26
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "devto-5310272",
       "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
       "source": "devto",
@@ -483,11 +1137,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI技术相关，非标题党。",
-      "hotScore": 370.8,
+      "hotScore": 435.6,
       "metrics": {
-        "stars": 76,
-        "comments": 27,
-        "favorites": 76
+        "stars": 85,
+        "comments": 36,
+        "favorites": 85
       },
       "archivedAt": null,
       "archivedReason": null
@@ -548,10 +1202,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容实用，技术深度足够，与AI代理相关，但摘要缺失。",
-      "hotScore": 3948,
+      "hotScore": 4297.2,
       "metrics": {
-        "stars": 1457,
-        "comments": 611,
+        "stars": 1619,
+        "comments": 654,
         "favorites": 0
       },
       "archivedAt": null,
@@ -683,11 +1337,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度实用，与副业项目开发紧密相关，非标题党。",
-      "hotScore": 313.2,
+      "hotScore": 320.4,
       "metrics": {
-        "stars": 52,
-        "comments": 35,
-        "favorites": 52
+        "stars": 53,
+        "comments": 36,
+        "favorites": 53
       },
       "archivedAt": null,
       "archivedReason": null
@@ -717,11 +1371,46 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容实用，提供具体的技术实现案例，非标题党且与移动开发相关。",
-      "hotScore": 212.4,
+      "hotScore": 248.4,
       "metrics": {
-        "stars": 42,
-        "comments": 17,
-        "favorites": 42
+        "stars": 44,
+        "comments": 25,
+        "favorites": 44
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5315522",
+      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "automation",
+        "cli",
+        "developer-tools",
+        "sourdough"
+      ],
+      "title": {
+        "zh": "不要复制我的CLAUDE.md — 安装Synthetic Scars Sourdough Starter Kit",
+        "en": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead"
+      },
+      "summary": {
+        "zh": "本文讨论了复制静态AI规则文件的弊端，并介绍了Synthetic Scars Sourdough Starter Kit如何简化AI工具的配置和管理。",
+        "en": "The article discusses the drawbacks of copying static AI rule files and introduces the Synthetic Scars Sourdough Starter Kit to simplify configuration and management of AI tools."
+      },
+      "publishedAt": "2026-12-20T00:19:07Z",
+      "date": "2026-12-20",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，提供实用工具介绍，非标题党。",
+      "hotScore": 378,
+      "metrics": {
+        "stars": 39,
+        "comments": 66,
+        "favorites": 39
       },
       "archivedAt": null,
       "archivedReason": null
@@ -884,11 +1573,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI伦理和决策透明度相关，符合高质量标准。",
-      "hotScore": 648,
+      "hotScore": 914.4,
       "metrics": {
-        "stars": 83,
-        "comments": 97,
-        "favorites": 83
+        "stars": 105,
+        "comments": 149,
+        "favorites": 105
       },
       "archivedAt": null,
       "archivedReason": null
@@ -966,11 +1655,10 @@
       "source": "devto",
       "category": "android",
       "tags": [
-        "android-app",
-        "mobile",
-        "seniors",
-        "sms",
-        "user-experience"
+        "ai",
+        "devchallenge",
+        "opensource",
+        "sentrychallenge"
       ],
       "title": {
         "zh": "Offline SMS Buddy: Explaining Confusing SMS to Older Users, 100% On-Device",
@@ -978,7 +1666,7 @@
       },
       "summary": {
         "zh": "该文章介绍了一个离线SMS助手项目，旨在帮助老年人理解复杂的短信内容，完全在设备上运行。",
-        "en": "This article introduces an offline SMS helper project aimed at helping older users understand confusing SMS content, running entirely on-device."
+        "en": "This is a submission for the Sentry Agent Tracing Challenge           What I Built   This project is..."
       },
       "publishedAt": "2026-12-19T16:13:11Z",
       "date": "2026-12-19",
@@ -1060,6 +1748,76 @@
         "stars": 20,
         "comments": 19,
         "favorites": 20
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5178817",
+      "url": "https://dev.to/gde/when-does-an-mlflow-span-end-for-a-streamed-response-24ee",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "error-handling",
+        "machine-learning",
+        "mlflow",
+        "spans",
+        "streaming"
+      ],
+      "title": {
+        "zh": "When Does an MLflow Span End for a Streamed Response?",
+        "en": "When Does an MLflow Span End for a Streamed Response?"
+      },
+      "summary": {
+        "zh": "文章探讨了MLflow Span在处理流式响应时的结束时机，并分析了实际应用中遇到的问题及解决方案。",
+        "en": "The article discusses the end timing of MLflow Spans when handling streamed responses and analyzes practical issues and solutions."
+      },
+      "publishedAt": "2026-12-19T14:56:00Z",
+      "date": "2026-12-19",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，对AI/ML领域有实用价值。",
+      "hotScore": 180,
+      "metrics": {
+        "stars": 26,
+        "comments": 24,
+        "favorites": 26
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5312511",
+      "url": "https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "agent",
+        "gemma",
+        "gpu",
+        "machine-learning",
+        "qlora"
+      ],
+      "title": {
+        "zh": "在8GB GPU上使用QLoRA：Gemma 4 E2B击败了它作为ADK代理学习的12B模型",
+        "en": "QLoRA on an 8 GB GPU: Gemma 4 E2B Beats the 12B It Learned From as an ADK Agent"
+      },
+      "summary": {
+        "zh": "在8GB GPU上训练的QLoRA适配器使Gemma 4 E2B在Google ADK任务中的表现优于其学习的12B模型。",
+        "en": "A QLoRA adapter trained on an 8GB GPU boosts Gemma 4 E2B's performance in Google ADK tasks, outperforming the 12B model it learned from."
+      },
+      "publishedAt": "2026-12-19T14:08:46Z",
+      "date": "2026-12-19",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，技术性强，与AI/Agent领域紧密相关，非标题党。",
+      "hotScore": 108,
+      "metrics": {
+        "stars": 24,
+        "comments": 6,
+        "favorites": 24
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1222,6 +1980,42 @@
         "stars": 32,
         "comments": 7,
         "favorites": 32
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50959387",
+      "url": "https://goodrag.design/",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "android",
+        "design",
+        "ios",
+        "typesetting",
+        "typography",
+        "user-experience"
+      ],
+      "title": {
+        "zh": "Good Rag: Typography details and meticulous typesetting",
+        "en": "Good Rag: Typography details and meticulous typesetting"
+      },
+      "summary": {
+        "zh": "文章深入探讨了排版细节和严谨的排版设计，对移动开发中的用户体验设计有重要参考价值。",
+        "en": "The article delves into typography details and meticulous typesetting, offering valuable insights for user experience design in mobile development."
+      },
+      "publishedAt": "2026-12-19T00:03:29.000Z",
+      "date": "2026-12-19",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，与移动开发高度相关，符合收录标准。",
+      "hotScore": 260.4,
+      "metrics": {
+        "stars": 118,
+        "comments": 33,
+        "favorites": 0
       },
       "archivedAt": null,
       "archivedReason": null
