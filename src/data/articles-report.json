@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-12-21T20:52:00.142Z",
-  "exportedAt": "2026-12-21T20:54:44.478Z",
+  "runAt": "2026-12-22T05:47:49.302Z",
+  "exportedAt": "2026-12-22T05:49:25.003Z",
   "sources": {
     "devto": 19,
-    "hackernews": 20
+    "hackernews": 24
   },
   "sync": {
-    "inserted": 24,
+    "inserted": 14,
     "updated": 0,
     "skipped_archived": 1,
-    "skipped_stale": 1,
+    "skipped_stale": 0,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 13
+    "skipped_published": 28
   },
   "funnel": {
-    "candidates": 39,
-    "evaluated": 39,
+    "candidates": 43,
+    "evaluated": 43,
     "hardFiltered": null,
-    "llmJudged": 24,
-    "published": 497,
-    "publishedThisRun": 23,
+    "llmJudged": 14,
+    "published": 510,
+    "publishedThisRun": 13,
     "rejected": 1,
-    "rejectedTotal": 241,
-    "passRate": 59,
+    "rejectedTotal": 242,
+    "passRate": 30.2,
     "skipped": 0,
     "errors": 0
   },
@@ -141,194 +141,114 @@
   },
   "published": [
     {
-      "id": "hn-50982847",
-      "title": "Unexpected goal drift during use of an internal model",
+      "id": "hn-50999227",
+      "title": "\"I can't give you that tokenizer\"",
       "score": 85,
-      "reason": "文章具有深度，与AI安全领域高度相关，且内容原创性强。",
+      "reason": "文章具有技术深度，与AI领域紧密相关，适合收录。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50991352",
-      "title": "I hope Anthropic don’t bring an end to our luck",
+      "id": "hn-50996047",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "score": 85,
+      "reason": "文章内容具有深度且与AI领域相关，符合高质量标准。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-51000839",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "score": 75,
-      "reason": "文章具有深度，探讨了AI技术发展的影响，非标题党。",
+      "reason": "文章具有深度，探讨了AI行业与政府监管的复杂关系，非标题党。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50995718",
-      "title": "Opus 5.6 and Sonnet 5.6",
+      "id": "hn-51000756",
+      "title": "Kimi K3.2 Flash",
       "score": 85,
-      "reason": "文章内容专业且有深度，与AI技术相关，适合收录。",
+      "reason": "文章内容与 AI 代理技术相关，具有技术深度和实用价值。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50990681",
-      "title": "OpenAI Voyager",
+      "id": "hn-50999499",
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
       "score": 85,
-      "reason": "文章内容与 AI 技术相关，具有深度和实用价值。",
+      "reason": "文章涉及AI在数学研究中的应用，具有深度和原创性。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50990663",
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "score": 85,
-      "reason": "文章内容有深度，与AI技术相关，且具有实用价值。",
+      "id": "hn-50997270",
+      "title": "Portugal's largest bank shuts website and app after cyberattack",
+      "score": 75,
+      "reason": "文章涉及网络安全和银行业技术，具有时效性和实用价值，但与移动开发直接相关性较低。",
+      "source": "hackernews",
+      "category": "career"
+    },
+    {
+      "id": "hn-50998128",
+      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+      "score": 75,
+      "reason": "文章涉及AI技术公司Meta的侵权行为，具有深度和时效性，但与移动开发无关。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50989948",
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "id": "hn-50999634",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "score": 85,
-      "reason": "文章具有深度且与AI技术相关，提供原创性研究内容。",
+      "reason": "文章内容深度高，与AI技术相关，具有实用价值且时效性强。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50989626",
-      "title": "I am not afraid for the future of mathematics",
-      "score": 95,
-      "reason": "文章具有深度和原创性，与AI技术相关，适合收录。",
+      "id": "hn-51001448",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "score": 75,
+      "reason": "文章内容具有深度，与AI领域相关，但与移动开发无直接关联，适合AI/Agent类别。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50994007",
-      "title": "Google Antigravity on Android and iOS",
+      "id": "hn-50999318",
+      "title": "Apple Container (2025)",
       "score": 85,
-      "reason": "文章标题明确，内容与移动开发相关，具有技术深度和实用价值。",
+      "reason": "文章与移动开发高度相关，具有技术深度和实用价值，但缺乏中文摘要。",
       "source": "hackernews",
-      "category": "android"
+      "category": "ios"
     },
     {
-      "id": "hn-50992330",
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "id": "hn-50998800",
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
       "score": 85,
-      "reason": "文章具有技术深度，提供了对恶意软件的深入分析，与AI/Agent领域相关。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50995436",
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-      "score": 85,
-      "reason": "文章提供了有价值的技术信息，适合AI/Agent领域的读者。",
+      "reason": "文章具有深度，与 AI 技术相关，且来源可靠。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-50984249",
-      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-      "score": 85,
-      "reason": "文章内容与AI/Agent技术相关，具有技术深度和实用价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50993159",
-      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-      "score": 85,
-      "reason": "文章具有深度，探讨了AI在文化问题上的表现，与AI技术相关。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5315522",
-      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
-      "score": 85,
-      "reason": "文章内容有深度，提供实用工具介绍，非标题党。",
+      "id": "devto-4978326",
+      "title": "My Agent Ran for 3 Hours, Opened 12 Loops, and the Summary Forgot the Commit Hash",
+      "score": 75,
+      "reason": "文章内容具有技术深度，探讨了AI代理的实际应用和问题，非标题党。",
       "source": "devto",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5329643",
-      "title": "The Third Cup: My Build Passed, My First Video Didn't",
+      "id": "hn-50962091",
+      "title": "The Secret Pipe Saving Europe's Most Fairytale Lake",
       "score": 85,
-      "reason": "文章内容深度，实用性强，与移动开发高度相关。",
-      "source": "devto",
-      "category": "android"
-    },
-    {
-      "id": "hn-50959387",
-      "title": "Good Rag: Typography details and meticulous typesetting",
-      "score": 85,
-      "reason": "文章内容专业且有深度，与移动开发高度相关，符合收录标准。",
+      "reason": "文章内容有深度，与AI/技术相关，且具有实用价值。",
       "source": "hackernews",
-      "category": "android"
-    },
-    {
-      "id": "devto-5178817",
-      "title": "When Does an MLflow Span End for a Streamed Response?",
-      "score": 85,
-      "reason": "文章内容专业且有深度，对AI/ML领域有实用价值。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-50981562",
-      "title": "Iskierka – programming language for synthetic data generation",
-      "score": 85,
-      "reason": "文章具有技术深度和实用价值，适合 AI 爱好者。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5325494",
-      "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
-      "score": 85,
-      "reason": "文章具有深度，探讨了AI领域的重要决策，与AI技术相关，非标题党。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5178830",
-      "title": "Can Modern Web Guidance Improve a Booking Dialog?",
-      "score": 85,
-      "reason": "文章内容专业且有深度，适合移动开发与AI技术策展人收录。",
-      "source": "devto",
-      "category": "android"
-    },
-    {
-      "id": "devto-5329681",
-      "title": "My phone felt the microwave running. My agent read the numbers and said it didn't know.",
-      "score": 85,
-      "reason": "文章内容有深度，与AI代理和物联网相关，非标题党。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5288084",
-      "title": "Why AGENTS.md fails at Accessibility (and How to give your AI Persistent Memory)",
-      "score": 85,
-      "reason": "文章内容有深度，提供实用建议，与AI代理技术相关，非标题党。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5312511",
-      "title": "QLoRA on an 8 GB GPU: Gemma 4 E2B Beats the 12B It Learned From as an ADK Agent",
-      "score": 85,
-      "reason": "文章内容深度高，技术性强，与AI/Agent领域紧密相关，非标题党。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5323612",
-      "title": "Embeddings Explained: From LLM Internals to Vector Databases and RAG",
-      "score": 85,
-      "reason": "文章内容专业且深入，适合AI技术爱好者，非标题党。",
-      "source": "devto",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-50994725",
-      "title": "Claude sabotaged latest Strata release?",
+      "id": "hn-50997263",
+      "title": "macOS Golden Gate 27.3.1 Released",
       "score": 65,
       "reason": "分数 65 < 75",
       "source": "hackernews",
