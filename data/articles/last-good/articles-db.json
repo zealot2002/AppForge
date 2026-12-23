@@ -1,7 +1,254 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-22T18:53:20.625Z",
+  "exportedAt": "2026-12-23T05:02:17.409Z",
   "articles": [
+    {
+      "id": "hn-51015090",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "ethics",
+        "openai",
+        "policy",
+        "safety"
+      ],
+      "title": {
+        "zh": "OpenAI 的安全案例方法更新",
+        "en": "An update on OpenAI's approach to safety cases"
+      },
+      "summary": {
+        "zh": "OpenAI 更新了其安全案例的方法，讨论了 AI 安全和伦理的重要性。",
+        "en": "OpenAI updates its approach to safety cases, discussing the importance of AI safety and ethics."
+      },
+      "publishedAt": "2026-12-22T22:40:46.000Z",
+      "date": "2026-12-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与 AI 安全和伦理相关，适合 AI 策展。",
+      "hotScore": 157.2,
+      "metrics": {
+        "stars": 68,
+        "comments": 21,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51014479",
+      "url": "https://mistral.ai/pricing/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-pricing",
+        "ai-technology",
+        "max-tier",
+        "mistral",
+        "vibe"
+      ],
+      "title": {
+        "zh": "Mistral 推出新的 Max-Tier: $1.8k in Vibe usage",
+        "en": "Mistral launching new Max-Tier: $1.8k in Vibe usage"
+      },
+      "summary": {
+        "zh": "Mistral AI 推出新的最高级别套餐，价格为 1800 美元，专注于 Vibe 使用。",
+        "en": "Mistral AI launches a new Max-Tier plan priced at $1.8k, focusing on Vibe usage."
+      },
+      "publishedAt": "2026-12-22T22:02:33.000Z",
+      "date": "2026-12-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容与 AI 技术相关，具有深度和实用价值，但缺乏中文摘要。",
+      "hotScore": 426,
+      "metrics": {
+        "stars": 214,
+        "comments": 47,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51013015",
+      "url": "https://github.com/anomalyco/blood",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "anomaly",
+        "github",
+        "language-design",
+        "programming-language"
+      ],
+      "title": {
+        "zh": "The Blood programming language",
+        "en": "The Blood programming language"
+      },
+      "summary": {
+        "zh": "介绍了一种名为 Blood 的新型编程语言，专注于 AI 应用开发。",
+        "en": "Introduces a new programming language called Blood, focused on AI application development."
+      },
+      "publishedAt": "2026-12-22T20:37:35.000Z",
+      "date": "2026-12-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度和原创性，适合 AI 技术策展。",
+      "hotScore": 1185.6,
+      "metrics": {
+        "stars": 394,
+        "comments": 198,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51012951",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "api",
+        "openrouter",
+        "security",
+        "verified",
+        "zdr"
+      ],
+      "title": {
+        "zh": "OpenRouter 推出 'Verified ZDR'",
+        "en": "OpenRouter Introduces \"Verified ZDR\""
+      },
+      "summary": {
+        "zh": "OpenRouter 推出了经过验证的 ZDR 技术，旨在提高 API 的安全性和可靠性。",
+        "en": "OpenRouter introduces 'Verified ZDR' to enhance API security and reliability."
+      },
+      "publishedAt": "2026-12-22T20:33:31.000Z",
+      "date": "2026-12-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与 AI 技术相关，具有深度和实用价值，非标题党。",
+      "hotScore": 1155.6,
+      "metrics": {
+        "stars": 411,
+        "comments": 184,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51012335",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "anthropic",
+        "crypto",
+        "notes",
+        "security"
+      ],
+      "title": {
+        "zh": "Anthropic's Crypto-Notes",
+        "en": "Anthropic's Crypto-Notes"
+      },
+      "summary": {
+        "zh": "Anthropic 公司发布的技术笔记，涉及加密和安全相关内容。",
+        "en": "Technical notes from Anthropic on cryptography and security."
+      },
+      "publishedAt": "2026-12-22T19:56:29.000Z",
+      "date": "2026-12-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "内容专业且有深度，适合 AI 和安全领域读者。",
+      "hotScore": 465.6,
+      "metrics": {
+        "stars": 181,
+        "comments": 69,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51012173",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-models",
+        "deepmind",
+        "gemini",
+        "google-ai",
+        "post-training",
+        "qa"
+      ],
+      "title": {
+        "zh": "Google got Gemini back to the frontier",
+        "en": "Google got Gemini back to the frontier"
+      },
+      "summary": {
+        "zh": "谷歌通过后训练技术将Gemini模型重新带回前沿，文章详细介绍了该模型的改进和应用。",
+        "en": "Google enhances the Gemini model with post-training techniques, bringing it back to the forefront, as detailed in the article."
+      },
+      "publishedAt": "2026-12-22T19:47:35.000Z",
+      "date": "2026-12-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI技术相关，具有实用价值且时效性强。",
+      "hotScore": 890.4,
+      "metrics": {
+        "stars": 328,
+        "comments": 138,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51011848",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-governance",
+        "corporate-ai",
+        "ethical-ai",
+        "privacy",
+        "technology-ethics"
+      ],
+      "title": {
+        "zh": "我不同意被AI公司统治",
+        "en": "I do not consent to be governed by AI corporations"
+      },
+      "summary": {
+        "zh": "文章探讨了个人对AI公司治理的抵制，讨论了AI伦理和隐私问题。",
+        "en": "The article discusses the resistance to AI corporate governance and explores ethical AI and privacy issues."
+      },
+      "publishedAt": "2026-12-22T19:28:08.000Z",
+      "date": "2026-12-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章具有深度，探讨了AI治理和伦理问题，符合高质量标准。",
+      "hotScore": 1243.2,
+      "metrics": {
+        "stars": 424,
+        "comments": 204,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-51010508",
       "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
@@ -39,16 +286,47 @@
       "archivedReason": null
     },
     {
+      "id": "devto-5322017",
+      "url": "https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agents",
+        "product-page",
+        "trust-boundary",
+        "vulnerability",
+        "web-scraping"
+      ],
+      "title": {
+        "zh": "您的AI赠礼代理信任产品页面。那就是漏洞。",
+        "en": "Your AI Gift Agent Trusts the Product Page. That's the Vulnerability."
+      },
+      "summary": {
+        "zh": "文章探讨了AI代理在信任产品页面数据时存在的漏洞，通过一个隐藏的div和一个24行的测试代码展示了信任边界的问题。",
+        "en": "The article explores the vulnerability in AI agents trusting product page data, demonstrating trust boundary issues through a hidden div and a 24-line test code."
+      },
+      "publishedAt": "2026-12-22T17:30:00Z",
+      "date": "2026-12-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI代理技术相关，提供实用价值且非标题党。",
+      "hotScore": 162,
+      "metrics": {
+        "stars": 21,
+        "comments": 24,
+        "favorites": 21
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-51009951",
       "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "claude",
-        "data-retention",
-        "llm",
-        "privacy"
+        "hackernews"
       ],
       "title": {
         "zh": "Claude Opus 5.6 requires data retention by default",
@@ -56,7 +334,7 @@
       },
       "summary": {
         "zh": "Claude Opus 5.6 版本默认要求数据保留，文章讨论了这一变化及其对用户隐私的影响。",
-        "en": "Claude Opus 5.6 version now requires data retention by default, discussing the implications for user privacy."
+        "en": "Claude Opus 5.6 版本默认要求数据保留，文章讨论了这一变化及其对用户隐私的影响。"
       },
       "publishedAt": "2026-12-22T17:21:32.000Z",
       "date": "2026-12-22",
@@ -64,10 +342,45 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容与 AI 代理技术相关，具有深度和实用价值。",
-      "hotScore": 1080,
+      "hotScore": 1737.6,
       "metrics": {
-        "stars": 348,
-        "comments": 184,
+        "stars": 638,
+        "comments": 270,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51009503",
+      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "customization",
+        "data-science",
+        "decision-models",
+        "machine-learning"
+      ],
+      "title": {
+        "zh": "You probably want to train your own decision model",
+        "en": "You probably want to train your own decision model"
+      },
+      "summary": {
+        "zh": "本文探讨了为何以及如何训练自己的决策模型，对于AI和机器学习领域感兴趣的开发者具有实用价值。",
+        "en": "This article explores why and how to train your own decision models, offering practical value for developers interested in AI and machine learning."
+      },
+      "publishedAt": "2026-12-22T16:53:20.000Z",
+      "date": "2026-12-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI技术相关，具有实用价值，非标题党。",
+      "hotScore": 339.6,
+      "metrics": {
+        "stars": 169,
+        "comments": 38,
         "favorites": 0
       },
       "archivedAt": null,
@@ -79,11 +392,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-discovery",
-        "innovation",
-        "ml",
-        "research",
-        "science"
+        "hackernews"
       ],
       "title": {
         "zh": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -91,7 +400,7 @@
       },
       "summary": {
         "zh": "Mistral Discovery 是一个前沿 AI 项目，由科学家主导，展示了 AI 技术的最新进展。",
-        "en": "Mistral Discovery is a cutting-edge AI project led by scientists, showcasing the latest advancements in AI technology."
+        "en": "Mistral Discovery 是一个前沿 AI 项目，由科学家主导，展示了 AI 技术的最新进展。"
       },
       "publishedAt": "2026-12-22T15:58:09.000Z",
       "date": "2026-12-22",
@@ -99,10 +408,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与 AI 技术紧密相关，适合 AI 爱好者阅读。",
-      "hotScore": 1273.2,
+      "hotScore": 2658,
       "metrics": {
-        "stars": 671,
-        "comments": 130,
+        "stars": 1393,
+        "comments": 274,
         "favorites": 0
       },
       "archivedAt": null,
@@ -149,12 +458,10 @@
       "source": "devto",
       "category": "android",
       "tags": [
-        "ai",
         "android",
-        "innovation",
-        "noteapp",
-        "quickdevelop",
-        "zk"
+        "buildinpublic",
+        "hynaweb",
+        "privacy"
       ],
       "title": {
         "zh": "我在72小时内发布了一款零知识AI笔记应用（Web & Android）。认识Lekha。",
@@ -162,7 +469,7 @@
       },
       "summary": {
         "zh": "作者在72小时内开发了一款零知识AI笔记应用，支持Web和Android平台，展示了快速开发和创新的实践。",
-        "en": "The author developed a zero-knowledge AI note app for Web and Android in 72 hours, demonstrating quick development and innovation practices."
+        "en": "Half-yearly exams are finally over. I had 12 days of holiday, a $150 Android phone, and a clear..."
       },
       "publishedAt": "2026-12-22T14:29:22Z",
       "date": "2026-12-22",
@@ -170,11 +477,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度和实用价值，适合移动开发与AI技术爱好者。",
-      "hotScore": 104.4,
+      "hotScore": 129.6,
       "metrics": {
-        "stars": 26,
-        "comments": 3,
-        "favorites": 26
+        "stars": 28,
+        "comments": 8,
+        "favorites": 28
       },
       "archivedAt": null,
       "archivedReason": null
@@ -219,11 +526,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "cancer-like-phenomenon",
-        "endometriosis",
-        "health-tech",
-        "medical-ai",
-        "research"
+        "hackernews"
       ],
       "title": {
         "zh": "Endometriosis: A cancer-like phenomenon",
@@ -231,7 +534,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了子宫内膜异位症，一种类似于癌症的现象，并可能涉及AI在医疗研究中的应用。",
-        "en": "This article explores endometriosis, a phenomenon similar to cancer, and may involve the application of AI in medical research."
+        "en": "这篇文章探讨了子宫内膜异位症，一种类似于癌症的现象，并可能涉及AI在医疗研究中的应用。"
       },
       "publishedAt": "2026-12-22T14:08:25.000Z",
       "date": "2026-12-22",
@@ -239,10 +542,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有深度且与AI技术相关，但摘要缺失，互动数据一般。",
-      "hotScore": 808.8,
+      "hotScore": 1228.8,
       "metrics": {
-        "stars": 368,
-        "comments": 102,
+        "stars": 517,
+        "comments": 169,
         "favorites": 0
       },
       "archivedAt": null,
@@ -254,11 +557,7 @@
       "source": "hackernews",
       "category": "ios",
       "tags": [
-        "apple-silicon",
-        "compatibility",
-        "hardware",
-        "linux",
-        "macos"
+        "hackernews"
       ],
       "title": {
         "zh": "Linux on Apple Silicon M1-M6",
@@ -266,7 +565,7 @@
       },
       "summary": {
         "zh": "本文探讨了在 Apple Silicon M1-M6 芯片上运行 Linux 的技术细节和兼容性。",
-        "en": "This article explores the technical details and compatibility of running Linux on Apple Silicon M1-M6 chips."
+        "en": "本文探讨了在 Apple Silicon M1-M6 芯片上运行 Linux 的技术细节和兼容性。"
       },
       "publishedAt": "2026-12-22T13:38:26.000Z",
       "date": "2026-12-22",
@@ -274,10 +573,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，适合对移动开发和高性能计算感兴趣的读者。",
-      "hotScore": 2127.6,
+      "hotScore": 3342,
       "metrics": {
-        "stars": 534,
-        "comments": 413,
+        "stars": 802,
+        "comments": 661,
         "favorites": 0
       },
       "archivedAt": null,
@@ -289,11 +588,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-agents",
-        "aws",
-        "cloud-trail",
-        "devops",
-        "security"
+        "ai",
+        "devchallenge",
+        "discuss",
+        "sentrychallenge"
       ],
       "title": {
         "zh": "我在AWS账户中赋予AI代理删除权限。它6次触发了生产环境。",
@@ -301,7 +599,7 @@
       },
       "summary": {
         "zh": "作者在AWS账户中赋予AI代理删除权限，结果该代理在6次操作中触发了生产环境。",
-        "en": "The author granted delete rights to an AI agent in their AWS account, which triggered production environments 6 times."
+        "en": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail."
       },
       "publishedAt": "2026-12-22T13:28:59Z",
       "date": "2026-12-22",
@@ -309,11 +607,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度，探讨了AI代理的安全风险和实际应用场景。",
-      "hotScore": 158.4,
+      "hotScore": 270,
       "metrics": {
-        "stars": 28,
-        "comments": 16,
-        "favorites": 28
+        "stars": 36,
+        "comments": 39,
+        "favorites": 36
       },
       "archivedAt": null,
       "archivedReason": null
@@ -359,11 +657,10 @@
       "source": "devto",
       "category": "side-hustle",
       "tags": [
-        "browser-extension",
-        "coding",
+        "ai",
+        "opensource",
         "productivity",
-        "reptclip",
-        "vs-code"
+        "programming"
       ],
       "title": {
         "zh": "ReptClip got a browser extension. No more Ctrl+C & Ctrl+V. 🦎",
@@ -371,7 +668,7 @@
       },
       "summary": {
         "zh": "ReptClip 获得了浏览器扩展，不再需要使用 Ctrl+C 和 Ctrl+V。",
-        "en": "ReptClip has launched a browser extension, eliminating the need for Ctrl+C and Ctrl+V."
+        "en": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that..."
       },
       "publishedAt": "2026-12-22T12:01:28Z",
       "date": "2026-12-22",
@@ -379,11 +676,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章介绍了 ReptClip 浏览器扩展的发布，具有实用价值和技术深度。",
-      "hotScore": 327.6,
+      "hotScore": 352.8,
       "metrics": {
-        "stars": 59,
-        "comments": 32,
-        "favorites": 59
+        "stars": 61,
+        "comments": 37,
+        "favorites": 61
       },
       "archivedAt": null,
       "archivedReason": null
@@ -429,11 +726,7 @@
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "api",
-        "bosch",
-        "heat-pump",
-        "iot",
-        "remote-access"
+        "hackernews"
       ],
       "title": {
         "zh": "博世发布官方热泵API，支持本地和远程访问",
@@ -441,7 +734,7 @@
       },
       "summary": {
         "zh": "博世发布了官方热泵API，支持本地和远程访问，为开发者提供更多集成和控制的可能。",
-        "en": "Bosch has launched official heat pump APIs for local and remote access, offering developers more possibilities for integration and control."
+        "en": "博世发布了官方热泵API，支持本地和远程访问，为开发者提供更多集成和控制的可能。"
       },
       "publishedAt": "2026-12-22T11:36:06.000Z",
       "date": "2026-12-22",
@@ -449,10 +742,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且实用，与移动开发相关，具有较高的技术深度和实用价值。",
-      "hotScore": 1111.2,
+      "hotScore": 1498.8,
       "metrics": {
-        "stars": 356,
-        "comments": 190,
+        "stars": 484,
+        "comments": 255,
         "favorites": 0
       },
       "archivedAt": null,
@@ -500,10 +793,9 @@
       "category": "ai-agent",
       "tags": [
         "ai",
-        "development",
         "productivity",
-        "solodev",
-        "teamwork"
+        "softwaredevelopment",
+        "softwareengineering"
       ],
       "title": {
         "zh": "为什么AI使单人开发者更快，但团队更慢",
@@ -511,7 +803,7 @@
       },
       "summary": {
         "zh": "本文探讨了AI如何对单人开发者提高效率，但对团队开发可能产生负面影响。",
-        "en": "This article explores how AI can increase efficiency for solo developers but may have negative effects on team development."
+        "en": "If you build alone, AI has probably changed your life. You describe a feature, an agent writes most..."
       },
       "publishedAt": "2026-12-22T07:34:50Z",
       "date": "2026-12-22",
@@ -519,10 +811,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，探讨了AI在不同开发模式下的影响，符合高质量标准。",
-      "hotScore": 144,
+      "hotScore": 154.8,
       "metrics": {
         "stars": 29,
-        "comments": 11,
+        "comments": 14,
         "favorites": 29
       },
       "archivedAt": null,
@@ -534,11 +826,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-assisted",
-        "ai-audit",
-        "claude",
-        "web-security",
-        "xss"
+        "hackernews"
       ],
       "title": {
         "zh": "Claude won't finish an XSS audit on my own website without “Defense Access”",
@@ -546,7 +834,7 @@
       },
       "summary": {
         "zh": "文章探讨了使用Claude进行XSS审计时需要“Defense Access”才能完成审计的问题。",
-        "en": "The article discusses the need for 'Defense Access' to complete an XSS audit using Claude."
+        "en": "文章探讨了使用Claude进行XSS审计时需要“Defense Access”才能完成审计的问题。"
       },
       "publishedAt": "2026-12-22T06:05:14.000Z",
       "date": "2026-12-22",
@@ -554,10 +842,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度，与AI/Agent相关，且提供了实用价值。",
-      "hotScore": 3472.8,
+      "hotScore": 3889.2,
       "metrics": {
-        "stars": 1520,
-        "comments": 458,
+        "stars": 1699,
+        "comments": 514,
         "favorites": 0
       },
       "archivedAt": null,
@@ -654,10 +942,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章具有深度，探讨了AI行业与政府监管的复杂关系，非标题党。",
-      "hotScore": 3436.8,
+      "hotScore": 3709.2,
       "metrics": {
-        "stars": 1139,
-        "comments": 575,
+        "stars": 1195,
+        "comments": 632,
         "favorites": 0
       },
       "archivedAt": null,
@@ -844,10 +1132,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度，与AI领域紧密相关，适合收录。",
-      "hotScore": 5958,
+      "hotScore": 6222,
       "metrics": {
-        "stars": 2739,
-        "comments": 742,
+        "stars": 2839,
+        "comments": 782,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1139,10 +1427,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容具有技术深度，探讨了AI代理的实际应用和问题，非标题党。",
-      "hotScore": 216,
+      "hotScore": 226.8,
       "metrics": {
         "stars": 21,
-        "comments": 39,
+        "comments": 42,
         "favorites": 21
       },
       "archivedAt": null,
@@ -1241,9 +1529,9 @@
       "aiReason": "文章内容有深度，与AI代理和物联网相关，非标题党。",
       "hotScore": 244.8,
       "metrics": {
-        "stars": 37,
-        "comments": 31,
-        "favorites": 37
+        "stars": 36,
+        "comments": 32,
+        "favorites": 36
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1273,11 +1561,45 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度，实用性强，与移动开发高度相关。",
-      "hotScore": 396,
+      "hotScore": 428.4,
       "metrics": {
-        "stars": 68,
-        "comments": 42,
-        "favorites": 68
+        "stars": 72,
+        "comments": 47,
+        "favorites": 72
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5254464",
+      "url": "https://dev.to/kate_astrid/we-understand-our-systems-less-than-we-think-49em",
+      "source": "devto",
+      "category": "career",
+      "tags": [
+        "design-review",
+        "product-understanding",
+        "systems-thinking",
+        "team-communication"
+      ],
+      "title": {
+        "zh": "我们比想象中更不了解我们的系统",
+        "en": "We Understand Our Systems Less Than We Think"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了团队在设计评审中对系统理解的局限性，强调沟通和反思的重要性。",
+        "en": "This article explores the limitations of team understanding of systems during design reviews, emphasizing the importance of communication and reflection."
+      },
+      "publishedAt": "2026-12-21T14:00:00Z",
+      "date": "2026-12-21",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与职业发展相关，且提供了实用的见解。",
+      "hotScore": 172.8,
+      "metrics": {
+        "stars": 20,
+        "comments": 28,
+        "favorites": 20
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1369,10 +1691,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，提供实用建议，与AI代理技术相关，非标题党。",
-      "hotScore": 172.8,
+      "hotScore": 180,
       "metrics": {
         "stars": 34,
-        "comments": 14,
+        "comments": 16,
         "favorites": 34
       },
       "archivedAt": null,
@@ -1465,11 +1787,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度，探讨了AI领域的重要决策，与AI技术相关，非标题党。",
-      "hotScore": 270,
+      "hotScore": 288,
       "metrics": {
-        "stars": 42,
-        "comments": 33,
-        "favorites": 42
+        "stars": 44,
+        "comments": 36,
+        "favorites": 44
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1499,11 +1821,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且深入，适合AI技术爱好者，非标题党。",
-      "hotScore": 104.4,
+      "hotScore": 126,
       "metrics": {
-        "stars": 21,
-        "comments": 8,
-        "favorites": 21
+        "stars": 26,
+        "comments": 9,
+        "favorites": 26
       },
       "archivedAt": null,
       "archivedReason": null
@@ -2191,11 +2513,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-editing",
-        "claude.ai",
-        "local-codebase",
-        "security",
-        "zero-knowledge"
+        "claude",
+        "mcp",
+        "opensource",
+        "security"
       ],
       "title": {
         "zh": "我构建了一个零知识MCP桥接，让Claude.ai安全地编辑我的本地代码库",
@@ -2203,7 +2524,7 @@
       },
       "summary": {
         "zh": "作者开发了一个零知识MCP桥接，允许Claude.ai安全地编辑本地代码库。",
-        "en": "The author developed a Zero-Knowledge MCP bridge to allow Claude.ai to edit local codebases securely."
+        "en": "If you use claude.ai in the browser for coding, you already know the workflow tax: ask Claude for a..."
       },
       "publishedAt": "2026-12-20T12:41:41Z",
       "date": "2026-12-20",
@@ -2257,11 +2578,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "language-features",
-        "memory-efficiency",
-        "optimization",
-        "programming",
-        "ruby"
+        "hackernews"
       ],
       "title": {
         "zh": "Ruby 4.1 is the most memory efficient version of Ruby",
@@ -2269,7 +2586,7 @@
       },
       "summary": {
         "zh": "文章探讨了Ruby 4.1版本在内存效率方面的改进，对开发者优化Ruby应用性能有参考价值。",
-        "en": "The article discusses the memory efficiency improvements in Ruby 4.1, providing valuable insights for developers looking to optimize Ruby application performance."
+        "en": "文章探讨了Ruby 4.1版本在内存效率方面的改进，对开发者优化Ruby应用性能有参考价值。"
       },
       "publishedAt": "2026-12-20T10:44:30.000Z",
       "date": "2026-12-20",
@@ -2277,10 +2594,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，与AI/Agent技术领域相关，非标题党且具有实用价值。",
-      "hotScore": 396,
+      "hotScore": 663.6,
       "metrics": {
-        "stars": 135,
-        "comments": 65,
+        "stars": 202,
+        "comments": 117,
         "favorites": 0
       },
       "archivedAt": null,
