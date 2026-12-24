@@ -1,18 +1,333 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-23T18:46:51.559Z",
+  "exportedAt": "2026-12-24T05:10:59.945Z",
   "articles": [
+    {
+      "id": "hn-51032133",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "agent-behavior",
+        "ai-research",
+        "eim1",
+        "machine-learning",
+        "openai"
+      ],
+      "title": {
+        "zh": "A sonnet for another machine",
+        "en": "A sonnet for another machine"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了OpenAI的EIM1模型在特定任务中的行为表现，分析了其决策过程和策略。",
+        "en": "This article explores the behavior of OpenAI's EIM1 model in specific tasks, analyzing its decision-making processes and strategies."
+      },
+      "publishedAt": "2026-12-24T02:13:48.000Z",
+      "date": "2026-12-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，探讨了AI行为研究，与AI技术策展人领域相关。",
+      "hotScore": 1045.2,
+      "metrics": {
+        "stars": 229,
+        "comments": 214,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5345774",
+      "url": "https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "human-ai",
+        "productivity",
+        "relationship",
+        "trust"
+      ],
+      "title": {
+        "zh": "三年间人与AI的信任关系",
+        "en": "Three Years of Trust in an Imperfect Human–AI Working Relationship"
+      },
+      "summary": {
+        "zh": "文章探讨了三年间人与AI合作关系的信任建立，适合对AI交互和效率提升感兴趣的开发者。",
+        "en": "The article explores the trust built over three years in a human-AI working relationship, suitable for developers interested in AI interaction and productivity enhancement."
+      },
+      "publishedAt": "2026-12-24T00:57:41Z",
+      "date": "2026-12-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI技术相关，非标题党，适合收录。",
+      "hotScore": 100.8,
+      "metrics": {
+        "stars": 25,
+        "comments": 3,
+        "favorites": 25
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5353164",
+      "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "dev gifts",
+        "devtools",
+        "git",
+        "github copilot",
+        "holiday"
+      ],
+      "title": {
+        "zh": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
+        "en": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts"
+      },
+      "summary": {
+        "zh": "作者使用GitHub Copilot Fusion开发了一个名为A Gitmas Carol的应用，旨在帮助开发者管理TODO列表。",
+        "en": "The author built A Gitmas Carol using GitHub Copilot Fusion to help developers manage their TODOs."
+      },
+      "publishedAt": "2026-12-24T00:32:37Z",
+      "date": "2026-12-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有原创性和技术深度，提供了实用的开发工具信息。",
+      "hotScore": 147.6,
+      "metrics": {
+        "stars": 38,
+        "comments": 3,
+        "favorites": 38
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51030851",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "audio",
+        "benchmark",
+        "comparison",
+        "neon",
+        "opus",
+        "performance"
+      ],
+      "title": {
+        "zh": "Neon vs. Opus: we measured what benchmarks can't tell you",
+        "en": "Neon vs. Opus: we measured what benchmarks can't tell you"
+      },
+      "summary": {
+        "zh": "文章对比了Android的Neon指令集和Opus音频编解码器的性能，通过实际测试揭示了基准测试无法体现的差异。",
+        "en": "The article compares the performance of Android's Neon instruction set and Opus audio codec through real-world testing, revealing differences that benchmarks cannot show."
+      },
+      "publishedAt": "2026-12-23T23:51:07.000Z",
+      "date": "2026-12-23",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，适合移动开发者参考。",
+      "hotScore": 444,
+      "metrics": {
+        "stars": 190,
+        "comments": 60,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51029680",
+      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "mobile",
+        "networking",
+        "pion",
+        "real-time-communication",
+        "webrtc"
+      ],
+      "title": {
+        "zh": "WebRTC的悲剧",
+        "en": "The Tragedy of WebRTC"
+      },
+      "summary": {
+        "zh": "这篇文章深入探讨了WebRTC技术的现状和挑战，适合对移动开发网络技术感兴趣的读者。",
+        "en": "This article delves into the current state and challenges of WebRTC technology, suitable for readers interested in mobile development networking."
+      },
+      "publishedAt": "2026-12-23T22:12:22.000Z",
+      "date": "2026-12-23",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "内容深度高，与移动开发相关，非标题党",
+      "hotScore": 212.4,
+      "metrics": {
+        "stars": 87,
+        "comments": 30,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51028620",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "engineering",
+        "nlp",
+        "perplexity",
+        "productivity"
+      ],
+      "title": {
+        "zh": "Perplexity for Engineering",
+        "en": "Perplexity for Engineering"
+      },
+      "summary": {
+        "zh": "本文介绍了Perplexity AI如何为工程领域提供支持，提升工作效率。",
+        "en": "This article introduces how Perplexity AI supports the engineering field to improve work efficiency."
+      },
+      "publishedAt": "2026-12-23T20:41:53.000Z",
+      "date": "2026-12-23",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，适合AI和工程领域的读者。",
+      "hotScore": 186,
+      "metrics": {
+        "stars": 65,
+        "comments": 30,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51028083",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-sandbox",
+        "firecracker",
+        "gvisor",
+        "security",
+        "virtualization"
+      ],
+      "title": {
+        "zh": "Firecracker vs. GVisor for AI Agent Sandboxes",
+        "en": "Firecracker vs. GVisor for AI Agent Sandboxes"
+      },
+      "summary": {
+        "zh": "比较了 Firecracker 和 GVisor 在 AI Agent 沙箱中的应用，探讨其技术特点和适用场景。",
+        "en": "Compares Firecracker and GVisor in the context of AI Agent sandboxes, discussing their technical features and applicability."
+      },
+      "publishedAt": "2026-12-23T19:56:25.000Z",
+      "date": "2026-12-23",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，适合 AI Agent 领域的读者。",
+      "hotScore": 429.6,
+      "metrics": {
+        "stars": 139,
+        "comments": 73,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51026488",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "analysis",
+        "ip-addresses",
+        "networking",
+        "sky-mall",
+        "technology"
+      ],
+      "title": {
+        "zh": "SkyMall的IP地址发生了什么？",
+        "en": "What happened to SkyMall's IP addresses?"
+      },
+      "summary": {
+        "zh": "文章探讨了SkyMall的IP地址变化及其背后的技术原因，适合对网络技术和公司运营感兴趣的读者。",
+        "en": "The article explores the changes in SkyMall's IP addresses and the underlying technical reasons, suitable for readers interested in networking technology and corporate operations."
+      },
+      "publishedAt": "2026-12-23T17:58:39.000Z",
+      "date": "2026-12-23",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度，提供了有价值的分析，适合目标读者群体。",
+      "hotScore": 351.6,
+      "metrics": {
+        "stars": 152,
+        "comments": 47,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51026332",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-models",
+        "data-analysis",
+        "hn-sentiment",
+        "sentiment-tracking",
+        "tech-trends"
+      ],
+      "title": {
+        "zh": "Show HN: Tracking HN sentiment on AI labs and their models",
+        "en": "Show HN: Tracking HN sentiment on AI labs and their models"
+      },
+      "summary": {
+        "zh": "这篇文章通过分析 Hacker News 上的讨论，追踪了 AI 实验室及其模型在 Hacker News 上的情感倾向。",
+        "en": "This article analyzes Hacker News discussions to track the sentiment towards AI labs and their models on the platform."
+      },
+      "publishedAt": "2026-12-23T17:46:50.000Z",
+      "date": "2026-12-23",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，提供有价值的分析，与 AI 技术相关，非标题党。",
+      "hotScore": 1099.2,
+      "metrics": {
+        "stars": 385,
+        "comments": 177,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "devto-4978327",
       "url": "https://dev.to/debashish_ghosal/your-agent-gets-dumber-at-a-specific-turn-heres-how-to-find-it-5ajj",
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-agents",
-        "ai-bugs",
-        "ai-ethics",
-        "machine-learning",
-        "natural-language-processing"
+        "agents",
+        "ai",
+        "discuss",
+        "programming"
       ],
       "title": {
         "zh": "Your Agent Gets Dumber at a Specific Turn. Here's How to Find It.",
@@ -20,7 +335,7 @@
       },
       "summary": {
         "zh": "文章探讨了在特定回合时智能体行为退化的问题，并提供了检测方法。",
-        "en": "The article discusses the issue of AI agent degradation at specific turns and provides methods to detect it."
+        "en": "Around turn 30 of a long session, an agent starts quietly lying. It summarizes work it contradicted..."
       },
       "publishedAt": "2026-12-23T16:00:00Z",
       "date": "2026-12-23",
@@ -28,11 +343,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，提供实用价值。",
-      "hotScore": 86.4,
+      "hotScore": 118.8,
       "metrics": {
-        "stars": 20,
-        "comments": 4,
-        "favorites": 20
+        "stars": 26,
+        "comments": 7,
+        "favorites": 26
       },
       "archivedAt": null,
       "archivedReason": null
@@ -113,11 +428,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "large-model",
-        "llm",
-        "metal",
-        "performance",
-        "rust"
+        "hackernews"
       ],
       "title": {
         "zh": "Show HN: Inferrax – Rust和Metal 4.1 LLM引擎运行95B MoE在23 GiB",
@@ -125,7 +436,7 @@
       },
       "summary": {
         "zh": "介绍了一个基于Rust和Metal 4.1的LLM引擎Inferrax，能够在23GiB内存中运行95B的MoE模型。",
-        "en": "Introduces Inferrax, an LLM engine based on Rust and Metal 4.1, capable of running a 95B MoE model in 23 GiB of memory."
+        "en": "介绍了一个基于Rust和Metal 4.1的LLM引擎Inferrax，能够在23GiB内存中运行95B的MoE模型。"
       },
       "publishedAt": "2026-12-23T13:43:24.000Z",
       "date": "2026-12-23",
@@ -133,10 +444,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "技术深度高，与AI领域相关，具有实用价值。",
-      "hotScore": 495.6,
+      "hotScore": 723.6,
       "metrics": {
-        "stars": 236,
-        "comments": 59,
+        "stars": 315,
+        "comments": 96,
         "favorites": 0
       },
       "archivedAt": null,
@@ -212,16 +523,47 @@
       "archivedReason": null
     },
     {
+      "id": "hn-51019266",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "agent-control",
+        "ai-systems",
+        "anthropic",
+        "assessment",
+        "monitoring"
+      ],
+      "title": {
+        "zh": "独立评估 Anthropic 的代理控制和监控系统",
+        "en": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems"
+      },
+      "summary": {
+        "zh": "独立评估 Anthropic 的代理控制和监控系统，探讨其技术深度和实用性。",
+        "en": "An independent assessment of Anthropic's agent control and monitoring systems, exploring their technical depth and practicality."
+      },
+      "publishedAt": "2026-12-23T06:40:37.000Z",
+      "date": "2026-12-23",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度，与 AI 代理系统相关，非标题党且内容有价值。",
+      "hotScore": 904.8,
+      "metrics": {
+        "stars": 214,
+        "comments": 180,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-51019239",
       "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-optimization",
-        "compute-efficiency",
-        "deep-learning",
-        "model-compression",
-        "neural-networks"
+        "hackernews"
       ],
       "title": {
         "zh": "Targeted model compression leads to compute multipliers",
@@ -229,7 +571,7 @@
       },
       "summary": {
         "zh": "本文探讨了如何通过目标模型压缩技术来提高计算效率，对于AI模型优化有重要意义。",
-        "en": "This article explores how targeted model compression techniques can improve computational efficiency, holding significant importance for AI model optimization."
+        "en": "本文探讨了如何通过目标模型压缩技术来提高计算效率，对于AI模型优化有重要意义。"
       },
       "publishedAt": "2026-12-23T06:36:28.000Z",
       "date": "2026-12-23",
@@ -237,10 +579,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI技术相关，具有实用价值。",
-      "hotScore": 229.2,
+      "hotScore": 264,
       "metrics": {
-        "stars": 116,
-        "comments": 25,
+        "stars": 124,
+        "comments": 32,
         "favorites": 0
       },
       "archivedAt": null,
@@ -252,11 +594,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-model",
-        "flash",
-        "kimi-3.2",
-        "llm",
-        "quickstart"
+        "hackernews"
       ],
       "title": {
         "zh": "Moonshot Kimi 3.2 Flash",
@@ -264,7 +602,7 @@
       },
       "summary": {
         "zh": "介绍Kimi AI 3.2 Flash版本的快速入门指南，适合AI应用开发者。",
-        "en": "A quickstart guide to the Kimi AI 3.2 Flash version, suitable for AI application developers."
+        "en": "介绍Kimi AI 3.2 Flash版本的快速入门指南，适合AI应用开发者。"
       },
       "publishedAt": "2026-12-23T06:27:34.000Z",
       "date": "2026-12-23",
@@ -272,10 +610,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且实用，适合AI开发者，非标题党。",
-      "hotScore": 933.6,
+      "hotScore": 1207.2,
       "metrics": {
-        "stars": 394,
-        "comments": 128,
+        "stars": 496,
+        "comments": 170,
         "favorites": 0
       },
       "archivedAt": null,
@@ -322,11 +660,7 @@
       "source": "hackernews",
       "category": "ios",
       "tags": [
-        "apple",
-        "disposable-vm",
-        "snapshots",
-        "utm",
-        "virtualization"
+        "hackernews"
       ],
       "title": {
         "zh": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
@@ -334,7 +668,7 @@
       },
       "summary": {
         "zh": "UTM 5 带来了快照和一次性虚拟机功能，增强了苹果虚拟化技术。",
-        "en": "UTM 5 introduces snapshots and disposable VMs, enhancing Apple's virtualization technology."
+        "en": "UTM 5 带来了快照和一次性虚拟机功能，增强了苹果虚拟化技术。"
       },
       "publishedAt": "2026-12-23T04:44:21.000Z",
       "date": "2026-12-23",
@@ -342,10 +676,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容与iOS虚拟化技术紧密相关，具有技术深度和实用价值。",
-      "hotScore": 555.6,
+      "hotScore": 602.4,
       "metrics": {
-        "stars": 325,
-        "comments": 46,
+        "stars": 352,
+        "comments": 50,
         "favorites": 0
       },
       "archivedAt": null,
@@ -392,11 +726,7 @@
       "source": "hackernews",
       "category": "career",
       "tags": [
-        "moon-mapping",
-        "professional-story",
-        "space-exploration",
-        "usgs",
-        "women-in-tech"
+        "hackernews"
       ],
       "title": {
         "zh": "一位绘制月球的女性",
@@ -404,7 +734,7 @@
       },
       "summary": {
         "zh": "讲述一位女性如何参与月球测绘工作，展现她在美国地质调查局（USGS）的职业经历。",
-        "en": "Tells the story of a woman's involvement in moon mapping and her professional journey at the US Geological Survey (USGS)."
+        "en": "讲述一位女性如何参与月球测绘工作，展现她在美国地质调查局（USGS）的职业经历。"
       },
       "publishedAt": "2026-12-23T00:08:06.000Z",
       "date": "2026-12-23",
@@ -412,10 +742,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度，讲述真实的职业故事，与科技和职业发展相关。",
-      "hotScore": 242.4,
+      "hotScore": 265.2,
       "metrics": {
-        "stars": 166,
-        "comments": 12,
+        "stars": 176,
+        "comments": 15,
         "favorites": 0
       },
       "archivedAt": null,
@@ -462,11 +792,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-decision-making",
-        "automation",
-        "human-in-loop",
-        "ico",
-        "quality-assurance"
+        "ai",
+        "discuss",
+        "privacy",
+        "startup"
       ],
       "title": {
         "zh": "The ICO says a rubber stamp is not a human in the loop",
@@ -474,7 +803,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了在人工智能决策过程中，人类审核环节的重要性，并讨论了自动化审核可能存在的局限性。",
-        "en": "This article discusses the importance of human review in AI decision-making processes and explores the limitations of automated auditing."
+        "en": "If your product scores, ranks or approves people and a human \"checks\" each result in two seconds, the..."
       },
       "publishedAt": "2026-12-22T22:14:08Z",
       "date": "2026-12-22",
@@ -482,11 +811,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，且提供了有价值的见解。",
-      "hotScore": 298.8,
+      "hotScore": 316.8,
       "metrics": {
-        "stars": 48,
-        "comments": 35,
-        "favorites": 48
+        "stars": 50,
+        "comments": 38,
+        "favorites": 50
       },
       "archivedAt": null,
       "archivedReason": null
@@ -718,6 +1047,41 @@
       "archivedReason": null
     },
     {
+      "id": "hn-51010247",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "app ecosystem",
+        "innovation",
+        "mobile history",
+        "palm pilot",
+        "software development"
+      ],
+      "title": {
+        "zh": "The PalmPilot was a software wonderland–no app store required",
+        "en": "The PalmPilot was a software wonderland–no app store required"
+      },
+      "summary": {
+        "zh": "回顾了PalmPilot时代的软件生态，强调其无需应用商店的独立软件世界。",
+        "en": "Recalls the software ecosystem of the PalmPilot era, emphasizing its independent software world without an app store."
+      },
+      "publishedAt": "2026-12-22T17:40:08.000Z",
+      "date": "2026-12-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，回顾了移动开发历史，对开发者有参考价值。",
+      "hotScore": 184.8,
+      "metrics": {
+        "stars": 58,
+        "comments": 32,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "devto-5322017",
       "url": "https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o",
       "source": "devto",
@@ -742,11 +1106,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI代理技术相关，提供实用价值且非标题党。",
-      "hotScore": 244.8,
+      "hotScore": 288,
       "metrics": {
-        "stars": 29,
-        "comments": 39,
-        "favorites": 29
+        "stars": 37,
+        "comments": 43,
+        "favorites": 37
       },
       "archivedAt": null,
       "archivedReason": null
@@ -839,10 +1203,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与 AI 技术紧密相关，适合 AI 爱好者阅读。",
-      "hotScore": 3022.8,
+      "hotScore": 3060,
       "metrics": {
-        "stars": 1547,
-        "comments": 324,
+        "stars": 1566,
+        "comments": 328,
         "favorites": 0
       },
       "archivedAt": null,
@@ -890,10 +1254,9 @@
       "category": "ai-agent",
       "tags": [
         "ai",
-        "booking-system",
-        "optimization",
-        "policy-rewrite",
-        "travel"
+        "javascript",
+        "testing",
+        "webdev"
       ],
       "title": {
         "zh": "Can a Policy Rewrite Keep Every Number and Still Change Who May Book?",
@@ -901,7 +1264,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了如何通过政策重写在不改变价格和日期的情况下调整预订权限，适合对AI和优化技术感兴趣的开发者。",
-        "en": "This article explores how to adjust booking permissions without changing prices or dates through policy rewrite, suitable for developers interested in AI and optimization techniques."
+        "en": "Room 204. USD 250. Friday. All three survived a rewrite that gave a traveler permission to book..."
       },
       "publishedAt": "2026-12-22T14:40:00Z",
       "date": "2026-12-22",
@@ -909,11 +1272,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI技术相关，具有实用价值。",
-      "hotScore": 190.8,
+      "hotScore": 244.8,
       "metrics": {
-        "stars": 23,
-        "comments": 30,
-        "favorites": 23
+        "stars": 25,
+        "comments": 43,
+        "favorites": 25
       },
       "archivedAt": null,
       "archivedReason": null
@@ -943,10 +1306,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度和实用价值，适合移动开发与AI技术爱好者。",
-      "hotScore": 154.8,
+      "hotScore": 162,
       "metrics": {
         "stars": 29,
-        "comments": 14,
+        "comments": 16,
         "favorites": 29
       },
       "archivedAt": null,
@@ -1073,11 +1436,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度，探讨了AI代理的安全风险和实际应用场景。",
-      "hotScore": 453.6,
+      "hotScore": 536.4,
       "metrics": {
-        "stars": 52,
-        "comments": 74,
-        "favorites": 52
+        "stars": 61,
+        "comments": 88,
+        "favorites": 61
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1142,11 +1505,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章介绍了 ReptClip 浏览器扩展的发布，具有实用价值和技术深度。",
-      "hotScore": 399.6,
+      "hotScore": 432,
       "metrics": {
-        "stars": 62,
-        "comments": 49,
-        "favorites": 62
+        "stars": 66,
+        "comments": 54,
+        "favorites": 66
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1223,11 +1586,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "abi",
-        "component-model",
-        "cross-language",
-        "interoperability",
-        "webassembly"
+        "hackernews"
       ],
       "title": {
         "zh": "WebAssembly组件定义跨语言值的规范ABI",
@@ -1235,7 +1594,7 @@
       },
       "summary": {
         "zh": "本文探讨了WebAssembly组件模型如何定义跨语言值的规范ABI，对于理解WebAssembly组件间的互操作性具有重要意义。",
-        "en": "This article explores how WebAssembly components define a canonical ABI for cross-language values, highlighting the significance of interoperability in WebAssembly component models."
+        "en": "本文探讨了WebAssembly组件模型如何定义跨语言值的规范ABI，对于理解WebAssembly组件间的互操作性具有重要意义。"
       },
       "publishedAt": "2026-12-22T10:58:09.000Z",
       "date": "2026-12-22",
@@ -1243,10 +1602,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI/Agent技术领域相关，具有实用价值。",
-      "hotScore": 171.6,
+      "hotScore": 183.6,
       "metrics": {
-        "stars": 92,
-        "comments": 17,
+        "stars": 96,
+        "comments": 19,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1312,11 +1671,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，探讨了AI在不同开发模式下的影响，符合高质量标准。",
-      "hotScore": 446.4,
+      "hotScore": 486,
       "metrics": {
-        "stars": 80,
-        "comments": 44,
-        "favorites": 80
+        "stars": 85,
+        "comments": 50,
+        "favorites": 85
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1343,10 +1702,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度，与AI/Agent相关，且提供了实用价值。",
-      "hotScore": 3945.6,
+      "hotScore": 3974.4,
       "metrics": {
-        "stars": 1731,
-        "comments": 519,
+        "stars": 1746,
+        "comments": 522,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1427,11 +1786,7 @@
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "c",
-        "curl",
-        "networking",
-        "performance",
-        "programming"
+        "hackernews"
       ],
       "title": {
         "zh": "C 语言欣赏：Curl",
@@ -1439,7 +1794,7 @@
       },
       "summary": {
         "zh": "本文深入探讨了C语言在实现Curl库中的应用，适合对C语言和网络编程感兴趣的Android开发者。",
-        "en": "This article delves into the application of C language in implementing the Curl library, suitable for Android developers interested in C and network programming."
+        "en": "本文深入探讨了C语言在实现Curl库中的应用，适合对C语言和网络编程感兴趣的Android开发者。"
       },
       "publishedAt": "2026-12-22T03:05:33.000Z",
       "date": "2026-12-22",
@@ -1447,10 +1802,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，适合目标读者群体。",
-      "hotScore": 205.2,
+      "hotScore": 385.2,
       "metrics": {
-        "stars": 99,
-        "comments": 24,
+        "stars": 165,
+        "comments": 52,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1548,6 +1903,41 @@
       "metrics": {
         "stars": 66,
         "comments": 14,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-50999769",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "future-tech",
+        "innovation",
+        "programming",
+        "software-singularity"
+      ],
+      "title": {
+        "zh": "我们正进入软件奇点",
+        "en": "We are entering the software singularity"
+      },
+      "summary": {
+        "zh": "文章探讨了软件奇点的概念及其对未来的潜在影响，适合对AI和未来科技趋势感兴趣的读者。",
+        "en": "The article explores the concept of the software singularity and its potential impact on the future, suitable for readers interested in AI and future technology trends."
+      },
+      "publishedAt": "2026-12-22T00:22:44.000Z",
+      "date": "2026-12-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI技术相关，且具有原创性。",
+      "hotScore": 3560.4,
+      "metrics": {
+        "stars": 537,
+        "comments": 810,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1668,10 +2058,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度，与AI领域紧密相关，适合收录。",
-      "hotScore": 6332.4,
+      "hotScore": 6360,
       "metrics": {
-        "stars": 2880,
-        "comments": 799,
+        "stars": 2897,
+        "comments": 801,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1847,19 +2237,15 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-updates",
-        "claude",
-        "llm",
-        "pdf",
-        "system-card"
+        "hackernews"
       ],
       "title": {
         "zh": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-        "en": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]"
+        "en": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]"
       },
       "summary": {
         "zh": "本文提供了Claude Opus 5.6和Claude Sonnet 5.6的系统卡，详细介绍了新版本的特性和改进。",
-        "en": "This article provides the system card for Claude Opus 5.6 and Claude Sonnet 5.6, detailing the features and improvements of the new versions."
+        "en": "本文提供了Claude Opus 5.6和Claude Sonnet 5.6的系统卡，详细介绍了新版本的特性和改进。"
       },
       "publishedAt": "2026-12-21T19:20:53.000Z",
       "date": "2026-12-21",
@@ -1867,10 +2253,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章提供了有价值的技术信息，适合AI/Agent领域的读者。",
-      "hotScore": 465.6,
+      "hotScore": 184.8,
       "metrics": {
-        "stars": 157,
-        "comments": 77,
+        "stars": 85,
+        "comments": 23,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1963,10 +2349,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容具有技术深度，探讨了AI代理的实际应用和问题，非标题党。",
-      "hotScore": 255.6,
+      "hotScore": 262.8,
       "metrics": {
         "stars": 21,
-        "comments": 50,
+        "comments": 52,
         "favorites": 21
       },
       "archivedAt": null,
@@ -2063,11 +2449,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI代理和物联网相关，非标题党。",
-      "hotScore": 252,
+      "hotScore": 270,
       "metrics": {
-        "stars": 37,
-        "comments": 33,
-        "favorites": 37
+        "stars": 38,
+        "comments": 37,
+        "favorites": 38
       },
       "archivedAt": null,
       "archivedReason": null
@@ -2131,10 +2517,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与职业发展相关，且提供了实用的见解。",
-      "hotScore": 190.8,
+      "hotScore": 198,
       "metrics": {
         "stars": 20,
-        "comments": 33,
+        "comments": 35,
         "favorites": 20
       },
       "archivedAt": null,
@@ -2323,11 +2709,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度，探讨了AI领域的重要决策，与AI技术相关，非标题党。",
-      "hotScore": 324,
+      "hotScore": 352.8,
       "metrics": {
-        "stars": 51,
-        "comments": 39,
-        "favorites": 51
+        "stars": 54,
+        "comments": 44,
+        "favorites": 54
       },
       "archivedAt": null,
       "archivedReason": null
@@ -2357,11 +2743,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且深入，适合AI技术爱好者，非标题党。",
-      "hotScore": 136.8,
+      "hotScore": 140.4,
       "metrics": {
-        "stars": 27,
+        "stars": 28,
         "comments": 11,
-        "favorites": 27
+        "favorites": 28
       },
       "archivedAt": null,
       "archivedReason": null

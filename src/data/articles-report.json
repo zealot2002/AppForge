@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-12-23T18:45:03.611Z",
-  "exportedAt": "2026-12-23T18:46:51.609Z",
+  "runAt": "2026-12-24T05:09:19.788Z",
+  "exportedAt": "2026-12-24T05:10:59.984Z",
   "sources": {
     "devto": 19,
-    "hackernews": 23
+    "hackernews": 22
   },
   "sync": {
-    "inserted": 18,
+    "inserted": 12,
     "updated": 0,
-    "skipped_archived": 2,
+    "skipped_archived": 3,
     "skipped_stale": 0,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 22
+    "skipped_published": 26
   },
   "funnel": {
-    "candidates": 42,
-    "evaluated": 42,
+    "candidates": 41,
+    "evaluated": 41,
     "hardFiltered": null,
-    "llmJudged": 18,
-    "published": 558,
-    "publishedThisRun": 16,
-    "rejected": 2,
+    "llmJudged": 12,
+    "published": 570,
+    "publishedThisRun": 12,
+    "rejected": 0,
     "rejectedTotal": 246,
-    "passRate": 38.1,
+    "passRate": 29.3,
     "skipped": 0,
     "errors": 0
   },
@@ -141,149 +141,209 @@
   },
   "published": [
     {
-      "id": "hn-51022703",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "id": "hn-50999769",
+      "title": "We are entering the software singularity",
       "score": 85,
-      "reason": "文章讨论了 AI 模型的重大更新，具有技术深度和实用价值。",
+      "reason": "文章内容有深度，与AI技术相关，且具有原创性。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51017768",
-      "title": "The bitter lesson is still upon us",
+      "id": "hn-51026332",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "score": 85,
-      "reason": "文章内容有深度，与AI技术相关，且具有实用价值。",
+      "reason": "文章具有深度，提供有价值的分析，与 AI 技术相关，非标题党。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51019176",
-      "title": "Moonshot Kimi 3.2 Flash",
+      "id": "hn-51032133",
+      "title": "A sonnet for another machine",
       "score": 85,
-      "reason": "文章内容专业且实用，适合AI开发者，非标题党。",
+      "reason": "文章具有深度，探讨了AI行为研究，与AI技术策展人领域相关。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51023701",
-      "title": "GLM-5.4 Weights Released",
+      "id": "hn-51019266",
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
       "score": 85,
-      "reason": "内容与AI技术相关，具有深度和实用价值。",
+      "reason": "文章具有技术深度，与 AI 代理系统相关，非标题党且内容有价值。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51018472",
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "id": "hn-51030851",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "score": 85,
-      "reason": "文章内容与iOS虚拟化技术紧密相关，具有技术深度和实用价值。",
-      "source": "hackernews",
-      "category": "ios"
-    },
-    {
-      "id": "hn-51022963",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "score": 85,
-      "reason": "技术深度高，与AI领域相关，具有实用价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5342748",
-      "title": "The ICO says a rubber stamp is not a human in the loop",
-      "score": 85,
-      "reason": "文章内容有深度，与AI技术相关，且提供了有价值的见解。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-51019090",
-      "title": "Happy Birthday, London Underground",
-      "score": 85,
-      "reason": "文章有深度，与AI技术相关，非标题党。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-51016173",
-      "title": "A woman who mapped the moon",
-      "score": 85,
-      "reason": "文章具有深度，讲述真实的职业故事，与科技和职业发展相关。",
-      "source": "hackernews",
-      "category": "career"
-    },
-    {
-      "id": "hn-51019239",
-      "title": "Targeted model compression leads to compute multipliers",
-      "score": 85,
-      "reason": "文章内容深度高，与AI技术相关，具有实用价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-51001215",
-      "title": "C Appreciation: Curl",
-      "score": 85,
-      "reason": "文章内容专业且有深度，适合目标读者群体。",
+      "reason": "文章内容专业且有深度，适合移动开发者参考。",
       "source": "hackernews",
       "category": "android"
     },
     {
-      "id": "hn-51022452",
-      "title": "Making sense of Anthropic's crypto dump",
+      "id": "hn-51028083",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "score": 85,
-      "reason": "文章具有深度和技术价值，与AI领域紧密相关，非标题党内容。",
+      "reason": "文章内容专业且有深度，适合 AI Agent 领域的读者。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5178880",
-      "title": "Can a Policy Rewrite Keep Every Number and Still Change Who May Book?",
+      "id": "hn-51026488",
+      "title": "What happened to SkyMall's IP addresses?",
       "score": 85,
-      "reason": "文章内容深度高，与AI技术相关，具有实用价值。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-51004801",
-      "title": "WebAssembly components define a canonical ABI for cross-language values",
-      "score": 85,
-      "reason": "文章内容深度高，与AI/Agent技术领域相关，具有实用价值。",
+      "reason": "文章具有技术深度，提供了有价值的分析，适合目标读者群体。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5349630",
-      "title": "The Best Developers Are Not the Ones Who Write the Most Code",
+      "id": "hn-51029680",
+      "title": "The Tragedy of WebRTC",
       "score": 85,
-      "reason": "文章内容有深度，与职业发展相关，非标题党。",
-      "source": "devto",
-      "category": "career"
+      "reason": "内容深度高，与移动开发相关，非标题党",
+      "source": "hackernews",
+      "category": "android"
     },
     {
-      "id": "devto-4978327",
-      "title": "Your Agent Gets Dumber at a Specific Turn. Here's How to Find It.",
+      "id": "hn-51028620",
+      "title": "Perplexity for Engineering",
       "score": 85,
-      "reason": "文章内容有深度，与AI技术相关，提供实用价值。",
+      "reason": "文章内容专业且有深度，适合AI和工程领域的读者。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-51010247",
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "score": 85,
+      "reason": "文章具有深度，回顾了移动开发历史，对开发者有参考价值。",
+      "source": "hackernews",
+      "category": "android"
+    },
+    {
+      "id": "devto-5353164",
+      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
+      "score": 85,
+      "reason": "文章具有原创性和技术深度，提供了实用的开发工具信息。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5345774",
+      "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship",
+      "score": 85,
+      "reason": "文章内容深度高，与AI技术相关，非标题党，适合收录。",
       "source": "devto",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-51023153",
-      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "method": "llm"
-    },
-    {
       "id": "devto-5343216",
       "title": "We Bought a Rocket Engine & Bolted it to a Horse Carriage",
       "score": 65,
       "reason": "分数 65 < 75",
       "source": "devto",
+      "url": "https://dev.to/debashish_ghosal/we-bought-a-rocket-engine-bolted-it-to-a-horse-carriage-3aei",
+      "method": "llm"
+    },
+    {
+      "id": "hn-51023153",
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://yle.fi/a/74-20263893",
+      "method": "llm"
+    },
+    {
+      "id": "hn-51000559",
+      "title": "Bike Around NYC",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://bikenyc.netlify.app/",
+      "method": "llm"
+    },
+    {
+      "id": "devto-5338616",
+      "title": "What's one thing you're figuring out this week? #02",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "devto",
+      "url": "https://dev.to/startupcafe/whats-one-thing-youre-figuring-out-this-week-02-1mej",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50997263",
+      "title": "macOS Golden Gate 27.3.1 Released",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://support.apple.com/en-us/150285",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50994725",
+      "title": "Claude sabotaged latest Strata release?",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50984921",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50983734",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "method": "llm"
+    },
+    {
+      "id": "devto-5318546",
+      "title": "What's the biggest project you've ever built based on Lines of Code (LOC)?",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "devto",
+      "url": "https://dev.to/akhourianmolkumar/whats-the-biggest-project-youve-ever-built-based-on-lines-of-code-loc-2mii",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50928555",
+      "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+      "score": 20,
+      "reason": "分数 20 < 75",
+      "source": "hackernews",
+      "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50965083",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "method": "llm"
+    },
+    {
+      "id": "hn-50934614",
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "score": 20,
+      "reason": "分数 20 < 75",
+      "source": "hackernews",
+      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
       "method": "llm"
     }
   ]
