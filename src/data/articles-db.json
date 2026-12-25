@@ -1,7 +1,217 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-24T18:25:47.937Z",
+  "exportedAt": "2026-12-25T04:57:07.888Z",
   "articles": [
+    {
+      "id": "hn-51043296",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "amazon",
+        "employment",
+        "health-safety",
+        "labor-laws",
+        "pregnant-workers"
+      ],
+      "title": {
+        "zh": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+        "en": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation"
+      },
+      "summary": {
+        "zh": "亚马逊被指控违反法律，要求怀孕员工进行重体力劳动。",
+        "en": "Amazon is accused of violating laws by requiring pregnant employees to perform heavy labor."
+      },
+      "publishedAt": "2026-12-24T21:58:46.000Z",
+      "date": "2026-12-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章涉及职业健康与安全，具有深度和实用价值。",
+      "hotScore": 516,
+      "metrics": {
+        "stars": 226,
+        "comments": 68,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51043148",
+      "url": "https://calif.io/research/airdrop",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "airdrop",
+        "apple",
+        "bug",
+        "security",
+        "tls"
+      ],
+      "title": {
+        "zh": "从TLS漏洞实现全自动0点击AirDrop攻击链",
+        "en": "A full 0-click AirDrop chain from a TLS bug"
+      },
+      "summary": {
+        "zh": "本文深入探讨了通过TLS漏洞实现的全自动0点击AirDrop攻击链，展示了iOS系统安全性的潜在风险。",
+        "en": "This article delves into a full 0-click AirDrop attack chain exploiting a TLS vulnerability, highlighting potential security risks in iOS systems."
+      },
+      "publishedAt": "2026-12-24T21:42:31.000Z",
+      "date": "2026-12-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 92,
+      "aiReason": "文章内容专业且具有深度，对iOS安全领域有重要参考价值。",
+      "hotScore": 490.8,
+      "metrics": {
+        "stars": 208,
+        "comments": 67,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51042083",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-music",
+        "codex",
+        "midi",
+        "music-composition",
+        "notation",
+        "openai"
+      ],
+      "title": {
+        "zh": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
+      },
+      "summary": {
+        "zh": "OpenAI Codex 已停止通过 MIDI、乐谱和代码创作原创音乐。",
+        "en": "OpenAI Codex has stopped composing original music via MIDI, notation, and code."
+      },
+      "publishedAt": "2026-12-24T20:02:13.000Z",
+      "date": "2026-12-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章涉及 AI 技术的深度更新，具有技术深度和时效性。",
+      "hotScore": 1298.4,
+      "metrics": {
+        "stars": 470,
+        "comments": 204,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51041036",
+      "url": "https://github.com/margelo/nitro-ui",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "cross-platform",
+        "mobile-app",
+        "native",
+        "react",
+        "typescript"
+      ],
+      "title": {
+        "zh": "NitroUI builds native iOS and Android apps with React and TypeScript",
+        "en": "NitroUI builds native iOS and Android apps with React and TypeScript"
+      },
+      "summary": {
+        "zh": "NitroUI 是一个使用 React 和 TypeScript 构建原生 iOS 和 Android 应用的框架。",
+        "en": "NitroUI is a framework for building native iOS and Android apps using React and TypeScript."
+      },
+      "publishedAt": "2026-12-24T18:29:22.000Z",
+      "date": "2026-12-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与移动开发高度相关，技术深度高，实用性强。",
+      "hotScore": 198,
+      "metrics": {
+        "stars": 54,
+        "comments": 37,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51040683",
+      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+      "source": "hackernews",
+      "category": "ios",
+      "tags": [
+        "app-store",
+        "digital-marketing",
+        "ios-dev",
+        "software-economics"
+      ],
+      "title": {
+        "zh": "The App Store and the end of software scarcity",
+        "en": "The App Store and the end of software scarcity"
+      },
+      "summary": {
+        "zh": "文章探讨了应用商店如何改变了软件的稀缺性，分析了其对开发者的影响。",
+        "en": "The article discusses how the app store has changed software scarcity and its impact on developers."
+      },
+      "publishedAt": "2026-12-24T17:56:56.000Z",
+      "date": "2026-12-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，探讨了应用商店对软件经济的影响，适合移动开发者阅读。",
+      "hotScore": 458.4,
+      "metrics": {
+        "stars": 100,
+        "comments": 94,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-4995663",
+      "url": "https://dev.to/debashish_ghosal/the-model-worked-the-shell-pretending-to-be-a-human-didnt-1c4g",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "conversational-agents",
+        "innovation",
+        "natural-language-processing",
+        "technology"
+      ],
+      "title": {
+        "zh": "模型有效。假装是人类的外壳没有。",
+        "en": "The Model Worked. The Shell Pretending to Be a Human Didn't."
+      },
+      "summary": {
+        "zh": "这篇文章探讨了人工智能模型在实际应用中的表现，以及外壳如何影响用户体验。",
+        "en": "This article discusses the performance of AI models in real-world applications and how shells impact user experience."
+      },
+      "publishedAt": "2026-12-24T16:00:00Z",
+      "date": "2026-12-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI技术相关，且具有实用价值。",
+      "hotScore": 111.6,
+      "metrics": {
+        "stars": 25,
+        "comments": 6,
+        "favorites": 25
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-51036911",
       "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
@@ -79,8 +289,6 @@
       "source": "devto",
       "category": "side-hustle",
       "tags": [
-        "build-story",
-        "file-locker",
         "programming",
         "python",
         "security"
@@ -91,7 +299,7 @@
       },
       "summary": {
         "zh": "作者分享了一个用Python制作的文件锁器的开发过程，解决了几个棘手的问题。",
-        "en": "The author shares the development process of a Python file locker that solved several stubborn problems."
+        "en": "☕ Pull up a chair. This is a build story: one app, a few stubborn problems and the code that solved..."
       },
       "publishedAt": "2026-12-24T11:49:05Z",
       "date": "2026-12-24",
@@ -99,10 +307,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，非标题党，适合收录",
-      "hotScore": 147.6,
+      "hotScore": 154.8,
       "metrics": {
         "stars": 37,
-        "comments": 4,
+        "comments": 6,
         "favorites": 37
       },
       "archivedAt": null,
@@ -114,10 +322,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-models",
-        "deep-learning",
-        "nvidia",
-        "technology-trends"
+        "hackernews"
       ],
       "title": {
         "zh": "Jensen Huang says Nvidia will now be a frontier AI model company",
@@ -125,7 +330,7 @@
       },
       "summary": {
         "zh": "英伟达CEO黄仁勋表示，公司将转型为AI模型领域的先锋企业。",
-        "en": "Jensen Huang, CEO of Nvidia, states that the company will transition into a frontier AI model company."
+        "en": "英伟达CEO黄仁勋表示，公司将转型为AI模型领域的先锋企业。"
       },
       "publishedAt": "2026-12-24T11:33:09.000Z",
       "date": "2026-12-24",
@@ -133,10 +338,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容与AI技术深度相关，具有时效性和实用价值。",
-      "hotScore": 2808,
+      "hotScore": 3859.2,
       "metrics": {
-        "stars": 843,
-        "comments": 499,
+        "stars": 1134,
+        "comments": 694,
         "favorites": 0
       },
       "archivedAt": null,
@@ -148,11 +353,7 @@
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "api",
-        "homeassistant",
-        "iot",
-        "paywall",
-        "smartthings"
+        "hackernews"
       ],
       "title": {
         "zh": "三星将SmartThings API访问权限设置为付费墙",
@@ -160,7 +361,7 @@
       },
       "summary": {
         "zh": "三星将SmartThings API访问权限设置为付费墙，影响Home Assistant集成。",
-        "en": "Samsung restricts SmartThings API access to a paywall, affecting Home Assistant integrations."
+        "en": "三星将SmartThings API访问权限设置为付费墙，影响Home Assistant集成。"
       },
       "publishedAt": "2026-12-24T08:12:25.000Z",
       "date": "2026-12-24",
@@ -168,11 +369,45 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章讨论了三星对SmartThings API访问权限的付费墙政策，对Android开发者和IoT爱好者有实用价值。",
-      "hotScore": 603.6,
+      "hotScore": 690,
       "metrics": {
-        "stars": 242,
-        "comments": 87,
+        "stars": 275,
+        "comments": 100,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5355785",
+      "url": "https://dev.to/startupcafe/plan-act-judge-repair-a-loop-for-reliable-multi-agent-workflows-3aed",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-optimization",
+        "decision-making",
+        "multi-agent-systems",
+        "workflow-management"
+      ],
+      "title": {
+        "zh": "Plan, Act, Judge, Repair: A Loop for Reliable Multi-Agent Workflows",
+        "en": "Plan, Act, Judge, Repair: A Loop for Reliable Multi-Agent Workflows"
+      },
+      "summary": {
+        "zh": "本文探讨了如何通过Plan, Act, Judge, Repair循环来构建可靠的多人工作流程。",
+        "en": "This article explores how to build reliable multi-agent workflows using the Plan, Act, Judge, Repair loop."
+      },
+      "publishedAt": "2026-12-24T07:14:24Z",
+      "date": "2026-12-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI/Agent技术相关，具有实用价值。",
+      "hotScore": 86.4,
+      "metrics": {
+        "stars": 20,
+        "comments": 4,
+        "favorites": 20
       },
       "archivedAt": null,
       "archivedReason": null
@@ -183,10 +418,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "antitoolpoisoning",
-        "docker",
-        "localwriteagent",
-        "opencode"
+        "discuss",
+        "mcp",
+        "opensource",
+        "showdev"
       ],
       "title": {
         "zh": "LocalWriteAgent-MCP Part 2: Anti-Tool-Poisoning, Docker Self-Hosting, and Isolated OpenCode Tasks",
@@ -194,7 +429,7 @@
       },
       "summary": {
         "zh": "本文深入探讨了LocalWriteAgent-MCP的扩展功能，包括反工具中毒、Docker自托管和隔离的OpenCode任务。",
-        "en": "This article delves into the extended functionalities of LocalWriteAgent-MCP, including anti-tool-poisoning, Docker self-hosting, and isolated OpenCode tasks."
+        "en": "In Part 1, I shared LocalWriteAgent-MCP — a zero-knowledge bridge that lets claude.ai inspect and..."
       },
       "publishedAt": "2026-12-24T05:16:55Z",
       "date": "2026-12-24",
@@ -202,11 +437,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且具有深度，适合AI/Agent领域读者。",
-      "hotScore": 180,
+      "hotScore": 183.6,
       "metrics": {
         "stars": 34,
-        "comments": 16,
+        "comments": 17,
         "favorites": 34
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51032936",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "computing",
+        "history",
+        "ibm",
+        "mainframe",
+        "technology"
+      ],
+      "title": {
+        "zh": "The IBM mainframe: How it runs and why it survives (2023)",
+        "en": "The IBM mainframe: How it runs and why it survives (2023)"
+      },
+      "summary": {
+        "zh": "本文深入探讨了IBM大型机的运行原理及其在当今技术环境中的生存原因，适合对计算机历史和职业发展感兴趣的人阅读。",
+        "en": "This article delves into the operation principles of IBM mainframes and their survival in today's technological landscape, suitable for those interested in computer history and career development."
+      },
+      "publishedAt": "2026-12-24T03:58:11.000Z",
+      "date": "2026-12-24",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与职业发展相关，适合专业读者。",
+      "hotScore": 396,
+      "metrics": {
+        "stars": 141,
+        "comments": 63,
+        "favorites": 0
       },
       "archivedAt": null,
       "archivedReason": null
@@ -233,10 +503,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度，探讨了AI行为研究，与AI技术策展人领域相关。",
-      "hotScore": 2100,
+      "hotScore": 2220,
       "metrics": {
-        "stars": 430,
-        "comments": 440,
+        "stars": 446,
+        "comments": 468,
         "favorites": 0
       },
       "archivedAt": null,
@@ -267,11 +537,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI技术相关，非标题党，适合收录。",
-      "hotScore": 244.8,
+      "hotScore": 280.8,
       "metrics": {
-        "stars": 53,
-        "comments": 15,
-        "favorites": 53
+        "stars": 61,
+        "comments": 17,
+        "favorites": 61
       },
       "archivedAt": null,
       "archivedReason": null
@@ -301,11 +571,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有原创性和技术深度，提供了实用的开发工具信息。",
-      "hotScore": 266.4,
+      "hotScore": 291.6,
       "metrics": {
-        "stars": 59,
-        "comments": 15,
-        "favorites": 59
+        "stars": 65,
+        "comments": 16,
+        "favorites": 65
       },
       "archivedAt": null,
       "archivedReason": null
@@ -332,10 +602,45 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，适合移动开发者参考。",
-      "hotScore": 1201.2,
+      "hotScore": 1345.2,
       "metrics": {
-        "stars": 482,
-        "comments": 173,
+        "stars": 536,
+        "comments": 195,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51030842",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-theory",
+        "consciousness",
+        "deep-learning",
+        "neuroscience",
+        "philosophy"
+      ],
+      "title": {
+        "zh": "意识的难题不与任何事物相关",
+        "en": "The hard problem of consciousness doesn't correlate with anything"
+      },
+      "summary": {
+        "zh": "探讨意识的难题与相关性，文章深入分析哲学与神经科学。",
+        "en": "Explores the hard problem of consciousness and its lack of correlation, delving into philosophy and neuroscience."
+      },
+      "publishedAt": "2026-12-23T23:50:16.000Z",
+      "date": "2026-12-23",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI领域相关，非标题党。",
+      "hotScore": 1656,
+      "metrics": {
+        "stars": 216,
+        "comments": 388,
         "favorites": 0
       },
       "archivedAt": null,
@@ -363,10 +668,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "内容深度高，与移动开发相关，非标题党",
-      "hotScore": 436.8,
+      "hotScore": 462,
       "metrics": {
-        "stars": 160,
-        "comments": 68,
+        "stars": 163,
+        "comments": 74,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51028723",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "careerpath",
+        "diving",
+        "environment",
+        "infrastructure",
+        "mexico",
+        "publichealth"
+      ],
+      "title": {
+        "zh": "数十年清理墨西哥城下水道，无人愿意接替他",
+        "en": "For decades, he unclogged Mexico City's sewers. No one wants to replace him"
+      },
+      "summary": {
+        "zh": "一位潜水员数十年清理墨西哥城下水道，成为不可或缺的人物，但无人愿意接替他的工作。",
+        "en": "A diver who cleared Mexico City's sewers for decades becomes indispensable, yet no one wants to replace him."
+      },
+      "publishedAt": "2026-12-23T20:50:59.000Z",
+      "date": "2026-12-23",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章深入探讨职业奉献与挑战，具有深度和现实意义。",
+      "hotScore": 458.4,
+      "metrics": {
+        "stars": 151,
+        "comments": 77,
         "favorites": 0
       },
       "archivedAt": null,
@@ -425,10 +766,45 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，适合 AI Agent 领域的读者。",
-      "hotScore": 586.8,
+      "hotScore": 630,
       "metrics": {
-        "stars": 204,
-        "comments": 95,
+        "stars": 213,
+        "comments": 104,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51027595",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "activism",
+        "ai",
+        "open-source",
+        "policy",
+        "technology"
+      ],
+      "title": {
+        "zh": "Open-source AI backers are organizing for a Washington fight",
+        "en": "Open-source AI backers are organizing for a Washington fight"
+      },
+      "summary": {
+        "zh": "开源AI支持者在组织华盛顿的斗争，讨论开源AI的政策影响和行动。",
+        "en": "Open-source AI backers are organizing a fight in Washington to discuss the policy impacts and actions of open-source AI."
+      },
+      "publishedAt": "2026-12-23T19:17:45.000Z",
+      "date": "2026-12-23",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章讨论开源AI的重要议题，具有深度和时效性，非标题党。",
+      "hotScore": 3038.4,
+      "metrics": {
+        "stars": 1242,
+        "comments": 430,
         "favorites": 0
       },
       "archivedAt": null,
@@ -440,11 +816,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-agents",
-        "desktop-app",
+        "mcp",
         "openclaw",
-        "programming",
-        "video-editing"
+        "openclawchallenge",
+        "openshell"
       ],
       "title": {
         "zh": "我构建了一个智能视频编辑器，而未阅读代码",
@@ -452,7 +827,7 @@
       },
       "summary": {
         "zh": "作者在OpenClaw挑战赛第二回合中，开发了一个桌面视频编辑器，并展示了如何不阅读代码实现这一目标。",
-        "en": "The author submitted a desktop video editor for the OpenClaw Challenge: Round 2, demonstrating how to build it without reading the code."
+        "en": "This is a submission for the OpenClaw Challenge: Round 2.  I built a desktop video editor and used it..."
       },
       "publishedAt": "2026-12-23T18:31:00Z",
       "date": "2026-12-23",
@@ -460,11 +835,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI/Agent技术相关，非标题党，有价值",
-      "hotScore": 205.2,
+      "hotScore": 266.4,
       "metrics": {
-        "stars": 30,
-        "comments": 27,
-        "favorites": 30
+        "stars": 36,
+        "comments": 38,
+        "favorites": 36
       },
       "archivedAt": null,
       "archivedReason": null
@@ -491,10 +866,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度，提供了有价值的分析，适合目标读者群体。",
-      "hotScore": 458.4,
+      "hotScore": 465.6,
       "metrics": {
-        "stars": 184,
-        "comments": 66,
+        "stars": 187,
+        "comments": 67,
         "favorites": 0
       },
       "archivedAt": null,
@@ -522,10 +897,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度，提供有价值的分析，与 AI 技术相关，非标题党。",
-      "hotScore": 1408.8,
+      "hotScore": 1452,
       "metrics": {
-        "stars": 481,
-        "comments": 231,
+        "stars": 487,
+        "comments": 241,
         "favorites": 0
       },
       "archivedAt": null,
@@ -601,15 +976,50 @@
       "archivedReason": null
     },
     {
+      "id": "hn-51023662",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-detection",
+        "android",
+        "developer-tool",
+        "false-positives",
+        "pangram"
+      ],
+      "title": {
+        "zh": "花费三个月调查Pangram的误报问题",
+        "en": "I spent three months investigating Pangram's false positives"
+      },
+      "summary": {
+        "zh": "作者花费三个月时间调查Pangram的误报问题，并尝试构建自己的AI检测器。",
+        "en": "The author spent three months investigating Pangram's false positives and attempted to build their own AI detector."
+      },
+      "publishedAt": "2026-12-23T14:39:11.000Z",
+      "date": "2026-12-23",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，与AI技术相关，且提供了实用价值。",
+      "hotScore": 378,
+      "metrics": {
+        "stars": 126,
+        "comments": 63,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "devto-5220621",
       "url": "https://dev.to/gde/why-jsonstringifytool-can-print-for-a-working-webmcp-tool-283e",
       "source": "devto",
       "category": "ai-agent",
       "tags": [
+        "ai",
         "debugging",
         "javascript",
-        "tool",
-        "webmcp"
+        "webdev"
       ],
       "title": {
         "zh": "为什么 JSON.stringify(tool) 会打印 {} 对于一个正常工作的 WebMCP 工具",
@@ -617,7 +1027,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了为什么 JSON.stringify(tool) 可能会打印出 {}，即使工具正常工作。",
-        "en": "This article explores why JSON.stringify(tool) might print {} even if the tool is working properly."
+        "en": "You can have a tool with a perfectly readable name and still get this pair of results:    tool.name  ..."
       },
       "publishedAt": "2026-12-23T14:20:00Z",
       "date": "2026-12-23",
@@ -625,11 +1035,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，对 AI/Agent 技术有实际帮助，非标题党。",
-      "hotScore": 126,
+      "hotScore": 129.6,
       "metrics": {
-        "stars": 21,
+        "stars": 22,
         "comments": 14,
-        "favorites": 21
+        "favorites": 22
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1008,11 +1418,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "community",
-        "crowdsourcing",
-        "handwriting-recognition",
-        "machine-learning"
+        "hackernews"
       ],
       "title": {
         "zh": "Community Sans: an average of crowdsourced handwriting",
@@ -1020,7 +1426,7 @@
       },
       "summary": {
         "zh": "本文探讨了如何通过社区协作的方式平均化手写识别数据，提高识别准确率。",
-        "en": "This article explores how to average crowdsourced handwriting data to improve recognition accuracy through community collaboration."
+        "en": "本文探讨了如何通过社区协作的方式平均化手写识别数据，提高识别准确率。"
       },
       "publishedAt": "2026-12-23T01:25:21.000Z",
       "date": "2026-12-23",
@@ -1028,10 +1434,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度，与AI技术相关，且内容原创，适合收录。",
-      "hotScore": 128.4,
+      "hotScore": 177.6,
       "metrics": {
-        "stars": 74,
-        "comments": 11,
+        "stars": 97,
+        "comments": 17,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1128,11 +1534,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，且提供了有价值的见解。",
-      "hotScore": 320.4,
+      "hotScore": 406.8,
       "metrics": {
-        "stars": 50,
-        "comments": 39,
-        "favorites": 50
+        "stars": 51,
+        "comments": 62,
+        "favorites": 51
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1174,11 +1580,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "algorithm",
-        "dot product",
-        "llm",
-        "machine learning",
-        "performance optimization"
+        "hackernews"
       ],
       "title": {
         "zh": "Ugly (but fast) dot product",
@@ -1186,7 +1588,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了如何实现一个快速但不太美观的点积乘法算法，对机器学习和高性能计算有实用价值。",
-        "en": "This article explores how to implement a fast but not pretty dot product algorithm, which has practical value for machine learning and high-performance computing."
+        "en": "这篇文章探讨了如何实现一个快速但不太美观的点积乘法算法，对机器学习和高性能计算有实用价值。"
       },
       "publishedAt": "2026-12-22T21:57:43.000Z",
       "date": "2026-12-22",
@@ -1194,10 +1596,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，对AI领域有实用价值，非标题党。",
-      "hotScore": 264,
+      "hotScore": 302.4,
       "metrics": {
-        "stars": 109,
-        "comments": 37,
+        "stars": 123,
+        "comments": 43,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1368,11 +1770,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "innovation",
-        "interaction-model",
-        "technology",
-        "user-experience"
+        "hackernews"
       ],
       "title": {
         "zh": "New Inkling Interaction Model",
@@ -1380,7 +1778,7 @@
       },
       "summary": {
         "zh": "介绍了一种新的Inkling交互模型，可能对AI领域有启发。",
-        "en": "Introduces a new Inkling interaction model, potentially inspiring the AI field."
+        "en": "介绍了一种新的Inkling交互模型，可能对AI领域有启发。"
       },
       "publishedAt": "2026-12-22T19:03:56.000Z",
       "date": "2026-12-22",
@@ -1388,10 +1786,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章标题清晰，内容可能具有技术深度，但摘要缺失，互动数据一般。",
-      "hotScore": 339.6,
+      "hotScore": 432,
       "metrics": {
-        "stars": 181,
-        "comments": 34,
+        "stars": 228,
+        "comments": 44,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1455,10 +1853,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度，回顾了移动开发历史，对开发者有参考价值。",
-      "hotScore": 993.6,
+      "hotScore": 1101.6,
       "metrics": {
-        "stars": 273,
-        "comments": 185,
+        "stars": 291,
+        "comments": 209,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1489,11 +1887,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI代理技术相关，提供实用价值且非标题党。",
-      "hotScore": 298.8,
+      "hotScore": 309.6,
       "metrics": {
-        "stars": 40,
-        "comments": 43,
-        "favorites": 40
+        "stars": 42,
+        "comments": 44,
+        "favorites": 42
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51010047",
+      "url": "https://news.uga.edu/glowing-deer/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "bioluminescence",
+        "nature",
+        "photoluminescence",
+        "research",
+        "science"
+      ],
+      "title": {
+        "zh": "白尾鹿在紫外光下发光，产生光致发光",
+        "en": "White-tailed deer glow under UV light, generating photoluminescence"
+      },
+      "summary": {
+        "zh": "白尾鹿在紫外光下发光，产生光致发光现象。",
+        "en": "White-tailed deer glow under UV light, generating photoluminescence."
+      },
+      "publishedAt": "2026-12-22T17:27:32.000Z",
+      "date": "2026-12-22",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章具有科学深度，与AI技术相关，但与移动开发无关，适合AI领域策展。",
+      "hotScore": 123.6,
+      "metrics": {
+        "stars": 55,
+        "comments": 16,
+        "favorites": 0
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1586,10 +2019,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与 AI 技术紧密相关，适合 AI 爱好者阅读。",
-      "hotScore": 3097.2,
+      "hotScore": 3105.6,
       "metrics": {
-        "stars": 1582,
-        "comments": 333,
+        "stars": 1583,
+        "comments": 335,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1690,10 +2123,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI技术相关，具有实用价值。",
-      "hotScore": 266.4,
+      "hotScore": 270,
       "metrics": {
         "stars": 27,
-        "comments": 47,
+        "comments": 48,
         "favorites": 27
       },
       "archivedAt": null,
@@ -1724,10 +2157,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度和实用价值，适合移动开发与AI技术爱好者。",
-      "hotScore": 187.2,
+      "hotScore": 190.8,
       "metrics": {
         "stars": 29,
-        "comments": 23,
+        "comments": 24,
         "favorites": 29
       },
       "archivedAt": null,
@@ -1854,11 +2287,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度，探讨了AI代理的安全风险和实际应用场景。",
-      "hotScore": 630,
+      "hotScore": 680.4,
       "metrics": {
-        "stars": 68,
-        "comments": 107,
-        "favorites": 68
+        "stars": 77,
+        "comments": 112,
+        "favorites": 77
       },
       "archivedAt": null,
       "archivedReason": null
@@ -2089,11 +2522,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，探讨了AI在不同开发模式下的影响，符合高质量标准。",
-      "hotScore": 493.2,
+      "hotScore": 507.6,
       "metrics": {
-        "stars": 86,
-        "comments": 51,
-        "favorites": 86
+        "stars": 87,
+        "comments": 54,
+        "favorites": 87
       },
       "archivedAt": null,
       "archivedReason": null
@@ -2120,10 +2553,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度，与AI/Agent相关，且提供了实用价值。",
-      "hotScore": 3974.4,
+      "hotScore": 3996,
       "metrics": {
-        "stars": 1746,
-        "comments": 522,
+        "stars": 1761,
+        "comments": 523,
         "favorites": 0
       },
       "archivedAt": null,
@@ -2220,10 +2653,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，适合目标读者群体。",
-      "hotScore": 418.8,
+      "hotScore": 428.4,
       "metrics": {
-        "stars": 181,
-        "comments": 56,
+        "stars": 186,
+        "comments": 57,
         "favorites": 0
       },
       "archivedAt": null,
@@ -2348,10 +2781,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，且具有原创性。",
-      "hotScore": 5479.2,
+      "hotScore": 5845.2,
       "metrics": {
-        "stars": 861,
-        "comments": 1235,
+        "stars": 896,
+        "comments": 1325,
         "favorites": 0
       },
       "archivedAt": null,
@@ -2472,10 +2905,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度，与AI领域紧密相关，适合收录。",
-      "hotScore": 6360,
+      "hotScore": 6410.4,
       "metrics": {
-        "stars": 2897,
-        "comments": 801,
+        "stars": 2906,
+        "comments": 812,
         "favorites": 0
       },
       "archivedAt": null,
