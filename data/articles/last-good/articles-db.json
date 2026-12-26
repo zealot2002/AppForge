@@ -1,7 +1,394 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-25T18:27:11.822Z",
+  "exportedAt": "2026-12-26T04:54:17.957Z",
   "articles": [
+    {
+      "id": "hn-51056347",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-model",
+        "claude",
+        "comparison",
+        "intelligence",
+        "sonnet"
+      ],
+      "title": {
+        "zh": "Claude Opus 5.6 在人工智能分析指数中排名第一",
+        "en": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index"
+      },
+      "summary": {
+        "zh": "Claude Opus 5.6 在人工智能分析指数中排名第一，与 Sonnet 5.6 进行了比较。",
+        "en": "Claude Opus 5.6 ranks #1 on the Artificial Analysis Intelligence Index, compared with Sonnet 5.6."
+      },
+      "publishedAt": "2026-12-26T01:55:21.000Z",
+      "date": "2026-12-26",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与 AI 模型比较相关，具有技术深度和时效性。",
+      "hotScore": 412.8,
+      "metrics": {
+        "stars": 77,
+        "comments": 89,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51055600",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "bash",
+        "coding",
+        "scripting"
+      ],
+      "title": {
+        "zh": "Bash is the only tool a coding agent needs",
+        "en": "Bash is the only tool a coding agent needs"
+      },
+      "summary": {
+        "zh": "文章探讨了Bash脚本在AI编码代理中的重要性，认为它是唯一需要的工具。",
+        "en": "The article discusses the importance of Bash scripting in coding agents, suggesting it's the only tool needed."
+      },
+      "publishedAt": "2026-12-26T00:25:10.000Z",
+      "date": "2026-12-26",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容有深度，与AI代理技术相关，但互动数据较低，可能需要进一步验证其时效性和实用性。",
+      "hotScore": 405.6,
+      "metrics": {
+        "stars": 89,
+        "comments": 83,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51054983",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-safety",
+        "deep-learning",
+        "llms",
+        "machine-learning",
+        "neural-networks"
+      ],
+      "title": {
+        "zh": "LLMs中的恶意吸引态",
+        "en": "Evil Attractor States in LLMs"
+      },
+      "summary": {
+        "zh": "探讨大型语言模型中存在的恶意吸引态，分析其对AI安全的影响。",
+        "en": "Discusses the existence of evil attractor states in large language models and their impact on AI safety."
+      },
+      "publishedAt": "2026-12-25T23:17:07.000Z",
+      "date": "2026-12-25",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章深入探讨AI安全领域的技术问题，具有高原创性和实用价值。",
+      "hotScore": 499.2,
+      "metrics": {
+        "stars": 143,
+        "comments": 91,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51053511",
+      "url": "https://github.com/daedlock/hyperbox",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "cross-platform",
+        "email-client",
+        "hyperbox",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "title": {
+        "zh": "Daedlock/hyperbox: 超快速邮件客户端。Linux, macOS 和 Windows",
+        "en": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
+      },
+      "summary": {
+        "zh": "Daedlock/hyperbox 是一款超快速、跨平台的邮件客户端，支持 Linux、macOS 和 Windows 系统。",
+        "en": "Daedlock/hyperbox is a hyper-fast, cross-platform email client supporting Linux, macOS, and Windows."
+      },
+      "publishedAt": "2026-12-25T20:26:59.000Z",
+      "date": "2026-12-25",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章标题清晰，内容与移动开发相关，技术深度高，实用性强。",
+      "hotScore": 442.8,
+      "metrics": {
+        "stars": 144,
+        "comments": 75,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51053188",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-guardrails",
+        "anthropic",
+        "llm",
+        "opus",
+        "technology"
+      ],
+      "title": {
+        "zh": "Anthropic 员工确认 Opus 5.6 的规则和护栏担忧",
+        "en": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails"
+      },
+      "summary": {
+        "zh": "Anthropic 员工确认 Opus 5.6 对规则和护栏的担忧。",
+        "en": "An Anthropic employee confirms Opus 5.6's concerns about rules and guardrails."
+      },
+      "publishedAt": "2026-12-25T19:58:31.000Z",
+      "date": "2026-12-25",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章涉及 AI 技术的深度讨论，有价值且非标题党。",
+      "hotScore": 897.6,
+      "metrics": {
+        "stars": 274,
+        "comments": 158,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51052794",
+      "url": "https://typesafe.ai/blog/jev-1-16",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "akka",
+        "jev",
+        "scala",
+        "scalac",
+        "typesafe"
+      ],
+      "title": {
+        "zh": "Jev 1.16",
+        "en": "Jev 1.16"
+      },
+      "summary": {
+        "zh": "Jev 1.16 版本发布，包含对 Scala 编译器和类型安全的改进。",
+        "en": "Jev 1.16 release includes improvements to the Scala compiler and type safety."
+      },
+      "publishedAt": "2026-12-25T19:15:02.000Z",
+      "date": "2026-12-25",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "技术深度高，与移动开发相关，但需进一步确认是否为标题党。",
+      "hotScore": 494.4,
+      "metrics": {
+        "stars": 154,
+        "comments": 86,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51052363",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "astronomy",
+        "iss",
+        "repair",
+        "space",
+        "technology"
+      ],
+      "title": {
+        "zh": "宇航员在圣诞夜进行空间行走以修复国际空间站",
+        "en": "Astronauts conduct Christmas Eve spacewalk to repair ISS"
+      },
+      "summary": {
+        "zh": "宇航员在圣诞夜进行太空行走以修复国际空间站。",
+        "en": "Astronauts conduct a spacewalk on Christmas Eve to repair the International Space Station."
+      },
+      "publishedAt": "2026-12-25T18:32:19.000Z",
+      "date": "2026-12-25",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与AI/Agent相关，具有技术深度和时效性。",
+      "hotScore": 223.2,
+      "metrics": {
+        "stars": 147,
+        "comments": 13,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51052017",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "innovation",
+        "programming-language",
+        "quantum-computing",
+        "technology"
+      ],
+      "title": {
+        "zh": "What makes a quantum programming language?",
+        "en": "What makes a quantum programming language?"
+      },
+      "summary": {
+        "zh": "本文探讨了量子编程语言的关键特性及其在人工智能领域的应用。",
+        "en": "This article explores the key characteristics of quantum programming languages and their applications in the field of artificial intelligence."
+      },
+      "publishedAt": "2026-12-25T17:59:16.000Z",
+      "date": "2026-12-25",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI技术相关，适合收录。",
+      "hotScore": 98.4,
+      "metrics": {
+        "stars": 52,
+        "comments": 10,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51051509",
+      "url": "https://github.com/ErikHellman/kiri/",
+      "source": "hackernews",
+      "category": "side-hustle",
+      "tags": [
+        "live-preview",
+        "macos",
+        "markdown",
+        "ssh",
+        "text-editor"
+      ],
+      "title": {
+        "zh": "Show HN: Kiri – macOS 文本编辑器 with SSH, GB 文件, and live Markdown preview",
+        "en": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview"
+      },
+      "summary": {
+        "zh": "Kiri 是一款 macOS 文本编辑器，集成了 SSH、GB 文件和实时 Markdown 预览功能。",
+        "en": "Kiri is a macOS text editor that integrates SSH, GB files, and live Markdown preview features."
+      },
+      "publishedAt": "2026-12-25T17:15:56.000Z",
+      "date": "2026-12-25",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容实用且技术深度较高，适合收录。",
+      "hotScore": 240,
+      "metrics": {
+        "stars": 56,
+        "comments": 48,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51051252",
+      "url": "https://rejigged.app/",
+      "source": "hackernews",
+      "category": "side-hustle",
+      "tags": [
+        "creativity",
+        "design",
+        "diy",
+        "lego",
+        "productivity"
+      ],
+      "title": {
+        "zh": "Show HN: Rejigged - New Designs from Technic sets you already own",
+        "en": "Show HN: Rejigged - New Designs from Technic sets you already own"
+      },
+      "summary": {
+        "zh": "Rejigged 是一个基于乐高Technic系列零件设计新模型的应用，帮助用户从现有零件中创造新设计。",
+        "en": "Rejigged is an app that helps users design new models using parts from existing Technic LEGO sets."
+      },
+      "publishedAt": "2026-12-25T16:49:28.000Z",
+      "date": "2026-12-25",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "原创性强，具有实用价值，适合创意爱好者。",
+      "hotScore": 171.6,
+      "metrics": {
+        "stars": 77,
+        "comments": 22,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-4978323",
+      "url": "https://dev.to/debashish_ghosal/i-trusted-my-agents-reasoning-trace-then-i-compared-it-to-the-tool-calls-4ec7",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "agent",
+        "ai",
+        "comparison",
+        "debugging",
+        "reasoning",
+        "tool-calls"
+      ],
+      "title": {
+        "zh": "我信任我的代理推理追踪。然后我将其与工具调用进行了比较。",
+        "en": "I Trusted My Agent's Reasoning Trace. Then I Compared It to the Tool Calls."
+      },
+      "summary": {
+        "zh": "作者分享了在展示智能代理的推理追踪时，如何通过对比工具调用发现潜在问题，强调了验证代理逻辑的重要性。",
+        "en": "The author shares how they discovered potential issues by comparing an agent's reasoning trace to tool calls while demonstrating the agent dashboard, emphasizing the importance of validating agent logic."
+      },
+      "publishedAt": "2026-12-25T16:00:00Z",
+      "date": "2026-12-25",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度，实用性强，与AI代理相关，非标题党。",
+      "hotScore": 122.4,
+      "metrics": {
+        "stars": 20,
+        "comments": 14,
+        "favorites": 20
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-51050669",
       "url": "https://docs.inference.coop/",
@@ -43,11 +430,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-development",
-        "developer-tools",
-        "future-tech",
-        "llm",
-        "remote-work"
+        "hackernews"
       ],
       "title": {
         "zh": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
@@ -55,7 +438,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了AI开发者如何利用大型语言模型（LLM）来提高工作效率，并分析了这种新型开发方式的潜在影响。",
-        "en": "This article explores how AI developers can leverage large language models (LLM) to enhance productivity and analyzes the potential impacts of this new development approach."
+        "en": "这篇文章探讨了AI开发者如何利用大型语言模型（LLM）来提高工作效率，并分析了这种新型开发方式的潜在影响。"
       },
       "publishedAt": "2026-12-25T14:59:14.000Z",
       "date": "2026-12-25",
@@ -63,10 +446,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI技术相关，具有实用价值且时效性强。",
-      "hotScore": 105.6,
+      "hotScore": 138,
       "metrics": {
-        "stars": 58,
-        "comments": 10,
+        "stars": 73,
+        "comments": 14,
         "favorites": 0
       },
       "archivedAt": null,
@@ -78,11 +461,10 @@
       "source": "devto",
       "category": "side-hustle",
       "tags": [
-        "animation",
-        "creativity",
-        "gaming",
-        "productivity",
-        "stop-motion"
+        "beginners",
+        "discuss",
+        "gamedev",
+        "programming"
       ],
       "title": {
         "zh": "The Third Cup: Stop-Motion All-Nighters vs. Chapter 3",
@@ -90,7 +472,7 @@
       },
       "summary": {
         "zh": "作者分享了自己通宵制作2.5D定格动画的经历，探讨了创作过程中的挑战与乐趣。",
-        "en": "The author shares their experience of pulling all-nighters to create a 2.5D stop-motion animation, exploring the challenges and joys of the creative process."
+        "en": "In one tab, I'm pulling all-nighters tuning a 2.5D stop-motion forest animation frame by frame. In..."
       },
       "publishedAt": "2026-12-25T14:17:06Z",
       "date": "2026-12-25",
@@ -98,11 +480,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，适合对创意工作和生产力感兴趣的开发者。",
-      "hotScore": 154.8,
+      "hotScore": 180,
       "metrics": {
-        "stars": 36,
-        "comments": 7,
-        "favorites": 36
+        "stars": 39,
+        "comments": 11,
+        "favorites": 39
       },
       "archivedAt": null,
       "archivedReason": null
@@ -113,10 +495,7 @@
       "source": "hackernews",
       "category": "career",
       "tags": [
-        "career-growth",
-        "developer",
-        "mindset",
-        "productivity"
+        "hackernews"
       ],
       "title": {
         "zh": "The Grug Brained Developer (2022)",
@@ -124,7 +503,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了开发者如何从原始本能中提升工作效率和职业成长。",
-        "en": "This article explores how developers can enhance productivity and career growth by understanding primal instincts."
+        "en": "这篇文章探讨了开发者如何从原始本能中提升工作效率和职业成长。"
       },
       "publishedAt": "2026-12-25T13:35:44.000Z",
       "date": "2026-12-25",
@@ -132,10 +511,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与职业发展相关，非标题党，但摘要缺失。",
-      "hotScore": 1005.6,
+      "hotScore": 1442.4,
       "metrics": {
-        "stars": 418,
-        "comments": 140,
+        "stars": 608,
+        "comments": 198,
         "favorites": 0
       },
       "archivedAt": null,
@@ -147,11 +526,7 @@
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "anssi",
-        "cybersecurity",
-        "france",
-        "nlp",
-        "online payments"
+        "hackernews"
       ],
       "title": {
         "zh": "法国暂停在线罚款支付，ANSSI 确认系统遭入侵",
@@ -159,7 +534,7 @@
       },
       "summary": {
         "zh": "法国因 ANSSI 确认网络支付系统被入侵而暂停在线罚款支付。",
-        "en": "France suspends online fine payments after ANSSI confirms a compromise in the system."
+        "en": "法国因 ANSSI 确认网络支付系统被入侵而暂停在线罚款支付。"
       },
       "publishedAt": "2026-12-25T12:52:34.000Z",
       "date": "2026-12-25",
@@ -167,10 +542,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章涉及移动支付安全，具有技术深度和时效性。",
-      "hotScore": 210,
+      "hotScore": 378,
       "metrics": {
-        "stars": 100,
-        "comments": 25,
+        "stars": 156,
+        "comments": 53,
         "favorites": 0
       },
       "archivedAt": null,
@@ -182,11 +557,7 @@
       "source": "hackernews",
       "category": "career",
       "tags": [
-        "bangladesh",
-        "epidemiology",
-        "health_care",
-        "policy",
-        "public_health"
+        "hackernews"
       ],
       "title": {
         "zh": "一系列失败导致麻疹疫情，孟加拉国超过1400名儿童死亡",
@@ -194,7 +565,7 @@
       },
       "summary": {
         "zh": "一系列失败导致孟加拉国麻疹疫情爆发，超过1400名儿童死亡。",
-        "en": "A series of failures led to a measles epidemic in Bangladesh, killing more than 1400 children."
+        "en": "一系列失败导致孟加拉国麻疹疫情爆发，超过1400名儿童死亡。"
       },
       "publishedAt": "2026-12-25T12:36:02.000Z",
       "date": "2026-12-25",
@@ -202,10 +573,45 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与公共卫生和职业发展相关，具有时效性和实用价值。",
-      "hotScore": 162,
+      "hotScore": 276,
       "metrics": {
-        "stars": 66,
-        "comments": 23,
+        "stars": 92,
+        "comments": 46,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51048822",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai performance",
+        "deep learning",
+        "perplexity",
+        "session optimization",
+        "tech blog"
+      ],
+      "title": {
+        "zh": "Perplexity如何提升会话速度",
+        "en": "How Perplexity made sessions faster"
+      },
+      "summary": {
+        "zh": "本文探讨了Perplexity如何通过优化会话处理提升了性能。",
+        "en": "This article explores how Perplexity optimized session handling to improve performance."
+      },
+      "publishedAt": "2026-12-25T12:30:48.000Z",
+      "date": "2026-12-25",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且具有技术深度，适合AI领域读者。",
+      "hotScore": 126,
+      "metrics": {
+        "stars": 51,
+        "comments": 18,
         "favorites": 0
       },
       "archivedAt": null,
@@ -217,10 +623,10 @@
       "source": "devto",
       "category": "android",
       "tags": [
-        "android",
-        "app-design",
-        "commenting-system",
-        "user-experience"
+        "agents",
+        "ai",
+        "discuss",
+        "llm"
       ],
       "title": {
         "zh": "回复评论现在变得很难 😖",
@@ -228,7 +634,7 @@
       },
       "summary": {
         "zh": "文章讨论了在Android应用中回复评论的体验如何变得更加困难，并分析了可能的原因和改进方法。",
-        "en": "The article discusses how replying to comments in Android apps has become more difficult and analyzes the potential reasons and improvement methods."
+        "en": "Previously, replying to a comment was just:   Read the comment Write the reply Press..."
       },
       "publishedAt": "2026-12-25T11:50:09Z",
       "date": "2026-12-25",
@@ -236,11 +642,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容与移动开发相关，具有技术深度和实用价值。",
-      "hotScore": 255.6,
+      "hotScore": 266.4,
       "metrics": {
-        "stars": 55,
-        "comments": 16,
-        "favorites": 55
+        "stars": 56,
+        "comments": 18,
+        "favorites": 56
       },
       "archivedAt": null,
       "archivedReason": null
@@ -251,11 +657,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-experiment",
-        "card-game",
-        "innovation",
-        "interview",
-        "tech-art"
+        "ai",
+        "discuss",
+        "gamedev",
+        "opensource"
       ],
       "title": {
         "zh": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
@@ -263,7 +668,7 @@
       },
       "summary": {
         "zh": "作者通过采访自己开发的扑克牌游戏，探讨AI实验与游戏设计的结合。",
-        "en": "The author explores the intersection of AI experimentation and game design by interviewing their developed card game."
+        "en": "Wishing you all a blessed Christmas! 🎄  I went to the trouble of over-explaining Singularity News..."
       },
       "publishedAt": "2026-12-25T11:38:04Z",
       "date": "2026-12-25",
@@ -271,11 +676,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI技术相关，具有原创性和实用价值。",
-      "hotScore": 194.4,
+      "hotScore": 201.6,
       "metrics": {
-        "stars": 43,
+        "stars": 45,
         "comments": 11,
-        "favorites": 43
+        "favorites": 45
       },
       "archivedAt": null,
       "archivedReason": null
@@ -286,11 +691,7 @@
       "source": "hackernews",
       "category": "side-hustle",
       "tags": [
-        "developer",
-        "gaming",
-        "hobby",
-        "open-source",
-        "pixel-art"
+        "hackernews"
       ],
       "title": {
         "zh": "Show HN: Open-source Pixel Art games harness",
@@ -298,7 +699,7 @@
       },
       "summary": {
         "zh": "一个开源像素艺术游戏引擎的展示，适合开发者探索和利用。",
-        "en": "Showcasing an open-source pixel art game engine suitable for developers to explore and utilize."
+        "en": "一个开源像素艺术游戏引擎的展示，适合开发者探索和利用。"
       },
       "publishedAt": "2026-12-25T11:34:31.000Z",
       "date": "2026-12-25",
@@ -306,10 +707,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "内容具有技术深度和实用价值，适合开发者参考。",
-      "hotScore": 231.6,
+      "hotScore": 283.2,
       "metrics": {
-        "stars": 61,
-        "comments": 44,
+        "stars": 80,
+        "comments": 52,
         "favorites": 0
       },
       "archivedAt": null,
@@ -321,11 +722,7 @@
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "app-security",
-        "data-breach",
-        "kfc",
-        "mobile-security",
-        "privacy"
+        "hackernews"
       ],
       "title": {
         "zh": "KFC Japan breach exposes up to 17.45M app accounts",
@@ -333,7 +730,7 @@
       },
       "summary": {
         "zh": "KFC Japan 的应用程序账户数据泄露事件，影响高达 17.45M 用户。",
-        "en": "A data breach at KFC Japan's app affects up to 17.45 million accounts."
+        "en": "KFC Japan 的应用程序账户数据泄露事件，影响高达 17.45M 用户。"
       },
       "publishedAt": "2026-12-25T11:12:12.000Z",
       "date": "2026-12-25",
@@ -341,11 +738,82 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章涉及移动应用安全，具有时效性和技术深度，非标题党。",
-      "hotScore": 620.4,
+      "hotScore": 898.8,
       "metrics": {
-        "stars": 187,
-        "comments": 110,
+        "stars": 242,
+        "comments": 169,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51048204",
+      "url": "https://github.com/D-Modem",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "bbs",
+        "github",
+        "hacking",
+        "software-modem",
+        "telecom",
+        "v.92"
+      ],
+      "title": {
+        "zh": "A V.92软件调制解调器，连接真实调制解调器，并涉及BBS",
+        "en": "A V.92 software modem that connects to real modems, plus the BBS"
+      },
+      "summary": {
+        "zh": "介绍一款可以在真实调制解调器上运行的V.92软件调制解调器，并涉及BBS系统的内容。",
+        "en": "Introduces a V.92 software modem that can run on real modems and involves BBS systems."
+      },
+      "publishedAt": "2026-12-25T10:52:14.000Z",
+      "date": "2026-12-25",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "内容具有技术深度，与AI/Agent相关，且非标题党。",
+      "hotScore": 118.8,
+      "metrics": {
+        "stars": 63,
+        "comments": 12,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5366765",
+      "url": "https://dev.to/necoz/show-dev-readme-common-sense-v140-claudeai-web-opencodejcode-installer-community-upgrades-4ic2",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "claud.ai",
+        "community-upgrades",
+        "installer",
+        "jcode",
+        "opencode"
+      ],
+      "title": {
+        "zh": "Show DEV: readme-common-sense v1.4.0 — Claude.ai Web, OpenCode/jcode Installer & Community Upgrades",
+        "en": "Show DEV: readme-common-sense v1.4.0 — Claude.ai Web, OpenCode/jcode Installer & Community Upgrades"
+      },
+      "summary": {
+        "zh": "文章介绍了Claude.ai Web插件的最新支持，包括通用安装器以及社区升级测试。",
+        "en": "The article introduces the latest support for Claude.ai Web plugins, including a universal installer and community upgrade testing."
+      },
+      "publishedAt": "2026-12-25T09:53:21Z",
+      "date": "2026-12-25",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且实用，与AI技术相关，具有较高的技术深度和实用价值。",
+      "hotScore": 162,
+      "metrics": {
+        "stars": 36,
+        "comments": 9,
+        "favorites": 36
       },
       "archivedAt": null,
       "archivedReason": null
@@ -356,10 +824,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "color-space",
-        "image-processing",
-        "new-technology"
+        "hackernews"
       ],
       "title": {
         "zh": "Evenlab, a new color space",
@@ -367,7 +832,7 @@
       },
       "summary": {
         "zh": "Evenlab 推出了一种新的色彩空间技术，文章可能涉及色彩空间在 AI 图像处理中的应用。",
-        "en": "Evenlab introduces a new color space technology, potentially involving its application in AI image processing."
+        "en": "Evenlab 推出了一种新的色彩空间技术，文章可能涉及色彩空间在 AI 图像处理中的应用。"
       },
       "publishedAt": "2026-12-25T05:54:30.000Z",
       "date": "2026-12-25",
@@ -375,10 +840,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章涉及新技术，有深度且与 AI 相关，但摘要缺失，互动数据一般。",
-      "hotScore": 268.8,
+      "hotScore": 302.4,
       "metrics": {
-        "stars": 104,
-        "comments": 40,
+        "stars": 126,
+        "comments": 42,
         "favorites": 0
       },
       "archivedAt": null,
@@ -425,11 +890,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "cybersecurity",
-        "data-security",
-        "incident",
-        "network-security",
-        "zerotier"
+        "hackernews"
       ],
       "title": {
         "zh": "Zerotier 数据安全事件",
@@ -437,7 +898,7 @@
       },
       "summary": {
         "zh": "Zerotier 发生了一起数据安全事件，文章详细描述了事件详情和应对措施。",
-        "en": "Zerotier experienced a data security incident, with the article detailing the event and response measures."
+        "en": "Zerotier 发生了一起数据安全事件，文章详细描述了事件详情和应对措施。"
       },
       "publishedAt": "2026-12-25T02:49:27.000Z",
       "date": "2026-12-25",
@@ -445,10 +906,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，对网络安全领域有实际参考价值。",
-      "hotScore": 458.4,
+      "hotScore": 513.6,
       "metrics": {
-        "stars": 181,
-        "comments": 67,
+        "stars": 194,
+        "comments": 78,
         "favorites": 0
       },
       "archivedAt": null,
@@ -511,10 +972,10 @@
       "curated": "ai",
       "aiScore": 92,
       "aiReason": "文章内容专业且具有深度，对iOS安全领域有重要参考价值。",
-      "hotScore": 949.2,
+      "hotScore": 1006.8,
       "metrics": {
-        "stars": 422,
-        "comments": 123,
+        "stars": 440,
+        "comments": 133,
         "favorites": 0
       },
       "archivedAt": null,
@@ -663,11 +1124,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "agent-architecture",
-        "ai-development",
-        "ai-interaction",
-        "development-process",
-        "specifications"
+        "agents",
+        "ai",
+        "productivity",
+        "programming"
       ],
       "title": {
         "zh": "AI Dev: Specs Don't Work",
@@ -675,7 +1135,7 @@
       },
       "summary": {
         "zh": "文章探讨了在AI开发中，规范和文档往往无法有效指导实际开发过程，作者分享了其在结构化开发流程中与AI代理的互动经验。",
-        "en": "The article discusses how specifications and documentation often fail to guide the actual development process in AI development, sharing the author's experience with AI agents in a structured development process."
+        "en": "TL;DR — My agents inhabit a fairly structured development process. I mostly interact with its..."
       },
       "publishedAt": "2026-12-24T16:12:22Z",
       "date": "2026-12-24",
@@ -683,10 +1143,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI开发领域紧密相关，非标题党。",
-      "hotScore": 180,
+      "hotScore": 183.6,
       "metrics": {
         "stars": 25,
-        "comments": 25,
+        "comments": 26,
         "favorites": 25
       },
       "archivedAt": null,
@@ -717,10 +1177,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，且具有实用价值。",
-      "hotScore": 133.2,
+      "hotScore": 165.6,
       "metrics": {
         "stars": 30,
-        "comments": 7,
+        "comments": 16,
         "favorites": 30
       },
       "archivedAt": null,
@@ -821,10 +1281,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，非标题党，适合收录",
-      "hotScore": 252,
+      "hotScore": 255.6,
       "metrics": {
         "stars": 48,
-        "comments": 22,
+        "comments": 23,
         "favorites": 48
       },
       "archivedAt": null,
@@ -951,10 +1411,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且具有深度，适合AI/Agent领域读者。",
-      "hotScore": 205.2,
+      "hotScore": 208.8,
       "metrics": {
         "stars": 39,
-        "comments": 18,
+        "comments": 19,
         "favorites": 39
       },
       "archivedAt": null,
@@ -1047,11 +1507,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI技术相关，非标题党，适合收录。",
-      "hotScore": 320.4,
+      "hotScore": 334.8,
       "metrics": {
-        "stars": 67,
-        "comments": 22,
-        "favorites": 67
+        "stars": 69,
+        "comments": 24,
+        "favorites": 69
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1081,11 +1541,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有原创性和技术深度，提供了实用的开发工具信息。",
-      "hotScore": 320.4,
+      "hotScore": 331.2,
       "metrics": {
-        "stars": 72,
-        "comments": 17,
-        "favorites": 72
+        "stars": 73,
+        "comments": 19,
+        "favorites": 73
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1298,10 +1758,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章讨论开源AI的重要议题，具有深度和时效性，非标题党。",
-      "hotScore": 4572,
+      "hotScore": 4771.2,
       "metrics": {
-        "stars": 1857,
-        "comments": 651,
+        "stars": 1906,
+        "comments": 690,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1332,11 +1792,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI/Agent技术相关，非标题党，有价值",
-      "hotScore": 363.6,
+      "hotScore": 388.8,
       "metrics": {
-        "stars": 55,
-        "comments": 46,
-        "favorites": 55
+        "stars": 59,
+        "comments": 49,
+        "favorites": 59
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1428,10 +1888,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，提供实用价值。",
-      "hotScore": 169.2,
+      "hotScore": 248.4,
       "metrics": {
         "stars": 33,
-        "comments": 14,
+        "comments": 36,
         "favorites": 33
       },
       "archivedAt": null,
@@ -2279,10 +2739,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章标题清晰，内容可能具有技术深度，但摘要缺失，互动数据一般。",
-      "hotScore": 462,
+      "hotScore": 475.2,
       "metrics": {
-        "stars": 247,
-        "comments": 46,
+        "stars": 255,
+        "comments": 47,
         "favorites": 0
       },
       "archivedAt": null,
