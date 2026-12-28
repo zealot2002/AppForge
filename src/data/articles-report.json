@@ -1,30 +1,29 @@
 {
   "version": 1,
-  "runAt": "2026-12-26T04:52:16.710Z",
-  "exportedAt": "2026-12-26T04:54:18.010Z",
+  "runAt": "2026-12-28T22:03:20.195Z",
+  "exportedAt": "2026-12-28T22:06:20.089Z",
   "sources": {
-    "devto": 17,
-    "hackernews": 23
+    "devto": 13,
+    "hackernews": 19
   },
   "sync": {
-    "inserted": 14,
+    "inserted": 30,
     "updated": 0,
-    "skipped_archived": 2,
-    "skipped_stale": 0,
+    "skipped_archived": 0,
+    "skipped_stale": 2,
     "would_insert": 0,
-    "would_update": 0,
-    "skipped_published": 24
+    "would_update": 0
   },
   "funnel": {
-    "candidates": 40,
-    "evaluated": 40,
+    "candidates": 32,
+    "evaluated": 32,
     "hardFiltered": null,
-    "llmJudged": 14,
-    "published": 625,
-    "publishedThisRun": 14,
-    "rejected": 0,
-    "rejectedTotal": 250,
-    "passRate": 35,
+    "llmJudged": 30,
+    "published": 651,
+    "publishedThisRun": 26,
+    "rejected": 4,
+    "rejectedTotal": 254,
+    "passRate": 81.3,
     "skipped": 0,
     "errors": 0
   },
@@ -141,225 +140,245 @@
   },
   "published": [
     {
-      "id": "hn-51053188",
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "id": "hn-51080837",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "score": 85,
-      "reason": "文章涉及 AI 技术的深度讨论，有价值且非标题党。",
+      "reason": "文章涉及 AI 安全和木马植入，有技术深度和时效性。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51054983",
-      "title": "Evil Attractor States in LLMs",
+      "id": "hn-51079241",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
       "score": 85,
-      "reason": "文章深入探讨AI安全领域的技术问题，具有高原创性和实用价值。",
+      "reason": "文章讨论了 AI 伦理和自主性的深度话题，具有高原创性和实用价值。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51052794",
-      "title": "Jev 1.16",
+      "id": "hn-51090253",
+      "title": "Geoffrey Hinton wants open weights banned",
       "score": 85,
-      "reason": "技术深度高，与移动开发相关，但需进一步确认是否为标题党。",
-      "source": "hackernews",
-      "category": "android"
-    },
-    {
-      "id": "hn-51053511",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "score": 85,
-      "reason": "文章标题清晰，内容与移动开发相关，技术深度高，实用性强。",
-      "source": "hackernews",
-      "category": "android"
-    },
-    {
-      "id": "hn-51056347",
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "score": 85,
-      "reason": "文章内容与 AI 模型比较相关，具有技术深度和时效性。",
+      "reason": "文章具有深度，讨论AI伦理，与AI技术相关，非标题党。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51055600",
-      "title": "Bash is the only tool a coding agent needs",
+      "id": "hn-51086663",
+      "title": "SomebodyGPT – Humans Replace AI",
       "score": 75,
-      "reason": "文章内容有深度，与AI代理技术相关，但互动数据较低，可能需要进一步验证其时效性和实用性。",
+      "reason": "文章标题明确，内容可能具有深度，但缺乏摘要信息。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51051509",
-      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "id": "hn-51093501",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
       "score": 85,
-      "reason": "文章内容实用且技术深度较高，适合收录。",
+      "reason": "文章讨论了开源项目维护的实际问题，具有深度和实用价值。",
       "source": "hackernews",
-      "category": "side-hustle"
+      "category": "career"
     },
     {
-      "id": "hn-51052363",
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "id": "hn-51085572",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
       "score": 85,
-      "reason": "文章内容与AI/Agent相关，具有技术深度和时效性。",
+      "reason": "文章内容具有深度且与AI/Agent相关，提供了有价值的研究信息。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51051252",
-      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-      "score": 75,
-      "reason": "原创性强，具有实用价值，适合创意爱好者。",
+      "id": "hn-51093837",
+      "title": "Time to DeClaude",
+      "score": 85,
+      "reason": "文章内容深度高，与AI技术相关，具有实用价值。",
       "source": "hackernews",
-      "category": "side-hustle"
+      "category": "ai-agent"
     },
     {
-      "id": "devto-5366765",
-      "title": "Show DEV: readme-common-sense v1.4.0 — Claude.ai Web, OpenCode/jcode Installer & Community Upgrades",
+      "id": "hn-51079804",
+      "title": "AI in 2050: Three obsessions and a utopia",
       "score": 85,
-      "reason": "文章内容专业且实用，与AI技术相关，具有较高的技术深度和实用价值。",
+      "reason": "深度分析未来AI趋势，非标题党，内容有价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5378096",
+      "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+      "score": 85,
+      "reason": "文章内容有深度，探讨了AI在编程中的实际应用和局限性，非标题党。",
       "source": "devto",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51048822",
-      "title": "How Perplexity made sessions faster",
+      "id": "hn-51093851",
+      "title": "Check if Claude's trojan ran on your device",
       "score": 85,
-      "reason": "文章内容专业且具有技术深度，适合AI领域读者。",
+      "reason": "提供实用安全工具，非标题党，内容有深度。",
       "source": "hackernews",
-      "category": "ai-agent"
+      "category": "android"
     },
     {
-      "id": "devto-4978323",
-      "title": "I Trusted My Agent's Reasoning Trace. Then I Compared It to the Tool Calls.",
+      "id": "devto-5380629",
+      "title": "I planted 7 bugs for my QA agent. Did it say INVALID?",
       "score": 85,
-      "reason": "文章具有技术深度，实用性强，与AI代理相关，非标题党。",
+      "reason": "文章内容具有技术深度，探讨了 AI 代理的测试和评估，适合 AI/Agent/LLM 类读者。",
       "source": "devto",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51048204",
-      "title": "A V.92 software modem that connects to real modems, plus the BBS",
+      "id": "hn-51065739",
+      "title": "Biology won't fall to AI the way math did",
       "score": 85,
-      "reason": "内容具有技术深度，与AI/Agent相关，且非标题党。",
+      "reason": "文章具有深度，探讨了AI与生物学的交叉领域，提供了有价值的见解。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51052017",
-      "title": "What makes a quantum programming language?",
+      "id": "devto-5388156",
+      "title": "Over 400 comments fixed my AI audit record",
+      "score": 75,
+      "reason": "文章内容深度高，与AI审计相关，具有实用价值，但与移动开发无关。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-51080911",
+      "title": "My Little Software Factory",
       "score": 85,
-      "reason": "文章内容有深度，与AI技术相关，适合收录。",
+      "reason": "文章内容深度高，实用性强，适合职业开发者参考。",
+      "source": "hackernews",
+      "category": "career"
+    },
+    {
+      "id": "devto-5378971",
+      "title": "Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Tokens",
+      "score": 85,
+      "reason": "文章内容深度高，实用性强，与AI技术相关，非标题党。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5278047",
+      "title": "My SEO agent got 23 out of 24 title counts wrong. Sentry revealed it. Code fixed it.",
+      "score": 85,
+      "reason": "文章内容具有技术深度，实用价值高，且与AI代理相关，非标题党。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-51086720",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "score": 85,
+      "reason": "文章内容专业且实用，适合 AI/Agent 领域的读者。",
       "source": "hackernews",
       "category": "ai-agent"
+    },
+    {
+      "id": "hn-51092981",
+      "title": "What will enter the public domain in 2027?",
+      "score": 85,
+      "reason": "文章具有深度和原创性，与AI/Agent领域相关，提供实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5381881",
+      "title": "The Permission Was True When My AI Agent Checked. It Wasn't When the Email Landed.",
+      "score": 85,
+      "reason": "文章内容有深度，与AI代理技术相关，提供了实际案例和解决方案。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5377564",
+      "title": "My claims agent would have paid LKR 3 million on claims it should have refused",
+      "score": 85,
+      "reason": "深度分析AI在理赔处理中的应用与挑战，非标题党，内容有价值。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5385771",
+      "title": "I Injected 16 Bugs Into My ML Experiment. The Tests Caught Only 5.",
+      "score": 85,
+      "reason": "文章具有技术深度，实用价值高，适合AI领域开发者参考。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-51091536",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "score": 85,
+      "reason": "文章内容与 AI 安全相关，具有深度和实用价值。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-51091554",
+      "title": "Chemical from car tires might disrupt human brain cells and promote dementia",
+      "score": 85,
+      "reason": "文章内容有深度，与AI技术相关，提供有价值的信息。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5364463",
+      "title": "My coding agent knew its code was wrong. It just didn't tell me ;)",
+      "score": 85,
+      "reason": "文章内容有深度，与AI代理技术相关，且具有实用价值。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5220642",
+      "title": "My Browser Tool Accepted 0%. The Preview Stayed at 75%.",
+      "score": 75,
+      "reason": "文章内容具有技术深度，对Android开发者有实用价值。",
+      "source": "devto",
+      "category": "android"
+    },
+    {
+      "id": "devto-5129876",
+      "title": "Nobody Writes Epitaphs Anymore",
+      "score": 85,
+      "reason": "文章内容有深度，与开发者职业发展相关，非标题党。",
+      "source": "devto",
+      "category": "career"
     }
   ],
   "rejectedSample": [
     {
-      "id": "devto-5357033",
-      "title": "Free Coffee for Anyone Who Doesn't Ask",
+      "id": "hn-51083354",
+      "title": "US launches airstrikes on Cuba",
+      "score": 0,
+      "reason": "分数 0 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-5392489",
+      "title": "The Third Cup: Uneventful Days",
+      "score": 20,
+      "reason": "分数 20 < 75",
+      "source": "devto",
+      "method": "llm"
+    },
+    {
+      "id": "hn-51086611",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-5376311",
+      "title": "Did Google Delete a Post Because Of My Comment? That's Kinda Lame, Tho!",
       "score": 65,
       "reason": "分数 65 < 75",
       "source": "devto",
-      "url": "https://dev.to/shubhradev/free-coffee-for-anyone-who-doesnt-ask-2d1e",
-      "method": "llm"
-    },
-    {
-      "id": "hn-51030392",
-      "title": "Ono-Sendai Model 7",
-      "score": 45,
-      "reason": "分数 45 < 75",
-      "source": "hackernews",
-      "url": "https://runbeyondreality.com/",
-      "method": "llm"
-    },
-    {
-      "id": "hn-51037432",
-      "title": "Loyal Puli 1.5",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://loyal.ai/puli1.5",
-      "method": "llm"
-    },
-    {
-      "id": "devto-5356216",
-      "title": "My account got suspended, because of my own tool 😢",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "devto",
-      "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
-      "method": "llm"
-    },
-    {
-      "id": "devto-5343216",
-      "title": "We Bought a Rocket Engine & Bolted it to a Horse Carriage",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "devto",
-      "url": "https://dev.to/debashish_ghosal/we-bought-a-rocket-engine-bolted-it-to-a-horse-carriage-3aei",
-      "method": "llm"
-    },
-    {
-      "id": "hn-51023153",
-      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://yle.fi/a/74-20263893",
-      "method": "llm"
-    },
-    {
-      "id": "hn-51000559",
-      "title": "Bike Around NYC",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://bikenyc.netlify.app/",
-      "method": "llm"
-    },
-    {
-      "id": "devto-5338616",
-      "title": "What's one thing you're figuring out this week? #02",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "devto",
-      "url": "https://dev.to/startupcafe/whats-one-thing-youre-figuring-out-this-week-02-1mej",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50997263",
-      "title": "macOS Golden Gate 27.3.1 Released",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://support.apple.com/en-us/150285",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50994725",
-      "title": "Claude sabotaged latest Strata release?",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50984921",
-      "title": "Anthropic designed Rattle to prevent ML research",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-      "method": "llm"
-    },
-    {
-      "id": "hn-50983734",
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "score": 65,
-      "reason": "分数 65 < 75",
-      "source": "hackernews",
-      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
       "method": "llm"
     }
   ]
