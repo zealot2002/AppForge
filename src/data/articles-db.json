@@ -1,26 +1,197 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-28T22:06:20.036Z",
+  "exportedAt": "2026-12-29T07:40:37.119Z",
   "articles": [
+    {
+      "id": "devto-5382152",
+      "url": "https://dev.to/csm-armoured-adventures/why-installing-a-c-library-is-so-hard-a-comparison-to-npm-and-pip-2fgf",
+      "source": "devto",
+      "category": "android",
+      "tags": [
+        "c++",
+        "development",
+        "library",
+        "npm",
+        "pip"
+      ],
+      "title": {
+        "zh": "为什么安装 C++ 库如此困难（与 npm 和 pip 的比较）",
+        "en": "Why Installing a C++ Library Is So Hard (A Comparison to npm and pip)"
+      },
+      "summary": {
+        "zh": "文章比较了在 C++ 中安装库的难度与 npm 和 pip 的对比，提供了实用的见解。",
+        "en": "The article compares the difficulty of installing libraries in C++ with npm and pip, offering practical insights."
+      },
+      "publishedAt": "2026-12-29T04:19:51Z",
+      "date": "2026-12-29",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与移动开发相关，提供了实用的技术比较。",
+      "hotScore": 162,
+      "metrics": {
+        "stars": 34,
+        "comments": 11,
+        "favorites": 34
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51098769",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "analysis",
+        "incident",
+        "intelligence",
+        "technology"
+      ],
+      "title": {
+        "zh": "Every 'rogue AI' incident was prompted to go rogue",
+        "en": "Every \"rogue AI\" incident was prompted to go rogue"
+      },
+      "summary": {
+        "zh": "文章分析了所有'rogue AI'事件，指出这些事件都是由外部因素触发的，而非AI自身失控。",
+        "en": "The article analyzes all 'rogue AI' incidents, pointing out that these events were triggered by external factors rather than the AI itself losing control."
+      },
+      "publishedAt": "2026-12-29T04:13:21.000Z",
+      "date": "2026-12-29",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度分析，非标题党，与AI技术相关，有价值。",
+      "hotScore": 625.2,
+      "metrics": {
+        "stars": 200,
+        "comments": 107,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51097445",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-security",
+        "api",
+        "claude",
+        "fraud-prevention",
+        "machine-learning"
+      ],
+      "title": {
+        "zh": "从Claude中移除欺诈预防测试",
+        "en": "Removing a fraud prevention test from Claude"
+      },
+      "summary": {
+        "zh": "文章讨论了如何从Claude中移除一个欺诈预防测试，涉及AI安全性和API使用。",
+        "en": "The article discusses how to remove a fraud prevention test from Claude, involving AI security and API usage."
+      },
+      "publishedAt": "2026-12-29T01:18:53.000Z",
+      "date": "2026-12-29",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章具有技术深度和实用价值，与AI领域相关。",
+      "hotScore": 1142.4,
+      "metrics": {
+        "stars": 310,
+        "comments": 214,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5398755",
+      "url": "https://dev.to/necoz/satisscript-looking-for-feedback-2gh5",
+      "source": "devto",
+      "category": "side-hustle",
+      "tags": [
+        "community",
+        "feedback",
+        "javascript",
+        "open-source",
+        "satisscript"
+      ],
+      "title": {
+        "zh": "SatisScript: looking for feedback",
+        "en": "SatisScript: looking for feedback"
+      },
+      "summary": {
+        "zh": "作者更新了SatisScript项目并寻求社区反馈，讨论了项目进展和未来方向。",
+        "en": "The author updates the SatisScript project and seeks community feedback, discussing project progress and future directions."
+      },
+      "publishedAt": "2026-12-28T21:48:50Z",
+      "date": "2026-12-28",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容真实，有价值，与移动开发相关，但更偏向开源社区互动。",
+      "hotScore": 90,
+      "metrics": {
+        "stars": 20,
+        "comments": 5,
+        "favorites": 20
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51093899",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-ethics",
+        "anthropic",
+        "fraud-detection",
+        "security",
+        "wall-of-shame"
+      ],
+      "title": {
+        "zh": "Fraude – Anthropic Wall of Shame",
+        "en": "Fraude – Anthropic Wall of Shame"
+      },
+      "summary": {
+        "zh": "Anthropic 的欺诈墙，记录了 AI 模型中的欺诈行为，对 AI 安全和伦理有重要参考价值。",
+        "en": "The Anthropic Wall of Shame records fraudulent behaviors in AI models, providing significant reference value for AI security and ethics."
+      },
+      "publishedAt": "2026-12-28T20:39:57.000Z",
+      "date": "2026-12-28",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "深度内容，与 AI 安全和伦理相关，非标题党，有实用价值。",
+      "hotScore": 906,
+      "metrics": {
+        "stars": 476,
+        "comments": 93,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-51093851",
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "android",
-        "device-check",
-        "github",
-        "security",
-        "trojan"
+        "hackernews"
       ],
       "title": {
         "zh": "Check if Claude's trojan ran on your device",
-        "en": "Check if Claude's trojan ran on your device"
+        "en": "Check if Claude Desktop's hidden device check ran on your computer"
       },
       "summary": {
         "zh": "这篇文章提供了一个GitHub项目，用于检查设备上是否运行了Claude的木马程序，对Android设备安全有实用价值。",
-        "en": "This article presents a GitHub project to check if Claude's trojan has run on your device, offering practical value for Android device security."
+        "en": "这篇文章提供了一个GitHub项目，用于检查设备上是否运行了Claude的木马程序，对Android设备安全有实用价值。"
       },
       "publishedAt": "2026-12-28T20:36:56.000Z",
       "date": "2026-12-28",
@@ -28,10 +199,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "提供实用安全工具，非标题党，内容有深度。",
-      "hotScore": 573.6,
+      "hotScore": 2100,
       "metrics": {
-        "stars": 250,
-        "comments": 76,
+        "stars": 853,
+        "comments": 299,
         "favorites": 0
       },
       "archivedAt": null,
@@ -43,10 +214,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-summarization",
-        "de-claude",
-        "natural-language-processing",
-        "text-generation"
+        "hackernews"
       ],
       "title": {
         "zh": "Time to DeClaude",
@@ -54,7 +222,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了DeClaude技术的最新进展及其在文本生成和摘要领域的应用。",
-        "en": "This article discusses the latest advancements in DeClaude technology and its applications in text generation and summarization."
+        "en": "这篇文章探讨了DeClaude技术的最新进展及其在文本生成和摘要领域的应用。"
       },
       "publishedAt": "2026-12-28T20:36:07.000Z",
       "date": "2026-12-28",
@@ -62,10 +230,45 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI技术相关，具有实用价值。",
-      "hotScore": 750,
+      "hotScore": 3006,
       "metrics": {
-        "stars": 415,
-        "comments": 70,
+        "stars": 1506,
+        "comments": 333,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51093827",
+      "url": "https://yacht-simulator.up.railway.app",
+      "source": "hackernews",
+      "category": "side-hustle",
+      "tags": [
+        "3d-exercise",
+        "career",
+        "education",
+        "sailing",
+        "yacht-simulator"
+      ],
+      "title": {
+        "zh": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+        "en": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises"
+      },
+      "summary": {
+        "zh": "这篇文章介绍了一个3D模拟器，帮助用户学习如何驾驶和操作游艇的理论知识，适合对航海感兴趣的人。",
+        "en": "This article introduces a 3D simulator that helps users learn the theory of crewing and skippering a yacht, suitable for those interested in sailing."
+      },
+      "publishedAt": "2026-12-28T20:35:37.000Z",
+      "date": "2026-12-28",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有价值，与移动开发相关，且具有实用性和深度。",
+      "hotScore": 116.4,
+      "metrics": {
+        "stars": 61,
+        "comments": 12,
         "favorites": 0
       },
       "archivedAt": null,
@@ -77,11 +280,7 @@
       "source": "hackernews",
       "category": "career",
       "tags": [
-        "funding",
-        "linux",
-        "maintenance",
-        "open-source",
-        "technology"
+        "hackernews"
       ],
       "title": {
         "zh": "Linux man-pages are no longer maintained due to lack of funding",
@@ -89,7 +288,7 @@
       },
       "summary": {
         "zh": "Linux man-pages 项目因缺乏资金而停止维护，这反映了开源项目面临的挑战。",
-        "en": "The Linux man-pages project has stopped being maintained due to lack of funding, highlighting the challenges faced by open-source projects."
+        "en": "Linux man-pages 项目因缺乏资金而停止维护，这反映了开源项目面临的挑战。"
       },
       "publishedAt": "2026-12-28T20:16:25.000Z",
       "date": "2026-12-28",
@@ -97,10 +296,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章讨论了开源项目维护的实际问题，具有深度和实用价值。",
-      "hotScore": 888,
+      "hotScore": 2097.6,
       "metrics": {
-        "stars": 311,
-        "comments": 143,
+        "stars": 716,
+        "comments": 344,
         "favorites": 0
       },
       "archivedAt": null,
@@ -112,11 +311,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "copyright",
-        "creative commons",
-        "digital rights",
-        "intellectual property",
-        "public domain"
+        "hackernews"
       ],
       "title": {
         "zh": "What will enter the public domain in 2027?",
@@ -124,7 +319,7 @@
       },
       "summary": {
         "zh": "本文探讨了2027年将进入公共领域的作品，涉及版权和知识产权的深度分析。",
-        "en": "This article explores what works will enter the public domain in 2027, providing a deep analysis of copyright and intellectual property."
+        "en": "本文探讨了2027年将进入公共领域的作品，涉及版权和知识产权的深度分析。"
       },
       "publishedAt": "2026-12-28T19:39:32.000Z",
       "date": "2026-12-28",
@@ -132,10 +327,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度和原创性，与AI/Agent领域相关，提供实用价值。",
-      "hotScore": 337.2,
+      "hotScore": 895.2,
       "metrics": {
-        "stars": 158,
-        "comments": 41,
+        "stars": 389,
+        "comments": 119,
         "favorites": 0
       },
       "archivedAt": null,
@@ -147,11 +342,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "brain",
-        "chemical",
-        "dementia",
-        "health",
-        "technology"
+        "hackernews"
       ],
       "title": {
         "zh": "轮胎中的化学物质可能破坏人类脑细胞并促进痴呆症",
@@ -159,7 +350,7 @@
       },
       "summary": {
         "zh": "研究表明轮胎中的化学物质可能破坏人类脑细胞并促进痴呆症。",
-        "en": "Research suggests a chemical from tires may disrupt human brain cells and promote dementia."
+        "en": "研究表明轮胎中的化学物质可能破坏人类脑细胞并促进痴呆症。"
       },
       "publishedAt": "2026-12-28T18:07:30.000Z",
       "date": "2026-12-28",
@@ -167,10 +358,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，提供有价值的信息。",
-      "hotScore": 162,
+      "hotScore": 244.8,
       "metrics": {
-        "stars": 72,
-        "comments": 21,
+        "stars": 108,
+        "comments": 32,
         "favorites": 0
       },
       "archivedAt": null,
@@ -182,11 +373,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-breach",
-        "credentials",
-        "data-breach",
-        "mistral-ai",
-        "security"
+        "hackernews"
       ],
       "title": {
         "zh": "Mistral AI 公开 breach，要求用户旋转 credentials",
@@ -194,7 +381,7 @@
       },
       "summary": {
         "zh": "Mistral AI 公开了一次安全漏洞，并要求用户更换凭证。",
-        "en": "Mistral AI discloses a security breach and urges users to rotate credentials."
+        "en": "Mistral AI 公开了一次安全漏洞，并要求用户更换凭证。"
       },
       "publishedAt": "2026-12-28T18:06:20.000Z",
       "date": "2026-12-28",
@@ -202,10 +389,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容与 AI 安全相关，具有深度和实用价值。",
-      "hotScore": 219.6,
+      "hotScore": 279.6,
       "metrics": {
-        "stars": 120,
-        "comments": 21,
+        "stars": 155,
+        "comments": 26,
         "favorites": 0
       },
       "archivedAt": null,
@@ -217,12 +404,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "ai-ethics",
-        "deep-learning",
-        "geoffrey-hinton",
-        "neural-networks",
-        "open-weight"
+        "hackernews"
       ],
       "title": {
         "zh": "Geoffrey Hinton wants open weights banned",
@@ -230,7 +412,7 @@
       },
       "summary": {
         "zh": "Geoffrey Hinton 呼吁禁止开源权重，引发AI领域对技术伦理的深入讨论。",
-        "en": "Geoffrey Hinton calls for a ban on open weights, sparking a deep discussion on AI ethics in the field."
+        "en": "Geoffrey Hinton 呼吁禁止开源权重，引发AI领域对技术伦理的深入讨论。"
       },
       "publishedAt": "2026-12-28T16:47:41.000Z",
       "date": "2026-12-28",
@@ -238,11 +420,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度，讨论AI伦理，与AI技术相关，非标题党。",
-      "hotScore": 1430.4,
+      "hotScore": 1678.8,
       "metrics": {
-        "stars": 232,
-        "comments": 320,
+        "stars": 289,
+        "comments": 370,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5372545",
+      "url": "https://dev.to/dansasser/i-built-an-ai-agent-for-blender-then-the-phone-rang-4hjh",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "agent",
+        "ai",
+        "automation",
+        "blender",
+        "programming"
+      ],
+      "title": {
+        "zh": "我为一个AI代理构建了Blender，然后电话响了。",
+        "en": "I Built an AI Agent for Blender. Then the Phone Rang."
+      },
+      "summary": {
+        "zh": "作者开发了一个用于Blender的AI代理，并探讨了其在实际工作中的应用。",
+        "en": "The author developed an AI agent for Blender and explored its practical applications in real-world scenarios."
+      },
+      "publishedAt": "2026-12-28T15:00:00Z",
+      "date": "2026-12-28",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI代理技术相关，具有实用价值。",
+      "hotScore": 97.2,
+      "metrics": {
+        "stars": 21,
+        "comments": 6,
+        "favorites": 21
       },
       "archivedAt": null,
       "archivedReason": null
@@ -253,11 +470,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "api",
-        "backend",
-        "fastapi",
-        "mcp",
-        "python"
+        "hackernews"
       ],
       "title": {
         "zh": "FastAPI now supports MCP (powered by FastMCP)",
@@ -265,7 +478,7 @@
       },
       "summary": {
         "zh": "FastAPI 官方教程文章，介绍了 FastAPI 对 MCP 的支持，MCP 是一个用于构建微服务的框架。",
-        "en": "Official FastAPI tutorial article introducing FastAPI's support for MCP, which is a framework for building microservices."
+        "en": "FastAPI 官方教程文章，介绍了 FastAPI 对 MCP 的支持，MCP 是一个用于构建微服务的框架。"
       },
       "publishedAt": "2026-12-28T12:43:26.000Z",
       "date": "2026-12-28",
@@ -273,10 +486,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且实用，适合 AI/Agent 领域的读者。",
-      "hotScore": 363.6,
+      "hotScore": 406.8,
       "metrics": {
-        "stars": 171,
-        "comments": 44,
+        "stars": 204,
+        "comments": 45,
         "favorites": 0
       },
       "archivedAt": null,
@@ -288,11 +501,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "automation",
-        "gpt",
-        "human-ai-interaction",
-        "technology"
+        "hackernews"
       ],
       "title": {
         "zh": "SomebodyGPT – Humans Replace AI",
@@ -300,7 +509,7 @@
       },
       "summary": {
         "zh": "探讨人类如何通过SomebodyGPT技术替代AI的工作。",
-        "en": "Explores how humans can replace AI work through the SomebodyGPT technology."
+        "en": "探讨人类如何通过SomebodyGPT技术替代AI的工作。"
       },
       "publishedAt": "2026-12-28T12:39:41.000Z",
       "date": "2026-12-28",
@@ -308,10 +517,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章标题明确，内容可能具有深度，但缺乏摘要信息。",
-      "hotScore": 1066.8,
+      "hotScore": 1098,
       "metrics": {
-        "stars": 367,
-        "comments": 174,
+        "stars": 387,
+        "comments": 176,
         "favorites": 0
       },
       "archivedAt": null,
@@ -323,11 +532,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "bees",
-        "ecology",
-        "nutrition",
-        "research",
-        "science"
+        "hackernews"
       ],
       "title": {
         "zh": "科学家发现蜜蜂所需缺失的营养素，蜂群数量增加15倍",
@@ -335,7 +540,7 @@
       },
       "summary": {
         "zh": "科学家发现了蜜蜂所需的关键营养素，使蜂群数量增加了15倍。",
-        "en": "Scientists have discovered the key nutrients bees need, boosting colonies up to 15 times."
+        "en": "科学家发现了蜜蜂所需的关键营养素，使蜂群数量增加了15倍。"
       },
       "publishedAt": "2026-12-28T11:09:37.000Z",
       "date": "2026-12-28",
@@ -343,10 +548,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有深度且与AI/Agent相关，提供了有价值的研究信息。",
-      "hotScore": 862.8,
+      "hotScore": 932.4,
       "metrics": {
-        "stars": 371,
-        "comments": 116,
+        "stars": 405,
+        "comments": 124,
         "favorites": 0
       },
       "archivedAt": null,
@@ -358,11 +563,10 @@
       "source": "devto",
       "category": "career",
       "tags": [
-        "commitmessages",
-        "devculture",
+        "ai",
+        "discuss",
         "git",
-        "programming",
-        "teamwork"
+        "programming"
       ],
       "title": {
         "zh": "Nobody Writes Epitaphs Anymore",
@@ -370,7 +574,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了现代软件开发中commit message的重要性及其文化变迁。",
-        "en": "This article explores the importance of commit messages in modern software development and its cultural evolution."
+        "en": "Every commit message used to be an epitaph.  A small stone over a change that mattered to somebody...."
       },
       "publishedAt": "2026-12-28T06:00:00Z",
       "date": "2026-12-28",
@@ -383,6 +587,41 @@
         "stars": 23,
         "comments": 5,
         "favorites": 23
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5390017",
+      "url": "https://dev.to/kidkender/my-agent-scored-all-10-jobs-then-submitted-an-empty-list-the-status-said-success-3al7",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "agent",
+        "ai",
+        "automation",
+        "freelance",
+        "scoring"
+      ],
+      "title": {
+        "zh": "我的代理全部10个工作得分，然后提交了一个空列表。状态显示成功。",
+        "en": "My agent scored all 10 jobs, then submitted an empty list. The status said success."
+      },
+      "summary": {
+        "zh": "作者分享了一个自动评分自由职业工作的代理，尽管提交了空列表，但系统仍显示成功。",
+        "en": "The author shares an agent that automates scoring freelance jobs, which submitted an empty list but still showed success status."
+      },
+      "publishedAt": "2026-12-28T03:42:10Z",
+      "date": "2026-12-28",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI代理技术相关，实用性强。",
+      "hotScore": 298.8,
+      "metrics": {
+        "stars": 20,
+        "comments": 63,
+        "favorites": 20
       },
       "archivedAt": null,
       "archivedReason": null
@@ -427,11 +666,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "anthropic",
-        "claude",
-        "desktop",
-        "security",
-        "trojan"
+        "hackernews"
       ],
       "title": {
         "zh": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
@@ -439,7 +674,7 @@
       },
       "summary": {
         "zh": "Anthropic 工程师确认在 Claude Desktop 中植入木马。",
-        "en": "Anthropic engineer confirms putting a trojan in Claude Desktop."
+        "en": "Anthropic 工程师确认在 Claude Desktop 中植入木马。"
       },
       "publishedAt": "2026-12-28T02:32:15.000Z",
       "date": "2026-12-28",
@@ -447,10 +682,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章涉及 AI 安全和木马植入，有技术深度和时效性。",
-      "hotScore": 5875.2,
+      "hotScore": 6394.8,
       "metrics": {
-        "stars": 2715,
-        "comments": 727,
+        "stars": 2977,
+        "comments": 784,
         "favorites": 0
       },
       "archivedAt": null,
@@ -531,11 +766,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-audit",
-        "ai-ethics",
-        "comment-analysis",
-        "decision-making",
-        "machine-learning"
+        "ai",
+        "discuss",
+        "security",
+        "startup"
       ],
       "title": {
         "zh": "Over 400 comments fixed my AI audit record",
@@ -543,7 +777,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了如何通过400多条评论改进AI系统的审计记录，强调了社区反馈在AI决策优化中的重要性。",
-        "en": "This article discusses how over 400 comments improved an AI system's audit record, emphasizing the importance of community feedback in optimizing AI decision-making."
+        "en": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a..."
       },
       "publishedAt": "2026-12-27T22:23:34Z",
       "date": "2026-12-27",
@@ -551,11 +785,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容深度高，与AI审计相关，具有实用价值，但与移动开发无关。",
-      "hotScore": 410.4,
+      "hotScore": 457.2,
       "metrics": {
-        "stars": 64,
-        "comments": 50,
-        "favorites": 64
+        "stars": 68,
+        "comments": 59,
+        "favorites": 68
       },
       "archivedAt": null,
       "archivedReason": null
@@ -566,10 +800,9 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-experiments",
-        "data-science",
-        "debugging",
-        "ml",
+        "machinelearning",
+        "python",
+        "reproducibility",
         "testing"
       ],
       "title": {
@@ -578,7 +811,7 @@
       },
       "summary": {
         "zh": "作者在ML实验中故意植入16个缺陷，但相关测试仅检测出5个，揭示了测试的局限性。",
-        "en": "The author intentionally planted 16 defects in an ML experiment but only 5 were caught by relevant tests, highlighting the limitations of testing."
+        "en": "I planted sixteen plausible defects in my ML experiment. The relevant tests caught five. A five-row example shows how the wrong denominator passed."
       },
       "publishedAt": "2026-12-27T16:18:23Z",
       "date": "2026-12-27",
@@ -602,10 +835,8 @@
       "category": "ai-agent",
       "tags": [
         "ai",
-        "ai-assisted-development",
-        "ai-writes-code",
-        "embedded-c",
-        "programming",
+        "discuss",
+        "opensource",
         "tutorial"
       ],
       "title": {
@@ -614,7 +845,7 @@
       },
       "summary": {
         "zh": "作者使用AI生成嵌入式C教程，但发现质量不佳，于是重新编写。文章探讨了AI在编程中的局限性。",
-        "en": "The author used AI to generate an embedded C tutorial but found it unsatisfactory, leading to a rewrite. The article explores the limitations of AI in programming."
+        "en": "A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it..."
       },
       "publishedAt": "2026-12-27T12:20:18Z",
       "date": "2026-12-27",
@@ -622,11 +853,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，探讨了AI在编程中的实际应用和局限性，非标题党。",
-      "hotScore": 579.6,
+      "hotScore": 608.4,
       "metrics": {
-        "stars": 62,
-        "comments": 99,
-        "favorites": 62
+        "stars": 63,
+        "comments": 106,
+        "favorites": 63
       },
       "archivedAt": null,
       "archivedReason": null
@@ -637,11 +868,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-agents",
-        "email-system",
-        "permissions",
-        "sentry",
-        "tracing"
+        "ai",
+        "devchallenge",
+        "python",
+        "sentrychallenge"
       ],
       "title": {
         "zh": "检查时权限为真，邮件送达时却为假",
@@ -649,7 +879,7 @@
       },
       "summary": {
         "zh": "文章探讨了AI代理在检查邮件权限时的一个有趣现象，即权限检查时显示为真，但邮件实际送达时却显示为假。",
-        "en": "The article explores an interesting phenomenon where an AI agent's permission check returns true, but the email delivery shows false."
+        "en": "This is a submission for the Sentry Agent Tracing Challenge   Old build. The commit returned 0.884 ms..."
       },
       "publishedAt": "2026-12-27T04:56:41Z",
       "date": "2026-12-27",
@@ -657,11 +887,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI代理技术相关，提供了实际案例和解决方案。",
-      "hotScore": 298.8,
+      "hotScore": 316.8,
       "metrics": {
-        "stars": 36,
-        "comments": 47,
-        "favorites": 36
+        "stars": 37,
+        "comments": 51,
+        "favorites": 37
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51069475",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "concurrency",
+        "lockfree",
+        "mental-model",
+        "multithreading",
+        "programming"
+      ],
+      "title": {
+        "zh": "Lockfree Programming: A Mental Model",
+        "en": "Lockfree Programming: A Mental Model"
+      },
+      "summary": {
+        "zh": "本文深入探讨了无锁编程的概念，提供了一个清晰的思维模型来理解和应用。",
+        "en": "This article delves into the concept of lock-free programming, offering a clear mental model for understanding and applying it."
+      },
+      "publishedAt": "2026-12-27T02:22:32.000Z",
+      "date": "2026-12-27",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，适合移动开发人员学习，非标题党。",
+      "hotScore": 192,
+      "metrics": {
+        "stars": 106,
+        "comments": 18,
+        "favorites": 0
       },
       "archivedAt": null,
       "archivedReason": null
@@ -672,11 +937,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-evaluation",
-        "artificial-intelligence",
-        "bug-testing",
-        "machine-learning",
-        "qa-agent"
+        "agents",
+        "ai",
+        "claudecode",
+        "testing"
       ],
       "title": {
         "zh": "我为我的 QA 代理植入了 7 个 bug。它说 INVALID 吗？",
@@ -684,7 +948,7 @@
       },
       "summary": {
         "zh": "作者测试了其 Haiku QA 代理在处理带有 7 个故意植入的 bug 的问题时的表现，发现它在所有测试中均能正确识别问题。",
-        "en": "The author tested the performance of their Haiku QA agent in handling 7 intentionally planted bugs and found it correctly identified all issues in the tests."
+        "en": "My Haiku QA agent gave the right verdict on all 7 planted problems, 6 of them behind a green test run. Then it failed the clean case in 2 of 3 runs, and it…"
       },
       "publishedAt": "2026-12-27T00:47:21Z",
       "date": "2026-12-27",
@@ -692,10 +956,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度，探讨了 AI 代理的测试和评估，适合 AI/Agent/LLM 类读者。",
-      "hotScore": 532.8,
+      "hotScore": 558,
       "metrics": {
         "stars": 21,
-        "comments": 127,
+        "comments": 134,
         "favorites": 21
       },
       "archivedAt": null,
@@ -707,11 +971,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "biology",
-        "comparison",
-        "future-of-science",
-        "technology"
+        "hackernews"
       ],
       "title": {
         "zh": "生物学不会像数学那样被AI取代",
@@ -719,7 +979,7 @@
       },
       "summary": {
         "zh": "文章探讨了人工智能在生物学领域的发展与数学领域的不同，分析了生物学由于其复杂性而难以被AI完全取代。",
-        "en": "The article discusses the development of AI in the field of biology and its differences from mathematics, analyzing why biology, due to its complexity, is unlikely to be fully replaced by AI."
+        "en": "文章探讨了人工智能在生物学领域的发展与数学领域的不同，分析了生物学由于其复杂性而难以被AI完全取代。"
       },
       "publishedAt": "2026-12-26T19:49:28.000Z",
       "date": "2026-12-26",
@@ -727,10 +987,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度，探讨了AI与生物学的交叉领域，提供了有价值的见解。",
-      "hotScore": 511.2,
+      "hotScore": 967.2,
       "metrics": {
-        "stars": 63,
-        "comments": 121,
+        "stars": 137,
+        "comments": 223,
         "favorites": 0
       },
       "archivedAt": null,
@@ -742,11 +1002,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-optimization",
-        "ai-tutoring",
-        "performance-tracing",
-        "sentry",
-        "token-wasting"
+        "ai",
+        "devchallenge",
+        "python",
+        "sentrychallenge"
       ],
       "title": {
         "zh": "Pixels Are Tokens: My AI Tutor Got Every Answer Right, and Sentry Showed It Wasting 67% of Its Tokens",
@@ -754,7 +1013,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了AI助教在正确回答问题的同时，如何浪费了67%的tokens，并利用Sentry进行性能追踪。",
-        "en": "This article explores how an AI tutor correctly answered questions while wasting 67% of its tokens, leveraging Sentry for performance tracing."
+        "en": "This is a submission for the Sentry Agent Tracing Challenge  A phone photo of one homework page costs..."
       },
       "publishedAt": "2026-12-26T18:11:13Z",
       "date": "2026-12-26",
@@ -762,10 +1021,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI技术相关，非标题党。",
-      "hotScore": 399.6,
+      "hotScore": 414,
       "metrics": {
         "stars": 51,
-        "comments": 60,
+        "comments": 64,
         "favorites": 51
       },
       "archivedAt": null,
@@ -777,11 +1036,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "agent-tracing",
-        "ai-optimization",
-        "claims-processing",
-        "data-analysis",
-        "fraud-detection"
+        "ai",
+        "devchallenge",
+        "python",
+        "sentrychallenge"
       ],
       "title": {
         "zh": "我的理赔代理本应拒绝的300万卢比理赔",
@@ -789,7 +1047,7 @@
       },
       "summary": {
         "zh": "文章探讨了保险理赔代理在AI追踪挑战中的问题，分析了应拒绝但支付了300万卢比的不当理赔。",
-        "en": "The article explores issues in an insurance claims agent's AI tracing challenge, analyzing improper claims paid by LKR 3 million that should have been refused."
+        "en": "This is a submission for the Sentry Agent Tracing Challenge           The Summary   Across 34..."
       },
       "publishedAt": "2026-12-26T16:27:22Z",
       "date": "2026-12-26",
@@ -797,10 +1055,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "深度分析AI在理赔处理中的应用与挑战，非标题党，内容有价值。",
-      "hotScore": 291.6,
+      "hotScore": 309.6,
       "metrics": {
         "stars": 28,
-        "comments": 53,
+        "comments": 58,
         "favorites": 28
       },
       "archivedAt": null,
@@ -812,11 +1070,10 @@
       "source": "devto",
       "category": "android",
       "tags": [
-        "android-development",
-        "browser",
-        "opacity",
-        "preview",
-        "tool"
+        "ai",
+        "javascript",
+        "testing",
+        "webdev"
       ],
       "title": {
         "zh": "My Browser Tool Accepted 0%. The Preview Stayed at 75%",
@@ -824,7 +1081,7 @@
       },
       "summary": {
         "zh": "文章讨论了在Android开发中设置浏览器工具的预览不透明度问题，并探讨了不同设置下的变化。",
-        "en": "The article discusses the issue of setting the preview opacity of a browser tool in Android development and explores the changes under different settings."
+        "en": "Set a swatch preview to 60% opacity and it changes. Set it to 1% and it changes. Set it to 0% and the..."
       },
       "publishedAt": "2026-12-26T14:58:00Z",
       "date": "2026-12-26",
@@ -832,10 +1089,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容具有技术深度，对Android开发者有实用价值。",
-      "hotScore": 147.6,
+      "hotScore": 151.2,
       "metrics": {
         "stars": 20,
-        "comments": 21,
+        "comments": 22,
         "favorites": 20
       },
       "archivedAt": null,
@@ -847,11 +1104,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
+        "agents",
         "ai",
-        "coding-agent",
-        "debugging",
-        "sentry",
-        "software-engineering"
+        "devchallenge",
+        "sentrychallenge"
       ],
       "title": {
         "zh": "My coding agent knew its code was wrong. It just didn't tell me ;)",
@@ -859,7 +1115,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了编程代理在代码错误检测中的问题，并参与了Sentry Agent Tracing Challenge。",
-        "en": "This article discusses the issues with coding agents in detecting code errors and participated in the Sentry Agent Tracing Challenge."
+        "en": "This is a submission for the Sentry Agent Tracing Challenge           What I Built   You know that..."
       },
       "publishedAt": "2026-12-26T13:17:11Z",
       "date": "2026-12-26",
@@ -882,11 +1138,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "agent-tracing",
-        "debugging",
-        "sentry",
-        "seo",
-        "web-development"
+        "ai",
+        "devchallenge",
+        "python",
+        "sentrychallenge"
       ],
       "title": {
         "zh": "我的SEO代理在24个标题计数中错了23个。Sentry揭露了它。代码修复了它。",
@@ -894,7 +1149,7 @@
       },
       "summary": {
         "zh": "作者分享了一个关于SEO代理在计数标题时出现严重错误的故事，并通过Sentry工具发现并修复了问题。",
-        "en": "The author shares a story about a severe error in a SEO agent's title counting and how it was discovered and fixed using Sentry."
+        "en": "This is a submission for the Sentry Agent Tracing Challenge.  Notes for the..."
       },
       "publishedAt": "2026-12-26T06:40:48Z",
       "date": "2026-12-26",
@@ -902,10 +1157,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度，实用价值高，且与AI代理相关，非标题党。",
-      "hotScore": 396,
+      "hotScore": 403.2,
       "metrics": {
         "stars": 41,
-        "comments": 69,
+        "comments": 71,
         "favorites": 41
       },
       "archivedAt": null,
