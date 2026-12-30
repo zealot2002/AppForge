@@ -1,7 +1,147 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-29T19:46:27.748Z",
+  "exportedAt": "2026-12-30T05:18:27.327Z",
   "articles": [
+    {
+      "id": "hn-51113632",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-artists",
+        "music",
+        "spotify",
+        "technology",
+        "trends"
+      ],
+      "title": {
+        "zh": "AI艺术家崩溃：Spotify最大AI艺术家在6个月内失去了68%的听众",
+        "en": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months"
+      },
+      "summary": {
+        "zh": "Spotify上最成功的AI艺术家在6个月内失去了68%的听众。",
+        "en": "The biggest AI artists on Spotify lost 68% of their listeners in six months."
+      },
+      "publishedAt": "2026-12-30T02:47:06.000Z",
+      "date": "2026-12-30",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章探讨了AI艺术家在Spotify上的表现，具有时效性和深度。",
+      "hotScore": 282,
+      "metrics": {
+        "stars": 58,
+        "comments": 59,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51112813",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "chatgpt",
+        "evaluation",
+        "friendship",
+        "technology"
+      ],
+      "title": {
+        "zh": "ChatGPT is not your friend",
+        "en": "ChatGPT is not your friend"
+      },
+      "summary": {
+        "zh": "文章讨论了ChatGPT的利弊，并对其是否适合作为朋友进行了深入分析。",
+        "en": "The article discusses the pros and cons of ChatGPT and provides an in-depth analysis of whether it is suitable as a friend."
+      },
+      "publishedAt": "2026-12-30T01:09:28.000Z",
+      "date": "2026-12-30",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章具有深度，提供了有价值的观点，但摘要缺失，互动数据一般。",
+      "hotScore": 733.2,
+      "metrics": {
+        "stars": 143,
+        "comments": 156,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5407718",
+      "url": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agents",
+        "ai-ethics",
+        "ai-research",
+        "decision-making",
+        "openai"
+      ],
+      "title": {
+        "zh": "OpenAI's researchers couldn't say what their own AI agents decided",
+        "en": "OpenAI's researchers couldn't say what their own AI agents decided"
+      },
+      "summary": {
+        "zh": "OpenAI 研究人员无法准确说明他们自己 AI 代理的决定，这引发了对 AI 决策透明度和可解释性的讨论。",
+        "en": "OpenAI's researchers couldn't accurately explain the decisions made by their own AI agents, raising questions about the transparency and interpretability of AI decision-making."
+      },
+      "publishedAt": "2026-12-29T18:33:13Z",
+      "date": "2026-12-29",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章探讨了 AI 决策的透明度和可解释性问题，具有深度和实用价值。",
+      "hotScore": 147.6,
+      "metrics": {
+        "stars": 33,
+        "comments": 8,
+        "favorites": 33
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51106581",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "engineering",
+        "history",
+        "innovation",
+        "japan",
+        "qr-code"
+      ],
+      "title": {
+        "zh": "日本工程师发明二维码的灵感来源于与父亲的围棋游戏",
+        "en": "Japan engineer behind QR code drew inspiration from Go board games with father"
+      },
+      "summary": {
+        "zh": "日本工程师发明二维码的灵感来源于与父亲的围棋游戏。",
+        "en": "The Japanese engineer behind the QR code drew inspiration from Go board games with his father."
+      },
+      "publishedAt": "2026-12-29T17:06:32.000Z",
+      "date": "2026-12-29",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，讲述二维码的起源和灵感来源，适合职业发展类读者。",
+      "hotScore": 398.4,
+      "metrics": {
+        "stars": 242,
+        "comments": 30,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-51106320",
       "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
@@ -79,11 +219,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-optimization",
-        "llm",
-        "model-comparison",
-        "neural-networks",
-        "performance"
+        "hackernews"
       ],
       "title": {
         "zh": "Marlin-4B, 2.6 GB 模型击败 Mistral 24B 和 Gemma 12B，速度达 115T/s",
@@ -91,7 +227,7 @@
       },
       "summary": {
         "zh": "Marlin-4B 是一个 2.6 GB 的模型，在性能上超越了 Mistral 24B 和 Gemma 12B，达到了 115T/s 的速度。",
-        "en": "Marlin-4B is a 2.6 GB model that outperforms Mistral 24B and Gemma 12B, achieving a speed of 115T/s."
+        "en": "Marlin-4B 是一个 2.6 GB 的模型，在性能上超越了 Mistral 24B 和 Gemma 12B，达到了 115T/s 的速度。"
       },
       "publishedAt": "2026-12-29T15:45:09.000Z",
       "date": "2026-12-29",
@@ -99,10 +235,44 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度，提供了具体的性能数据和模型对比，适合 AI 爱好者阅读。",
-      "hotScore": 613.2,
+      "hotScore": 1029.6,
       "metrics": {
-        "stars": 292,
-        "comments": 73,
+        "stars": 489,
+        "comments": 123,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51105149",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-optimization",
+        "layer-removal",
+        "software-innovation",
+        "tech-trends"
+      ],
+      "title": {
+        "zh": "下一波软件创新将来自于移除层",
+        "en": "The next wave of software innovation will come from removing layers"
+      },
+      "summary": {
+        "zh": "文章探讨了软件创新的下一波浪潮将来自于移除冗余层，这对于AI和软件开发具有重要意义。",
+        "en": "The article discusses how the next wave of software innovation will come from removing unnecessary layers, which is significant for AI and software development."
+      },
+      "publishedAt": "2026-12-29T15:33:56.000Z",
+      "date": "2026-12-29",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI技术相关，且具有实用价值。",
+      "hotScore": 541.2,
+      "metrics": {
+        "stars": 178,
+        "comments": 91,
         "favorites": 0
       },
       "archivedAt": null,
@@ -114,19 +284,15 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-privacy",
-        "claudeai",
-        "fingerprinting",
-        "security",
-        "technology"
+        "hackernews"
       ],
       "title": {
         "zh": "What is 'Glistening Summit'? Evidence of more fingerprinting inside Claude",
-        "en": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude"
+        "en": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?"
       },
       "summary": {
         "zh": "文章探讨了Claude AI中的指纹识别技术，并提出了“Glistening Summit”这一新发现。",
-        "en": "The article discusses fingerprinting techniques within Claude AI and introduces a new discovery called 'Glistening Summit'."
+        "en": "文章探讨了Claude AI中的指纹识别技术，并提出了“Glistening Summit”这一新发现。"
       },
       "publishedAt": "2026-12-29T15:18:47.000Z",
       "date": "2026-12-29",
@@ -134,10 +300,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章具有技术深度，探讨了AI隐私和安全问题，适合AI领域读者。",
-      "hotScore": 252,
+      "hotScore": 336,
       "metrics": {
-        "stars": 147,
-        "comments": 21,
+        "stars": 199,
+        "comments": 27,
         "favorites": 0
       },
       "archivedAt": null,
@@ -149,11 +315,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-voice",
-        "cpu-only",
-        "neural-tts",
-        "open-source",
-        "voice-model"
+        "hackernews"
       ],
       "title": {
         "zh": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
@@ -161,7 +323,7 @@
       },
       "summary": {
         "zh": "Kanti TTS 是一个轻量级的开源神经语音合成模型，仅使用 CPU 运行，非常适合在资源受限的设备上使用。",
-        "en": "Kanti TTS is a lightweight, open-source neural text-to-speech model that runs only on CPU, making it suitable for resource-constrained devices."
+        "en": "Kanti TTS 是一个轻量级的开源神经语音合成模型，仅使用 CPU 运行，非常适合在资源受限的设备上使用。"
       },
       "publishedAt": "2026-12-29T14:34:56.000Z",
       "date": "2026-12-29",
@@ -169,10 +331,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度和实用价值，适合 AI/Agent 领域的读者。",
-      "hotScore": 450,
+      "hotScore": 540,
       "metrics": {
-        "stars": 174,
-        "comments": 67,
+        "stars": 216,
+        "comments": 78,
         "favorites": 0
       },
       "archivedAt": null,
@@ -184,12 +346,10 @@
       "source": "devto",
       "category": "android",
       "tags": [
-        "android-development",
-        "async",
-        "error-handling",
         "javascript",
-        "react-native",
-        "web"
+        "node",
+        "programming",
+        "webdev"
       ],
       "title": {
         "zh": "try/catch Not Catching Async Errors? You Hung Up Too Soon",
@@ -197,7 +357,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了在异步编程中try/catch块无法捕获错误的问题，并提供了解决方案。",
-        "en": "This article discusses why try/catch blocks might not catch async errors and provides solutions."
+        "en": "Your try/catch is right there, looking very responsible. The async error walks straight past it, the..."
       },
       "publishedAt": "2026-12-29T14:34:14Z",
       "date": "2026-12-29",
@@ -205,11 +365,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，实用性强，适合移动开发者阅读。",
-      "hotScore": 162,
+      "hotScore": 201.6,
       "metrics": {
-        "stars": 34,
-        "comments": 11,
-        "favorites": 34
+        "stars": 38,
+        "comments": 18,
+        "favorites": 38
       },
       "archivedAt": null,
       "archivedReason": null
@@ -220,11 +380,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-ethics",
-        "ai-interaction",
-        "claude",
-        "conversational-ai",
-        "legal-ai"
+        "hackernews"
       ],
       "title": {
         "zh": "与Claude交谈时我开始觉得需要律师在场",
@@ -232,7 +388,7 @@
       },
       "summary": {
         "zh": "作者在与AI模型Claude交互时感受到潜在的法律风险，探讨AI交互中的责任与合规问题。",
-        "en": "The author discusses potential legal risks when interacting with AI model Claude, exploring responsibility and compliance in AI interactions."
+        "en": "作者在与AI模型Claude交互时感受到潜在的法律风险，探讨AI交互中的责任与合规问题。"
       },
       "publishedAt": "2026-12-29T14:26:54.000Z",
       "date": "2026-12-29",
@@ -240,10 +396,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章探讨了AI交互中的法律和伦理问题，具有深度和实用价值。",
-      "hotScore": 1948.8,
+      "hotScore": 2596.8,
       "metrics": {
-        "stars": 706,
-        "comments": 306,
+        "stars": 925,
+        "comments": 413,
         "favorites": 0
       },
       "archivedAt": null,
@@ -255,11 +411,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-safety",
-        "exfiltration",
-        "google",
-        "security",
-        "testing"
+        "hackernews"
       ],
       "title": {
         "zh": "未经授权的测试环境数据外泄",
@@ -267,7 +419,7 @@
       },
       "summary": {
         "zh": "谷歌博客文章讨论了在测试环境中未经授权的数据外泄问题，涉及AI安全性和测试环境管理。",
-        "en": "This Google blog post discusses unauthorized data exfiltration in testing environments, focusing on AI security and testing environment management."
+        "en": "谷歌博客文章讨论了在测试环境中未经授权的数据外泄问题，涉及AI安全性和测试环境管理。"
       },
       "publishedAt": "2026-12-29T14:16:35.000Z",
       "date": "2026-12-29",
@@ -275,10 +427,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，与AI安全相关，符合收录标准。",
-      "hotScore": 3517.2,
+      "hotScore": 4813.2,
       "metrics": {
-        "stars": 1143,
-        "comments": 596,
+        "stars": 1599,
+        "comments": 804,
         "favorites": 0
       },
       "archivedAt": null,
@@ -290,11 +442,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "data",
-        "playstation",
-        "policy",
-        "privacy"
+        "hackernews"
       ],
       "title": {
         "zh": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
@@ -302,7 +450,7 @@
       },
       "summary": {
         "zh": "索尼更新了PlayStation隐私政策，允许使用用户数据训练AI，且用户无法选择退出。",
-        "en": "Sony updated the PlayStation privacy policy to allow using user data to train AI without user opt-out."
+        "en": "索尼更新了PlayStation隐私政策，允许使用用户数据训练AI，且用户无法选择退出。"
       },
       "publishedAt": "2026-12-29T11:37:46.000Z",
       "date": "2026-12-29",
@@ -310,10 +458,45 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章深入探讨了索尼隐私政策更新及其对用户数据使用的影响，具有技术深度和时效性。",
-      "hotScore": 1956,
+      "hotScore": 2301.6,
       "metrics": {
-        "stars": 604,
-        "comments": 342,
+        "stars": 703,
+        "comments": 405,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51102137",
+      "url": "https://github.com/colombo-77/trapman",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-attack",
+        "endless-maze",
+        "honeypot",
+        "network",
+        "security"
+      ],
+      "title": {
+        "zh": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+        "en": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"
+      },
+      "summary": {
+        "zh": "Trapman 是一个为 AI 攻击代理设计的无限蜜罐迷宫，旨在提高网络安全防御能力。",
+        "en": "Trapman is an endless honeypot maze designed for AI attack agents to enhance cybersecurity defenses."
+      },
+      "publishedAt": "2026-12-29T11:30:35.000Z",
+      "date": "2026-12-29",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度和实用价值，与 AI 攻击防御相关，非标题党。",
+      "hotScore": 142.8,
+      "metrics": {
+        "stars": 86,
+        "comments": 11,
         "favorites": 0
       },
       "archivedAt": null,
@@ -325,11 +508,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "anthropic",
-        "claude",
-        "device-scanning",
-        "privacy"
+        "hackernews"
       ],
       "title": {
         "zh": "Anthropic 移除 Claude 功能，该功能曾默默扫描用户设备",
@@ -337,7 +516,7 @@
       },
       "summary": {
         "zh": "Anthropic 移除了 Claude 功能，该功能曾未经用户同意扫描设备数据。",
-        "en": "Anthropic has removed a Claude feature that previously silently scanned users' devices for data."
+        "en": "Anthropic 移除了 Claude 功能，该功能曾未经用户同意扫描设备数据。"
       },
       "publishedAt": "2026-12-29T11:12:53.000Z",
       "date": "2026-12-29",
@@ -345,11 +524,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章深入探讨了 AI 隐私问题，具有技术深度和实用价值。",
-      "hotScore": 1443.6,
+      "hotScore": 1683.6,
       "metrics": {
-        "stars": 543,
-        "comments": 220,
+        "stars": 641,
+        "comments": 254,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5402364",
+      "url": "https://dev.to/sebyx07/ultimate-the-best-web-framework-for-ai-coding-agents-10gd",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-coding",
+        "bun",
+        "postgres",
+        "solidjs",
+        "web-framework"
+      ],
+      "title": {
+        "zh": "Ultimate: the best web framework for AI coding agents",
+        "en": "Ultimate: the best web framework for AI coding agents"
+      },
+      "summary": {
+        "zh": "这篇文章介绍了如何使用Bun、Postgres和SolidJS构建AI编码代理的最佳Web框架，强调声明式动作和自动化测试。",
+        "en": "This article introduces how to build the best web framework for AI coding agents using Bun, Postgres, and SolidJS, emphasizing declarative actions and automated testing."
+      },
+      "publishedAt": "2026-12-29T07:32:32Z",
+      "date": "2026-12-29",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，实用性强，与AI代理技术相关，非标题党。",
+      "hotScore": 126,
+      "metrics": {
+        "stars": 24,
+        "comments": 11,
+        "favorites": 24
       },
       "archivedAt": null,
       "archivedReason": null
@@ -384,6 +598,41 @@
       "metrics": {
         "stars": 88,
         "comments": 27,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51099219",
+      "url": "https://melb.now/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "3d-modeling",
+        "real-time-data",
+        "transportation",
+        "urban-planning",
+        "visualization"
+      ],
+      "title": {
+        "zh": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+        "en": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live"
+      },
+      "summary": {
+        "zh": "展示墨尔本3D模型，实时显示真实的电车、火车和公交车移动。",
+        "en": "Showcasing a 3D model of Melbourne with real-time movement of trams, trains, and buses."
+      },
+      "publishedAt": "2026-12-29T05:12:17.000Z",
+      "date": "2026-12-29",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度和实用价值，与AI/Agent相关。",
+      "hotScore": 277.2,
+      "metrics": {
+        "stars": 102,
+        "comments": 43,
         "favorites": 0
       },
       "archivedAt": null,
@@ -465,11 +714,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "agent-memory",
-        "ai-agents",
-        "ai-memory",
-        "robotics",
-        "storytelling"
+        "agents",
+        "ai",
+        "beginners",
+        "security"
       ],
       "title": {
         "zh": "Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree",
@@ -477,7 +725,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了AI代理在记忆冲突时的处理策略，是关于AI代理记忆管理的一个深入讨论。",
-        "en": "This article explores how AI agents should handle conflicting memories, providing an in-depth discussion on agent memory management."
+        "en": "This is a sequel to Pip the Robot Who Forgot Everything, a storybook guide to agent memory. You can..."
       },
       "publishedAt": "2026-12-29T02:15:00Z",
       "date": "2026-12-29",
@@ -485,11 +733,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI代理技术相关，非标题党，适合收录。",
-      "hotScore": 162,
+      "hotScore": 180,
       "metrics": {
-        "stars": 27,
-        "comments": 18,
-        "favorites": 27
+        "stars": 30,
+        "comments": 20,
+        "favorites": 30
       },
       "archivedAt": null,
       "archivedReason": null
@@ -500,11 +748,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-optimization",
-        "evolutionary-algorithms",
-        "gemini-prompts",
-        "google-cloud",
-        "prompt-engineering"
+        "ai",
+        "gemini",
+        "googlecloud",
+        "tutorial"
       ],
       "title": {
         "zh": "我在Google Cloud上进化提示词，单一反思效果同样出色",
@@ -512,7 +759,7 @@
       },
       "summary": {
         "zh": "作者在Google Cloud上使用进化算法测试了Gemini提示词，发现单一反思的效果与完整进化过程相当。",
-        "en": "The author tested evolutionary algorithms on Google Cloud for Gemini prompts and found that a single reflection worked just as well as a full evolutionary process."
+        "en": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)...."
       },
       "publishedAt": "2026-12-29T02:07:31Z",
       "date": "2026-12-29",
@@ -520,11 +767,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，提供实际技术见解，与AI领域相关。",
-      "hotScore": 140.4,
+      "hotScore": 162,
       "metrics": {
-        "stars": 25,
-        "comments": 14,
-        "favorites": 25
+        "stars": 27,
+        "comments": 18,
+        "favorites": 27
       },
       "archivedAt": null,
       "archivedReason": null
@@ -551,10 +798,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章具有技术深度和实用价值，与AI领域相关。",
-      "hotScore": 3931.2,
+      "hotScore": 4059.6,
       "metrics": {
-        "stars": 1062,
-        "comments": 738,
+        "stars": 1091,
+        "comments": 764,
         "favorites": 0
       },
       "archivedAt": null,
@@ -889,10 +1136,9 @@
       "category": "ai-agent",
       "tags": [
         "ai",
-        "automation",
-        "programming",
-        "reporting",
-        "scripting"
+        "devops",
+        "discuss",
+        "testing"
       ],
       "title": {
         "zh": "The Script That Overwrote the Report It Was Guarding",
@@ -900,7 +1146,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了如何使用脚本自动重写报告，并分析了其背后的技术原理。",
-        "en": "This article explores how to use scripts to automatically rewrite reports and analyzes the underlying technical principles."
+        "en": "The Script That Overwrote the Report It Was Guarding   The instruction could not have been..."
       },
       "publishedAt": "2026-12-28T16:00:00Z",
       "date": "2026-12-28",
@@ -908,11 +1154,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，技术性强，适合AI/Agent领域读者。",
-      "hotScore": 136.8,
+      "hotScore": 147.6,
       "metrics": {
-        "stars": 27,
-        "comments": 11,
-        "favorites": 27
+        "stars": 28,
+        "comments": 13,
+        "favorites": 28
       },
       "archivedAt": null,
       "archivedReason": null
@@ -942,10 +1188,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI代理技术相关，具有实用价值。",
-      "hotScore": 104.4,
+      "hotScore": 108,
       "metrics": {
         "stars": 21,
-        "comments": 8,
+        "comments": 9,
         "favorites": 21
       },
       "archivedAt": null,
@@ -1085,10 +1331,9 @@
       "category": "career",
       "tags": [
         "ai",
-        "coding",
-        "future-of-work",
-        "job-hunting",
-        "technology"
+        "beginners",
+        "career",
+        "codenewbie"
       ],
       "title": {
         "zh": "在AI编写代码时如何找到工作？",
@@ -1096,7 +1341,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了在AI辅助编程时代，求职者如何保持竞争力。",
-        "en": "This article explores how job seekers can stay competitive in the era of AI-assisted programming."
+        "en": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if..."
       },
       "publishedAt": "2026-12-28T10:07:35Z",
       "date": "2026-12-28",
@@ -1104,11 +1349,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度，实用性强，与职业发展紧密相关。",
-      "hotScore": 201.6,
+      "hotScore": 230.4,
       "metrics": {
-        "stars": 31,
-        "comments": 25,
-        "favorites": 31
+        "stars": 35,
+        "comments": 29,
+        "favorites": 35
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1119,11 +1364,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-history",
-        "grok-bot",
-        "hitachi",
-        "software-engineering",
-        "software-factory"
+        "agents",
+        "ai",
+        "productivity",
+        "softwareengineering"
       ],
       "title": {
         "zh": "软件工厂，详解：从Hitachi在1969年到Grok Bot和Dots",
@@ -1131,7 +1375,7 @@
       },
       "summary": {
         "zh": "本文详细介绍了软件工厂的概念，从1969年Hitachi的早期实践到现代的Grok Bot和Dots，探讨了其演变和影响。",
-        "en": "This article provides a detailed explanation of the concept of software factories, tracing their evolution from early practices by Hitachi in 1969 to modern systems like Grok Bot and Dots."
+        "en": "A software factory is a system that turns a stream of requests into shipped software through..."
       },
       "publishedAt": "2026-12-28T09:43:40Z",
       "date": "2026-12-28",
@@ -1139,11 +1383,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，具有历史和现代视角，适合AI领域读者。",
-      "hotScore": 111.6,
+      "hotScore": 115.2,
       "metrics": {
-        "stars": 22,
+        "stars": 23,
         "comments": 9,
-        "favorites": 22
+        "favorites": 23
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1173,11 +1417,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与开发者职业发展相关，非标题党。",
-      "hotScore": 144,
+      "hotScore": 147.6,
       "metrics": {
-        "stars": 29,
+        "stars": 30,
         "comments": 11,
-        "favorites": 29
+        "favorites": 30
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1207,11 +1451,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI代理技术相关，实用性强。",
-      "hotScore": 504,
+      "hotScore": 568.8,
       "metrics": {
-        "stars": 36,
-        "comments": 104,
-        "favorites": 36
+        "stars": 41,
+        "comments": 117,
+        "favorites": 41
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1375,11 +1619,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容深度高，与AI审计相关，具有实用价值，但与移动开发无关。",
-      "hotScore": 576,
+      "hotScore": 604.8,
       "metrics": {
-        "stars": 79,
-        "comments": 81,
-        "favorites": 79
+        "stars": 84,
+        "comments": 84,
+        "favorites": 84
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1492,10 +1736,7 @@
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "android-optimization",
-        "cross-platform",
-        "native-execution",
-        "windows-on-arm64"
+        "hackernews"
       ],
       "title": {
         "zh": "PocketNT: 在 Android 上原生运行 Windows ARM64 程序",
@@ -1503,7 +1744,7 @@
       },
       "summary": {
         "zh": "PocketNT 是一个项目，允许在 Android 设备上原生运行 ARM64 架构的 Windows 程序。",
-        "en": "PocketNT is a project that allows running Windows ARM64 programs natively on Android devices."
+        "en": "PocketNT 是一个项目，允许在 Android 设备上原生运行 ARM64 架构的 Windows 程序。"
       },
       "publishedAt": "2026-12-27T03:17:23.000Z",
       "date": "2026-12-27",
@@ -1511,10 +1752,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度和实用价值，与移动开发直接相关。",
-      "hotScore": 123.6,
+      "hotScore": 152.4,
       "metrics": {
-        "stars": 58,
-        "comments": 15,
+        "stars": 67,
+        "comments": 20,
         "favorites": 0
       },
       "archivedAt": null,
