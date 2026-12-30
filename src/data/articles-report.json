@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-12-30T05:16:54.663Z",
-  "exportedAt": "2026-12-30T05:18:27.368Z",
+  "runAt": "2026-12-30T23:30:10.351Z",
+  "exportedAt": "2026-12-30T23:33:29.572Z",
   "sources": {
-    "devto": 16,
-    "hackernews": 19
+    "devto": 18,
+    "hackernews": 11
   },
   "sync": {
-    "inserted": 9,
+    "inserted": 12,
     "updated": 0,
     "skipped_archived": 3,
-    "skipped_stale": 2,
+    "skipped_stale": 1,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 21
+    "skipped_published": 13
   },
   "funnel": {
-    "candidates": 35,
-    "evaluated": 35,
+    "candidates": 29,
+    "evaluated": 29,
     "hardFiltered": null,
-    "llmJudged": 9,
-    "published": 686,
-    "publishedThisRun": 8,
-    "rejected": 1,
-    "rejectedTotal": 259,
-    "passRate": 22.9,
+    "llmJudged": 12,
+    "published": 696,
+    "publishedThisRun": 10,
+    "rejected": 2,
+    "rejectedTotal": 261,
+    "passRate": 34.5,
     "skipped": 0,
     "errors": 0
   },
@@ -141,77 +141,101 @@
   },
   "published": [
     {
-      "id": "hn-51112813",
-      "title": "ChatGPT is not your friend",
+      "id": "hn-51114459",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
       "score": 75,
-      "reason": "文章具有深度，提供了有价值的观点，但摘要缺失，互动数据一般。",
+      "reason": "文章探讨了AI伦理在实际项目中的应用问题，具有技术深度和实用价值。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51105149",
-      "title": "The next wave of software innovation will come from removing layers",
-      "score": 85,
-      "reason": "文章内容有深度，与AI技术相关，且具有实用价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-51106581",
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "score": 85,
-      "reason": "文章内容有深度，讲述二维码的起源和灵感来源，适合职业发展类读者。",
-      "source": "hackernews",
-      "category": "career"
-    },
-    {
-      "id": "hn-51113632",
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "id": "hn-51120999",
+      "title": "Ladybird is now available for Windows",
       "score": 75,
-      "reason": "文章探讨了AI艺术家在Spotify上的表现，具有时效性和深度。",
+      "reason": "文章内容与移动开发相关，具有一定技术深度和实用价值。",
+      "source": "hackernews",
+      "category": "android"
+    },
+    {
+      "id": "hn-51121955",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "score": 85,
+      "reason": "文章内容深度高，与 AI 技术相关，具有实用价值。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51099219",
-      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "id": "hn-51120884",
+      "title": "How LLMs work, an intuitive and visual guide",
       "score": 85,
-      "reason": "文章具有技术深度和实用价值，与AI/Agent相关。",
+      "reason": "内容深度高，与AI技术相关，非标题党，适合收录。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5407718",
-      "title": "OpenAI's researchers couldn't say what their own AI agents decided",
+      "id": "devto-5223230",
+      "title": "My AI agent said it cleared two queues. It never made the call.",
       "score": 85,
-      "reason": "文章探讨了 AI 决策的透明度和可解释性问题，具有深度和实用价值。",
+      "reason": "文章内容有深度，实用性强，与AI代理技术相关，非标题党。",
       "source": "devto",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51102137",
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "id": "devto-5406508",
+      "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
       "score": 85,
-      "reason": "文章具有技术深度和实用价值，与 AI 攻击防御相关，非标题党。",
+      "reason": "文章内容与 AI/Agent 相关，具有技术深度和实用价值。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5389222",
+      "title": "One $120 approval, two refunds. Tracing the retry in Sentry",
+      "score": 85,
+      "reason": "文章内容深度高，实用性强，与AI/Agent技术相关，非标题党。",
+      "source": "devto",
+      "category": "ai-agent"
+    },
+    {
+      "id": "hn-51120164",
+      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "score": 85,
+      "reason": "文章内容与AI在网络安全中的应用相关，具有深度和时效性。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "devto-5402364",
-      "title": "Ultimate: the best web framework for AI coding agents",
+      "id": "hn-51125003",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
       "score": 85,
-      "reason": "文章内容深度高，实用性强，与AI代理技术相关，非标题党。",
+      "reason": "文章具有深度，探讨了密码学的重要问题，适合AI/Agent领域读者。",
+      "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-5014225",
+      "title": "The Test Harness Is Part of the Product",
+      "score": 85,
+      "reason": "文章内容有深度，与AI代理开发相关，且提供了实用的见解。",
       "source": "devto",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-51111927",
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "score": 20,
-      "reason": "分数 20 < 75",
+      "id": "hn-51120843",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "score": 65,
+      "reason": "分数 65 < 75",
       "source": "hackernews",
+      "method": "llm"
+    },
+    {
+      "id": "devto-5411077",
+      "title": "Who’s at Your Table? Come Sit for a While at The Third Cup",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "devto",
       "method": "llm"
     }
   ]

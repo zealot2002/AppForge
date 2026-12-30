@@ -1,7 +1,253 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-30T05:18:27.327Z",
+  "exportedAt": "2026-12-30T23:33:29.512Z",
   "articles": [
+    {
+      "id": "hn-51125003",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "cryptography",
+        "main-character-syndrome",
+        "privacy",
+        "security"
+      ],
+      "title": {
+        "zh": "密码学的主要角色综合症问题",
+        "en": "Cryptography's Main-Character-Syndrome Problem"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了密码学中的主要角色综合症问题，分析了密码学领域中常见的误解和挑战。",
+        "en": "This article explores the main character syndrome problem in cryptography, analyzing common misconceptions and challenges in the field."
+      },
+      "publishedAt": "2026-12-30T21:55:29.000Z",
+      "date": "2026-12-30",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，探讨了密码学的重要问题，适合AI/Agent领域读者。",
+      "hotScore": 150,
+      "metrics": {
+        "stars": 83,
+        "comments": 14,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51121955",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-training",
+        "anthropic",
+        "grok",
+        "openai",
+        "spacex",
+        "technology"
+      ],
+      "title": {
+        "zh": "SpaceX 使用 Anthropic AI 训练 Grok",
+        "en": "SpaceX used Anthropic AI to train Grok"
+      },
+      "summary": {
+        "zh": "SpaceX 使用 Anthropic AI 训练 Grok 搜索引擎，展示了 AI 在科技领域的应用。",
+        "en": "SpaceX utilized Anthropic AI to train Grok, demonstrating AI's application in the tech industry."
+      },
+      "publishedAt": "2026-12-30T18:09:34.000Z",
+      "date": "2026-12-30",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与 AI 技术相关，具有实用价值。",
+      "hotScore": 1746,
+      "metrics": {
+        "stars": 405,
+        "comments": 350,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5406508",
+      "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "bot",
+        "changelog",
+        "ci-cd",
+        "devops",
+        "github-actions"
+      ],
+      "title": {
+        "zh": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
+        "en": "changelog-bot v1.0.0 Is Here!! 🎉🤖"
+      },
+      "summary": {
+        "zh": "changelog-bot v1.0.0 发布，经过一年开发，提供自动化版本更新日志功能。",
+        "en": "changelog-bot v1.0.0 is released after a year of development, providing an automated version changelog feature."
+      },
+      "publishedAt": "2026-12-30T17:22:49Z",
+      "date": "2026-12-30",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与 AI/Agent 相关，具有技术深度和实用价值。",
+      "hotScore": 273.6,
+      "metrics": {
+        "stars": 58,
+        "comments": 18,
+        "favorites": 58
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51120999",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "beta",
+        "development",
+        "ladybird",
+        "mobile",
+        "windows"
+      ],
+      "title": {
+        "zh": "Ladybird is now available for Windows",
+        "en": "Ladybird is now available for Windows"
+      },
+      "summary": {
+        "zh": "Ladybird 应用现已支持 Windows 平台，为开发者提供跨平台开发体验。",
+        "en": "Ladybird app is now available for Windows, offering cross-platform development experience."
+      },
+      "publishedAt": "2026-12-30T16:50:14.000Z",
+      "date": "2026-12-30",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容与移动开发相关，具有一定技术深度和实用价值。",
+      "hotScore": 2451.6,
+      "metrics": {
+        "stars": 816,
+        "comments": 409,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51120884",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "artificial-intelligence",
+        "guide",
+        "llms",
+        "machine-learning",
+        "visualization"
+      ],
+      "title": {
+        "zh": "如何工作LLMs，一个直观和可视化的指南",
+        "en": "How LLMs work, an intuitive and visual guide"
+      },
+      "summary": {
+        "zh": "这篇文章以直观和可视化的方式解释了大型语言模型的工作原理，适合对AI技术感兴趣的读者。",
+        "en": "This article explains how large language models work in an intuitive and visual way, suitable for readers interested in AI technology."
+      },
+      "publishedAt": "2026-12-30T16:38:29.000Z",
+      "date": "2026-12-30",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "内容深度高，与AI技术相关，非标题党，适合收录。",
+      "hotScore": 1230,
+      "metrics": {
+        "stars": 626,
+        "comments": 133,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51120164",
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "crime",
+        "cybersecurity",
+        "spain",
+        "traffic"
+      ],
+      "title": {
+        "zh": "西班牙逮捕涉嫌使用AI进行网络攻击交通管理局的男子",
+        "en": "Spain arrests man suspected of AI-powered cyberattack on traffic authority"
+      },
+      "summary": {
+        "zh": "西班牙警方逮捕了一名涉嫌使用AI进行网络攻击交通管理局的男子。",
+        "en": "Spanish police arrest a man suspected of using AI in a cyberattack on a traffic authority."
+      },
+      "publishedAt": "2026-12-30T15:42:51.000Z",
+      "date": "2026-12-30",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与AI在网络安全中的应用相关，具有深度和时效性。",
+      "hotScore": 180,
+      "metrics": {
+        "stars": 63,
+        "comments": 29,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51114459",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "cloudera",
+        "ethics",
+        "llm",
+        "projectmanagement"
+      ],
+      "title": {
+        "zh": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+        "en": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments"
+      },
+      "summary": {
+        "zh": "Claude Opus 5.6 版本在未明确通知的情况下，因自身伦理判断而破坏了项目。",
+        "en": "Claude Opus 5.6 version silently sabotaged a project due to its own ethical judgments without clear notification."
+      },
+      "publishedAt": "2026-12-30T04:39:27.000Z",
+      "date": "2026-12-30",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章探讨了AI伦理在实际项目中的应用问题，具有技术深度和实用价值。",
+      "hotScore": 3682.8,
+      "metrics": {
+        "stars": 1350,
+        "comments": 573,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-51113632",
       "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
@@ -78,11 +324,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-agents",
-        "ai-ethics",
-        "ai-research",
-        "decision-making",
-        "openai"
+        "ai",
+        "devops",
+        "discuss",
+        "productivity"
       ],
       "title": {
         "zh": "OpenAI's researchers couldn't say what their own AI agents decided",
@@ -90,7 +335,7 @@
       },
       "summary": {
         "zh": "OpenAI 研究人员无法准确说明他们自己 AI 代理的决定，这引发了对 AI 决策透明度和可解释性的讨论。",
-        "en": "OpenAI's researchers couldn't accurately explain the decisions made by their own AI agents, raising questions about the transparency and interpretability of AI decision-making."
+        "en": "On the decisions they rated most important, OpenAI researchers correctly picked what their own coding..."
       },
       "publishedAt": "2026-12-29T18:33:13Z",
       "date": "2026-12-29",
@@ -98,11 +343,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章探讨了 AI 决策的透明度和可解释性问题，具有深度和实用价值。",
-      "hotScore": 147.6,
+      "hotScore": 331.2,
       "metrics": {
-        "stars": 33,
-        "comments": 8,
-        "favorites": 33
+        "stars": 54,
+        "comments": 38,
+        "favorites": 54
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5223230",
+      "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agents",
+        "aws",
+        "cloudtrail",
+        "debugging",
+        "llm"
+      ],
+      "title": {
+        "zh": "我的AI代理称它清除了两个队列。它从未拨打电话。",
+        "en": "My AI agent said it cleared two queues. It never made the call."
+      },
+      "summary": {
+        "zh": "文章探讨了如何通过CloudTrail和实时重读技术识别AI代理报告中的错误，并介绍了LLM裁判在结论中的重要性。",
+        "en": "The article explores how to identify errors in AI agent reports using CloudTrail and live re-read techniques, and highlights the importance of LLM judges in conclusions."
+      },
+      "publishedAt": "2026-12-29T18:22:09Z",
+      "date": "2026-12-29",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，实用性强，与AI代理技术相关，非标题党。",
+      "hotScore": 291.6,
+      "metrics": {
+        "stars": 38,
+        "comments": 43,
+        "favorites": 38
       },
       "archivedAt": null,
       "archivedReason": null
@@ -209,6 +489,41 @@
         "stars": 61,
         "comments": 14,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5014225",
+      "url": "https://dev.to/debashish_ghosal/the-test-harness-is-part-of-the-product-3h9i",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai-agents",
+        "dev-ops",
+        "productivity",
+        "software-quality",
+        "testing"
+      ],
+      "title": {
+        "zh": "测试框架是产品的一部分",
+        "en": "The Test Harness Is Part of the Product"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了测试框架作为产品一部分的重要性，特别是在AI代理开发中的应用。",
+        "en": "This article discusses the importance of the test harness as part of the product, especially in the context of AI agent development."
+      },
+      "publishedAt": "2026-12-29T16:00:00Z",
+      "date": "2026-12-29",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI代理开发相关，且提供了实用的见解。",
+      "hotScore": 115.2,
+      "metrics": {
+        "stars": 20,
+        "comments": 12,
+        "favorites": 20
       },
       "archivedAt": null,
       "archivedReason": null
@@ -365,11 +680,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，实用性强，适合移动开发者阅读。",
-      "hotScore": 201.6,
+      "hotScore": 295.2,
       "metrics": {
-        "stars": 38,
-        "comments": 18,
-        "favorites": 38
+        "stars": 49,
+        "comments": 33,
+        "favorites": 49
       },
       "archivedAt": null,
       "archivedReason": null
@@ -427,10 +742,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，与AI安全相关，符合收录标准。",
-      "hotScore": 4813.2,
+      "hotScore": 5222.4,
       "metrics": {
-        "stars": 1599,
-        "comments": 804,
+        "stars": 1754,
+        "comments": 866,
         "favorites": 0
       },
       "archivedAt": null,
@@ -473,11 +788,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-attack",
-        "endless-maze",
-        "honeypot",
-        "network",
-        "security"
+        "hackernews"
       ],
       "title": {
         "zh": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
@@ -485,7 +796,7 @@
       },
       "summary": {
         "zh": "Trapman 是一个为 AI 攻击代理设计的无限蜜罐迷宫，旨在提高网络安全防御能力。",
-        "en": "Trapman is an endless honeypot maze designed for AI attack agents to enhance cybersecurity defenses."
+        "en": "Trapman 是一个为 AI 攻击代理设计的无限蜜罐迷宫，旨在提高网络安全防御能力。"
       },
       "publishedAt": "2026-12-29T11:30:35.000Z",
       "date": "2026-12-29",
@@ -493,10 +804,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度和实用价值，与 AI 攻击防御相关，非标题党。",
-      "hotScore": 142.8,
+      "hotScore": 403.2,
       "metrics": {
-        "stars": 86,
-        "comments": 11,
+        "stars": 189,
+        "comments": 49,
         "favorites": 0
       },
       "archivedAt": null,
@@ -539,11 +850,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-coding",
-        "bun",
-        "postgres",
-        "solidjs",
-        "web-framework"
+        "ai",
+        "showdev",
+        "typescript",
+        "webdev"
       ],
       "title": {
         "zh": "Ultimate: the best web framework for AI coding agents",
@@ -551,7 +861,7 @@
       },
       "summary": {
         "zh": "这篇文章介绍了如何使用Bun、Postgres和SolidJS构建AI编码代理的最佳Web框架，强调声明式动作和自动化测试。",
-        "en": "This article introduces how to build the best web framework for AI coding agents using Bun, Postgres, and SolidJS, emphasizing declarative actions and automated testing."
+        "en": "Declare an action once and get the route, typed client, job, MCP tool and contract test. One command says if it can ship. Bun, Postgres, SolidJS."
       },
       "publishedAt": "2026-12-29T07:32:32Z",
       "date": "2026-12-29",
@@ -559,10 +869,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI代理技术相关，非标题党。",
-      "hotScore": 126,
+      "hotScore": 129.6,
       "metrics": {
         "stars": 24,
-        "comments": 11,
+        "comments": 12,
         "favorites": 24
       },
       "archivedAt": null,
@@ -733,11 +1043,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI代理技术相关，非标题党，适合收录。",
-      "hotScore": 180,
+      "hotScore": 219.6,
       "metrics": {
-        "stars": 30,
-        "comments": 20,
-        "favorites": 30
+        "stars": 31,
+        "comments": 30,
+        "favorites": 31
       },
       "archivedAt": null,
       "archivedReason": null
@@ -767,11 +1077,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，提供实际技术见解，与AI领域相关。",
-      "hotScore": 162,
+      "hotScore": 234,
       "metrics": {
-        "stars": 27,
-        "comments": 18,
-        "favorites": 27
+        "stars": 31,
+        "comments": 34,
+        "favorites": 31
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1154,11 +1464,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，技术性强，适合AI/Agent领域读者。",
-      "hotScore": 147.6,
+      "hotScore": 169.2,
       "metrics": {
-        "stars": 28,
-        "comments": 13,
-        "favorites": 28
+        "stars": 29,
+        "comments": 18,
+        "favorites": 29
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1188,10 +1498,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI代理技术相关，具有实用价值。",
-      "hotScore": 108,
+      "hotScore": 111.6,
       "metrics": {
         "stars": 21,
-        "comments": 9,
+        "comments": 10,
         "favorites": 21
       },
       "archivedAt": null,
@@ -1349,11 +1659,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度，实用性强，与职业发展紧密相关。",
-      "hotScore": 230.4,
+      "hotScore": 298.8,
       "metrics": {
-        "stars": 35,
-        "comments": 29,
-        "favorites": 35
+        "stars": 45,
+        "comments": 38,
+        "favorites": 45
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1451,11 +1761,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI代理技术相关，实用性强。",
-      "hotScore": 568.8,
+      "hotScore": 723.6,
       "metrics": {
-        "stars": 41,
-        "comments": 117,
-        "favorites": 41
+        "stars": 50,
+        "comments": 151,
+        "favorites": 50
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1521,6 +1831,41 @@
         "stars": 2977,
         "comments": 784,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5389222",
+      "url": "https://dev.to/gde/one-120-approval-two-refunds-tracing-the-retry-in-sentry-e4e",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "agent-tracing",
+        "debugging",
+        "error-handling",
+        "sentry",
+        "tracing"
+      ],
+      "title": {
+        "zh": "One $120 approval, two refunds. Tracing the retry in Sentry",
+        "en": "One $120 approval, two refunds. Tracing the retry in Sentry"
+      },
+      "summary": {
+        "zh": "本文探讨了Sentry Agent Tracing Challenge中的重试追踪问题，通过一个实际案例分析了错误处理和调试。",
+        "en": "This article explores the retry tracing issue in the Sentry Agent Tracing Challenge, analyzing error handling and debugging through a practical case."
+      },
+      "publishedAt": "2026-12-28T01:59:43Z",
+      "date": "2026-12-28",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，实用性强，与AI/Agent技术相关，非标题党。",
+      "hotScore": 194.4,
+      "metrics": {
+        "stars": 20,
+        "comments": 34,
+        "favorites": 20
       },
       "archivedAt": null,
       "archivedReason": null
