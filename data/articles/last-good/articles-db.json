@@ -1,18 +1,49 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-30T23:33:29.512Z",
+  "exportedAt": "2026-12-31T05:21:22.488Z",
   "articles": [
+    {
+      "id": "hn-51125566",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-models",
+        "machine-learning",
+        "natural-language",
+        "open-ended",
+        "revision"
+      ],
+      "title": {
+        "zh": "当模型偏好人类强烈拒绝的内容：开放域中的修正",
+        "en": "When models prefer what humans strongly reject: Revision in open-ended domains"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了AI模型在开放域中如何修正人类强烈反对的输出，涉及模型与人类偏好的冲突和修正策略。",
+        "en": "This article explores how AI models revise outputs strongly rejected by humans in open-ended domains, focusing on the conflict between model preferences and human opinions and the revision strategies employed."
+      },
+      "publishedAt": "2026-12-30T22:34:47.000Z",
+      "date": "2026-12-30",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，探讨了AI模型在开放域中的修正问题，与AI技术相关，非标题党。",
+      "hotScore": 282,
+      "metrics": {
+        "stars": 115,
+        "comments": 40,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-51125003",
       "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "cryptography",
-        "main-character-syndrome",
-        "privacy",
-        "security"
+        "hackernews"
       ],
       "title": {
         "zh": "密码学的主要角色综合症问题",
@@ -20,7 +51,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了密码学中的主要角色综合症问题，分析了密码学领域中常见的误解和挑战。",
-        "en": "This article explores the main character syndrome problem in cryptography, analyzing common misconceptions and challenges in the field."
+        "en": "这篇文章探讨了密码学中的主要角色综合症问题，分析了密码学领域中常见的误解和挑战。"
       },
       "publishedAt": "2026-12-30T21:55:29.000Z",
       "date": "2026-12-30",
@@ -28,10 +59,45 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度，探讨了密码学的重要问题，适合AI/Agent领域读者。",
-      "hotScore": 150,
+      "hotScore": 544.8,
       "metrics": {
-        "stars": 83,
-        "comments": 14,
+        "stars": 157,
+        "comments": 99,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51122864",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "mac",
+        "networking",
+        "p2p",
+        "screen-sharing",
+        "tailscale"
+      ],
+      "title": {
+        "zh": "Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+        "en": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale"
+      },
+      "summary": {
+        "zh": "Strict 是一款基于 Tailscale 的 Mac 屏幕共享工具，提供点对点连接。",
+        "en": "Strict is a Mac screen sharing tool powered by Tailscale, offering peer-to-peer connections."
+      },
+      "publishedAt": "2026-12-30T19:16:35.000Z",
+      "date": "2026-12-30",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "技术深度高，实用性强，与 AI/Agent 相关，非标题党。",
+      "hotScore": 172.8,
+      "metrics": {
+        "stars": 60,
+        "comments": 28,
         "favorites": 0
       },
       "archivedAt": null,
@@ -43,12 +109,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-training",
-        "anthropic",
-        "grok",
-        "openai",
-        "spacex",
-        "technology"
+        "hackernews"
       ],
       "title": {
         "zh": "SpaceX 使用 Anthropic AI 训练 Grok",
@@ -56,7 +117,7 @@
       },
       "summary": {
         "zh": "SpaceX 使用 Anthropic AI 训练 Grok 搜索引擎，展示了 AI 在科技领域的应用。",
-        "en": "SpaceX utilized Anthropic AI to train Grok, demonstrating AI's application in the tech industry."
+        "en": "SpaceX 使用 Anthropic AI 训练 Grok 搜索引擎，展示了 AI 在科技领域的应用。"
       },
       "publishedAt": "2026-12-30T18:09:34.000Z",
       "date": "2026-12-30",
@@ -64,10 +125,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与 AI 技术相关，具有实用价值。",
-      "hotScore": 1746,
+      "hotScore": 2049.6,
       "metrics": {
-        "stars": 405,
-        "comments": 350,
+        "stars": 493,
+        "comments": 405,
         "favorites": 0
       },
       "archivedAt": null,
@@ -79,11 +140,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "bot",
-        "changelog",
-        "ci-cd",
-        "devops",
-        "github-actions"
+        "ai",
+        "cli",
+        "githubactions",
+        "opensource"
       ],
       "title": {
         "zh": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
@@ -91,7 +151,7 @@
       },
       "summary": {
         "zh": "changelog-bot v1.0.0 发布，经过一年开发，提供自动化版本更新日志功能。",
-        "en": "changelog-bot v1.0.0 is released after a year of development, providing an automated version changelog feature."
+        "en": "After more than a year of development, changelog-bot v1.0.0 is finally here!!! 🚀                     ..."
       },
       "publishedAt": "2026-12-30T17:22:49Z",
       "date": "2026-12-30",
@@ -99,11 +159,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容与 AI/Agent 相关，具有技术深度和实用价值。",
-      "hotScore": 273.6,
+      "hotScore": 385.2,
       "metrics": {
-        "stars": 58,
-        "comments": 18,
-        "favorites": 58
+        "stars": 84,
+        "comments": 23,
+        "favorites": 84
       },
       "archivedAt": null,
       "archivedReason": null
@@ -114,11 +174,7 @@
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "beta",
-        "development",
-        "ladybird",
-        "mobile",
-        "windows"
+        "hackernews"
       ],
       "title": {
         "zh": "Ladybird is now available for Windows",
@@ -126,7 +182,7 @@
       },
       "summary": {
         "zh": "Ladybird 应用现已支持 Windows 平台，为开发者提供跨平台开发体验。",
-        "en": "Ladybird app is now available for Windows, offering cross-platform development experience."
+        "en": "Ladybird 应用现已支持 Windows 平台，为开发者提供跨平台开发体验。"
       },
       "publishedAt": "2026-12-30T16:50:14.000Z",
       "date": "2026-12-30",
@@ -134,10 +190,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容与移动开发相关，具有一定技术深度和实用价值。",
-      "hotScore": 2451.6,
+      "hotScore": 2956.8,
       "metrics": {
-        "stars": 816,
-        "comments": 409,
+        "stars": 1027,
+        "comments": 479,
         "favorites": 0
       },
       "archivedAt": null,
@@ -149,11 +205,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "artificial-intelligence",
-        "guide",
-        "llms",
-        "machine-learning",
-        "visualization"
+        "hackernews"
       ],
       "title": {
         "zh": "如何工作LLMs，一个直观和可视化的指南",
@@ -161,7 +213,7 @@
       },
       "summary": {
         "zh": "这篇文章以直观和可视化的方式解释了大型语言模型的工作原理，适合对AI技术感兴趣的读者。",
-        "en": "This article explains how large language models work in an intuitive and visual way, suitable for readers interested in AI technology."
+        "en": "这篇文章以直观和可视化的方式解释了大型语言模型的工作原理，适合对AI技术感兴趣的读者。"
       },
       "publishedAt": "2026-12-30T16:38:29.000Z",
       "date": "2026-12-30",
@@ -169,11 +221,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "内容深度高，与AI技术相关，非标题党，适合收录。",
-      "hotScore": 1230,
+      "hotScore": 1737.6,
       "metrics": {
-        "stars": 626,
-        "comments": 133,
+        "stars": 881,
+        "comments": 189,
         "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-4991523",
+      "url": "https://dev.to/debashish_ghosal/i-went-looking-for-mcp-servers-the-real-surface-was-somewhere-else-2e43",
+      "source": "devto",
+      "category": "android",
+      "tags": [
+        "android development",
+        "audit",
+        "mcp servers",
+        "networking",
+        "server management"
+      ],
+      "title": {
+        "zh": "寻找MCP服务器。真正的表面在别处。",
+        "en": "I Went Looking for MCP Servers. The Real Surface Was Somewhere Else."
+      },
+      "summary": {
+        "zh": "作者在寻找MCP服务器的过程中，意外发现了更深层次的技术问题，并分享了审计经验和发现。",
+        "en": "The author explores the journey of searching for MCP servers and stumbles upon deeper technical issues, sharing audit experiences and findings."
+      },
+      "publishedAt": "2026-12-30T16:00:00Z",
+      "date": "2026-12-30",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与移动开发相关，具有实用价值。",
+      "hotScore": 140.4,
+      "metrics": {
+        "stars": 22,
+        "comments": 17,
+        "favorites": 22
       },
       "archivedAt": null,
       "archivedReason": null
@@ -319,6 +406,41 @@
       "archivedReason": null
     },
     {
+      "id": "devto-5407577",
+      "url": "https://dev.to/thethirdcup/zero-learning-curve-zero-gravity-14dc",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "artificial-intelligence",
+        "deep-learning",
+        "machine-learning",
+        "neural-networks"
+      ],
+      "title": {
+        "zh": "Zero Learning Curve, Zero Gravity",
+        "en": "Zero Learning Curve, Zero Gravity"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了如何通过AI技术实现零学习曲线和零重力的概念，并展示了相关的测试演示。",
+        "en": "This article explores how AI technology can achieve a zero learning curve and zero gravity, showcasing related test demonstrations."
+      },
+      "publishedAt": "2026-12-29T21:15:52Z",
+      "date": "2026-12-29",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与AI技术相关，具有深度和实用价值，但标题可能略显夸张。",
+      "hotScore": 108,
+      "metrics": {
+        "stars": 20,
+        "comments": 10,
+        "favorites": 20
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "devto-5407718",
       "url": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
       "source": "devto",
@@ -343,10 +465,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章探讨了 AI 决策的透明度和可解释性问题，具有深度和实用价值。",
-      "hotScore": 331.2,
+      "hotScore": 334.8,
       "metrics": {
         "stars": 54,
-        "comments": 38,
+        "comments": 39,
         "favorites": 54
       },
       "archivedAt": null,
@@ -358,11 +480,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-agents",
+        "ai",
         "aws",
-        "cloudtrail",
-        "debugging",
-        "llm"
+        "devops",
+        "discuss"
       ],
       "title": {
         "zh": "我的AI代理称它清除了两个队列。它从未拨打电话。",
@@ -370,7 +491,7 @@
       },
       "summary": {
         "zh": "文章探讨了如何通过CloudTrail和实时重读技术识别AI代理报告中的错误，并介绍了LLM裁判在结论中的重要性。",
-        "en": "The article explores how to identify errors in AI agent reports using CloudTrail and live re-read techniques, and highlights the importance of LLM judges in conclusions."
+        "en": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports flagged."
       },
       "publishedAt": "2026-12-29T18:22:09Z",
       "date": "2026-12-29",
@@ -378,11 +499,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，实用性强，与AI代理技术相关，非标题党。",
-      "hotScore": 291.6,
+      "hotScore": 316.8,
       "metrics": {
-        "stars": 38,
-        "comments": 43,
-        "favorites": 38
+        "stars": 41,
+        "comments": 47,
+        "favorites": 41
       },
       "archivedAt": null,
       "archivedReason": null
@@ -742,10 +863,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，与AI安全相关，符合收录标准。",
-      "hotScore": 5222.4,
+      "hotScore": 5251.2,
       "metrics": {
-        "stars": 1754,
-        "comments": 866,
+        "stars": 1763,
+        "comments": 871,
         "favorites": 0
       },
       "archivedAt": null,
@@ -804,10 +925,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度和实用价值，与 AI 攻击防御相关，非标题党。",
-      "hotScore": 403.2,
+      "hotScore": 416.4,
       "metrics": {
-        "stars": 189,
-        "comments": 49,
+        "stars": 191,
+        "comments": 52,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1043,11 +1164,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI代理技术相关，非标题党，适合收录。",
-      "hotScore": 219.6,
+      "hotScore": 244.8,
       "metrics": {
-        "stars": 31,
-        "comments": 30,
-        "favorites": 31
+        "stars": 34,
+        "comments": 34,
+        "favorites": 34
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1077,10 +1198,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，提供实际技术见解，与AI领域相关。",
-      "hotScore": 234,
+      "hotScore": 237.6,
       "metrics": {
         "stars": 31,
-        "comments": 34,
+        "comments": 35,
         "favorites": 31
       },
       "archivedAt": null,
@@ -1659,11 +1780,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度，实用性强，与职业发展紧密相关。",
-      "hotScore": 298.8,
+      "hotScore": 309.6,
       "metrics": {
-        "stars": 45,
-        "comments": 38,
-        "favorites": 45
+        "stars": 46,
+        "comments": 40,
+        "favorites": 46
       },
       "archivedAt": null,
       "archivedReason": null

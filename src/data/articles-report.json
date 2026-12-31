@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2026-12-30T23:30:10.351Z",
-  "exportedAt": "2026-12-30T23:33:29.572Z",
+  "runAt": "2026-12-31T05:19:36.291Z",
+  "exportedAt": "2026-12-31T05:21:22.544Z",
   "sources": {
-    "devto": 18,
-    "hackernews": 11
+    "devto": 17,
+    "hackernews": 12
   },
   "sync": {
-    "inserted": 12,
+    "inserted": 6,
     "updated": 0,
-    "skipped_archived": 3,
+    "skipped_archived": 4,
     "skipped_stale": 1,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 13
+    "skipped_published": 18
   },
   "funnel": {
     "candidates": 29,
     "evaluated": 29,
     "hardFiltered": null,
-    "llmJudged": 12,
-    "published": 696,
-    "publishedThisRun": 10,
+    "llmJudged": 6,
+    "published": 700,
+    "publishedThisRun": 4,
     "rejected": 2,
-    "rejectedTotal": 261,
-    "passRate": 34.5,
+    "rejectedTotal": 263,
+    "passRate": 13.8,
     "skipped": 0,
     "errors": 0
   },
@@ -141,101 +141,53 @@
   },
   "published": [
     {
-      "id": "hn-51114459",
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "score": 75,
-      "reason": "文章探讨了AI伦理在实际项目中的应用问题，具有技术深度和实用价值。",
+      "id": "hn-51125566",
+      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+      "score": 85,
+      "reason": "文章具有深度，探讨了AI模型在开放域中的修正问题，与AI技术相关，非标题党。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51120999",
-      "title": "Ladybird is now available for Windows",
-      "score": 75,
-      "reason": "文章内容与移动开发相关，具有一定技术深度和实用价值。",
+      "id": "hn-51122864",
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "score": 85,
+      "reason": "技术深度高，实用性强，与 AI/Agent 相关，非标题党。",
       "source": "hackernews",
+      "category": "ai-agent"
+    },
+    {
+      "id": "devto-4991523",
+      "title": "I Went Looking for MCP Servers. The Real Surface Was Somewhere Else.",
+      "score": 85,
+      "reason": "文章内容深度高，与移动开发相关，具有实用价值。",
+      "source": "devto",
       "category": "android"
     },
     {
-      "id": "hn-51121955",
-      "title": "SpaceX used Anthropic AI to train Grok",
+      "id": "devto-5407577",
+      "title": "Zero Learning Curve, Zero Gravity",
       "score": 85,
-      "reason": "文章内容深度高，与 AI 技术相关，具有实用价值。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-51120884",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "score": 85,
-      "reason": "内容深度高，与AI技术相关，非标题党，适合收录。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5223230",
-      "title": "My AI agent said it cleared two queues. It never made the call.",
-      "score": 85,
-      "reason": "文章内容有深度，实用性强，与AI代理技术相关，非标题党。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5406508",
-      "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
-      "score": 85,
-      "reason": "文章内容与 AI/Agent 相关，具有技术深度和实用价值。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5389222",
-      "title": "One $120 approval, two refunds. Tracing the retry in Sentry",
-      "score": 85,
-      "reason": "文章内容深度高，实用性强，与AI/Agent技术相关，非标题党。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-51120164",
-      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-      "score": 85,
-      "reason": "文章内容与AI在网络安全中的应用相关，具有深度和时效性。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-51125003",
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "score": 85,
-      "reason": "文章具有深度，探讨了密码学的重要问题，适合AI/Agent领域读者。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5014225",
-      "title": "The Test Harness Is Part of the Product",
-      "score": 85,
-      "reason": "文章内容有深度，与AI代理开发相关，且提供了实用的见解。",
+      "reason": "文章内容与AI技术相关，具有深度和实用价值，但标题可能略显夸张。",
       "source": "devto",
       "category": "ai-agent"
     }
   ],
   "rejectedSample": [
     {
-      "id": "hn-51120843",
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "score": 65,
-      "reason": "分数 65 < 75",
+      "id": "hn-51112272",
+      "title": "Oooops they did it again [video]",
+      "score": 20,
+      "reason": "标题党：标题具有误导性，内容可能缺乏深度和实用性。",
       "source": "hackernews",
       "method": "llm"
     },
     {
-      "id": "devto-5411077",
-      "title": "Who’s at Your Table? Come Sit for a While at The Third Cup",
+      "id": "hn-51127182",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
       "score": 65,
       "reason": "分数 65 < 75",
-      "source": "devto",
+      "source": "hackernews",
       "method": "llm"
     }
   ]
