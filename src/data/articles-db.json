@@ -1,7 +1,391 @@
 {
   "version": 1,
-  "exportedAt": "2027-01-01T05:42:47.292Z",
+  "exportedAt": "2027-01-01T19:33:14.307Z",
   "articles": [
+    {
+      "id": "hn-51148557",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-ethics",
+        "claude",
+        "privacy",
+        "user-tracking"
+      ],
+      "title": {
+        "zh": "Newer Claude seems more willing to implement user tracking",
+        "en": "Newer Claude seems more willing to implement user tracking"
+      },
+      "summary": {
+        "zh": "文章讨论了Claude AI系统在用户跟踪方面的变化，探讨了AI伦理和隐私问题。",
+        "en": "The article discusses changes in the Claude AI system regarding user tracking, exploring AI ethics and privacy issues."
+      },
+      "publishedAt": "2027-01-01T16:38:30.000Z",
+      "date": "2027-01-01",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容有深度，探讨了AI伦理和隐私问题，符合高质量标准。",
+      "hotScore": 268.8,
+      "metrics": {
+        "stars": 128,
+        "comments": 32,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51148392",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "crusader-kings",
+        "game-development",
+        "paradox",
+        "strategy"
+      ],
+      "title": {
+        "zh": "Crusader Kings III and AI Use",
+        "en": "Crusader Kings III and AI Use"
+      },
+      "summary": {
+        "zh": "文章探讨了《十字军之王III》中AI的使用情况，可能涉及AI在策略游戏中的应用和开发。",
+        "en": "The article discusses the use of AI in 'Crusader Kings III', potentially covering AI applications and development in strategy games."
+      },
+      "publishedAt": "2027-01-01T16:24:32.000Z",
+      "date": "2027-01-01",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容与AI技术相关，具有一定深度和实用价值，但摘要缺失，互动数据一般。",
+      "hotScore": 338.4,
+      "metrics": {
+        "stars": 66,
+        "comments": 72,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51148099",
+      "url": "https://vitez.me/functor-applicative-monad",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "category-theory",
+        "functional-programming",
+        "haskell",
+        "monads",
+        "reactive-programming"
+      ],
+      "title": {
+        "zh": "Functor, Applicative, Monad",
+        "en": "Functor, Applicative, Monad"
+      },
+      "summary": {
+        "zh": "本文深入探讨了函数式编程中的核心概念：Functor, Applicative, Monad，适合对函数式编程有基础了解的开发者。",
+        "en": "This article delves into the core concepts of functional programming: Functor, Applicative, Monad, suitable for developers with a basic understanding of functional programming."
+      },
+      "publishedAt": "2027-01-01T16:00:09.000Z",
+      "date": "2027-01-01",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，适合AI/Agent领域开发者学习，但与移动开发无关。",
+      "hotScore": 216,
+      "metrics": {
+        "stars": 69,
+        "comments": 37,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51147917",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "bottleneck",
+        "productivity",
+        "software-demand",
+        "supply-demand",
+        "technology"
+      ],
+      "title": {
+        "zh": "如果瓶颈是软件需求而非供应？",
+        "en": "What if the bottleneck is software demand, not supply?"
+      },
+      "summary": {
+        "zh": "文章探讨了软件需求而非供应可能是技术发展的瓶颈，对于职业发展有启发意义。",
+        "en": "The article explores how software demand, not supply, could be the bottleneck in technological development, offering insights for career growth."
+      },
+      "publishedAt": "2027-01-01T15:43:02.000Z",
+      "date": "2027-01-01",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章有深度，与职业发展相关，非标题党。",
+      "hotScore": 1036.8,
+      "metrics": {
+        "stars": 201,
+        "comments": 221,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51147905",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "community",
+        "developer",
+        "frustration",
+        "showhn"
+      ],
+      "title": {
+        "zh": "The frustrations of Show HN in the AI age",
+        "en": "The frustrations of Show HN in the AI age"
+      },
+      "summary": {
+        "zh": "文章探讨了在AI时代，Show HN社区中开发者所面临的挑战和困扰。",
+        "en": "The article discusses the challenges and frustrations faced by developers in the Show HN community in the age of AI."
+      },
+      "publishedAt": "2027-01-01T15:42:20.000Z",
+      "date": "2027-01-01",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI技术相关，具有实用价值。",
+      "hotScore": 651.6,
+      "metrics": {
+        "stars": 180,
+        "comments": 121,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5412502",
+      "url": "https://dev.to/thethirdcup/stale-feature-flags-seven-tills-took-10-off-one-took-it-personally-15gf",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "agile practices",
+        "debugging",
+        "feature flags",
+        "software development",
+        "team collaboration"
+      ],
+      "title": {
+        "zh": "过时功能标志：七个收银台打了10%折扣。一个却耿耿于怀",
+        "en": "Stale Feature Flags: Seven Tills Took 10% Off. One Took It Personally"
+      },
+      "summary": {
+        "zh": "文章通过一个有趣的比喻，探讨了过时功能标志在软件开发中的问题，以及如何处理它们。",
+        "en": "The article uses a humorous metaphor to explore the issues of stale feature flags in software development and how to handle them."
+      },
+      "publishedAt": "2027-01-01T15:13:02Z",
+      "date": "2027-01-01",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，实用性强，与AI/Agent相关，非标题党。",
+      "hotScore": 183.6,
+      "metrics": {
+        "stars": 34,
+        "comments": 17,
+        "favorites": 34
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51147603",
+      "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "api-error",
+        "customer-account",
+        "data-security",
+        "incident-response",
+        "post-mortem",
+        "software-quality"
+      ],
+      "title": {
+        "zh": "我们在12月30日暴露了客户账户详情",
+        "en": "We exposed customer account details on December 30"
+      },
+      "summary": {
+        "zh": "这篇文章是一篇关于公司在12月30日暴露客户账户详情后的事后分析，涉及数据安全和软件质量问题。",
+        "en": "This article is a post-mortem analysis of a company's exposure of customer account details on December 30, covering data security and software quality issues."
+      },
+      "publishedAt": "2027-01-01T15:11:12.000Z",
+      "date": "2027-01-01",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，提供实用的事后分析，与职业发展相关。",
+      "hotScore": 256.8,
+      "metrics": {
+        "stars": 106,
+        "comments": 36,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51147592",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "source": "hackernews",
+      "category": "career",
+      "tags": [
+        "creativity",
+        "intellectualproperty",
+        "literature",
+        "publicdomain"
+      ],
+      "title": {
+        "zh": "Public Domain Day 2027 in Literature",
+        "en": "Public Domain Day 2027 in Literature"
+      },
+      "summary": {
+        "zh": "这篇文章讨论了2027年文学公共领域日，探讨了版权到期对文学作品的影响以及如何利用公共领域作品。",
+        "en": "This article discusses Public Domain Day 2027 in literature, exploring the impact of copyright expiration on literary works and how to utilize public domain works."
+      },
+      "publishedAt": "2027-01-01T15:09:29.000Z",
+      "date": "2027-01-01",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度和原创性，与职业发展相关，适合收录。",
+      "hotScore": 242.4,
+      "metrics": {
+        "stars": 124,
+        "comments": 26,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51147543",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "innovation",
+        "religion",
+        "silicon-valley",
+        "technology"
+      ],
+      "title": {
+        "zh": "硅谷对人工智能的痴迷看起来很像宗教 (2024)",
+        "en": "Silicon Valley's obsession with AI looks a lot like religion (2024)"
+      },
+      "summary": {
+        "zh": "这篇文章探讨了硅谷对人工智能的痴迷，将其与宗教信仰进行了类比，分析了这种现象背后的文化和社会因素。",
+        "en": "This article explores Silicon Valley's obsession with AI, drawing parallels with religious faith to analyze the cultural and social factors behind this phenomenon."
+      },
+      "publishedAt": "2027-01-01T15:04:49.000Z",
+      "date": "2027-01-01",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有深度，探讨了AI和硅谷文化，非标题党，内容有价值。",
+      "hotScore": 1489.2,
+      "metrics": {
+        "stars": 356,
+        "comments": 295,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51146184",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "source": "hackernews",
+      "category": "android",
+      "tags": [
+        "debugging",
+        "development",
+        "localhost",
+        "subdomains",
+        "tip"
+      ],
+      "title": {
+        "zh": "localhost has automatic subdomains",
+        "en": "localhost has automatic subdomains"
+      },
+      "summary": {
+        "zh": "这篇文章介绍了如何在本地主机上设置自动子域，对Android开发人员来说是一个实用的技巧。",
+        "en": "This article introduces how to set up automatic subdomains on localhost, which is a useful tip for Android developers."
+      },
+      "publishedAt": "2027-01-01T12:46:10.000Z",
+      "date": "2027-01-01",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容实用且具有技术深度，适合Android开发者参考。",
+      "hotScore": 1335.6,
+      "metrics": {
+        "stars": 675,
+        "comments": 146,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5427763",
+      "url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+      "source": "devto",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "ai-assisted-development",
+        "code-review",
+        "debugging",
+        "programming"
+      ],
+      "title": {
+        "zh": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
+        "en": "Ink & Diff: Your AI Moved the Code. Your Map Didn't."
+      },
+      "summary": {
+        "zh": "这篇文章探讨了AI在代码生成和调试中的应用，强调了AI在代码移动性上的局限性。",
+        "en": "This article explores the application of AI in code generation and debugging, emphasizing the limitations of AI in code mobility."
+      },
+      "publishedAt": "2027-01-01T10:39:00Z",
+      "date": "2027-01-01",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI技术相关，具有实用价值。",
+      "hotScore": 273.6,
+      "metrics": {
+        "stars": 56,
+        "comments": 20,
+        "favorites": 56
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-51139415",
       "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
@@ -38,24 +422,90 @@
       "archivedReason": null
     },
     {
+      "id": "hn-51139410",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "computational",
+        "juggling",
+        "mathematics",
+        "physics",
+        "theory"
+      ],
+      "title": {
+        "zh": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+        "en": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]"
+      },
+      "summary": {
+        "zh": "Claude Shannon 的文章探讨了杂耍的科学方面，结合了数学和物理学原理。",
+        "en": "Claude Shannon's article explores the scientific aspects of juggling, combining principles of mathematics and physics."
+      },
+      "publishedAt": "2026-12-31T22:05:00.000Z",
+      "date": "2026-12-31",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有原创性和技术深度，对 AI 和计算领域有启发意义。",
+      "hotScore": 124.8,
+      "metrics": {
+        "stars": 68,
+        "comments": 12,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51139122",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-research",
+        "biology",
+        "evolution",
+        "nervous-systems",
+        "neuroscience"
+      ],
+      "title": {
+        "zh": "章鱼揭示复杂神经系统的不同进化路线",
+        "en": "Squid reveal a different evolutionary route to complex nervous systems"
+      },
+      "summary": {
+        "zh": "章鱼揭示了复杂神经系统的不同进化路线，对神经科学和AI研究有重要意义。",
+        "en": "Squid have revealed a different evolutionary route to complex nervous systems, holding significant implications for neuroscience and AI research."
+      },
+      "publishedAt": "2026-12-31T21:37:17.000Z",
+      "date": "2026-12-31",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI研究相关，非标题党且具有原创性。",
+      "hotScore": 301.2,
+      "metrics": {
+        "stars": 170,
+        "comments": 27,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
       "id": "hn-51137603",
       "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "future-tech",
-        "hs2-comparison",
-        "moon-landing",
-        "space-exploration",
-        "technology-trends"
+        "hackernews"
       ],
       "title": {
         "zh": "人类将在HS2完工前再次踏上月球",
-        "en": "Humans will walk on the moon again before HS2 is finished"
+        "en": "Humans will walk on the Moon again before HS2 is finished"
       },
       "summary": {
         "zh": "文章探讨了人类再次登月的可能性与HS2高铁项目完成时间的对比，涉及未来科技趋势。",
-        "en": "The article discusses the possibility of humans walking on the moon again before the completion of the HS2 high-speed rail project, touching on future technology trends."
+        "en": "文章探讨了人类再次登月的可能性与HS2高铁项目完成时间的对比，涉及未来科技趋势。"
       },
       "publishedAt": "2026-12-31T19:26:24.000Z",
       "date": "2026-12-31",
@@ -63,10 +513,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术趋势相关，非标题党。",
-      "hotScore": 351.6,
+      "hotScore": 1030.8,
       "metrics": {
-        "stars": 71,
-        "comments": 74,
+        "stars": 151,
+        "comments": 236,
         "favorites": 0
       },
       "archivedAt": null,
@@ -114,10 +564,9 @@
       "source": "devto",
       "category": "career",
       "tags": [
-        "career-growth",
-        "dev-journey",
-        "development",
-        "monthly-report",
+        "community",
+        "devjournal",
+        "discuss",
         "programming"
       ],
       "title": {
@@ -126,7 +575,7 @@
       },
       "summary": {
         "zh": "作者分享了一个月的开发旅程，包括发现和成就。",
-        "en": "The author shares their development journey for the month, including discoveries and accomplishments."
+        "en": "Hey everyone! I bring you my development journey on what I have discovered, accomplishments for this..."
       },
       "publishedAt": "2026-12-31T18:52:32Z",
       "date": "2026-12-31",
@@ -134,11 +583,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容有价值，适合职业开发者参考。",
-      "hotScore": 262.8,
+      "hotScore": 360,
       "metrics": {
-        "stars": 63,
-        "comments": 10,
-        "favorites": 63
+        "stars": 85,
+        "comments": 15,
+        "favorites": 85
       },
       "archivedAt": null,
       "archivedReason": null
@@ -149,11 +598,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "deep-learning",
-        "large-model",
-        "model",
-        "open-weight"
+        "hackernews"
       ],
       "title": {
         "zh": "River-1-Base: 2.66T-parameter open-weight model",
@@ -161,7 +606,7 @@
       },
       "summary": {
         "zh": "River-1-Base 是一个参数量达到 2.66T 的开放权重模型，展示了 AI 领域的最新进展。",
-        "en": "River-1-Base is an open-weight model with 2.66T parameters, showcasing the latest advancements in the AI field."
+        "en": "River-1-Base 是一个参数量达到 2.66T 的开放权重模型，展示了 AI 领域的最新进展。"
       },
       "publishedAt": "2026-12-31T18:35:42.000Z",
       "date": "2026-12-31",
@@ -169,10 +614,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，与 AI 技术相关，适合收录。",
-      "hotScore": 1516.8,
+      "hotScore": 2173.2,
       "metrics": {
-        "stars": 730,
-        "comments": 178,
+        "stars": 1034,
+        "comments": 259,
         "favorites": 0
       },
       "archivedAt": null,
@@ -270,10 +715,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，且提供了实用的信息。",
-      "hotScore": 3360,
+      "hotScore": 4405.2,
       "metrics": {
-        "stars": 1366,
-        "comments": 478,
+        "stars": 1460,
+        "comments": 737,
         "favorites": 0
       },
       "archivedAt": null,
@@ -301,10 +746,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度且与AI技术相关，提供了独特的视角和知识。",
-      "hotScore": 582,
+      "hotScore": 613.2,
       "metrics": {
-        "stars": 167,
-        "comments": 106,
+        "stars": 178,
+        "comments": 111,
         "favorites": 0
       },
       "archivedAt": null,
@@ -370,11 +815,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且具有实用价值，提供了具体的技术问题和解决方案。",
-      "hotScore": 144,
+      "hotScore": 147.6,
       "metrics": {
-        "stars": 32,
+        "stars": 33,
         "comments": 8,
-        "favorites": 32
+        "favorites": 33
       },
       "archivedAt": null,
       "archivedReason": null
@@ -404,11 +849,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度，实用价值高，且与AI技术相关。",
-      "hotScore": 223.2,
+      "hotScore": 241.2,
       "metrics": {
-        "stars": 37,
-        "comments": 25,
-        "favorites": 37
+        "stars": 41,
+        "comments": 26,
+        "favorites": 41
       },
       "archivedAt": null,
       "archivedReason": null
@@ -470,10 +915,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且具有深度，与移动开发直接相关，符合收录标准。",
-      "hotScore": 3096,
+      "hotScore": 3352.8,
       "metrics": {
-        "stars": 786,
-        "comments": 598,
+        "stars": 946,
+        "comments": 616,
         "favorites": 0
       },
       "archivedAt": null,
@@ -539,11 +984,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章提供具体技术信息，非标题党，与AI领域相关，有深度和实用价值。",
-      "hotScore": 230.4,
+      "hotScore": 262.8,
       "metrics": {
-        "stars": 45,
-        "comments": 19,
-        "favorites": 45
+        "stars": 47,
+        "comments": 26,
+        "favorites": 47
       },
       "archivedAt": null,
       "archivedReason": null
@@ -740,11 +1185,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容与 AI/Agent 相关，具有技术深度和实用价值。",
-      "hotScore": 676.8,
+      "hotScore": 738,
       "metrics": {
-        "stars": 113,
-        "comments": 75,
-        "favorites": 113
+        "stars": 116,
+        "comments": 89,
+        "favorites": 116
       },
       "archivedAt": null,
       "archivedReason": null
@@ -836,11 +1281,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与移动开发相关，具有实用价值。",
-      "hotScore": 180,
+      "hotScore": 187.2,
       "metrics": {
-        "stars": 29,
+        "stars": 31,
         "comments": 21,
-        "favorites": 29
+        "favorites": 31
       },
       "archivedAt": null,
       "archivedReason": null
@@ -940,11 +1385,11 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容原创且具有实用价值，适合开发者参考，但与移动开发直接相关性较低。",
-      "hotScore": 151.2,
+      "hotScore": 169.2,
       "metrics": {
-        "stars": 32,
+        "stars": 37,
         "comments": 10,
-        "favorites": 32
+        "favorites": 37
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1008,10 +1453,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI代理技术相关，提供实用见解。",
-      "hotScore": 302.4,
+      "hotScore": 320.4,
       "metrics": {
         "stars": 21,
-        "comments": 63,
+        "comments": 68,
         "favorites": 21
       },
       "archivedAt": null,
@@ -1047,6 +1492,41 @@
       "metrics": {
         "stars": 1350,
         "comments": 573,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51114427",
+      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "arizona",
+        "biology",
+        "conservation",
+        "environment",
+        "wildlife"
+      ],
+      "title": {
+        "zh": "Another jaguar spotted in Arizona, raising hope for species in US",
+        "en": "Another jaguar spotted in Arizona, raising hope for species in US"
+      },
+      "summary": {
+        "zh": "在亚利桑那州发现新的美洲豹，为该物种在美国的生存带来希望。",
+        "en": "A new jaguar spotted in Arizona raises hope for the species' survival in the US."
+      },
+      "publishedAt": "2026-12-30T04:35:53.000Z",
+      "date": "2026-12-30",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容与野生动物保护相关，具有深度和时效性，适合AI/Agent领域关注生态技术的读者。",
+      "hotScore": 484.8,
+      "metrics": {
+        "stars": 173,
+        "comments": 77,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1181,11 +1661,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI代理技术相关，非标题党。",
-      "hotScore": 525.6,
+      "hotScore": 583.2,
       "metrics": {
-        "stars": 23,
-        "comments": 123,
-        "favorites": 23
+        "stars": 25,
+        "comments": 137,
+        "favorites": 25
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1196,11 +1676,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "biotechnology",
-        "healthcare",
-        "innovation",
-        "science",
-        "toothpaste"
+        "hackernews"
       ],
       "title": {
         "zh": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
@@ -1208,7 +1684,7 @@
       },
       "summary": {
         "zh": "这篇文章讲述了如何从女性对抗蛀牙的亲吻中获取灵感，开发出一种含有死细菌的牙膏。",
-        "en": "This article describes how inspiration from a woman's kisses in fighting cavities led to the development of a toothpaste containing dead bacteria."
+        "en": "这篇文章讲述了如何从女性对抗蛀牙的亲吻中获取灵感，开发出一种含有死细菌的牙膏。"
       },
       "publishedAt": "2026-12-29T21:27:10.000Z",
       "date": "2026-12-29",
@@ -1216,10 +1692,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章具有原创性和技术深度，但与移动开发无关，适合AI/Agent类别。",
-      "hotScore": 178.8,
+      "hotScore": 243.6,
       "metrics": {
-        "stars": 86,
-        "comments": 21,
+        "stars": 110,
+        "comments": 31,
         "favorites": 0
       },
       "archivedAt": null,
