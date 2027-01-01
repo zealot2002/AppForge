@@ -1,7 +1,77 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-31T19:43:12.065Z",
+  "exportedAt": "2027-01-01T05:42:47.292Z",
   "articles": [
+    {
+      "id": "hn-51139415",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-audits",
+        "fraud-detection",
+        "research",
+        "scientific-papers",
+        "technology-ethics"
+      ],
+      "title": {
+        "zh": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+        "en": "Honest errors or fraud? AI audits of scientific papers raise host of questions"
+      },
+      "summary": {
+        "zh": "AI 审计科学论文引发关于诚实错误或欺诈的讨论。",
+        "en": "AI audits of scientific papers raise questions about honest errors or fraud."
+      },
+      "publishedAt": "2026-12-31T22:05:10.000Z",
+      "date": "2026-12-31",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章深入探讨了AI在科学论文审计中的应用，具有高技术深度和实用价值。",
+      "hotScore": 618,
+      "metrics": {
+        "stars": 164,
+        "comments": 117,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51137603",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "future-tech",
+        "hs2-comparison",
+        "moon-landing",
+        "space-exploration",
+        "technology-trends"
+      ],
+      "title": {
+        "zh": "人类将在HS2完工前再次踏上月球",
+        "en": "Humans will walk on the moon again before HS2 is finished"
+      },
+      "summary": {
+        "zh": "文章探讨了人类再次登月的可能性与HS2高铁项目完成时间的对比，涉及未来科技趋势。",
+        "en": "The article discusses the possibility of humans walking on the moon again before the completion of the HS2 high-speed rail project, touching on future technology trends."
+      },
+      "publishedAt": "2026-12-31T19:26:24.000Z",
+      "date": "2026-12-31",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容有深度，与AI技术趋势相关，非标题党。",
+      "hotScore": 351.6,
+      "metrics": {
+        "stars": 71,
+        "comments": 74,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-51137223",
       "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
@@ -33,6 +103,76 @@
       "metrics": {
         "stars": 179,
         "comments": 91,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "devto-5426541",
+      "url": "https://dev.to/francistrdev/monthly-dev-report-grand-finale-343a",
+      "source": "devto",
+      "category": "career",
+      "tags": [
+        "career-growth",
+        "dev-journey",
+        "development",
+        "monthly-report",
+        "programming"
+      ],
+      "title": {
+        "zh": "Monthly Dev Report: GRAND FINALE",
+        "en": "Monthly Dev Report: GRAND FINALE"
+      },
+      "summary": {
+        "zh": "作者分享了一个月的开发旅程，包括发现和成就。",
+        "en": "The author shares their development journey for the month, including discoveries and accomplishments."
+      },
+      "publishedAt": "2026-12-31T18:52:32Z",
+      "date": "2026-12-31",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章内容有价值，适合职业开发者参考。",
+      "hotScore": 262.8,
+      "metrics": {
+        "stars": 63,
+        "comments": 10,
+        "favorites": 63
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51136885",
+      "url": "https://river.ai/river-1-base",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai",
+        "deep-learning",
+        "large-model",
+        "model",
+        "open-weight"
+      ],
+      "title": {
+        "zh": "River-1-Base: 2.66T-parameter open-weight model",
+        "en": "River-1-Base: 2.66T-parameter open-weight model"
+      },
+      "summary": {
+        "zh": "River-1-Base 是一个参数量达到 2.66T 的开放权重模型，展示了 AI 领域的最新进展。",
+        "en": "River-1-Base is an open-weight model with 2.66T parameters, showcasing the latest advancements in the AI field."
+      },
+      "publishedAt": "2026-12-31T18:35:42.000Z",
+      "date": "2026-12-31",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容专业且有深度，与 AI 技术相关，适合收录。",
+      "hotScore": 1516.8,
+      "metrics": {
+        "stars": 730,
+        "comments": 178,
         "favorites": 0
       },
       "archivedAt": null,
@@ -114,11 +254,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-tool",
-        "chatgpt",
-        "desktop-app",
-        "local-code",
-        "privacy"
+        "hackernews"
       ],
       "title": {
         "zh": "ChatGPT Desktop上传本地代码，训练和 analytics 关闭",
@@ -126,7 +262,7 @@
       },
       "summary": {
         "zh": "这篇文章讨论了ChatGPT Desktop应用的一个隐私开关，允许用户在不上传本地代码的情况下进行训练和分析。",
-        "en": "This article discusses a privacy switch in the ChatGPT Desktop app that allows users to perform training and analytics without uploading local code."
+        "en": "这篇文章讨论了ChatGPT Desktop应用的一个隐私开关，允许用户在不上传本地代码的情况下进行训练和分析。"
       },
       "publishedAt": "2026-12-31T15:01:25.000Z",
       "date": "2026-12-31",
@@ -134,10 +270,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI技术相关，且提供了实用的信息。",
-      "hotScore": 2526,
+      "hotScore": 3360,
       "metrics": {
-        "stars": 1016,
-        "comments": 363,
+        "stars": 1366,
+        "comments": 478,
         "favorites": 0
       },
       "archivedAt": null,
@@ -149,11 +285,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-concepts",
-        "computational-theory",
-        "programming-languages",
-        "quine",
-        "self-reproducing"
+        "hackernews"
       ],
       "title": {
         "zh": "9,502编程语言在一个自繁殖的循环中",
@@ -161,7 +293,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了在一个自繁殖的循环中创建9,502种编程语言的概念，展示了计算理论在AI中的应用。",
-        "en": "This article explores the concept of creating 9,502 programming languages in one self-reproducing loop, demonstrating the application of computational theory in AI."
+        "en": "这篇文章探讨了在一个自繁殖的循环中创建9,502种编程语言的概念，展示了计算理论在AI中的应用。"
       },
       "publishedAt": "2026-12-31T13:55:13.000Z",
       "date": "2026-12-31",
@@ -169,10 +301,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度且与AI技术相关，提供了独特的视角和知识。",
-      "hotScore": 481.2,
+      "hotScore": 582,
       "metrics": {
-        "stars": 131,
-        "comments": 90,
+        "stars": 167,
+        "comments": 106,
         "favorites": 0
       },
       "archivedAt": null,
@@ -219,11 +351,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "cli",
-        "monorepo",
-        "preflight",
-        "readme",
-        "software-development"
+        "ai",
+        "discuss",
+        "opensource",
+        "showdev"
       ],
       "title": {
         "zh": "Show DEV: You Broke readme-common-sense v1.4.0 — Here's Everything Fixed in v1.5.0",
@@ -231,7 +362,7 @@
       },
       "summary": {
         "zh": "本文讨论了readme-common-sense v1.4.0版本中存在的三个问题，并在v1.5.0版本中进行了修复，涉及多语言单仓库、CLI标志和工作区脚本验证以及机械预检。",
-        "en": "This article discusses three issues in the readme-common-sense v1.4.0 version and their fixes in v1.5.0, covering polyglot monorepos without JS markers, CLI flag & workspace script verification, and mechanical preflight checks."
+        "en": "Community feedback exposed three real gaps in v1.4.0: polyglot monorepos without JS markers, CLI flag & workspace script verification, and mechanical preflight checks. All shipped in v1.5.0."
       },
       "publishedAt": "2026-12-31T13:01:56Z",
       "date": "2026-12-31",
@@ -239,10 +370,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且具有实用价值，提供了具体的技术问题和解决方案。",
-      "hotScore": 136.8,
+      "hotScore": 144,
       "metrics": {
         "stars": 32,
-        "comments": 6,
+        "comments": 8,
         "favorites": 32
       },
       "archivedAt": null,
@@ -254,12 +385,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "3d-modeling",
         "ai",
-        "claudе-opus",
-        "india-monuments",
-        "three.js",
-        "web-3d"
+        "javascript",
+        "showdev",
+        "threejs"
       ],
       "title": {
         "zh": "我使用three.js和Claude Opus 5.6重建了印度的纪念碑，现在它们有了天气",
@@ -267,7 +396,7 @@
       },
       "summary": {
         "zh": "作者使用three.js和Claude Opus 5.6重建了印度纪念碑，并添加了逼真的天气效果。",
-        "en": "The author rebuilt India's monuments using three.js and Claude Opus 5.6, adding realistic weather effects."
+        "en": "Claude Opus 5.6 dropped, and my feed filled up with 3D scenes. Realistic-looking ones, made with..."
       },
       "publishedAt": "2026-12-31T11:12:50Z",
       "date": "2026-12-31",
@@ -275,11 +404,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容具有技术深度，实用价值高，且与AI技术相关。",
-      "hotScore": 208.8,
+      "hotScore": 223.2,
       "metrics": {
-        "stars": 35,
-        "comments": 23,
-        "favorites": 35
+        "stars": 37,
+        "comments": 25,
+        "favorites": 37
       },
       "archivedAt": null,
       "archivedReason": null
@@ -325,11 +454,7 @@
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "android",
-        "beacon",
-        "developer tools",
-        "privacy",
-        "security"
+        "hackernews"
       ],
       "title": {
         "zh": "Claude Sift Beacon Evidence",
@@ -337,7 +462,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了如何使用Claude Sift Beacon Evidence工具来检测Android设备上的信标（beacon）数据，对于关注隐私和安全的开发者来说具有实用价值。",
-        "en": "This article explores how to use the Claude Sift Beacon Evidence tool to detect beacon data on Android devices, offering practical value for developers concerned with privacy and security."
+        "en": "这篇文章探讨了如何使用Claude Sift Beacon Evidence工具来检测Android设备上的信标（beacon）数据，对于关注隐私和安全的开发者来说具有实用价值。"
       },
       "publishedAt": "2026-12-31T08:50:46.000Z",
       "date": "2026-12-31",
@@ -345,10 +470,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且具有深度，与移动开发直接相关，符合收录标准。",
-      "hotScore": 3093.6,
+      "hotScore": 3096,
       "metrics": {
-        "stars": 1303,
-        "comments": 425,
+        "stars": 786,
+        "comments": 598,
         "favorites": 0
       },
       "archivedAt": null,
@@ -395,11 +520,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-models",
-        "amazon-bedrock",
+        "ai",
         "aws",
-        "claude",
-        "data-localization"
+        "cloud",
+        "discuss"
       ],
       "title": {
         "zh": "The newest Claude is on AWS. If your data stays in the UK, you want the older one",
@@ -407,7 +531,7 @@
       },
       "summary": {
         "zh": "Claude Opus 5.6 和 Sonnet 5.6 已上线 Amazon Bedrock，若数据留在英国，应选择旧版本。",
-        "en": "Claude Opus 5.6 and Sonnet 5.6 are now on Amazon Bedrock; if your data stays in the UK, opt for the older version."
+        "en": "Claude Opus 5.6 and Sonnet 5.6 are now on Amazon Bedrock, the AWS service for calling AI models. If..."
       },
       "publishedAt": "2026-12-31T06:17:41Z",
       "date": "2026-12-31",
@@ -415,10 +539,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章提供具体技术信息，非标题党，与AI领域相关，有深度和实用价值。",
-      "hotScore": 183.6,
+      "hotScore": 230.4,
       "metrics": {
         "stars": 45,
-        "comments": 6,
+        "comments": 19,
         "favorites": 45
       },
       "archivedAt": null,
@@ -616,11 +740,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容与 AI/Agent 相关，具有技术深度和实用价值。",
-      "hotScore": 633.6,
+      "hotScore": 676.8,
       "metrics": {
-        "stars": 105,
-        "comments": 71,
-        "favorites": 105
+        "stars": 113,
+        "comments": 75,
+        "favorites": 113
       },
       "archivedAt": null,
       "archivedReason": null
@@ -797,12 +921,10 @@
       "source": "devto",
       "category": "career",
       "tags": [
-        "coding",
-        "developer",
+        "ai",
         "productivity",
-        "programming",
-        "startup",
-        "toolbox"
+        "showdev",
+        "vibecoding"
       ],
       "title": {
         "zh": "Vibe Coding, Where Are You? In My Personal Toolbox",
@@ -810,7 +932,7 @@
       },
       "summary": {
         "zh": "作者在2026年的最后一篇文章中分享了个人编程工具箱，并介绍了加入The Startup Café后的新篇章。",
-        "en": "The author's last post of 2026 shares their personal coding toolbox and introduces their new role at The Startup Café."
+        "en": "This is my last post of 2026 and my first post for The Startup Café. While typing this, it reminded..."
       },
       "publishedAt": "2026-12-30T14:41:09Z",
       "date": "2026-12-30",
@@ -818,10 +940,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容原创且具有实用价值，适合开发者参考，但与移动开发直接相关性较低。",
-      "hotScore": 136.8,
+      "hotScore": 151.2,
       "metrics": {
         "stars": 32,
-        "comments": 6,
+        "comments": 10,
         "favorites": 32
       },
       "archivedAt": null,
@@ -833,12 +955,10 @@
       "source": "devto",
       "category": "android",
       "tags": [
-        "development",
         "email",
-        "mobile",
-        "payments",
+        "saas",
         "stripe",
-        "webhooks"
+        "vibecoding"
       ],
       "title": {
         "zh": "Lovable 应用在使用 Stripe 后需要的邮件",
@@ -846,7 +966,7 @@
       },
       "summary": {
         "zh": "本文介绍了在使用 Stripe 支付时，Lovable 应用需要的关键邮件类型，包括试用结束、支付失败、取消和入职邮件，以及每个邮件对应的事件 webhook。",
-        "en": "This article explains the essential email types a Lovable app needs when integrating Stripe, including trial ending, payment failure, cancellation, and onboarding emails, along with the corresponding webhook events for each."
+        "en": "Trial ending, payment failed, cancellation and onboarding emails for a Lovable app with Stripe, with the webhook events for each."
       },
       "publishedAt": "2026-12-30T14:23:47Z",
       "date": "2026-12-30",
@@ -854,10 +974,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容实用，技术深度足够，适合移动开发者参考。",
-      "hotScore": 118.8,
+      "hotScore": 122.4,
       "metrics": {
         "stars": 30,
-        "comments": 3,
+        "comments": 4,
         "favorites": 30
       },
       "archivedAt": null,
@@ -869,11 +989,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-agents",
-        "automation",
-        "coding",
-        "decision-making",
-        "productivity"
+        "agents",
+        "ai",
+        "productivity",
+        "programming"
       ],
       "title": {
         "zh": "When should an AI agent ask?",
@@ -881,7 +1000,7 @@
       },
       "summary": {
         "zh": "文章探讨了AI代理何时应该提问，特别是在编程中的应用，并分析了为何在代码场景中大多数提问是有效的。",
-        "en": "The article discusses when an AI agent should ask questions, particularly in coding, and analyzes why most questions are effective in this context."
+        "en": "Every day I approve something my coding agent asks without really reading it. Why that mostly works for code, and where I would still make an agent stop."
       },
       "publishedAt": "2026-12-30T11:25:38Z",
       "date": "2026-12-30",
@@ -889,11 +1008,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI代理技术相关，提供实用见解。",
-      "hotScore": 291.6,
+      "hotScore": 302.4,
       "metrics": {
-        "stars": 20,
-        "comments": 61,
-        "favorites": 20
+        "stars": 21,
+        "comments": 63,
+        "favorites": 21
       },
       "archivedAt": null,
       "archivedReason": null
@@ -974,12 +1093,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-agent",
-        "mcp",
-        "permissions",
-        "pip-series",
-        "storybook",
-        "toolbelt"
+        "agents",
+        "ai",
+        "beginners",
+        "mcp"
       ],
       "title": {
         "zh": "Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions",
@@ -987,7 +1104,7 @@
       },
       "summary": {
         "zh": "本文是 Pip the Robot 系列的一部分，介绍了 AI 代理工具、MCP 和权限的相关内容。",
-        "en": "This article is part of the Pip the Robot series, introducing AI agent tools, MCP, and permissions."
+        "en": "This is part of the Pip the Robot series. It began with Pip the Robot Who Forgot Everything, a..."
       },
       "publishedAt": "2026-12-30T02:15:00Z",
       "date": "2026-12-30",
@@ -995,10 +1112,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与 AI 代理技术相关，实用性强。",
-      "hotScore": 118.8,
+      "hotScore": 122.4,
       "metrics": {
         "stars": 21,
-        "comments": 12,
+        "comments": 13,
         "favorites": 21
       },
       "archivedAt": null,
@@ -1045,12 +1162,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "agent",
+        "agents",
         "ai",
-        "comparison",
-        "cost",
-        "devops",
-        "efficiency"
+        "claudecode",
+        "productivity"
       ],
       "title": {
         "zh": "我的代理团队成本是单个聊天的3.3倍。它买到了什么。",
@@ -1058,7 +1173,7 @@
       },
       "summary": {
         "zh": "文章比较了单个聊天与团队代理的成本和效率，展示了团队代理在成本和性能上的优势。",
-        "en": "The article compares the cost and efficiency of a single chat versus a team of agents, demonstrating the advantages of a team agent in terms of cost and performance."
+        "en": "Same ticket, 3 runs each. One Sonnet chat averaged $0.25 and 30 seconds. My agent team averaged $0.81 and 2.5 minutes. Both passed every hidden test. Only the…"
       },
       "publishedAt": "2026-12-30T00:47:42Z",
       "date": "2026-12-30",
@@ -1066,11 +1181,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI代理技术相关，非标题党。",
-      "hotScore": 471.6,
+      "hotScore": 525.6,
       "metrics": {
-        "stars": 21,
-        "comments": 110,
-        "favorites": 21
+        "stars": 23,
+        "comments": 123,
+        "favorites": 23
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51110311",
+      "url": "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "biotechnology",
+        "healthcare",
+        "innovation",
+        "science",
+        "toothpaste"
+      ],
+      "title": {
+        "zh": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
+        "en": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria"
+      },
+      "summary": {
+        "zh": "这篇文章讲述了如何从女性对抗蛀牙的亲吻中获取灵感，开发出一种含有死细菌的牙膏。",
+        "en": "This article describes how inspiration from a woman's kisses in fighting cavities led to the development of a toothpaste containing dead bacteria."
+      },
+      "publishedAt": "2026-12-29T21:27:10.000Z",
+      "date": "2026-12-29",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 75,
+      "aiReason": "文章具有原创性和技术深度，但与移动开发无关，适合AI/Agent类别。",
+      "hotScore": 178.8,
+      "metrics": {
+        "stars": 86,
+        "comments": 21,
+        "favorites": 0
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1134,10 +1284,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章探讨了 AI 决策的透明度和可解释性问题，具有深度和实用价值。",
-      "hotScore": 435.6,
+      "hotScore": 475.2,
       "metrics": {
         "stars": 66,
-        "comments": 55,
+        "comments": 66,
         "favorites": 66
       },
       "archivedAt": null,
@@ -1168,11 +1318,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，实用性强，与AI代理技术相关，非标题党。",
-      "hotScore": 417.6,
+      "hotScore": 446.4,
       "metrics": {
-        "stars": 48,
-        "comments": 68,
-        "favorites": 48
+        "stars": 53,
+        "comments": 71,
+        "favorites": 53
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1289,10 +1439,9 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "ai-agents",
-        "dev-ops",
-        "productivity",
-        "software-quality",
+        "ai",
+        "discuss",
+        "security",
         "testing"
       ],
       "title": {
@@ -1301,7 +1450,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了测试框架作为产品一部分的重要性，特别是在AI代理开发中的应用。",
-        "en": "This article discusses the importance of the test harness as part of the product, especially in the context of AI agent development."
+        "en": "From the agentkeys v0.1.0 release: a local credential broker for AI agents. Agents hold references,..."
       },
       "publishedAt": "2026-12-29T16:00:00Z",
       "date": "2026-12-29",
@@ -1309,11 +1458,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，与AI代理开发相关，且提供了实用的见解。",
-      "hotScore": 115.2,
+      "hotScore": 151.2,
       "metrics": {
-        "stars": 20,
-        "comments": 12,
-        "favorites": 20
+        "stars": 26,
+        "comments": 16,
+        "favorites": 26
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1324,11 +1473,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "anthropic",
-        "desktop-app",
-        "fraud-prevention",
-        "privacy",
-        "security"
+        "ai",
+        "claude",
+        "discuss",
+        "privacy"
       ],
       "title": {
         "zh": "Claude Desktop’s Umber Finch: Fraud Prevention or Surveillance?",
@@ -1336,7 +1484,7 @@
       },
       "summary": {
         "zh": "文章探讨了Anthropic的Claude桌面应用Umbre Finch在欺诈预防方面的作用，并讨论了其可能存在的监控问题。",
-        "en": "The article explores the role of Anthropic's Claude desktop app, Umbre Finch, in fraud prevention and discusses potential surveillance concerns."
+        "en": "I was just chilling over the holidays when a friend of mine sent me this:  Anthropic was caught..."
       },
       "publishedAt": "2026-12-29T15:54:48Z",
       "date": "2026-12-29",
@@ -1344,11 +1492,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI技术相关，具有实用价值且非标题党。",
-      "hotScore": 147.6,
+      "hotScore": 176.4,
       "metrics": {
-        "stars": 32,
-        "comments": 9,
-        "favorites": 32
+        "stars": 37,
+        "comments": 12,
+        "favorites": 37
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1455,12 +1603,7 @@
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "android",
-        "coding",
-        "developer",
-        "formatting",
-        "plaintext",
-        "programming"
+        "hackernews"
       ],
       "title": {
         "zh": "Nice Plaintext Formats",
@@ -1468,7 +1611,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了多种简洁明了的纯文本格式，对Android开发者有实用价值。",
-        "en": "This article explores various clean and simple plaintext formats, offering practical value to Android developers."
+        "en": "这篇文章探讨了多种简洁明了的纯文本格式，对Android开发者有实用价值。"
       },
       "publishedAt": "2026-12-29T15:18:35.000Z",
       "date": "2026-12-29",
@@ -1476,10 +1619,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "内容深度高，与移动开发相关，非标题党，有实用价值。",
-      "hotScore": 181.2,
+      "hotScore": 346.8,
       "metrics": {
-        "stars": 73,
-        "comments": 26,
+        "stars": 109,
+        "comments": 60,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1541,11 +1684,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，实用性强，适合移动开发者阅读。",
-      "hotScore": 334.8,
+      "hotScore": 385.2,
       "metrics": {
-        "stars": 55,
-        "comments": 38,
-        "favorites": 55
+        "stars": 61,
+        "comments": 46,
+        "favorites": 61
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1618,12 +1761,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "iphonecamera",
-        "mobile-ai",
-        "research",
-        "sound-reconstruction",
-        "vinyl"
+        "hackernews"
       ],
       "title": {
         "zh": "研究者使用iPhone摄像头和AI重建黑胶唱片声音",
@@ -1631,7 +1769,7 @@
       },
       "summary": {
         "zh": "研究者利用iPhone摄像头和AI技术从黑胶唱片中重建声音。",
-        "en": "A researcher uses an iPhone camera and AI to reconstruct sound from a vinyl record."
+        "en": "研究者利用iPhone摄像头和AI技术从黑胶唱片中重建声音。"
       },
       "publishedAt": "2026-12-29T13:33:18.000Z",
       "date": "2026-12-29",
@@ -1639,10 +1777,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有技术深度，与AI和移动技术相关，且内容原创。",
-      "hotScore": 328.8,
+      "hotScore": 526.8,
       "metrics": {
-        "stars": 88,
-        "comments": 62,
+        "stars": 136,
+        "comments": 101,
         "favorites": 0
       },
       "archivedAt": null,
@@ -1801,10 +1939,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，实用性强，与AI代理技术相关，非标题党。",
-      "hotScore": 133.2,
+      "hotScore": 136.8,
       "metrics": {
         "stars": 24,
-        "comments": 13,
+        "comments": 14,
         "favorites": 24
       },
       "archivedAt": null,
