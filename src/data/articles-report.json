@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "runAt": "2027-01-01T19:31:18.687Z",
-  "exportedAt": "2027-01-01T19:33:14.352Z",
+  "runAt": "2027-01-02T05:06:35.022Z",
+  "exportedAt": "2027-01-02T05:07:28.750Z",
   "sources": {
-    "devto": 18,
-    "hackernews": 19
+    "devto": 15,
+    "hackernews": 15
   },
   "sync": {
-    "inserted": 15,
+    "inserted": 4,
     "updated": 0,
-    "skipped_archived": 3,
-    "skipped_stale": 1,
+    "skipped_archived": 4,
+    "skipped_stale": 0,
     "would_insert": 0,
     "would_update": 0,
-    "skipped_published": 18
+    "skipped_published": 22
   },
   "funnel": {
-    "candidates": 37,
-    "evaluated": 37,
+    "candidates": 30,
+    "evaluated": 30,
     "hardFiltered": null,
-    "llmJudged": 15,
-    "published": 742,
-    "publishedThisRun": 14,
-    "rejected": 1,
+    "llmJudged": 4,
+    "published": 746,
+    "publishedThisRun": 4,
+    "rejected": 0,
     "rejectedTotal": 268,
-    "passRate": 37.8,
+    "passRate": 13.3,
     "skipped": 0,
     "errors": 0
   },
@@ -141,114 +141,34 @@
   },
   "published": [
     {
-      "id": "hn-51147543",
-      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-      "score": 85,
-      "reason": "文章具有深度，探讨了AI和硅谷文化，非标题党，内容有价值。",
+      "id": "hn-51152038",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "score": 95,
+      "reason": "技术深度高，实用价值强，适合AI和嵌入式开发者。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51146184",
-      "title": "localhost has automatic subdomains",
+      "id": "hn-51154827",
+      "title": "2026 in LLMs: The year of tools in a loop",
       "score": 85,
-      "reason": "文章内容实用且具有技术深度，适合Android开发者参考。",
-      "source": "hackernews",
-      "category": "android"
-    },
-    {
-      "id": "hn-51147917",
-      "title": "What if the bottleneck is software demand, not supply?",
-      "score": 85,
-      "reason": "文章有深度，与职业发展相关，非标题党。",
-      "source": "hackernews",
-      "category": "career"
-    },
-    {
-      "id": "hn-51147905",
-      "title": "The frustrations of Show HN in the AI age",
-      "score": 85,
-      "reason": "文章内容深度高，与AI技术相关，具有实用价值。",
+      "reason": "文章内容深度高，与AI技术发展紧密相关，具有实用价值且时效性强。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51114427",
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "id": "hn-51141341",
+      "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
       "score": 85,
-      "reason": "文章内容与野生动物保护相关，具有深度和时效性，适合AI/Agent领域关注生态技术的读者。",
+      "reason": "文章具有技术深度和实用价值，与 AI 技术相关，非标题党。",
       "source": "hackernews",
       "category": "ai-agent"
     },
     {
-      "id": "hn-51148392",
-      "title": "Crusader Kings III and AI Use",
-      "score": 75,
-      "reason": "文章内容与AI技术相关，具有一定深度和实用价值，但摘要缺失，互动数据一般。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-51139122",
-      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "id": "hn-51138188",
+      "title": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",
       "score": 85,
-      "reason": "文章内容深度高，与AI研究相关，非标题党且具有原创性。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5427763",
-      "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
-      "score": 85,
-      "reason": "文章内容深度高，与AI技术相关，具有实用价值。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-51148557",
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "score": 75,
-      "reason": "文章内容有深度，探讨了AI伦理和隐私问题，符合高质量标准。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-51147603",
-      "title": "We exposed customer account details on December 30",
-      "score": 85,
-      "reason": "文章具有深度，提供实用的事后分析，与职业发展相关。",
-      "source": "hackernews",
-      "category": "career"
-    },
-    {
-      "id": "hn-51147592",
-      "title": "Public Domain Day 2027 in Literature",
-      "score": 85,
-      "reason": "文章具有深度和原创性，与职业发展相关，适合收录。",
-      "source": "hackernews",
-      "category": "career"
-    },
-    {
-      "id": "hn-51148099",
-      "title": "Functor, Applicative, Monad",
-      "score": 85,
-      "reason": "文章内容深度高，适合AI/Agent领域开发者学习，但与移动开发无关。",
-      "source": "hackernews",
-      "category": "ai-agent"
-    },
-    {
-      "id": "devto-5412502",
-      "title": "Stale Feature Flags: Seven Tills Took 10% Off. One Took It Personally",
-      "score": 85,
-      "reason": "文章内容有深度，实用性强，与AI/Agent相关，非标题党。",
-      "source": "devto",
-      "category": "ai-agent"
-    },
-    {
-      "id": "hn-51139410",
-      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-      "score": 85,
-      "reason": "文章具有原创性和技术深度，对 AI 和计算领域有启发意义。",
+      "reason": "文章涉及航空安全技术深度调查，与AI/Agent领域相关，具有高实用价值。",
       "source": "hackernews",
       "category": "ai-agent"
     }
@@ -260,6 +180,106 @@
       "score": 40,
       "reason": "标题党：标题具有误导性，内容与移动开发无关，深度不足。",
       "source": "devto",
+      "url": "https://dev.to/pjdeveloper896/wait-did-i-really-wish-happy-new-year-in-7-ways-5d3b",
+      "method": "llm"
+    },
+    {
+      "id": "devto-5428425",
+      "title": "I made a kabaddi game. It was too easy, then nauseating, then it froze for everyone",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "devto",
+      "url": "https://dev.to/kakeroth/i-made-a-kabaddi-game-it-was-too-easy-then-nauseating-then-it-froze-for-everyone-l0g",
+      "method": "llm"
+    },
+    {
+      "id": "hn-51138850",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "method": "llm"
+    },
+    {
+      "id": "devto-5420693",
+      "title": "This organization is waiting for the DEV.to team to fix an issue. 🥺🙏",
+      "score": 40,
+      "reason": "分数 40 < 75",
+      "source": "devto",
+      "url": "https://dev.to/reptclip/this-organization-is-waiting-for-the-devto-team-to-fix-an-issue-5g2e",
+      "method": "llm"
+    },
+    {
+      "id": "hn-51133791",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "method": "llm"
+    },
+    {
+      "id": "hn-51112272",
+      "title": "Oooops they did it again [video]",
+      "score": 20,
+      "reason": "标题党：标题具有误导性，内容可能缺乏深度和实用性。",
+      "source": "hackernews",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "method": "llm"
+    },
+    {
+      "id": "hn-51127182",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "method": "llm"
+    },
+    {
+      "id": "devto-5411077",
+      "title": "Who’s at Your Table? Come Sit for a While at The Third Cup",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "devto",
+      "url": "https://dev.to/thethirdcup/whos-at-your-table-come-sit-for-a-while-at-the-third-cup-399c",
+      "method": "llm"
+    },
+    {
+      "id": "hn-51120843",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "method": "llm"
+    },
+    {
+      "id": "hn-51111927",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "score": 20,
+      "reason": "分数 20 < 75",
+      "source": "hackernews",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "method": "llm"
+    },
+    {
+      "id": "hn-51101800",
+      "title": "Anthropic has lost the plot",
+      "score": 65,
+      "reason": "分数 65 < 75",
+      "source": "hackernews",
+      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "method": "llm"
+    },
+    {
+      "id": "hn-51107845",
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "score": 65,
+      "reason": "标题党：标题具有煽动性，但内容深度有限。",
+      "source": "hackernews",
+      "url": "https://osano.ai/words/anthropic-is-evil",
       "method": "llm"
     }
   ]

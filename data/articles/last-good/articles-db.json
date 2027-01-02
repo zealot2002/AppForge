@@ -1,17 +1,84 @@
 {
   "version": 1,
-  "exportedAt": "2027-01-01T19:33:14.307Z",
+  "exportedAt": "2027-01-02T05:07:28.692Z",
   "articles": [
+    {
+      "id": "hn-51154827",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-development",
+        "ai-tools",
+        "future-tech",
+        "innovation",
+        "llms"
+      ],
+      "title": {
+        "zh": "2026 in LLMs: The year of tools in a loop",
+        "en": "2026 in LLMs: The year of tools in a loop"
+      },
+      "summary": {
+        "zh": "文章探讨了2026年大型语言模型（LLMs）的发展趋势，特别关注工具在AI发展中的循环利用。",
+        "en": "The article explores the trends in Large Language Models (LLMs) by 2026, focusing on the cyclic use of tools in AI development."
+      },
+      "publishedAt": "2027-01-02T01:14:47.000Z",
+      "date": "2027-01-02",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章内容深度高，与AI技术发展紧密相关，具有实用价值且时效性强。",
+      "hotScore": 322.8,
+      "metrics": {
+        "stars": 119,
+        "comments": 50,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51152038",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-optimization",
+        "c-programming",
+        "embedded-systems",
+        "low-level",
+        "speech-detection"
+      ],
+      "title": {
+        "zh": "Detecting speech without AI in just 18 KiB of C",
+        "en": "Detecting speech without AI in just 18 KiB of C"
+      },
+      "summary": {
+        "zh": "本文介绍了一种仅使用18 KiB内存的纯C语言语音检测方法，不依赖AI技术，适合嵌入式系统。",
+        "en": "This article introduces a pure C-based speech detection method using only 18 KiB of memory, without relying on AI technology, suitable for embedded systems."
+      },
+      "publishedAt": "2027-01-01T20:54:03.000Z",
+      "date": "2027-01-01",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 95,
+      "aiReason": "技术深度高，实用价值强，适合AI和嵌入式开发者。",
+      "hotScore": 328.8,
+      "metrics": {
+        "stars": 181,
+        "comments": 31,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
     {
       "id": "hn-51148557",
       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-ethics",
-        "claude",
-        "privacy",
-        "user-tracking"
+        "hackernews"
       ],
       "title": {
         "zh": "Newer Claude seems more willing to implement user tracking",
@@ -19,7 +86,7 @@
       },
       "summary": {
         "zh": "文章讨论了Claude AI系统在用户跟踪方面的变化，探讨了AI伦理和隐私问题。",
-        "en": "The article discusses changes in the Claude AI system regarding user tracking, exploring AI ethics and privacy issues."
+        "en": "文章讨论了Claude AI系统在用户跟踪方面的变化，探讨了AI伦理和隐私问题。"
       },
       "publishedAt": "2027-01-01T16:38:30.000Z",
       "date": "2027-01-01",
@@ -27,10 +94,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容有深度，探讨了AI伦理和隐私问题，符合高质量标准。",
-      "hotScore": 268.8,
+      "hotScore": 703.2,
       "metrics": {
-        "stars": 128,
-        "comments": 32,
+        "stars": 283,
+        "comments": 101,
         "favorites": 0
       },
       "archivedAt": null,
@@ -42,11 +109,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "crusader-kings",
-        "game-development",
-        "paradox",
-        "strategy"
+        "hackernews"
       ],
       "title": {
         "zh": "Crusader Kings III and AI Use",
@@ -54,7 +117,7 @@
       },
       "summary": {
         "zh": "文章探讨了《十字军之王III》中AI的使用情况，可能涉及AI在策略游戏中的应用和开发。",
-        "en": "The article discusses the use of AI in 'Crusader Kings III', potentially covering AI applications and development in strategy games."
+        "en": "文章探讨了《十字军之王III》中AI的使用情况，可能涉及AI在策略游戏中的应用和开发。"
       },
       "publishedAt": "2027-01-01T16:24:32.000Z",
       "date": "2027-01-01",
@@ -62,10 +125,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容与AI技术相关，具有一定深度和实用价值，但摘要缺失，互动数据一般。",
-      "hotScore": 338.4,
+      "hotScore": 649.2,
       "metrics": {
-        "stars": 66,
-        "comments": 72,
+        "stars": 106,
+        "comments": 145,
         "favorites": 0
       },
       "archivedAt": null,
@@ -77,11 +140,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "category-theory",
-        "functional-programming",
-        "haskell",
-        "monads",
-        "reactive-programming"
+        "hackernews"
       ],
       "title": {
         "zh": "Functor, Applicative, Monad",
@@ -89,7 +148,7 @@
       },
       "summary": {
         "zh": "本文深入探讨了函数式编程中的核心概念：Functor, Applicative, Monad，适合对函数式编程有基础了解的开发者。",
-        "en": "This article delves into the core concepts of functional programming: Functor, Applicative, Monad, suitable for developers with a basic understanding of functional programming."
+        "en": "本文深入探讨了函数式编程中的核心概念：Functor, Applicative, Monad，适合对函数式编程有基础了解的开发者。"
       },
       "publishedAt": "2027-01-01T16:00:09.000Z",
       "date": "2027-01-01",
@@ -97,10 +156,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，适合AI/Agent领域开发者学习，但与移动开发无关。",
-      "hotScore": 216,
+      "hotScore": 315.6,
       "metrics": {
-        "stars": 69,
-        "comments": 37,
+        "stars": 98,
+        "comments": 55,
         "favorites": 0
       },
       "archivedAt": null,
@@ -112,11 +171,7 @@
       "source": "hackernews",
       "category": "career",
       "tags": [
-        "bottleneck",
-        "productivity",
-        "software-demand",
-        "supply-demand",
-        "technology"
+        "hackernews"
       ],
       "title": {
         "zh": "如果瓶颈是软件需求而非供应？",
@@ -124,7 +179,7 @@
       },
       "summary": {
         "zh": "文章探讨了软件需求而非供应可能是技术发展的瓶颈，对于职业发展有启发意义。",
-        "en": "The article explores how software demand, not supply, could be the bottleneck in technological development, offering insights for career growth."
+        "en": "文章探讨了软件需求而非供应可能是技术发展的瓶颈，对于职业发展有启发意义。"
       },
       "publishedAt": "2027-01-01T15:43:02.000Z",
       "date": "2027-01-01",
@@ -132,10 +187,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章有深度，与职业发展相关，非标题党。",
-      "hotScore": 1036.8,
+      "hotScore": 2372.4,
       "metrics": {
-        "stars": 201,
-        "comments": 221,
+        "stars": 534,
+        "comments": 481,
         "favorites": 0
       },
       "archivedAt": null,
@@ -147,11 +202,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "community",
-        "developer",
-        "frustration",
-        "showhn"
+        "hackernews"
       ],
       "title": {
         "zh": "The frustrations of Show HN in the AI age",
@@ -159,7 +210,7 @@
       },
       "summary": {
         "zh": "文章探讨了在AI时代，Show HN社区中开发者所面临的挑战和困扰。",
-        "en": "The article discusses the challenges and frustrations faced by developers in the Show HN community in the age of AI."
+        "en": "文章探讨了在AI时代，Show HN社区中开发者所面临的挑战和困扰。"
       },
       "publishedAt": "2027-01-01T15:42:20.000Z",
       "date": "2027-01-01",
@@ -167,10 +218,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI技术相关，具有实用价值。",
-      "hotScore": 651.6,
+      "hotScore": 1119.6,
       "metrics": {
-        "stars": 180,
-        "comments": 121,
+        "stars": 333,
+        "comments": 200,
         "favorites": 0
       },
       "archivedAt": null,
@@ -182,11 +233,10 @@
       "source": "devto",
       "category": "ai-agent",
       "tags": [
-        "agile practices",
-        "debugging",
-        "feature flags",
-        "software development",
-        "team collaboration"
+        "devops",
+        "discuss",
+        "programming",
+        "testing"
       ],
       "title": {
         "zh": "过时功能标志：七个收银台打了10%折扣。一个却耿耿于怀",
@@ -194,7 +244,7 @@
       },
       "summary": {
         "zh": "文章通过一个有趣的比喻，探讨了过时功能标志在软件开发中的问题，以及如何处理它们。",
-        "en": "The article uses a humorous metaphor to explore the issues of stale feature flags in software development and how to handle them."
+        "en": "On New Year's Day, the owner switched on one thing: 10% off.  Seven tills took 10% off. Till eight..."
       },
       "publishedAt": "2027-01-01T15:13:02Z",
       "date": "2027-01-01",
@@ -202,11 +252,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容有深度，实用性强，与AI/Agent相关，非标题党。",
-      "hotScore": 183.6,
+      "hotScore": 230.4,
       "metrics": {
-        "stars": 34,
-        "comments": 17,
-        "favorites": 34
+        "stars": 41,
+        "comments": 23,
+        "favorites": 41
       },
       "archivedAt": null,
       "archivedReason": null
@@ -253,10 +303,7 @@
       "source": "hackernews",
       "category": "career",
       "tags": [
-        "creativity",
-        "intellectualproperty",
-        "literature",
-        "publicdomain"
+        "hackernews"
       ],
       "title": {
         "zh": "Public Domain Day 2027 in Literature",
@@ -264,7 +311,7 @@
       },
       "summary": {
         "zh": "这篇文章讨论了2027年文学公共领域日，探讨了版权到期对文学作品的影响以及如何利用公共领域作品。",
-        "en": "This article discusses Public Domain Day 2027 in literature, exploring the impact of copyright expiration on literary works and how to utilize public domain works."
+        "en": "这篇文章讨论了2027年文学公共领域日，探讨了版权到期对文学作品的影响以及如何利用公共领域作品。"
       },
       "publishedAt": "2027-01-01T15:09:29.000Z",
       "date": "2027-01-01",
@@ -272,10 +319,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度和原创性，与职业发展相关，适合收录。",
-      "hotScore": 242.4,
+      "hotScore": 337.2,
       "metrics": {
-        "stars": 124,
-        "comments": 26,
+        "stars": 179,
+        "comments": 34,
         "favorites": 0
       },
       "archivedAt": null,
@@ -287,11 +334,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai",
-        "innovation",
-        "religion",
-        "silicon-valley",
-        "technology"
+        "hackernews"
       ],
       "title": {
         "zh": "硅谷对人工智能的痴迷看起来很像宗教 (2024)",
@@ -299,7 +342,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了硅谷对人工智能的痴迷，将其与宗教信仰进行了类比，分析了这种现象背后的文化和社会因素。",
-        "en": "This article explores Silicon Valley's obsession with AI, drawing parallels with religious faith to analyze the cultural and social factors behind this phenomenon."
+        "en": "这篇文章探讨了硅谷对人工智能的痴迷，将其与宗教信仰进行了类比，分析了这种现象背后的文化和社会因素。"
       },
       "publishedAt": "2027-01-01T15:04:49.000Z",
       "date": "2027-01-01",
@@ -307,10 +350,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章具有深度，探讨了AI和硅谷文化，非标题党，内容有价值。",
-      "hotScore": 1489.2,
+      "hotScore": 1932,
       "metrics": {
-        "stars": 356,
-        "comments": 295,
+        "stars": 440,
+        "comments": 390,
         "favorites": 0
       },
       "archivedAt": null,
@@ -322,11 +365,7 @@
       "source": "hackernews",
       "category": "android",
       "tags": [
-        "debugging",
-        "development",
-        "localhost",
-        "subdomains",
-        "tip"
+        "hackernews"
       ],
       "title": {
         "zh": "localhost has automatic subdomains",
@@ -334,7 +373,7 @@
       },
       "summary": {
         "zh": "这篇文章介绍了如何在本地主机上设置自动子域，对Android开发人员来说是一个实用的技巧。",
-        "en": "This article introduces how to set up automatic subdomains on localhost, which is a useful tip for Android developers."
+        "en": "这篇文章介绍了如何在本地主机上设置自动子域，对Android开发人员来说是一个实用的技巧。"
       },
       "publishedAt": "2027-01-01T12:46:10.000Z",
       "date": "2027-01-01",
@@ -342,10 +381,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容实用且具有技术深度，适合Android开发者参考。",
-      "hotScore": 1335.6,
+      "hotScore": 1866,
       "metrics": {
-        "stars": 675,
-        "comments": 146,
+        "stars": 940,
+        "comments": 205,
         "favorites": 0
       },
       "archivedAt": null,
@@ -358,10 +397,9 @@
       "category": "ai-agent",
       "tags": [
         "ai",
-        "ai-assisted-development",
-        "code-review",
-        "debugging",
-        "programming"
+        "discuss",
+        "programming",
+        "webdev"
       ],
       "title": {
         "zh": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
@@ -369,7 +407,7 @@
       },
       "summary": {
         "zh": "这篇文章探讨了AI在代码生成和调试中的应用，强调了AI在代码移动性上的局限性。",
-        "en": "This article explores the application of AI in code generation and debugging, emphasizing the limitations of AI in code mobility."
+        "en": "Every green dashboard is a polite lie until you check whether the river moved.   ☕ A quick note..."
       },
       "publishedAt": "2027-01-01T10:39:00Z",
       "date": "2027-01-01",
@@ -377,11 +415,46 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI技术相关，具有实用价值。",
-      "hotScore": 273.6,
+      "hotScore": 320.4,
       "metrics": {
-        "stars": 56,
-        "comments": 20,
-        "favorites": 56
+        "stars": 59,
+        "comments": 30,
+        "favorites": 59
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51141341",
+      "url": "https://opengamemaster.com/",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "ai-dungeon-master",
+        "dnd",
+        "game-server",
+        "open-source",
+        "self-hosted"
+      ],
+      "title": {
+        "zh": "Open Game Master – Self hosted D&D server with AI dungeon master",
+        "en": "Open Game Master – Self hosted D&D server with AI dungeon master"
+      },
+      "summary": {
+        "zh": "Open Game Master 是一个开源的 D&D 服务器，支持 AI 地牢主功能，允许用户自行托管。",
+        "en": "Open Game Master is an open-source D&D server that supports an AI dungeon master feature, allowing users to self-host."
+      },
+      "publishedAt": "2027-01-01T01:22:38.000Z",
+      "date": "2027-01-01",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章具有技术深度和实用价值，与 AI 技术相关，非标题党。",
+      "hotScore": 300,
+      "metrics": {
+        "stars": 73,
+        "comments": 59,
+        "favorites": 0
       },
       "archivedAt": null,
       "archivedReason": null
@@ -462,11 +535,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "ai-research",
-        "biology",
-        "evolution",
-        "nervous-systems",
-        "neuroscience"
+        "hackernews"
       ],
       "title": {
         "zh": "章鱼揭示复杂神经系统的不同进化路线",
@@ -474,7 +543,7 @@
       },
       "summary": {
         "zh": "章鱼揭示了复杂神经系统的不同进化路线，对神经科学和AI研究有重要意义。",
-        "en": "Squid have revealed a different evolutionary route to complex nervous systems, holding significant implications for neuroscience and AI research."
+        "en": "章鱼揭示了复杂神经系统的不同进化路线，对神经科学和AI研究有重要意义。"
       },
       "publishedAt": "2026-12-31T21:37:17.000Z",
       "date": "2026-12-31",
@@ -482,10 +551,45 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容深度高，与AI研究相关，非标题党且具有原创性。",
-      "hotScore": 301.2,
+      "hotScore": 322.8,
       "metrics": {
-        "stars": 170,
-        "comments": 27,
+        "stars": 173,
+        "comments": 32,
+        "favorites": 0
+      },
+      "archivedAt": null,
+      "archivedReason": null
+    },
+    {
+      "id": "hn-51138188",
+      "url": "https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd",
+      "source": "hackernews",
+      "category": "ai-agent",
+      "tags": [
+        "aaib",
+        "aircraft-fuel",
+        "aviation-safety",
+        "boeing-737",
+        "technical-investigation"
+      ],
+      "title": {
+        "zh": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",
+        "en": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025"
+      },
+      "summary": {
+        "zh": "波音737-800在曼彻斯特降落时低于最终备用燃料，英国航空事故调查局（AAIB）正在调查。",
+        "en": "Boeing 737-800 lands below final reserve fuel in Manchester; UK's Air Accidents Investigation Branch (AAIB) investigates."
+      },
+      "publishedAt": "2026-12-31T20:10:46.000Z",
+      "date": "2026-12-31",
+      "status": "published",
+      "curated": "ai",
+      "aiScore": 85,
+      "aiReason": "文章涉及航空安全技术深度调查，与AI/Agent领域相关，具有高实用价值。",
+      "hotScore": 274.8,
+      "metrics": {
+        "stars": 76,
+        "comments": 51,
         "favorites": 0
       },
       "archivedAt": null,
@@ -614,10 +718,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容专业且有深度，与 AI 技术相关，适合收录。",
-      "hotScore": 2173.2,
+      "hotScore": 2263.2,
       "metrics": {
-        "stars": 1034,
-        "comments": 259,
+        "stars": 1091,
+        "comments": 265,
         "favorites": 0
       },
       "archivedAt": null,
@@ -984,11 +1088,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章提供具体技术信息，非标题党，与AI领域相关，有深度和实用价值。",
-      "hotScore": 262.8,
+      "hotScore": 270,
       "metrics": {
-        "stars": 47,
-        "comments": 26,
-        "favorites": 47
+        "stars": 48,
+        "comments": 27,
+        "favorites": 48
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1185,11 +1289,11 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容与 AI/Agent 相关，具有技术深度和实用价值。",
-      "hotScore": 738,
+      "hotScore": 766.8,
       "metrics": {
-        "stars": 116,
-        "comments": 89,
-        "favorites": 116
+        "stars": 122,
+        "comments": 91,
+        "favorites": 122
       },
       "archivedAt": null,
       "archivedReason": null
@@ -1385,10 +1489,10 @@
       "curated": "ai",
       "aiScore": 75,
       "aiReason": "文章内容原创且具有实用价值，适合开发者参考，但与移动开发直接相关性较低。",
-      "hotScore": 169.2,
+      "hotScore": 180,
       "metrics": {
         "stars": 37,
-        "comments": 10,
+        "comments": 13,
         "favorites": 37
       },
       "archivedAt": null,
@@ -1503,11 +1607,7 @@
       "source": "hackernews",
       "category": "ai-agent",
       "tags": [
-        "arizona",
-        "biology",
-        "conservation",
-        "environment",
-        "wildlife"
+        "hackernews"
       ],
       "title": {
         "zh": "Another jaguar spotted in Arizona, raising hope for species in US",
@@ -1515,7 +1615,7 @@
       },
       "summary": {
         "zh": "在亚利桑那州发现新的美洲豹，为该物种在美国的生存带来希望。",
-        "en": "A new jaguar spotted in Arizona raises hope for the species' survival in the US."
+        "en": "在亚利桑那州发现新的美洲豹，为该物种在美国的生存带来希望。"
       },
       "publishedAt": "2026-12-30T04:35:53.000Z",
       "date": "2026-12-30",
@@ -1523,10 +1623,10 @@
       "curated": "ai",
       "aiScore": 85,
       "aiReason": "文章内容与野生动物保护相关，具有深度和时效性，适合AI/Agent领域关注生态技术的读者。",
-      "hotScore": 484.8,
+      "hotScore": 522,
       "metrics": {
-        "stars": 173,
-        "comments": 77,
+        "stars": 183,
+        "comments": 84,
         "favorites": 0
       },
       "archivedAt": null,
